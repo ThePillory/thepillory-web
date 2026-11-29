@@ -5,7 +5,9 @@
 // are capped, so a search never reads every official.
 import { asset } from "./geo.js";
 import { loadJustices } from "./scotus.js";
-import { fecDisplayName, candidateHref, YEAR } from "./candidates.js";
+import { fecDisplayName, candidateHref, loadCandidates, YEAR } from "./candidates.js";
+import { moneyStatuses, candidateStatus, moneyListLabel, STATUS } from "./money-line.js";
+import { currentCycle } from "../../workers/sync/src/funding/fec.js";
 
 export const SEARCH_LIMIT = 20;
 const words = (q) => String(q || "").toLowerCase().replace(/[^a-z0-9.'\- ]+/g, " ").split(/\s+/).filter((w) => w.length > 0).slice(0, 5);
@@ -32,7 +34,7 @@ export function matchCandidates(rows, q, limit = SEARCH_LIMIT) {
     if (!nameMatches(name, q)) continue;
     const where = office === "H" ? `${st}${district && district !== "00" && district !== "0" ? `-${Number(district)}` : ""}` : st;
     // "Filed with the FEC", not "Candidate": the list holds people who lost a primary or withdrew too.
-    out.push({ type: "Filed with the FEC", name, sub: `${CANDIDATE_OFFICE[office] || "Office"}, ${YEAR} · ${where}`, href: candidateHref(id) });
+    out.push({ type: "Filed with the FEC", id, st, name, sub: `${CANDIDATE_OFFICE[office] || "Office"}, ${YEAR} · ${where}`, href: candidateHref(id) });
     if (out.length >= limit) break;
   }
   return out.sort((a, b) => a.name.localeCompare(b.name));
@@ -42,7 +44,7 @@ export function matchCandidates(rows, q, limit = SEARCH_LIMIT) {
 export function matchJustices(justices, q) {
   return (justices || [])
     .filter((j) => nameMatches(j.name, q))
-    .map((j) => ({ type: "Justice", name: j.name, sub: j.title || "Supreme Court", href: `/justices/${j.slug}/` }));
+    .map((j) => ({ type: "Justice", id: `justice:${j.slug}`, name: j.name, sub: j.title || "Supreme Court", href: `/justices/${j.slug}/` }));
 }
 
 async function officials(db, q) {
@@ -50,12 +52,12 @@ async function officials(db, q) {
   if (!db || !ws.length) return [];
   const { results } = await db
     .prepare(
-      `SELECT slug, name, office, district FROM officials WHERE active = 1 AND ${ws.map(() => "lower(name) LIKE ?").join(" AND ")}
+      `SELECT id, slug, name, office, district, chamber, level, state, rank, term_start FROM officials WHERE active = 1 AND ${ws.map(() => "lower(name) LIKE ?").join(" AND ")}
        ORDER BY CASE WHEN chamber LIKE 'us-%' THEN 0 ELSE 1 END, last_name COLLATE NOCASE, name LIMIT ?`
     )
     .bind(...ws.map((w) => `%${w.replace(/[%_]/g, "")}%`), SEARCH_LIMIT)
     .all();
-  return results.map((o) => ({ type: "Official", name: o.name, sub: [o.office, o.district].filter(Boolean).join(" · "), href: `/reps/${o.slug}/` }));
+  return results.map((o) => ({ type: "Official", id: o.id, person: o, name: o.name, sub: [o.office, o.district].filter(Boolean).join(" · "), href: `/reps/${o.slug}/` }));
 }
 
 /** {query, officials, justices, candidates} for a query; null when the query is too short. */
@@ -67,7 +69,39 @@ export async function searchPeople(env, request, raw) {
     loadJustices(env, request).then((d) => matchJustices(d && d.justices, q)).catch(() => []),
     asset(env, request, `/data/candidates/${YEAR}/names.json`).then((d) => matchCandidates(d && d.candidates, q)).catch(() => []),
   ]);
-  return { query: q, officials: o, justices: j, candidates: c };
+  const found = { query: q, officials: o, justices: j, candidates: c };
+  await withMoney(env, request, found);
+  return found;
+}
+
+/**
+ * Each person found gets their money status (docs/funding.md, "Money in lists"), `money` (the row's words)
+ * and `amount` when it's an amount: officials in one indexed read (moneyStatuses()), justices "Appointed",
+ * candidates from their FEC totals (their state's candidate file). A failure only leaves the statuses out.
+ */
+export async function withMoney(env, request, found) {
+  const cycle = currentCycle();
+  found.money_label = moneyListLabel(cycle);
+  const set = (r, e) => {
+    if (!e) return;
+    r.money = e.text;
+    if (e.amount > 0) r.amount = e.amount;
+  };
+  try {
+    const statuses = found.officials.length ? await moneyStatuses(env.DB, found.officials.map((r) => r.person), { cycle }) : {};
+    for (const r of found.officials) set(r, statuses[r.id]);
+  } catch (err) {
+    console.warn(`search money: ${err && err.message}`);
+  }
+  for (const r of found.justices) set(r, { text: STATUS.appointed });
+  const states = [...new Set(found.candidates.map((r) => r.st).filter(Boolean))];
+  const files = Object.fromEntries(await Promise.all(states.map(async (st) => [st, await loadCandidates(env, request, st).catch(() => null)])));
+  for (const r of found.candidates) {
+    const f = files[r.st];
+    if (f && f.candidates) set(r, candidateStatus(f.candidates[r.id] && f.candidates[r.id].totals));
+  }
+  for (const r of found.officials) delete r.person;
+  return found;
 }
 
 // ---------------------------------------------------------------------------

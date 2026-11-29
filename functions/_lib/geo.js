@@ -2,6 +2,7 @@
 // from Census Bureau files by tools/build_geo.mjs), the officials for a place,
 // and the shared bits of those pages. Every map has a list beside it, so
 // everything on a map can be reached without it.
+import { amountStatus } from "./money-line.js";
 import { chamberIds, districtKey } from "../../workers/sync/src/states.js";
 import { esc } from "./render.js";
 import { statePath } from "./state-paths.js";
@@ -145,23 +146,23 @@ export async function officialsFor(db, st, d, names = null) {
 export const allIds = (o) => [...o.county, ...o.upper, ...o.lower, ...o.house, ...o.senators].map((x) => x.id);
 
 /** The executive rows for "Who represents": the President and Vice President (or the Governor), then a link to the rest. */
-export function executiveRows(list, { href, label }) {
+export function executiveRows(list, { href, label, money = null }) {
   const lead = list.filter((o) => o.rank && o.rank <= (o.chamber === "us-executive" ? 2 : 1));
   const rest = list.length - lead.length;
   return [
-    ...lead.map((o) => repRow(o)),
+    ...lead.map((o) => repRow(o, "", money)),
     ...(rest > 0
       ? [`<a class="list-row link-row" href="${href}"><div><div class="list-title">${esc(label)}</div><div class="list-meta">${rest} more</div></div><span class="row-end"><span class="chev" aria-hidden="true">›</span></span></a>`]
       : []),
   ];
 }
 
-/** One official as a list row: name, office · district, and an optional note. */
-export function repRow(o, note = "") {
+/** One official as a list row: name, office · district, and an optional note; their money status on the right (moneyStatuses()). */
+export function repRow(o, note = "", money = null) {
   return `
 <a class="list-row link-row" href="/reps/${esc(o.slug)}/">
   <div><div class="list-title">${esc(o.name)}</div><div class="list-meta">${esc([o.office, o.district].filter(Boolean).join(" · "))}${note ? ` · ${esc(note)}` : ""}</div></div>
-  <span class="row-end"><span class="chev" aria-hidden="true">›</span></span>
+  <span class="row-end">${amountStatus(money, o.id)}<span class="chev" aria-hidden="true">›</span></span>
 </a>`;
 }
 

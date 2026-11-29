@@ -9,6 +9,8 @@ import { voteRows } from "../_lib/briefing.js";
 import { CURRENT, loadElection, onTheBallot, statewideRow, contestRow, electionHref } from "../_lib/elections.js";
 import { pacificNow, when } from "../_lib/meetings.js";
 import { simpleCard, positionLinesPlain, repListPlain, jobSentence } from "../_lib/simple.js";
+import { moneyStatuses, moneyListKey } from "../_lib/money-line.js";
+import { currentCycle } from "../../workers/sync/src/funding/fec.js";
 import { LAYER_OF_TYPE, typeOf, loadPlace, officialsFor, repRow, breadcrumb, districtLabel, placeHref, loadDistrictNames } from "../_lib/geo.js";
 import { statePath } from "../_lib/state-paths.js";
 
@@ -48,10 +50,16 @@ async function districtPage({ request, env, params }) {
       }, [])
     : [];
   const reps = repsLoaded === FAILED ? [] : repsLoaded;
-  const votes = db && reps.length ? await loadSection("district votes", () => recentFinalVotes(db, { limit: 5, officialIds: reps.map((r) => r.id) }), { rows: [] }) : { rows: [] };
+  const cycle = currentCycle();
+  const [votes, moneyLoaded] = await Promise.all([
+    db && reps.length ? loadSection("district votes", () => recentFinalVotes(db, { limit: 5, officialIds: reps.map((r) => r.id) }), { rows: [] }) : { rows: [] },
+    // Each member's money status, one indexed read (money-line.js moneyStatuses()).
+    db && reps.length ? loadSection("district money", () => moneyStatuses(db, reps, { cycle }), {}) : {},
+  ]);
+  const money = moneyLoaded === FAILED ? {} : moneyLoaded;
   // A district with no member found: a vacancy, a seat Open States lists without a district (New Hampshire's floterial seats), or not loaded yet.
   const repHtml = repsLoaded === FAILED ? sectionError("") : reps.length
-    ? `<div class="card">${reps.map((r) => repRow(r)).join("")}</div>`
+    ? `<div class="card">${moneyListKey(money, cycle)}${reps.map((r) => repRow(r, "", money)).join("")}</div>`
     : `<p class="small secondary">${layer === "cd" ? "The representative appears after the data sync runs." : "No member is listed for this district: the seat may be vacant, or not loaded yet (state legislators load weekly, from Open States)."}</p>`;
   const countyRows = counties
     .map(([fips, full]) => {

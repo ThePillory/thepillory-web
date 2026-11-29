@@ -3,7 +3,11 @@
 // state's members first, then "Your members" from saved districts only when
 // they're in a different state, then Members by state.
 import { BODIES, LEVEL_NAME } from "../_lib/generated.js";
-import { page, notFound, esc, linkRow, section, guard } from "../_lib/render.js";
+import { page, notFound, esc, linkRow, section, guard, loadSection, FAILED } from "../_lib/render.js";
+import { moneyStatuses, amountStatus, moneyListKey } from "../_lib/money-line.js";
+import { currentCycle } from "../../workers/sync/src/funding/fec.js";
+import { loadLocalMoney } from "../_lib/local-money.js";
+import { CALAVERAS_FIPS } from "../_lib/districts.js";
 import { safe, officialsForBody, officialsWhere } from "../_lib/data.js";
 import { districtsFromCookie, repsWhere, STATE_NAME } from "../_lib/districts.js";
 import { meetingCard, summariesFor, pacificNow, addDays } from "../_lib/meetings.js";
@@ -55,16 +59,23 @@ export const onRequestGet = guard(async (context) => {
     meetings: county ? await meetingsFor(db, b.slug) : null,
   }));
   const members = data ? data.members : null;
-  const row = (o) => linkRow(`/reps/${o.slug}/`, o.name, [o.office, o.district].filter(Boolean).join(" · "));
+  // Every member shown gets a money status on the right, one indexed read for the page (money-line.js moneyStatuses()).
+  const cycle = currentCycle();
+  const shown = [...((data && data.stateMembers) || []), ...(members || [])];
+  const statuses = shown.length && context.env.DB
+    ? await loadSection("body money", () => moneyStatuses(context.env.DB, shown, { cycle, local: () => loadLocalMoney(context.env, context.request, CALAVERAS_FIPS) }), {})
+    : {};
+  const money = statuses === FAILED ? {} : statuses;
+  const row = (o) => linkRow(`/reps/${o.slug}/`, o.name, [o.office, o.district].filter(Boolean).join(" · "), amountStatus(money, o.id));
   const stateSection = st
     ? section(`${STATE_NAME[st]}'s members`, `<div>${
         data && data.stateMembers && data.stateMembers.length
-          ? data.stateMembers.map(row).join("")
+          ? moneyListKey(money, cycle) + data.stateMembers.map(row).join("")
           : `<p class="secondary small">${data ? `Coming soon for ${esc(STATE_NAME[st])}.` : "Not loaded yet. Members appear after the data sync runs."}</p>`
       }</div>`)
     : "";
   const memberRows = members && members.length
-    ? members.map(row).join("")
+    ? moneyListKey(money, cycle) + members.map(row).join("")
     : `<p class="secondary small">${
         !data ? "Not loaded yet. Members appear after the data sync runs."
           : federal ? `<a class="inline-link" href="/#find">Find your representatives</a> to see yours here.`

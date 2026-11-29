@@ -171,9 +171,9 @@ export async function moneyGlances(db, people, { cycle, local = null, history = 
   const ticket = !!(president && vp && president.term_start && president.term_start === vp.term_start);
   const fed = list.filter((o) => FEDERAL.has(o.chamber) || o === president || o === vp);
   const ca = list.filter((o) => CA.has(o.chamber));
-  const fedIds = fed.map((o) => o.id);
-  const caIds = ca.map((o) => o.id);
-  const [fedRows, caRows] = await Promise.all([fedIds.length ? raisedFederal(db, fedIds, cycle) : {}, caIds.length ? raisedCalifornia(db, caIds, cycle) : {}]);
+  const recs = fed.length || ca.length ? await readMoney(db, [...fed, ...ca].map((o) => o.id), cycle) : {};
+  const fedRows = Object.fromEntries(fed.map((o) => [o.id, federalOf(recs[o.id])]).filter(([, v]) => v));
+  const caRows = Object.fromEntries(ca.map((o) => [o.id, californiaOf(recs[o.id])]).filter(([, v]) => v));
   const put = (id, amount, suffix = "") => {
     if (amount > 0) out[id] = { amount, text: `${shortRaised(amount)} raised${suffix}` };
   };
@@ -228,84 +228,200 @@ export async function moneyGlances(db, people, { cycle, local = null, history = 
   return out;
 }
 
-/**
- * What each federal official raised in the period, { [id]: { ...raisedParts, receipts, filed, report, noCommittee } }:
- * funding_totals and official_committees, plus what tells "reported $0" from "no committee" (fec_candidates,
- * funding_progress, the latest report in money_filings). A few indexed reads.
- */
-async function raisedFederal(db, ids, cycle) {
-  const q = (sql) =>
-    db
-      .prepare(sql)
-      .bind(cycle, ...ids)
-      .all()
-      .catch((err) => {
-        if (/no such table|no such column/i.test(String(err && err.message))) return { results: [] };
-        throw err;
-      });
-  const inIds = `IN (${ph(ids.length)})`;
-  const [totals, committees, progress, fec, reports] = await Promise.all([
-    q(`SELECT official_id, receipts, source_url FROM funding_totals WHERE cycle = ? AND official_id ${inIds}`),
-    // Every column, so this still reads before migration 0056 (transfers_own) is applied.
-    q(`SELECT * FROM official_committees WHERE cycle = ? AND official_id ${inIds}`),
-    q(`SELECT official_id, done_at, committees_at FROM funding_progress WHERE cycle = ? AND official_id ${inIds}`),
-    db.prepare(`SELECT official_id, candidate_id, committee_id, note FROM fec_candidates WHERE official_id ${inIds}`).bind(...ids).all().catch(() => ({ results: [] })),
-    q(`SELECT official_id, MAX(filed) AS filed, source_url FROM money_filings WHERE agency = 'FEC' AND period_end >= (? - 1) || '-01-01' AND official_id ${inIds} GROUP BY official_id`),
-  ]);
-  const one = (rows) => Object.fromEntries(rows.results.map((r) => [r.official_id, r]));
-  const t = one(totals);
-  const p = one(progress);
-  const fc = one(fec);
-  const rep = one(reports);
-  const c = committees.results.reduce((m, r) => ((m[r.official_id] ||= []).push(r), m), {});
-  return Object.fromEntries(
-    ids.map((id) => {
-      const parts = raisedParts(t[id] && t[id].receipts, c[id]);
-      const read = p[id] && p[id].done_at;
-      return [
-        id,
-        {
-          ...parts,
-          receipts: t[id] ? Number(t[id].receipts) : null,
-          filed: !!t[id],
-          report: (rep[id] && rep[id].source_url) || (t[id] && t[id].source_url) || null,
-          // Read this period, an FEC candidate ID on record, no principal committee this period and no committee with receipts.
-          noCommittee: !!(read && fc[id] && fc[id].candidate_id && !fc[id].committee_id && !t[id] && !(c[id] || []).length && p[id].committees_at),
-        },
-      ];
-    })
-  );
+// ---------------------------------------------------------------------------
+// One read for every person in a list (docs/funding.md, "Money in lists"): a single SQL statement over the
+// rows shown, through each table's primary key (funding_totals, fec_candidates, funding_progress,
+// official_committees, state_money_cycles, disclosure_checks, money_filings). Never a whole table.
+
+const sumRole = (role, col) => `SUM(CASE WHEN role = '${role}' THEN ${col} END)`;
+
+function readSql(n, transfers, president = false) {
+  const tr = (col) => (transfers ? col : "0");
+  return `SELECT o.id, o.name, o.chamber, o.level, o.state, o.rank, o.term_start,
+    t.receipts AS t_receipts, t.source_url AS t_url,
+    f.official_id AS f_id, f.candidate_id, f.committee_id,
+    p.done_at, p.committees_at,
+    c.n AS c_n, c.camp_r, c.camp_t, c.camp_tc, c.lead_r, c.lead_t, c.joint_r,
+    (SELECT mf.source_url FROM money_filings mf WHERE mf.official_id = o.id AND mf.agency = 'FEC' AND mf.period_end >= ? ORDER BY mf.filed DESC LIMIT 1) AS fec_report,
+    m.raised AS ca_raised, m.statements AS ca_statements, m.source_url AS ca_url,
+    (SELECT 1 FROM disclosure_checks dc WHERE dc.official_id = o.id AND dc.source = 'cal-access') AS ca_checked,
+    (SELECT mf.source_url FROM money_filings mf WHERE mf.official_id = o.id AND mf.agency = 'Cal-Access' AND mf.period_end >= ? ORDER BY mf.filed DESC LIMIT 1) AS ca_report
+  FROM officials o
+  LEFT JOIN funding_totals t ON t.official_id = o.id AND t.cycle = ?
+  LEFT JOIN fec_candidates f ON f.official_id = o.id
+  LEFT JOIN funding_progress p ON p.official_id = o.id AND p.cycle = ?
+  LEFT JOIN (SELECT official_id, COUNT(*) AS n, ${sumRole("campaign", "receipts")} AS camp_r, ${sumRole("campaign", tr("transfers_own"))} AS camp_t,
+               ${sumRole("campaign", tr("transfers_own_campaign"))} AS camp_tc, ${sumRole("leadership", "receipts")} AS lead_r,
+               ${sumRole("leadership", tr("transfers_own"))} AS lead_t, ${sumRole("joint", "receipts")} AS joint_r
+             FROM official_committees WHERE cycle = ? AND official_id IN (${ph(n)}) GROUP BY official_id) c ON c.official_id = o.id
+  LEFT JOIN state_money_cycles m ON m.official_id = o.id AND m.cycle = ?
+  WHERE o.id IN (${ph(n)})${president ? " OR o.id = (SELECT x.id FROM officials x WHERE x.chamber = 'us-executive' AND x.rank = 1 AND x.active = 1 LIMIT 1)" : ""}`;
 }
 
-/** California officials: { [id]: { raised, statements, checked, report } } from state_money_cycles, disclosure_checks and money_filings. */
-async function raisedCalifornia(db, ids, cycle) {
-  const inIds = `IN (${ph(ids.length)})`;
-  const safe = (p) => p.catch((err) => {
-    if (/no such table|no such column/i.test(String(err && err.message))) return { results: [] };
-    throw err;
-  });
-  const [cycles, checks, reports] = await Promise.all([
-    safe(db.prepare(`SELECT official_id, raised, statements, source_url FROM state_money_cycles WHERE cycle = ? AND official_id ${inIds}`).bind(`${cycle - 1}-${cycle}`, ...ids).all()),
-    safe(db.prepare(`SELECT official_id FROM disclosure_checks WHERE source = 'cal-access' AND official_id ${inIds}`).bind(...ids).all()),
-    safe(db.prepare(`SELECT official_id, MAX(filed) AS filed, source_url FROM money_filings WHERE agency = 'Cal-Access' AND period_end >= ? AND official_id ${inIds} GROUP BY official_id`).bind(`${cycle - 1}-01-01`, ...ids).all()),
+/**
+ * { [id]: record } for the officials with these ids (plus the President when a Vice President is asked for,
+ * for the ticket's money): who they are and every money fact the lists and the header need. One statement.
+ */
+export async function readMoney(db, ids, cycle, { president = false } = {}) {
+  const list = [...new Set((ids || []).filter(Boolean))];
+  if (!db || !list.length) return {};
+  const since = `${cycle - 1}-01-01`;
+  const run = (transfers) =>
+    db.prepare(readSql(list.length, transfers, president)).bind(since, since, cycle, cycle, cycle, ...list, `${cycle - 1}-${cycle}`, ...list).all();
+  let res;
+  try {
+    res = await run(true);
+  } catch (err) {
+    // Before migration 0056 (transfers_own), or a table not created yet: read without the transfers.
+    if (!/no such column/i.test(String(err && err.message))) throw err;
+    res = await run(false);
+  }
+  return Object.fromEntries((res.results || []).map((r) => [r.id, r]));
+}
+
+/** An FEC record's parts: raisedParts() from the per-role sums, and what tells "reported $0" from "no committee". */
+function federalOf(r) {
+  if (!r) return null;
+  const committees = r.c_n
+    ? [
+        { role: "campaign", receipts: r.camp_r || 0, transfers_own: r.camp_t || 0, transfers_own_campaign: r.camp_tc || 0 },
+        { role: "leadership", receipts: r.lead_r || 0, transfers_own: r.lead_t || 0 },
+        { role: "joint", receipts: r.joint_r || 0 },
+      ]
+    : [];
+  const filed = r.t_receipts != null;
+  const read = !!r.done_at;
+  return {
+    ...raisedParts(r.t_receipts, committees),
+    receipts: filed ? Number(r.t_receipts) : null,
+    filed,
+    report: r.fec_report || r.t_url || null,
+    // Matched to the FEC, and its current period and committees read.
+    loaded: !!(r.f_id && (!r.candidate_id || (read && r.committees_at))),
+    // Read this period, an FEC candidate ID on record, no principal committee this period and no committee with receipts.
+    noCommittee: !!(read && r.candidate_id && !r.committee_id && !filed && !r.c_n && r.committees_at),
+  };
+}
+
+/** A California record: { raised, statements, checked, report }. */
+function californiaOf(r) {
+  if (!r) return null;
+  return { raised: r.ca_raised != null ? Number(r.ca_raised) : null, statements: r.ca_statements || 0, checked: !!r.ca_checked, report: r.ca_report || r.ca_url || null };
+}
+
+// ---------------------------------------------------------------------------
+// Money in lists (docs/funding.md, "Money in lists"): every list of people shows one short status on the right
+// of each row, exactly one of these, from the records only. The same rules as Your representatives.
+
+export const STATUS = { zero: "$0 reported", none: "No filings", appointed: "Appointed", notLoaded: "Not loaded yet" };
+const raisedStatus = (amount) => ({ amount, text: `${shortRaised(amount)} raised` });
+const say = (text) => ({ text });
+
+/**
+ * One person's status from their record (readMoney()):
+ *   "$X raised"       receipts in the period, by the committee rules (FEC: campaign committees + leadership
+ *                     PACs, own transfers counted once; Cal-Access: every committee they control)
+ *   "$0 reported"     a filed report for the period states $0 raised (never for missing data)
+ *   "No filings"      their money source is loaded and no committee filed for the period
+ *   "Appointed"       the Cabinet, the justices and other appointed offices
+ *   "Not loaded yet"  their state's or office's money isn't on ThePillory yet, or they haven't been read yet
+ * Pure. `o` is the person (an officials row, or { id: "justice:<slug>" }); `rec` their record; `ctx` has the
+ * President's record (for a Vice President on the ticket) and the county's NetFile documents.
+ */
+export function statusOf(o, rec, { cycle, president = null, local = null } = {}) {
+  const p = { ...(rec || {}), ...(o || {}) };
+  const id = String(p.id || "");
+  if (/^justice:/.test(id) || p.kind === "justice" || p.appointed) return say(STATUS.appointed);
+  if (p.chamber === "us-executive" && Number(p.rank) > 2) return say(STATUS.appointed);
+  if (FEDERAL.has(p.chamber) || p.chamber === "us-executive") {
+    const f = federalOf(rec);
+    if (f && f.total > 0) return raisedStatus(f.total);
+    // A Vice President with no committees of their own, elected on the President's ticket.
+    if (Number(p.rank) === 2 && president && president.term_start && president.term_start === p.term_start) {
+      const pf = federalOf(president);
+      if (pf && pf.campaign > 0) return raisedStatus(pf.campaign);
+    }
+    if (f && f.filed && f.receipts === 0 && !(f.total > 0)) return say(STATUS.zero);
+    if (!f || !f.loaded) return say(STATUS.notLoaded);
+    return say(STATUS.none);
+  }
+  if (CA.has(p.chamber) || /^ca-cand:/.test(id)) {
+    const c = californiaOf(rec);
+    if (c && c.raised > 0) return raisedStatus(c.raised);
+    if (c && c.statements > 0 && c.raised === 0) return say(STATUS.zero);
+    // A candidate's Cal-Access key with no statement on record, or an official read with none filed: no filings.
+    if ((c && (c.checked || c.statements > 0)) || /^ca-cand:/.test(id)) return say(STATUS.none);
+    return say(STATUS.notLoaded);
+  }
+  if (p.chamber === "county-board") {
+    const docs = Array.isArray(local) ? local : null;
+    if (!docs || !docs.length) return say(STATUS.notLoaded);
+    const amount = localRaised(docs, p.name, cycle);
+    if (amount > 0) return raisedStatus(amount);
+    return say(STATUS.none);
+  }
+  // Other states' legislators and statewide officers, and anything else: not on ThePillory yet.
+  return say(STATUS.notLoaded);
+}
+
+/**
+ * { [id]: { text, amount? } } for every person in a list, in one indexed read (readMoney()). `local`: the county's
+ * NetFile documents, or an async function that loads them (called only when a county official is listed).
+ * Never sorts, filters, totals or colors anything: the list keeps its own order.
+ */
+export async function moneyStatuses(db, people, { cycle, local = null } = {}) {
+  const list = (people || []).filter((o) => o && o.id);
+  if (!list.length) return {};
+  const ids = list.map((o) => o.id).filter((id) => !/^justice:/.test(id));
+  const officialIds = ids.filter((id) => !/^ca-cand:/.test(id));
+  const candIds = ids.filter((id) => /^ca-cand:/.test(id));
+  const vp = list.some((o) => o.chamber === "us-executive" && Number(o.rank) === 2) || list.some((o) => !o.chamber);
+  const [recs, cand, docs] = await Promise.all([
+    officialIds.length && db ? readMoney(db, officialIds, cycle, { president: vp }) : {},
+    candIds.length && db ? candidateMoney(db, candIds, cycle) : {},
+    list.some((o) => o.chamber === "county-board") && local ? (typeof local === "function" ? Promise.resolve(local()).catch(() => null) : local) : null,
   ]);
-  const one = (rows) => Object.fromEntries(rows.results.map((r) => [r.official_id, r]));
-  const y = one(cycles);
-  const ch = one(checks);
-  const rep = one(reports);
-  return Object.fromEntries(
-    ids.map((id) => [id, { raised: y[id] ? Number(y[id].raised) : null, statements: y[id] ? y[id].statements || 0 : 0, checked: !!ch[id], report: (rep[id] && rep[id].source_url) || (y[id] && y[id].source_url) || null }])
-  );
+  const president = Object.values(recs).find((r) => r.chamber === "us-executive" && Number(r.rank) === 1) || null;
+  const out = {};
+  for (const o of list) {
+    const rec = recs[o.id] || cand[o.id] || null;
+    // An id with no officials row (search results carry only ids): nothing to say.
+    if (!rec && !o.chamber && !/^(justice|ca-cand):/.test(o.id) && !o.appointed) continue;
+    out[o.id] = statusOf(o, rec, { cycle, president, local: docs });
+  }
+  return out;
+}
+
+/** California candidates (keys "ca-cand:<contest>:<name>"): their Cal-Access totals, one indexed read. */
+async function candidateMoney(db, keys, cycle) {
+  try {
+    const { results } = await db
+      .prepare(`SELECT official_id AS id, raised AS ca_raised, statements AS ca_statements, source_url AS ca_url FROM state_money_cycles WHERE cycle = ? AND official_id IN (${ph(keys.length)})`)
+      .bind(`${cycle - 1}-${cycle}`, ...keys)
+      .all();
+    return Object.fromEntries(results.map((r) => [r.id, r]));
+  } catch (err) {
+    if (/no such table|no such column/i.test(String(err && err.message))) return {};
+    throw err;
+  }
+}
+
+/** An FEC candidate's status from their FEC totals (data/candidates/<year>/): "$X raised", "$0 reported" or "No filings". Pure. */
+export function candidateStatus(totals) {
+  const r = totals && totals.receipts != null ? Number(totals.receipts) : null;
+  if (r > 0) return raisedStatus(r);
+  if (r === 0) return say(STATUS.zero);
+  return say(STATUS.none);
 }
 
 const clean = (t) => String(t).replace(/[&<>"]/g, "");
 
-/** A row's status on the right: "$4.2M raised", or why there's no amount (small, gray), or nothing. */
+/** A row's status on the right: "$4.2M raised" in the text color, or one of STATUS in secondary text, or nothing. */
 export const amountStatus = (money, id) => {
   const e = money && money[id];
   if (!e) return "";
   return e.amount > 0 ? `<span class="list-status row-amount">${clean(e.text)}</span>` : `<span class="list-status row-reason">${clean(e.text)}</span>`;
 };
 
-/** The one small label above a list that shows amounts; "" when none does. */
-export const moneyListKey = (money, cycle) => (money && Object.values(money).some((e) => e.amount > 0) ? `<p class="small secondary money-key">${moneyListLabel(cycle)}</p>` : "");
+/** The one small label at the top of a list with money statuses; "" when no row has one. */
+export const moneyListKey = (money, cycle) => (money && Object.keys(money).length ? `<p class="small secondary money-key">${moneyListLabel(cycle)}</p>` : "");

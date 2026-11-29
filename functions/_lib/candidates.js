@@ -31,6 +31,8 @@ import { chamberIds } from "../../workers/sync/src/states.js";
 import { candidateKey } from "../../workers/sync/src/funding/state.js";
 import { stateFundingTab } from "./state-funding.js";
 import { stateOfficialMoney, stateForm700 } from "./exec-funding.js";
+import { candidateStatus, amountStatus, moneyListLabel, STATUS } from "./money-line.js";
+import { currentCycle } from "../../workers/sync/src/funding/fec.js";
 
 export const YEAR = 2026;
 export const METHOD = "/about/methodology/#candidates";
@@ -292,13 +294,16 @@ export function openSeatLine(holder) {
 // ---------------------------------------------------------------------------
 // Pieces
 
-/** The same card for every candidate in a race. The incumbent's also links to their record. */
-export function candidateCard({ href, name, facts, held, record = null, statement = "" }) {
+/**
+ * The same card for every candidate in a race. The incumbent's also links to their record. `status`: their
+ * money status ({ text, amount? }: candidateStatus() from FEC totals, or Cal-Access's), on the right.
+ */
+export function candidateCard({ href, name, facts, held, record = null, statement = "", status = null }) {
   return `
   <li class="ballot-cand">
     <a class="list-row link-row" href="${esc(href)}">
       <div><div class="list-title">${esc(name)}</div>${candFacts([...facts, held])}</div>
-      <span class="row-end"><span class="chev" aria-hidden="true">›</span></span>
+      <span class="row-end">${status ? amountStatus({ x: status }, "x") : ""}<span class="chev" aria-hidden="true">›</span></span>
     </a>${statement}${record ? `
     <a class="cand-record" href="/reps/${esc(record.slug)}/#votes">Votes and record ›</a>` : ""}
   </li>`;
@@ -595,8 +600,21 @@ ${tabs(about, candidatePlatform(cand.name, null, null, { state: true }), recordT
   return { title: cand.name, main };
 }
 
-/** A race page: every candidate, the same card each, in ballot order or alphabetically. */
-export function racePage({ st, key, data, election, records, dates, today, certified = null }) {
+/** The list's money label, as its first item (docs/funding.md, "Money in lists"). */
+const moneyKeyItem = (cycle) => `<li class="money-key-item"><p class="small secondary money-key">${esc(moneyListLabel(cycle))}</p></li>`;
+
+/** The Cal-Access keys of a California contest's candidates ("ca-cand:<contest>:<name>"), for their money statuses. */
+export function caCandidateKeys(election, key) {
+  const contest = certifiedContest(election, key);
+  return contest ? contest.candidates.filter((x) => !(x.fec && x.fec.id)).map((x) => candidateKey(contest.id, x.name)) : [];
+}
+
+/**
+ * A race page: every candidate, the same card each, in ballot order or alphabetically, each with their money
+ * status (FEC totals, or `caMoney`: moneyStatuses() for California candidates' Cal-Access keys; else "No filings").
+ */
+export function racePage({ st, key, data, election, records, dates, today, certified = null, caMoney = {} }) {
+  const cycle = currentCycle();
   const stateName = STATE_NAME[st] || st;
   const year = data ? data.year : YEAR;
   const contest = certifiedContest(election, key);
@@ -623,6 +641,7 @@ export function racePage({ st, key, data, election, records, dates, today, certi
       facts: withIncumbent([partyName(c.party) || "No party listed"], me),
       held: now ? heldLine(now) : held[0] ? heldLine(held[0]) : "",
       record: me && me.holder,
+      status: candidateStatus(c.totals),
     });
   };
   let ballot = "";
@@ -641,12 +660,14 @@ export function racePage({ st, key, data, election, records, dates, today, certi
         held: held[0] ? heldLine(held[0]) : "",
         record: me && me.holder,
         statement: statementLink(x, contest, election, href),
+        // caMoney null: the Cal-Access read failed, so no status rather than a guess.
+        status: f ? candidateStatus(f.totals) : caMoney ? caMoney[candidateKey(contest.id, x.name)] || { text: STATUS.none } : null,
       });
     });
     ballot = `
 <section class="stack-sm" aria-labelledby="h-ballot">
   <h2 class="label" id="h-ballot">On the ballot · ${esc(fmtDate(date))}</h2>
-  <ul class="card plain-list ballot-cands">${cards.join("")}</ul>
+  <ul class="card plain-list ballot-cands">${moneyKeyItem(cycle)}${cards.join("")}</ul>
   <p class="hint">${esc(note)} From the Secretary of State's ${sourceLink(contest.source_url, "Certified List of Candidates")}.</p>
 </section>`;
     const onList = new Set(contest.candidates.map((x) => x.fec && x.fec.id).filter(Boolean));
@@ -661,16 +682,16 @@ export function racePage({ st, key, data, election, records, dates, today, certi
       const facts = withIncumbent([partyName(x.party) || "No party listed"], me);
       const heldText = held[0] ? heldLine(held[0]) : "";
       return f
-        ? candidateCard({ href: candidateHref(f.id), name: x.name, facts, held: heldText, record: me && me.holder })
+        ? candidateCard({ href: candidateHref(f.id), name: x.name, facts, held: heldText, record: me && me.holder, status: candidateStatus(f.totals) })
         : `
-  <li class="ballot-cand"><div class="list-row"><div><div class="list-title">${esc(x.name)}</div>${candFacts(facts)}</div></div>${me && me.holder ? `
+  <li class="ballot-cand"><div class="list-row"><div><div class="list-title">${esc(x.name)}</div>${candFacts(facts)}</div><span class="row-end">${amountStatus({ x: { text: STATUS.none } }, "x")}</span></div>${me && me.holder ? `
     <a class="cand-record" href="/reps/${esc(me.holder.slug)}/#votes">Votes and record ›</a>` : ""}</li>`;
     });
     const src = stateList.source;
     ballot = `
 <section class="stack-sm" aria-labelledby="h-ballot">
   <h2 class="label" id="h-ballot">On the ballot · ${esc(fmtDate(date))}</h2>
-  <ul class="card plain-list ballot-cands">${items.join("")}</ul>
+  <ul class="card plain-list ballot-cands">${moneyKeyItem(cycle)}${items.join("")}</ul>
   <p class="hint">From ${esc(src.name || `${stateName}'s certified candidate list`)}${safeUrl(src.url) ? ` (${sourceLink(src.url, "official list")})` : ""}${stateList.read_on ? `, read ${esc(fmtDate(stateList.read_on))}` : ""}. Names and parties as the state lists them; the order on your ballot may differ. A name links to its FEC filing only when exactly one filer in this race has that name.</p>
 </section>`;
     const onList = new Set(stateList.candidates.map((x) => x.fec && x.fec.id).filter(Boolean));
@@ -693,8 +714,8 @@ export function racePage({ st, key, data, election, records, dates, today, certi
     ? `
 <section class="stack-sm" aria-labelledby="h-fec">
   <h2 class="label" id="h-fec">${contest ? "Also filed with the FEC (not on the November ballot)" : stateList ? `Also filed with the FEC in ${year}` : `Filed with the FEC in ${year} · ${esc(stateName)}`}</h2>
-  ${listed.length ? `<ul class="card plain-list ballot-cands">${listed.map(fecCard).join("")}</ul>` : ""}
-  ${gone.length ? fold("gone", "No longer listed as active by the FEC", `<ul class="card plain-list ballot-cands">${gone.map(fecCard).join("")}</ul>`, { meta: String(gone.length) }) : ""}
+  ${listed.length ? `<ul class="card plain-list ballot-cands">${moneyKeyItem(cycle)}${listed.map(fecCard).join("")}</ul>` : ""}
+  ${gone.length ? fold("gone", "No longer listed as active by the FEC", `<ul class="card plain-list ballot-cands">${moneyKeyItem(cycle)}${gone.map(fecCard).join("")}</ul>`, { meta: String(gone.length) }) : ""}
   <p class="hint">Alphabetical by last name, names as filed. ${stateList ? `Filers whose name doesn't match exactly one name on ${esc(stateName)}'s certified list: most lost a primary or withdrew, but check the official list. ` : ""}${contest || stateList || settled ? "" : "Not everyone listed will be on the November ballot (some lose a primary or withdraw); your sample ballot is final. "}${data ? `${sourceLink(data.source_url, "FEC list")} · read ${esc(fmtDate(data.list_built_on || data.built_on))}.` : ""}</p>
 </section>`
     : "";

@@ -7,10 +7,9 @@
 //                       California, state) reps, those reps' latest votes,
 //                       and Happening now.
 // Both link back to the hub (/).
-import { termRecords } from "./term-limits.js";
 import { coverageFor, votesLoaded } from "./coverage.js";
 import { STATE_NAME, CALAVERAS_FIPS } from "./districts.js";
-import { moneyGlances, amountStatus, moneyListKey } from "./money-line.js";
+import { moneyStatuses, amountStatus, moneyListKey } from "./money-line.js";
 import { loadLocalMoney } from "./local-money.js";
 import { currentCycle } from "../../workers/sync/src/funding/fec.js";
 import { EMPTY_REPORTS } from "./generated.js";
@@ -195,10 +194,9 @@ export async function personalBriefing(env, url, d, request = null) {
     db ? loadSection("briefing happening now", () => happeningNow(db, which, { limit: 4, officialIds: ids }), []) : [],
     // The amount raised, short, on the right of each row, by the same rules as each page (money-line.js).
     db && reps.length
-      ? loadSection("briefing money", async () => moneyGlances(db, reps, {
+      ? loadSection("briefing money", () => moneyStatuses(db, reps, {
           cycle,
-          local: request && reps.some((o) => o.chamber === "county-board") ? await loadLocalMoney(env, request, CALAVERAS_FIPS).catch(() => []) : null,
-          history: termRecords(env, request),
+          local: request ? () => loadLocalMoney(env, request, CALAVERAS_FIPS) : null,
         }), {})
       : {},
   ]);

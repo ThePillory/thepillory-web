@@ -160,7 +160,7 @@ test("search: officials, justices and candidates by name; never every official",
   assert.equal(cleanQuery("  Ann   Lee "), "Ann Lee");
   assert.ok(nameMatches("Jane Q. Example", "jane example"));
   const cands = matchCandidates([["H6CA01251", "EXAMPLE, JANE", "CA", "H", "01"], ["S6TX00001", "OTHER, PAT", "TX", "S", ""]], "jane");
-  assert.deepEqual(cands, [{ type: "Filed with the FEC", name: "Jane Example", sub: "U.S. House, 2026 · CA-1", href: "/candidates/H6CA01251/" }]);
+  assert.deepEqual(cands, [{ type: "Filed with the FEC", id: "H6CA01251", st: "CA", name: "Jane Example", sub: "U.S. House, 2026 · CA-1", href: "/candidates/H6CA01251/" }]);
   assert.deepEqual(matchJustices([{ slug: "a-b", name: "A B", title: "Associate Justice" }], "b").map((x) => x.href), ["/justices/a-b/"]);
   // Every query that reads officials is narrowed (a chamber, a state, districts) or capped.
   for (const sql of queries.filter((s) => /FROM officials/.test(s))) assert.match(sql, /LIMIT|chamber = \?|o\.active = 1 AND \(/, sql);
@@ -183,4 +183,42 @@ test("yourList puts the offices in order and skips what isn't there", () => {
     stateExec: [o("ag", "tx-executive", { rank: 3, office: "Attorney General" }), o("g", "tx-executive", { rank: 1, office: "Governor" })],
   });
   assert.deepEqual(list.map((x) => x.slug), ["p", "v", "s", "house", "g", "upper", "lower", "county"]);
+});
+
+test("Browse: every row's money status on the right, one label per list, one read per page, order unchanged", async () => {
+  queries.length = 0;
+  const { html } = await get("/reps/?browse=federal");
+  const browse = section(html, "browse");
+  // One label at the top of each list (the executive, the Senate, the House).
+  assert.equal((browse.match(/<p class="small secondary money-key">Campaign money raised, \d{4}–\d{4}<\/p>/g) || []).length, 3);
+  // The Cabinet is appointed; senators never read for FEC money are "Not loaded yet"; never a "$0" for missing data.
+  assert.match(browse, /Test Secretary<\/div>.*?<span class="row-end"><span class="list-status row-reason">Appointed<\/span>/s);
+  assert.match(browse, /CA Senator Alpha<\/div>.*?<span class="list-status row-reason">Not loaded yet<\/span>/s);
+  assert.doesNotMatch(browse, /\$0/);
+  // One indexed read for every status on the page.
+  assert.equal(queries.filter((q) => /LEFT JOIN funding_totals/.test(q)).length, 1);
+  // Order by name, as before: Alpha before Beta, never by money.
+  assert.ok(browse.indexOf("CA Senator Alpha") < browse.indexOf("CA Senator Beta"));
+  // A state: other states' money isn't on ThePillory yet.
+  const wa = section((await get("/reps/?browse=state&state=WA")).html, "browse");
+  assert.match(wa, /WA Member01<\/div>.*?<span class="list-status row-reason">Not loaded yet<\/span>/s);
+  // Courts: every justice is appointed, no read.
+  const courts = section((await get("/reps/?browse=courts")).html, "browse");
+  if (/href="\/justices\//.test(courts)) {
+    assert.match(courts, /money-key/);
+    assert.doesNotMatch(courts.replace(/<span class="list-status row-reason">Appointed<\/span>/g, ""), /list-status/);
+  }
+  // "Load more": the next page carries its own label, which app.js leaves out when it appends.
+  const more = await get("/reps/?browse=state&state=WA&chamber=wa-upper&offset=25");
+  assert.match(more.html, /WA Member26/);
+  assert.match(readFileSync(new URL("assets/app.js", ROOT), "utf8"), /if \(!child\.classList\.contains\("money-key"\)\) list\.appendChild\(child\)/);
+});
+
+test("search results: each person's money status, one label per group", async () => {
+  const { html } = await get("/reps/?q=senator%20alpha");
+  const found = section(html, "search");
+  assert.match(found, /<p class="small secondary money-key">Campaign money raised, \d{4}–\d{4}<\/p>/);
+  assert.match(found, /CA Senator Alpha<\/div>.*?<span class="list-status row-reason">Not loaded yet<\/span>/s);
+  const j = section((await get("/reps/?q=roberts")).html, "search");
+  if (/justices\/john-roberts/.test(j)) assert.match(j, /<span class="list-status row-reason">Appointed<\/span>/);
 });

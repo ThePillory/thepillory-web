@@ -865,6 +865,9 @@ a.card:hover { box-shadow: var(--shadow-lg); }
   color: var(--text-2);
 }
 .search-result-title { font-weight: 600; }
+/* The results page: a person's title, then their money status on the same line. */
+.search-result-line { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-3); }
+.search-result-line .search-result-title { flex: 1; min-width: 0; overflow-wrap: anywhere; }
 .search-result-sub { font-size: var(--fs-small); color: var(--text-2); }
 .search-empty { padding: var(--space-3); font-size: var(--fs-small); color: var(--text-2); }
 .search-all {
@@ -974,12 +977,13 @@ a.chip:hover { text-decoration: none; filter: brightness(0.97); }
 .head-stat:hover .stat-num { text-decoration: underline; }
 /* Your representatives: the amount raised as the row's status, in the text color (never a color of its own). */
 .row-amount { color: var(--text); font-weight: 600; font-variant-numeric: tabular-nums; }
-/* No amount: why, in a few words from the records (moneyGlances()), small and gray, never a color of its own. */
-.row-reason { color: var(--text-2); font-size: var(--fs-small); font-weight: 400; text-align: right; white-space: normal; flex: 0 1 auto; min-width: 0; display: block; }
-/* A reason wraps within at most 45% of the row, so the name keeps its room. */
-.row-end:has(> .row-reason) { flex: 0 1 45%; white-space: normal; }
+/* No amount: one short status ("No filings", "Appointed", …; moneyStatuses()), secondary text, never a color of its own.
+   Short enough to stay on the title's line at 360px: the title wraps, never the status. */
+.row-reason { color: var(--text-2); font-size: var(--fs-small); font-weight: 400; text-align: right; white-space: nowrap; flex: none; }
 .head-stat--note .stat-label { color: var(--text-2); font-size: var(--fs-small); }
 .money-key { margin: 0 0 var(--space-2); }
+/* A candidate list's label is its first item: the first candidate below it starts without a divider. */
+.card.plain-list > .money-key-item + li > .list-row { border-top: 0; padding-top: 0; }
 .money-full { margin: 0; }
 .networth-full { margin: 0; font-weight: 700; }
 .see-all .list-title { color: var(--navy); }
