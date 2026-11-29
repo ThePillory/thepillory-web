@@ -12,7 +12,7 @@ import { federalMoneyLine, stateMoneyLine, localMoneyLine, moneyLine, giversLine
 import { yourReps } from "../../../functions/_lib/quick-home.js";
 import { yourRow } from "../../../functions/_lib/reps-index.js";
 import { fecFilingRows, calAccessFilingRows, filingEvents, filingSentence, periodWords, FEC_REPORT_TYPES } from "../src/funding/filings.js";
-import { committeeRole, committeesToRead, committeeTotals, raisedParts } from "../src/funding/committees.js";
+import { committeeRole, committeesToRead, committeeTotals, raisedParts, transfersFromOwn } from "../src/funding/committees.js";
 import { thisWeek } from "../../../functions/_lib/quick-home.js";
 import { buildEditions } from "../src/email/edition.js";
 import { weekOf } from "../src/email/schedule.js";
@@ -110,10 +110,69 @@ test("which committees count: authorized, leadership and joint by FEC designatio
     [{ committee_id: "C3", name: "B", designation: "D", committee_type: "Q", cycles: [2026] }, { committee_id: "C1", designation: "P", committee_type: "P", cycles: [2026] }],
   ], 2026);
   assert.deepEqual(list.map((c) => [c.committee_id, c.role]), [["C1", "campaign"], ["C3", "leadership"]]);
-  assert.deepEqual(committeeTotals([{ cycle: 2024, receipts: 9 }, { cycle: 2026, receipts: 5, coverage_end_date: "2026-09-30T00:00:00" }], 2026), { receipts: 5, coverage_end: "2026-09-30" });
+  assert.deepEqual(committeeTotals([{ cycle: 2024, receipts: 9 }, { cycle: 2026, receipts: 5, coverage_end_date: "2026-09-30T00:00:00" }], 2026), { receipts: 5, coverage_end: "2026-09-30", transfers_in: 0 });
   assert.equal(committeeTotals([], 2026), null);
-  assert.deepEqual(raisedParts(null, [{ role: "campaign", receipts: 2 }, { role: "leadership", receipts: 3 }, { role: "joint", receipts: 10 }]), { campaign: 2, leadership: 3, joint: 10, total: 5 });
+  assert.deepEqual(raisedParts(null, [{ role: "campaign", receipts: 2 }, { role: "leadership", receipts: 3 }, { role: "joint", receipts: 10 }]), { campaign: 2, leadership: 3, joint: 10, transfers: 0, total: 5 });
   assert.equal(raisedParts(7, [{ role: "campaign", receipts: 2 }]).campaign, 7, "the FEC's candidate totals first");
+});
+
+test("money moved between one official's own counted committees is counted once; the Money tab keeps each committee's own receipts", async () => {
+  // The transfer fields: from affiliated committees, and for a campaign committee from the candidate's other authorized committees.
+  const totals = [{ cycle: 2026, receipts: 100, transfers_from_affiliated_committee: 30, transfers_from_other_authorized_committee: 20 }];
+  assert.equal(committeeTotals(totals, 2026, "campaign").transfers_in, 50);
+  assert.equal(committeeTotals(totals, 2026, "leadership").transfers_in, 30, "a PAC has no other authorized committees");
+  // Only what came from the official's other counted committees, never memo lines, never more than the totals report.
+  const rows = [
+    { contributor_id: "C2", contribution_receipt_amount: 40, memo_code: null },
+    { contributor_id: "C2", contribution_receipt_amount: 40, memo_code: "X" }, // repeats another line
+    { contributor_id: "C3", contribution_receipt_amount: 5 }, // the leadership PAC
+    { contributor_id: "C9", contribution_receipt_amount: 70 }, // someone else's committee: stays in
+    { contributor_id: "C1", contribution_receipt_amount: 8 }, // itself
+  ];
+  const senders = { C2: "campaign", C3: "leadership" };
+  assert.deepEqual(transfersFromOwn(rows, senders, "C1", 50), { own: 45, own_campaign: 40 });
+  assert.deepEqual(transfersFromOwn(rows, senders, "C1", 10), { own: 10, own_campaign: 10 }, "capped at the transfers its totals report");
+  assert.deepEqual(transfersFromOwn(rows, { C9: "joint" }, "C1", 100), { own: 0, own_campaign: 0 }, "a joint fundraising committee isn't counted, so its transfers stay in");
+  // A leadership PAC that moved $50 to the campaign: counted once.
+  const cs = [
+    { role: "campaign", receipts: 1000, transfers_own: 50, transfers_own_campaign: 0 },
+    { role: "leadership", receipts: 200, transfers_own: 0 },
+  ];
+  assert.deepEqual(raisedParts(null, cs), { campaign: 950, leadership: 200, joint: 0, transfers: 50, total: 1150 });
+  // Two campaign committees: the FEC's candidate totals already count their transfers once; only the PAC's part comes off.
+  const two = [
+    { role: "campaign", receipts: 600, transfers_own: 130, transfers_own_campaign: 100 },
+    { role: "campaign", receipts: 500, transfers_own: 0, transfers_own_campaign: 0 },
+    { role: "leadership", receipts: 80, transfers_own: 10, transfers_own_campaign: 10 },
+  ];
+  assert.deepEqual(raisedParts(1000, two), { campaign: 970, leadership: 70, joint: 0, transfers: 40, total: 1040 });
+  assert.deepEqual(raisedParts(null, two), { campaign: 970, leadership: 70, joint: 0, transfers: 140, total: 1040 }, "without the candidate totals, every own transfer comes off");
+  // The Money tab: each committee's own receipts, and one line for what was counted once.
+  const { committeesCard } = await import("../../../functions/_lib/funding.js");
+  const card = committeesCard({ cycle: 2026, fecName: "[Senator]", committees: [
+    { committee_id: "C1", name: "[Campaign]", role: "campaign", receipts: 1000, transfers_own: 50, transfers_own_campaign: 0, source_url: "https://www.fec.gov/data/committee/C1/" },
+    { committee_id: "C3", name: "[Leadership PAC]", role: "leadership", receipts: 200, transfers_own: 0, source_url: "https://www.fec.gov/data/committee/C3/" },
+  ] });
+  assert.match(card, /\$1,000/);
+  assert.match(card, /\$200/);
+  assert.match(card, /Moved between these committees and counted once in Raised: \$50/);
+  clean(card.replace(/<[^>]+>/g, " "));
+  // The line on the page: the same sum.
+  assert.match(federalMoneyLine({ cycle: 2026, totals: null, committees: cs }), /^Raised \$1,150 in 2025–2026/);
+});
+
+test("federal-funding: the President and Vice President first; a shared key's limit says so first", async () => {
+  const src = readFileSync(new URL("../src/funding/sync.js", import.meta.url), "utf8");
+  assert.match(src, /const EXEC_FIRST = "CASE WHEN o\.chamber = 'us-executive' THEN COALESCE\(o\.rank, 2\) ELSE 9 END"/);
+  assert.match(src, /ORDER BY \$\{EXEC_FIRST\},\s+\(f\.candidate_id IS NOT NULL/, "nextMembers: before every other order");
+  assert.match(src, /ORDER BY \$\{EXEC_FIRST\}\s+LIMIT 1/, "committeesPending too");
+  const { keyNote, SHARED_KEY_NOTE } = await import("../src/funding/sync.js");
+  assert.equal(SHARED_KEY_NOTE, "No FEC_API_KEY set: FEC lookups share the Congress.gov key");
+  assert.equal(keyNote({ own: false }, new Error("fec daily limit (3000) reached")), `${SHARED_KEY_NOTE}. `);
+  assert.equal(keyNote({ own: false }, new Error("FEC hourly rate limit reached")), `${SHARED_KEY_NOTE}. `);
+  assert.equal(keyNote({ own: true }, new Error("fec daily limit (3000) reached")), "", "its own key: no note");
+  assert.equal(keyNote({ own: false }, new Error("run time limit reached")), "", "out of time isn't the key");
+  assert.match(src, /message: `\$\{keyNote\(o, err\)\}\$\{summary\(\)\}/, "the note starts the message");
 });
 
 function cssText() {

@@ -2,11 +2,14 @@
 // workers/sync/src/health/):
 //   /admin/health/          every source green, yellow or red, what failed, and
 //                           30 days of history; dead source links with their copies.
+//                           "Missing from the site": the weekly completeness check
+//                           (coverage_gaps, migration 0057; admin only).
 //   /about/data-status/     public: each source, what it provides, when it last
 //                           updated. No error details.
 import { esc, fmtDate } from "./render.js";
 import { SOURCES } from "../../workers/sync/src/health/sources.js";
 import { savedHref } from "./source-links.js";
+import { FACTS, FACT_LABELS, gapCounts } from "../../workers/sync/src/coverage/labels.js";
 
 const missing = (err) => /no such table|no such column/i.test(String(err && err.message));
 const LABEL = { green: "Healthy", yellow: "Needs a look", red: "Broken", unknown: "Not checked" };
@@ -40,7 +43,7 @@ function dots(history, id) {
 
 const when = (s) => (s ? fmtDate(String(s).slice(0, 10)) : "never");
 
-export function adminHealthMain(data, dead) {
+export function adminHealthMain(data, dead, gaps = null) {
   if (!data) return '<header class="page-head"><h1>Data sources</h1></header><p class="secondary small">The health check hasn\'t run yet: it runs at the end of the daily sync once migration 0034 is applied.</p>';
   const order = { red: 0, yellow: 1, unknown: 2, green: 3 };
   const list = [...SOURCES].sort((a, b) => (order[(data.latest[a.id] || {}).status || "unknown"] ?? 2) - (order[(data.latest[b.id] || {}).status || "unknown"] ?? 2));
@@ -76,9 +79,39 @@ export function adminHealthMain(data, dead) {
     : "";
   return `<header class="page-head"><p class="label">Admin</p><h1>Data sources</h1>
 <p class="subtitle">${["red", "yellow", "green", "unknown"].filter((k) => counts[k]).map((k) => `${counts[k]} ${LABEL[k].toLowerCase()}`).join(" · ")}</p></header>
+${missingSection(gaps)}
 ${list.map(card).join("")}
 ${deadList}
 <p class="hint">Checked once a day at the end of the sync. Red: no pull in twice the expected time, a failed workflow, no rows, the source gone, or most re-fetched records no longer matching. Yellow: late, older data than expected, far fewer rows than usual, refused requests, missing fields, or some records or links that no longer match or open. An email goes to the alert address on days with yellow or red. <a class="tap" href="/about/data-status/">The public page</a></p>`;
+}
+
+/** The completeness check's list (coverage_gaps), in listing order; null before migration 0057. */
+export async function coverageGaps(db) {
+  return rows(db, "SELECT * FROM coverage_gaps ORDER BY grp, name, fact, item LIMIT 1000");
+}
+
+const GROUPS = { 0: "President", 1: "Vice President", 2: "Cabinet", 3: "Congress", 4: "California", 5: "Supreme Court", 6: "Other officials", 9: "Sync steps" };
+
+/** "Missing from the site": counts first, then every gap, the executive branch first, then Congress, then California. */
+export function missingSection(gaps) {
+  if (gaps === null) return `<section class="card stack-sm" id="missing"><h2 class="h3">Missing from the site</h2><p class="small secondary">The completeness check hasn't run yet: it runs weekly in the sync once migration 0057 is applied.</p></section>`;
+  const c = gapCounts(gaps);
+  const counts = c.total
+    ? FACTS.filter((f) => c[f]).map((f) => `${c[f]} ${esc(FACT_LABELS[f].toLowerCase())}`).join(" · ")
+    : "Nothing missing";
+  const row = (g) => {
+    const name = esc(g.name || g.item);
+    const meta = [g.fact === "step" ? "" : GROUPS[g.grp] || "", FACT_LABELS[g.fact], g.why ? esc(g.why) : "", `since ${esc(when(g.since))}`, g.count != null ? `${esc(String(g.count))} rows` : ""].filter(Boolean).join(" · ");
+    return `<li class="list-row"><div><div class="list-title">${name}</div><div class="list-meta">${esc(g.missing)}</div><div class="list-meta">${meta}${
+      g.source_url ? ` · <a class="inline-link" href="${esc(g.source_url)}" target="_blank" rel="noopener">Source</a>` : ""
+    }</div></div></li>`;
+  };
+  return `<section class="card stack-sm" id="missing">
+  <h2 class="h3">Missing from the site</h2>
+  <p class="small">${counts}</p>
+  ${gaps.length ? `<ul class="plain-list">${gaps.map(row).join("")}</ul>` : ""}
+  <p class="hint">Facts that exist at the source but aren't on the site, checked weekly by the same rules for everyone: a committee with receipts but no money line, or an official never read for committees; an annual financial disclosure report newer than the latest one read; scanned trade reports waiting to be read or held for a person; a data step with no successful run in 8 days. Listed only here, never on a public page. An email with the counts goes to the alert address in weeks with anything missing.</p>
+</section>`;
 }
 
 export async function deadLinks(db) {

@@ -9,6 +9,7 @@
 // Never a super PAC or other independent-expenditure-only committee (types O and I): those stay in
 // outside spending, for and against. "Raised" adds campaign and leadership; a joint fundraising committee
 // passes its money on to the committees it raises for, so it is shown on its own and never added in.
+// Money one counted committee moved to another of the same official's is counted once (transfersFromOwn).
 
 export const ROLE_LABELS = { campaign: "Campaign committee", leadership: "Leadership PAC", joint: "Joint fundraising committee" };
 
@@ -46,23 +47,65 @@ export function committeesToRead(lists, cycle) {
   return [...out.values()];
 }
 
-/** /committee/{id}/totals/?cycle= results → { receipts, coverage_end } for the period, or null. */
-export function committeeTotals(results, cycle) {
+/**
+ * /committee/{id}/totals/?cycle= results → { receipts, coverage_end, transfers_in } for the period, or null.
+ * transfers_in: what the committee reported receiving from affiliated committees and, for a campaign
+ * committee, from the candidate's other authorized committees (from anyone; transfersFromOwn() keeps
+ * the part from the official's own counted committees).
+ */
+export function committeeTotals(results, cycle, role = null) {
   const r = (results || []).find((x) => Number(x.cycle) === cycle) || null;
   if (!r) return null;
   const receipts = Number(r.receipts);
   if (!Number.isFinite(receipts)) return null;
-  return { receipts, coverage_end: r.coverage_end_date ? String(r.coverage_end_date).slice(0, 10) : null };
+  const n = (v) => (Number.isFinite(Number(v)) && Number(v) > 0 ? Number(v) : 0);
+  const transfers_in = n(r.transfers_from_affiliated_committee) + (role === "campaign" ? n(r.transfers_from_other_authorized_committee) : 0);
+  return { receipts, coverage_end: r.coverage_end_date ? String(r.coverage_end_date).slice(0, 10) : null, transfers_in };
+}
+
+/** The roles "Raised" adds; money moved between these committees of one official is counted once. */
+export const COUNTED_ROLES = new Set(["campaign", "leadership"]);
+
+/**
+ * Schedule A receipts of one committee → { own, own_campaign }: what it received from the official's other
+ * counted committees (`senders`: { committee_id: role }, never itself), and the part of that from their
+ * campaign committees. Memo entries are left out (they repeat another line). Never more than `cap`, the
+ * transfers its totals report, so a partial list never takes off too much.
+ */
+export function transfersFromOwn(rows, senders, self, cap) {
+  let own = 0;
+  let fromCampaign = 0;
+  for (const r of rows || []) {
+    const role = r.contributor_id && r.contributor_id !== self ? (senders || {})[r.contributor_id] : null;
+    if (!COUNTED_ROLES.has(role) || r.memo_code === "X") continue;
+    const a = Number(r.contribution_receipt_amount);
+    if (!(Number.isFinite(a) && a > 0)) continue;
+    own += a;
+    if (role === "campaign") fromCampaign += a;
+  }
+  const max = Number.isFinite(Number(cap)) ? Math.max(0, Number(cap)) : Infinity;
+  const r2 = (x) => Math.round(Math.min(x, max) * 100) / 100;
+  return { own: r2(own), own_campaign: r2(fromCampaign) };
 }
 
 /**
- * What "Raised" adds: { campaign, leadership, joint, total }. Campaign committees: the FEC's candidate
- * totals for the period when it has them (they combine the candidate's authorized committees), else the
- * authorized committees' own reports added up. Leadership PACs: their own reports. Joint: listed, never in total.
+ * What "Raised" adds: { campaign, leadership, joint, transfers, total }. Campaign committees: the FEC's
+ * candidate totals for the period when it has them (they combine the candidate's authorized committees and
+ * already count transfers between those once), else the authorized committees' own reports added up.
+ * Leadership PACs: their own reports. Each less what it received from another of the official's counted
+ * committees (`transfers_own`; `transfers_own_campaign` is the part from campaign committees, already out of
+ * the candidate totals), so money moved between them is counted once; `transfers` is what was taken off.
+ * Joint: listed, never in total.
  */
 export function raisedParts(candidateReceipts, committees) {
-  const sum = (role) => (committees || []).filter((c) => c.role === role).reduce((s, c) => s + (Number(c.receipts) || 0), 0);
-  const campaign = Number(candidateReceipts) > 0 ? Number(candidateReceipts) : sum("campaign");
-  const leadership = sum("leadership");
-  return { campaign, leadership, joint: sum("joint"), total: campaign + leadership };
+  const of = (role, k) => (committees || []).filter((c) => c.role === role).reduce((s, c) => s + (Number(c[k]) || 0), 0);
+  const fromTotals = Number(candidateReceipts) > 0;
+  const moved = {
+    campaign: of("campaign", "transfers_own") - (fromTotals ? of("campaign", "transfers_own_campaign") : 0),
+    leadership: of("leadership", "transfers_own"),
+  };
+  const campaign = Math.max(0, (fromTotals ? Number(candidateReceipts) : of("campaign", "receipts")) - moved.campaign);
+  const leadership = Math.max(0, of("leadership", "receipts") - moved.leadership);
+  const transfers = Math.round((moved.campaign + moved.leadership) * 100) / 100;
+  return { campaign, leadership, joint: of("joint", "receipts"), transfers, total: campaign + leadership };
 }

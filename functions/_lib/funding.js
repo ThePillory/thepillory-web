@@ -117,11 +117,13 @@ export function committeesCard(f) {
     `<span class="list-status row-amount">${money(c.receipts)}</span></li>`;
   const counted = cs.filter((c) => c.role !== "joint");
   const joint = cs.filter((c) => c.role === "joint");
+  const moved = raisedParts(f.totals ? f.totals.receipts : null, cs).transfers;
   return `<section class="card stack-sm" id="funding-committees">
   <h3>Committees</h3>
   ${counted.length ? `<ul class="plain-list">${counted.map(line).join("")}</ul>` : ""}
+  ${moved > 0 ? `<p class="small secondary">Moved between these committees and counted once in Raised: ${money(moved)}</p>` : ""}
   ${joint.length ? `<p class="small secondary">Not added in:</p><ul class="plain-list">${joint.map(line).join("")}</ul>` : ""}
-  <p class="hint">What each committee the Federal Election Commission ties to ${esc(f.fecName || "this official")} reported raising in ${period(f.cycle)}, from its own reports. Raised adds the campaign committees and leadership PACs.${
+  <p class="hint">What each committee the Federal Election Commission ties to ${esc(f.fecName || "this official")} reported raising in ${period(f.cycle)}, from its own reports. Raised adds the campaign committees and leadership PACs, less what one of them received from another, so money moved between them is counted once.${
     joint.length ? " A joint fundraising committee passes what it raises on to the committees it raises for, so it's listed on its own and not added in." : ""
   } Super PACs and other groups that spend independently are under outside spending. <a class="tap" href="/about/methodology/#money-line">Which committees count</a></p>
 </section>`;

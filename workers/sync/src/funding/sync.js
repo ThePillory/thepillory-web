@@ -39,7 +39,7 @@ import { federalBill } from "../congress.js";
 import { upsertBill } from "../db.js";
 import { syncScope, differs } from "../upsert.js";
 import { fecFilingRows } from "./filings.js";
-import { committeesToRead, committeeTotals, committeePage } from "./committees.js";
+import { committeesToRead, committeeTotals, committeePage, COUNTED_ROLES, transfersFromOwn } from "./committees.js";
 
 const CROSSWALK = "https://unitedstates.github.io/congress-legislators/legislators-current.json";
 const MAX_PAC_PAGES = 40;
@@ -229,7 +229,7 @@ async function readOne(db, fec, m, cycle, current) {
   for (const p of parts) stmts.push(...(await syncScope(db, { ...p, scope })).stmts);
   if (committees) {
     stmts.push(...(await syncScope(db, { table: "official_committees", scope, key: ["committee_id"], stamp: "updated_at", rows: committees,
-      cols: ["committee_id", "name", "role", "designation", "committee_type", "receipts", "coverage_end", "source_url"] })).stmts);
+      cols: ["committee_id", "name", "role", "designation", "committee_type", "receipts", "transfers_own", "transfers_own_campaign", "coverage_end", "source_url"] })).stmts);
   }
   if (filings) {
     stmts.push(...(await syncScope(db, { table: "money_filings", scope: { official_id: id, agency: "FEC", committee_id: committee }, key: ["period_start", "period_end"], cols: ["period_start", "period_end", "report", "raised", "spent", "filed", "source_url"], rows: filings })).stmts);
@@ -255,7 +255,7 @@ async function readOne(db, fec, m, cycle, current) {
 async function readCommitteesOnly(db, fec, m, cycle) {
   const rows = await readCommittees(fec, m.fec_ids && m.fec_ids.length ? m.fec_ids : [m.candidate_id], cycle);
   const stmts = (await syncScope(db, { table: "official_committees", scope: { official_id: m.official_id, cycle }, key: ["committee_id"], stamp: "updated_at", rows,
-    cols: ["committee_id", "name", "role", "designation", "committee_type", "receipts", "coverage_end", "source_url"] })).stmts;
+    cols: ["committee_id", "name", "role", "designation", "committee_type", "receipts", "transfers_own", "transfers_own_campaign", "coverage_end", "source_url"] })).stmts;
   stmts.push(db.prepare("UPDATE funding_progress SET committees_at = datetime('now') WHERE official_id = ? AND cycle = ?").bind(m.official_id, cycle));
   await inBatches(db, stmts);
   return rows.length;
@@ -274,6 +274,7 @@ export async function committeesPending(db) {
          LEFT JOIN funding_progress p ON p.official_id = o.id AND p.cycle = ?
          WHERE o.level = 'federal' AND o.active = 1 AND ${FUNDED}
            AND (f.official_id IS NULL OR (f.candidate_id IS NOT NULL AND p.committees_at IS NULL))
+         ORDER BY ${EXEC_FIRST}
          LIMIT 1`
       )
       .bind(currentCycle())
@@ -301,14 +302,30 @@ async function readCommittees(fec, ids, cycle) {
   for (const c of committeesToRead(lists, cycle)) {
     let t = null;
     try {
-      t = committeeTotals((await fec(`/committee/${c.committee_id}/totals/?cycle=${cycle}&per_page=5`, `totals ${c.committee_id} ${cycle}`)).results, cycle);
+      t = committeeTotals((await fec(`/committee/${c.committee_id}/totals/?cycle=${cycle}&per_page=5`, `totals ${c.committee_id} ${cycle}`)).results, cycle, c.role);
     } catch (err) {
       // No reports for the period: the FEC answers 404.
       if (!(err instanceof UpstreamError && err.status === 404)) throw err;
     }
-    if (t && t.receipts > 0) rows.push({ ...c, receipts: t.receipts, coverage_end: t.coverage_end, source_url: committeePage(c.committee_id, cycle) });
+    if (t && t.receipts > 0) rows.push({ ...c, receipts: t.receipts, coverage_end: t.coverage_end, transfers_in: t.transfers_in, transfers_own: 0, transfers_own_campaign: 0, source_url: committeePage(c.committee_id, cycle) });
   }
-  return rows;
+  // Money moved between the official's own counted committees is counted once: for each one that reported
+  // transfers in, the Schedule A receipts from the others (src/funding/committees.js transfersFromOwn).
+  const counted = rows.filter((r) => COUNTED_ROLES.has(r.role));
+  if (counted.length > 1) {
+    for (const r of counted.filter((x) => x.transfers_in > 0)) {
+      const senders = Object.fromEntries(counted.filter((x) => x.committee_id !== r.committee_id).map((x) => [x.committee_id, x.role]));
+      const a = await allScheduleA(
+        fec,
+        `/schedules/schedule_a/?committee_id=${r.committee_id}&two_year_transaction_period=${cycle}${Object.keys(senders).map((id) => `&contributor_id=${id}`).join("")}&per_page=100&sort=-contribution_receipt_amount`,
+        `transfers from own committees ${r.committee_id} ${cycle}`
+      );
+      const t = transfersFromOwn(a.rows, senders, r.committee_id, r.transfers_in);
+      r.transfers_own = t.own;
+      r.transfers_own_campaign = t.own_campaign;
+    }
+  }
+  return rows.map(({ transfers_in, ...r }) => r);
 }
 
 // Bills whose lobbying search is due (see syncFederalLobbying).
@@ -332,8 +349,22 @@ async function lobbyingWaiting(env, db) {
 // committees; the ticket's money is the President's committee). The Cabinet is appointed.
 const FUNDED = "(o.chamber IN ('us-house', 'us-senate') OR (o.chamber = 'us-executive' AND o.rank IN (1, 2)))";
 
+// The President and Vice President before members of Congress, so the executive branch never waits
+// behind 535 members (nextMembers, committeesPending).
+const EXEC_FIRST = "CASE WHEN o.chamber = 'us-executive' THEN COALESCE(o.rank, 2) ELSE 9 END";
+
 // Leave a member-period unstarted when less than this much of funding's time is left.
 const MIN_MEMBER_MS = 90000;
+
+/**
+ * Leads the step's message when it stopped because the FEC's share of the Congress.gov key ran out
+ * (no FEC_API_KEY of its own): the fix is a key, not a wait.
+ */
+export const SHARED_KEY_NOTE = "No FEC_API_KEY set: FEC lookups share the Congress.gov key";
+export function keyNote(o, err) {
+  if (o.own || !err) return "";
+  return /fec daily limit|FEC hourly rate limit/i.test(String(err.message)) ? `${SHARED_KEY_NOTE}. ` : "";
+}
 
 export async function syncFederalFunding(env, db, budget) {
   const o = fecOptions(env);
@@ -384,11 +415,12 @@ export async function syncFederalFunding(env, db, budget) {
              AND (f.official_id IS NULL OR f.checked_at < datetime('now', '-30 days')
                   OR (f.candidate_id IS NOT NULL AND (p1.done_at IS NULL OR p1.done_at < datetime('now', ?) OR p2.done_at IS NULL OR p2.done_at < datetime('now', '-90 days')
                       OR p1.committees_at IS NULL)))
-           ORDER BY (f.candidate_id IS NOT NULL AND p1.done_at IS NOT NULL AND p2.done_at IS NOT NULL AND p1.committees_at IS NOT NULL) OR (f.official_id IS NOT NULL AND f.candidate_id IS NULL),
+           ORDER BY ${EXEC_FIRST},
+             (f.candidate_id IS NOT NULL AND p1.done_at IS NOT NULL AND p2.done_at IS NOT NULL AND p1.committees_at IS NOT NULL) OR (f.official_id IS NOT NULL AND f.candidate_id IS NULL),
              priority, p1.done_at IS NOT NULL, MIN(COALESCE(p1.done_at, ''), COALESCE(p2.done_at, '')), o.id
-           LIMIT 10`
+           LIMIT ?`
         )
-        .bind(...prio.binds, current, prev, `-${o.refreshDays} days`)
+        .bind(...prio.binds, current, prev, `-${o.refreshDays} days`, 10 + seen.size)
         .all()
     ).results;
   // Every FEC ID to look committees up under: the executive branch's from executive.json, a member's matched one.
@@ -447,7 +479,7 @@ export async function syncFederalFunding(env, db, budget) {
         .bind(current)
         .first()
     ).n;
-    return { status: "partial", message: `${summary()}; ${waiting} member(s) not loaded yet; ${err.message}` };
+    return { status: "partial", message: `${keyNote(o, err)}${summary()}; ${waiting} member(s) not loaded yet; ${err.message}` };
   }
   if (!read && !resolved && !counts.committeesOnly) return { status: "skipped", message: "every member's funding is up to date" };
   return { status: "ok", message: summary() };
