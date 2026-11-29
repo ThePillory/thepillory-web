@@ -4,7 +4,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
 import { readFileSync, readdirSync } from "node:fs";
-import { statusReport, recordStatusCounts, LIVE, BUSY, COUNTED } from "../src/status.js";
+import { statusReport, recordStatusCounts, countsDue, LIVE, BUSY, COUNTED } from "../src/status.js";
 import { withRetry, isOverloaded, OVERLOAD_RETRY } from "../src/d1retry.js";
 import { isTemporary } from "../src/util.js";
 
@@ -110,4 +110,21 @@ test("D1 overloaded: retried with a longer backoff, then a temporary error for t
   let m = 0;
   await assert.rejects(() => withRetry(async () => { m++; throw new Error("UNIQUE constraint failed"); }, { sleep: async () => {} }));
   assert.equal(m, 1);
+});
+
+test("the counts run at a round's start, at most every few hours, never at its end (a round ends near the 15-minute alarm limit)", async () => {
+  const sqlite = fresh();
+  const db = d1(sqlite);
+  const t = Date.parse("2026-11-28T12:00:00Z");
+  assert.equal(await countsDue(db, t), true, "never counted");
+  await recordStatusCounts(db, "2026-11-28T10:00:00Z");
+  assert.equal(await countsDue(db, t), false, "two hours old");
+  assert.equal(await countsDue(db, Date.parse("2026-11-28T17:00:00Z")), true, "seven hours old");
+  const src = readFileSync(new URL("../src/index.js", import.meta.url), "utf8");
+  const body = src.slice(src.indexOf("export async function runSync"), src.indexOf("\n}\n", src.indexOf("export async function runSync")));
+  const first = body.indexOf("recordStatusCounts");
+  assert.ok(first > 0 && first < body.indexOf("for (const [step, fn] of STEPS)"), "counted before the steps");
+  assert.equal(body.indexOf("recordStatusCounts", first + 1), -1, "and nowhere after them");
+  const round = Number((src.match(/const ROUND_MS = (\d+) \* 60 \* 1000/) || [])[1]);
+  assert.ok(round > 0 && round <= 10, "a round leaves at least 5 minutes before the 15-minute limit");
 });

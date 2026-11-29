@@ -20,7 +20,7 @@ import { everyMinute } from "./email/send.js";
 import { CRONS as EMAIL_CRONS, isSendTime, comingSunday, pacific } from "./email/schedule.js";
 import { syncOtherStateVotes } from "./state-votes-api.js";
 import { syncAllStateOfficials } from "./states-officials.js";
-import { statusReport, recordStatusCounts, BUSY } from "./status.js";
+import { statusReport, recordStatusCounts, countsDue, BUSY } from "./status.js";
 import { syncExecutiveOfficials, syncExecutiveOrders, syncBillOutcomes, syncNominations } from "./executive/sync.js";
 import { DurableObject } from "cloudflare:workers";
 import { ensureSchema, log } from "./db.js";
@@ -142,7 +142,10 @@ const STEPS = [
   ["usage-check", syncUsageCheck],
 ];
 
-const ROUND_MS = 12 * 60 * 1000; // stop starting new requests after this; the alarm limit is 15 minutes
+// Stop starting new requests after this. Cloudflare stops one alarm after 15 minutes; the rest is
+// headroom for the round's last writes, a request already under way and D1's overload retries
+// (src/d1retry.js, about 2 minutes), so a round always gets to schedule the next one.
+const ROUND_MS = 10 * 60 * 1000;
 const MAX_ROUNDS = 20; // safety cap on automatic continuation per run
 const MAX_ANALYSIS_ROUNDS = 10; // same, for the analysis step
 const STALE_MS = 20 * 60 * 1000; // a round that hasn't finished after this is treated as dead
@@ -161,6 +164,16 @@ export async function runSync(rawEnv, { trigger, deadlineMs, runId, doneSteps = 
   if (!rawEnv.DB) throw new Error("D1 binding DB is missing (see wrangler.toml)");
   const env = withD1Retry(rawEnv); // temporary D1 errors are retried (src/d1retry.js)
   await ensureSchema(env.DB);
+  // The big tables' counts for /status (src/status.js; /status never counts them itself): at the start
+  // of a round, while the round has all its time, at most every few hours. Never at a round's end: a
+  // round ends near Cloudflare's 15-minute limit for one alarm, and counting millions of rows there
+  // (plus D1's overload retries) cut every run off after its first round, so no analysis, topics or
+  // agenda summaries ran from about Nov 21 to Nov 28, 2026.
+  try {
+    if (await countsDue(env.DB)) await recordStatusCounts(env.DB);
+  } catch (err) {
+    console.warn(`status counts: ${redact(`${err.name}: ${err.message}`)}`);
+  }
   // The page summaries are built at the end of each round; on a database where
   // they've never been built (just after migration 0010), build them first, so
   // the Laws page doesn't wait a whole round.
@@ -231,12 +244,6 @@ export async function runSync(rawEnv, { trigger, deadlineMs, runId, doneSteps = 
     // at a daily limit continues tomorrow.
     if (result.status !== "partial" || !/request budget used up|run time limit reached|temporary error/.test(result.message || "")) done.add(step);
     summary.push({ step, ...result, requests: budget.used - before });
-  }
-  // The big tables' counts for /status, once per round (src/status.js): /status never counts them itself.
-  try {
-    await recordStatusCounts(env.DB);
-  } catch (err) {
-    console.warn(`[${run.id}] status counts: ${redact(`${err.name}: ${err.message}`)}`);
   }
   const temporary = summary.filter((s) => s.status === "partial" && /^temporary error/.test(s.message || ""));
   const partialVotes = summary.filter((s) => (s.step.endsWith("-votes") || ["county-meetings", "bill-outcomes", "bill-passages", "discharge-petitions", "executive-orders", "nominations", "order-texts", "order-courts", "executive-funding", "dark-money", "federal-funding", "committee-bills", "lobbying-contributions", "federal-lobbying", "scanned-trades"].includes(s.step)) && s.status === "partial");
@@ -542,6 +549,16 @@ export default {
       // already in D1. No outside requests; takes a few seconds.
       if (url.pathname === "/summaries") {
         await ensureSchema(env.DB);
+  // The big tables' counts for /status (src/status.js; /status never counts them itself): at the start
+  // of a round, while the round has all its time, at most every few hours. Never at a round's end: a
+  // round ends near Cloudflare's 15-minute limit for one alarm, and counting millions of rows there
+  // (plus D1's overload retries) cut every run off after its first round, so no analysis, topics or
+  // agenda summaries ran from about Nov 21 to Nov 28, 2026.
+  try {
+    if (await countsDue(env.DB)) await recordStatusCounts(env.DB);
+  } catch (err) {
+    console.warn(`status counts: ${redact(`${err.name}: ${err.message}`)}`);
+  }
         const r = await buildSummaries(env.DB, { force: true });
         await log(env.DB, { id: `summaries-${Date.now()}`, trigger: "manual" }, "page-summaries", r.status, 0, r.message, new Date().toISOString());
         return json({ ...r, next: "The Laws page shows the new list within 5 minutes (Cloudflare keeps each copy that long)." });

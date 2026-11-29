@@ -1,6 +1,8 @@
 // /status, kept light. Counting the big tables (votes, vote_positions, state_positions, bills,
 // bill_list) on every visit overloaded D1 while a run was going ("D1 DB is overloaded. Requests
-// queued for too long.", Nov 14, 2026), so the sync counts them once per round into status_counts
+// queued for too long.", Nov 14, 2026), so the sync counts them into status_counts at the start of a
+// round at most every COUNTS_EVERY_HOURS (never at a round's end: a round ends near Cloudflare's
+// 15-minute limit for one alarm, and counting there cut every run off after its first round, Nov 2026)
 // (migration 0051) and /status reads only that table, with "as of". Its other queries read by an
 // index (bill_analyses_current_review, sync_log's primary key) or a small table. If D1 is still
 // busy, /status returns what it has with a note instead of failing.
@@ -22,7 +24,20 @@ export const COUNTED = [
 
 export const BUSY = "The database is busy with the sync; try again in a minute.";
 
-/** Counts the big tables once (called at the end of each sync round). Each count is its own query. */
+export const COUNTS_EVERY_HOURS = 6;
+
+/** Whether the counts are due: never recorded, or older than COUNTS_EVERY_HOURS. */
+export async function countsDue(db, now = Date.now(), hours = COUNTS_EVERY_HOURS) {
+  try {
+    const r = await db.prepare("SELECT MIN(as_of) AS t FROM status_counts").first();
+    return !r || !r.t || now - Date.parse(r.t) > hours * 3600000;
+  } catch (err) {
+    if (/no such table/i.test(String(err && err.message))) return false;
+    throw err;
+  }
+}
+
+/** Counts the big tables once (called at the start of a sync round, when due). Each count is its own query. */
 export async function recordStatusCounts(db, now = new Date().toISOString()) {
   const stmts = [];
   for (const [name, sql] of COUNTED) {
@@ -74,7 +89,7 @@ export async function statusReport(db) {
     const times = counts.map((r) => r.as_of).sort();
     out.counts_as_of = times[0] === times[times.length - 1] ? times[0] : { oldest: times[0], newest: times[times.length - 1] };
   } else if (counts) {
-    out.counts_note = "Not counted yet: the sync records these counts at the end of each round.";
+    out.counts_note = "Not counted yet: the sync records these counts at the start of a round, every few hours.";
   }
   const analyses = await read(async () => (await db.prepare(LIVE.analyses).all()).results);
   if (analyses) {
