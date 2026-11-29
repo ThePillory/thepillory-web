@@ -19,7 +19,7 @@
 // POST /reps/<slug>/promises/<id>/flag   "Something wrong?" on a published promise
 import { termRecords } from "../_lib/term-limits.js";
 import { simpleCard, jobSentence, voteLinePlain, sourceNote, SIMPLE_METHOD } from "../_lib/simple.js";
-import { moneyLine, moneyGlances, moneyListKey, shortRaised } from "../_lib/money-line.js";
+import { moneyLine, moneyGlances, moneyStatuses, moneyListKey, amountStatus, shortRaised, STATUS } from "../_lib/money-line.js";
 import { BODIES, LEVEL_NAME } from "../_lib/generated.js";
 import { page, notFound, notLoaded, esc, safeUrl, kv, card, section, linkRow, sourceLink, fmtDate, loadSection, FAILED, anyFailed, sectionError, guard, edgeCached } from "../_lib/render.js";
 import { officialBySlug, officialsWhere, withVoteCounts, voteCounts, votesFor, CHAMBER_NAME } from "../_lib/data.js";
@@ -78,7 +78,11 @@ function searchResults(found) {
   const groups = SEARCH_GROUPS.filter(([k]) => found[k].length);
   if (!groups.length) return `<p class="small secondary">No one named “${esc(found.query)}” found.</p>`;
   return groups
-    .map(([k, label]) => `<p class="label">${esc(label)}</p><div class="card">${found[k].map((r) => linkRow(r.href, r.name, r.sub)).join("")}</div>`)
+    .map(([k, label]) => {
+      // Each person's money status on the right (people-search.js withMoney()), under the one label.
+      const money = Object.fromEntries(found[k].filter((r) => r.money).map((r) => [r.href, { text: r.money, amount: r.amount }]));
+      return `<p class="label">${esc(label)}</p><div class="card">${Object.keys(money).length ? `<p class="small secondary money-key">${esc(found.money_label || "")}</p>` : ""}${found[k].map((r) => linkRow(r.href, r.name, r.sub, amountStatus(money, r.href))).join("")}</div>`;
+    })
     .join("");
 }
 
@@ -123,54 +127,63 @@ function yoursSection({ d, vs, people = [], failed = false, money = {} }) {
 const BROWSE_EMPTY = "None loaded yet.";
 
 /** Senators and House members show their state when the list covers every state. */
-const congressRow = (o) => personRow({ ...o, district: o.district || STATE_NAME[o.state] || null });
+const congressRow = (o, money) => personRow({ ...o, district: o.district || STATE_NAME[o.state] || null }, { money });
+const memberRow = (o, money) => personRow(o, { money });
+
+/** Every row a Browse page shows, then their money statuses in one read (functions/_lib/money-line.js moneyStatuses()). */
+const statusesFor = (db, env, request, people) =>
+  loadSection("reps browse money", () => moneyStatuses(db, people, { cycle: currentCycle(), local: () => loadLocalMoney(env, request, CALAVERAS_FIPS) }), {}).then((m) => (m === FAILED ? {} : m));
+const rowsOf = (x) => (x && x !== FAILED ? (Array.isArray(x) ? x : x.rows || []) : []);
 
 async function browseSection(db, env, request, { browse, st, sort, federalExec }) {
   const nav = `<nav class="segmented browse-switch" aria-label="Browse">${Object.entries(BROWSE)
     .map(([k, label]) => `<a class="toggle" href="${esc(repsHref({ browse: k, state: k === "courts" ? null : st }))}#browse"${k === browse ? ' aria-current="true"' : ""}>${label}</a>`)
     .join("")}</nav>`;
-  const list = async (name, chamber, href, row, extra = "") => {
-    const pg = await loadSection(`reps ${chamber}`, () => chamberPage(db, { chamber, state: browse === "federal" ? st : null, sort }));
+  const cycle = currentCycle();
+  const fetchPage = (chamber) => loadSection(`reps ${chamber}`, () => chamberPage(db, { chamber, state: browse === "federal" ? st : null, sort }));
+  const list = (name, chamber, pg, href, row, money, extra = "") => {
     if (pg === FAILED) return sectionError(name);
-    return `<h3 class="label">${esc(name)}</h3>${extra}${pagedList({ id: `list-${chamber}`, page: pg, href: repsHref({ ...href, chamber, offset: PER_PAGE }), empty: BROWSE_EMPTY, row })}`;
+    return `<h3 class="label">${esc(name)}</h3>${extra}${pagedList({ id: `list-${chamber}`, page: pg, href: repsHref({ ...href, chamber, offset: PER_PAGE }), empty: BROWSE_EMPTY, row, money, cycle })}`;
   };
+  const card = (people, money, office = true) =>
+    people.length ? `<div class="card">${moneyListKey(money, cycle)}${people.map((o) => personRow(o, { office, money })).join("")}</div>` : `<div class="card"><p class="secondary small">${BROWSE_EMPTY}</p></div>`;
   let body = "";
   if (browse === "federal") {
     const base = { browse, state: st, sort, anchor: "browse" };
-    const [senate, house] = await Promise.all([
-      list("U.S. Senate", "us-senate", base, congressRow),
-      list("U.S. House", "us-house", base, congressRow, sortSwitch(base, sort)),
-    ]);
+    const [senate, house] = await Promise.all([fetchPage("us-senate"), fetchPage("us-house")]);
+    const money = await statusesFor(db, env, request, [...rowsOf(federalExec), ...rowsOf(senate), ...rowsOf(house)]);
     body = `
   ${statePicker({ browse, state: st, all: true, label: "Filter by state" })}
   <div class="card">${linkRow("/trades/", "Stock trades", "Trades members of Congress report under the STOCK Act, newest first")}</div>
   <h3 class="label">The President and Cabinet</h3>
-  <div class="card">${federalExec === FAILED ? sectionError("") : federalExec.map((o) => personRow(o, { office: true })).join("") || `<p class="secondary small">${BROWSE_EMPTY}</p>`}</div>
-  ${senate}
-  ${house}`;
+  ${federalExec === FAILED ? `<div class="card">${sectionError("")}</div>` : card(federalExec, money)}
+  ${list("U.S. Senate", "us-senate", senate, base, congressRow, money)}
+  ${list("U.S. House", "us-house", house, base, congressRow, money, sortSwitch(base, sort))}`;
   } else if (browse === "state") {
     if (!st) {
       body = statePicker({ browse, state: null, label: "Choose a state" });
     } else {
       const base = { browse, state: st, sort, anchor: "browse" };
-      const exec = await loadSection("reps state executive", () => executiveOfficials(db, chamberIds(st).executive), []);
       const chambers = stateChambers(st);
-      const lists = await Promise.all(chambers.map((c) => list(c.name, c.id, base, personRow)));
+      const [exec, ...pages] = await Promise.all([loadSection("reps state executive", () => executiveOfficials(db, chamberIds(st).executive), []), ...chambers.map((c) => fetchPage(c.id))]);
+      const money = await statusesFor(db, env, request, [...rowsOf(exec), ...pages.flatMap(rowsOf)]);
       body = `
   ${statePicker({ browse, state: st })}
   <h3 class="label">Statewide offices</h3>
-  <div class="card">${exec === FAILED ? sectionError("") : exec.map((o) => personRow(o, { office: true })).join("") || `<p class="secondary small">${BROWSE_EMPTY}</p>`}</div>
+  ${exec === FAILED ? `<div class="card">${sectionError("")}</div>` : card(exec, money)}
   <h3 class="label">The legislature</h3>
   ${sortSwitch(base, sort)}
-  ${lists.join("")}
+  ${chambers.map((c, i) => list(c.name, c.id, pages[i], base, memberRow, money)).join("")}
   <p class="small"><a class="inline-link" href="${statePath(st)}">${esc(STATE_NAME[st])}'s page</a>: its map, districts, counties and recent votes.</p>`;
     }
   } else {
     const justices = await loadSection("reps justices", () => loadJustices(env, request), null);
     const rows = justices && justices !== FAILED ? justices.justices || [] : [];
+    // Justices are appointed: the same status for each, no read.
+    const money = Object.fromEntries(rows.map((j) => [`justice:${j.slug}`, { text: STATUS.appointed }]));
     body = `
   <h3 class="label">The Supreme Court</h3>
-  <div class="card">${justices === FAILED ? sectionError("") : rows.map((j) => linkRow(`/justices/${j.slug}/`, j.name, j.title)).join("") || `<p class="secondary small">${BROWSE_EMPTY}</p>`}</div>
+  <div class="card">${justices === FAILED ? sectionError("") : rows.length ? `${moneyListKey(money, cycle)}${rows.map((j) => linkRow(`/justices/${j.slug}/`, j.name, j.title, amountStatus(money, `justice:${j.slug}`))).join("")}` : `<p class="secondary small">${BROWSE_EMPTY}</p>`}</div>
   <p class="small"><a class="inline-link" href="/bodies/us-supreme-court/">The Court</a> · <a class="inline-link" href="/court/term/">This term</a></p>`;
   }
   return `
@@ -205,9 +218,10 @@ async function list(env, url, request, vs) {
   if (chamber && offset) {
     const pg = await loadSection(`reps ${chamber} more`, () => chamberPage(db, { chamber, state: browse === "federal" ? st : null, sort, offset }));
     const name = CHAMBER_NAME[chamber] || "Members";
+    const money = await statusesFor(db, env, request, rowsOf(pg));
     const main = `
 <header class="page-head"><h1>${esc(name)}</h1><p class="subtitle">From number ${offset + 1}${browse === "federal" && st ? `, ${esc(STATE_NAME[st])}` : ""}.</p></header>
-${pg === FAILED ? sectionError("") : pagedList({ id: `list-${chamber}`, page: pg, href: repsHref({ browse, state: st, chamber, sort, offset: offset + PER_PAGE }), row: chamber.startsWith("us-") ? congressRow : personRow })}`;
+${pg === FAILED ? sectionError("") : pagedList({ id: `list-${chamber}`, page: pg, href: repsHref({ browse, state: st, chamber, sort, offset: offset + PER_PAGE }), row: chamber.startsWith("us-") ? congressRow : memberRow, money, cycle: currentCycle() })}`;
     return page(`Reps: ${name}`, main, { tab: "reps", back: ["Reps", repsHref({ browse, state: st, sort })], partial: pg === FAILED });
   }
 
@@ -225,10 +239,9 @@ ${pg === FAILED ? sectionError("") : pagedList({ id: `list-${chamber}`, page: pg
     : vs ? statewideList({ federalExec: ok(federalExec), senators: ok(senators), stateExec: ok(stateExec) }) : [];
   // The money in one line under each person, by the same rules as their page (functions/_lib/money-line.js).
   const money = people.length
-    ? await loadSection("reps money lines", async () => moneyGlances(db, people, {
+    ? await loadSection("reps money lines", () => moneyStatuses(db, people, {
         cycle: currentCycle(),
-        local: people.some((o) => o.chamber === "county-board") ? await loadLocalMoney(env, request, CALAVERAS_FIPS).catch(() => []) : null,
-        history: termRecords(env, request),
+        local: () => loadLocalMoney(env, request, CALAVERAS_FIPS),
       }), {})
     : {};
   const main = `<div class="simple-scope">

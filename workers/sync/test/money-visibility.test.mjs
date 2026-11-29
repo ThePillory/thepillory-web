@@ -8,7 +8,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
 import { readFileSync, readdirSync } from "node:fs";
-import { federalMoneyLine, stateMoneyLine, localMoneyLine, moneyLine, giversLine, moneyGlances } from "../../../functions/_lib/money-line.js";
+import { federalMoneyLine, stateMoneyLine, localMoneyLine, moneyLine, giversLine, moneyGlances, moneyStatuses, statusOf, candidateStatus, amountStatus, moneyListKey, STATUS } from "../../../functions/_lib/money-line.js";
 import { yourReps } from "../../../functions/_lib/quick-home.js";
 import { yourRow } from "../../../functions/_lib/reps-index.js";
 import { fecFilingRows, calAccessFilingRows, filingEvents, filingSentence, periodWords, FEC_REPORT_TYPES } from "../src/funding/filings.js";
@@ -21,7 +21,7 @@ import { wordingProblems } from "../src/promises/check.js";
 const MIG = new URL("../migrations/", import.meta.url);
 
 // Words that would tie money to a vote, rank people or judge them.
-const BANNED = /voted with|\bbought\b|paid for|\bscore\b|\brank|\btop donor|\bowned\b|in the pocket|beholden|influence|\bswayed?\b|special interests?|dark money|(?<!Reported raising )\$0\b/i; // "$0" only as a filed figure: "Reported raising $0 in [period]"
+const BANNED = /voted with|\bbought\b|paid for|\bscore\b|\brank|\btop donor|\bowned\b|in the pocket|beholden|influence|\bswayed?\b|special interests?|dark money|(?<!Reported raising )\$0\b(?! reported)/i; // "$0" only as a filed figure: "Reported raising $0 in [period]" or "$0 reported"
 const clean = (s) => {
   assert.doesNotMatch(s, BANNED, s);
   assert.deepEqual(wordingProblems(s), [], s);
@@ -444,4 +444,143 @@ test("every migration file is applied by the Worker (src/db.js lists it), so a n
   const files = readdirSync(MIG).filter((f) => f.endsWith(".sql")).sort();
   const missing = files.filter((f) => !db.includes(`["${f}",`) || !db.includes(`../migrations/${f}"`));
   assert.deepEqual(missing, [], "add each migration to MIGRATIONS in src/db.js");
+});
+
+// ---------------------------------------------------------------------------
+// Money in lists (docs/funding.md, "Money in lists"): every list of people, one short status per row.
+
+function listFixture() {
+  const sqlite = new DatabaseSync(":memory:");
+  for (const f of readdirSync(MIG).filter((f) => f.endsWith(".sql")).sort()) sqlite.exec(readFileSync(new URL(f, MIG), "utf8"));
+  const off = sqlite.prepare("INSERT INTO officials (id, slug, name, office, level, chamber, body, state, rank, term_start, source_url, last_verified) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'https://example.org', '2026-11-01')");
+  off.run("p", "pres", "[President]", "President", "federal", "us-executive", "us-executive", null, 1, "2025-01-20");
+  off.run("v", "vp", "[Vice President]", "Vice President", "federal", "us-executive", "us-executive", null, 2, "2025-01-20");
+  off.run("c", "sec", "[Secretary]", "Secretary", "federal", "us-executive", "us-executive", null, 3, "2025-01-21");
+  off.run("s1", "s1", "[Senator raised]", "U.S. Senator", "federal", "us-senate", "us-senate", "CA", null, null);
+  off.run("s0", "s0", "[Senator filed zero]", "U.S. Senator", "federal", "us-senate", "us-senate", "CA", null, null);
+  off.run("sn", "sn", "[Senator no committee]", "U.S. Senator", "federal", "us-senate", "us-senate", "CA", null, null);
+  off.run("su", "su", "[Senator not read]", "U.S. Senator", "federal", "us-senate", "us-senate", "CA", null, null);
+  off.run("sc", "sc", "[Senator committees not read]", "U.S. Senator", "federal", "us-senate", "us-senate", "CA", null, null);
+  off.run("g", "gov", "[Governor]", "Governor", "state", "ca-executive", "ca-executive", "CA", 1, null);
+  off.run("a0", "a0", "[Assemblymember zero]", "Assemblymember", "state", "ca-assembly", "state-legislature", "CA", null, null);
+  off.run("an", "an", "[Assemblymember none]", "Assemblymember", "state", "ca-assembly", "state-legislature", "CA", null, null);
+  off.run("au", "au", "[Assemblymember not read]", "Assemblymember", "state", "ca-assembly", "state-legislature", "CA", null, null);
+  off.run("tx", "tx", "[Governor of Texas]", "Governor", "state", "tx-executive", "tx-executive", "TX", 1, null);
+  const cycle = ((y) => (y % 2 ? y + 1 : y))(new Date().getUTCFullYear());
+  const fec = sqlite.prepare("INSERT INTO fec_candidates (official_id, candidate_id, committee_id, source_url) VALUES (?, ?, ?, 'https://www.fec.gov/')");
+  fec.run("p", "P1", "C1");
+  fec.run("s1", "S1", "C2");
+  fec.run("s0", "S0", "C3");
+  fec.run("sn", "SN", null);
+  fec.run("sc", "SC", "C5");
+  const prog = sqlite.prepare("INSERT INTO funding_progress (official_id, cycle, done_at, committees_at) VALUES (?, ?, '2026-11-05', ?)");
+  for (const id of ["p", "s1", "s0", "sn"]) prog.run(id, cycle, "2026-11-20");
+  prog.run("sc", cycle, null);
+  const tot = sqlite.prepare("INSERT INTO funding_totals (official_id, cycle, candidate_id, receipts, source_url) VALUES (?, ?, ?, ?, 'https://www.fec.gov/')");
+  tot.run("p", cycle, "P1", 5_000_000);
+  tot.run("s1", cycle, "S1", 4_200_000);
+  tot.run("s0", cycle, "S0", 0); // a filed report states $0
+  const ca = sqlite.prepare("INSERT INTO state_money_cycles (official_id, cycle, raised, statements, source_url) VALUES (?, ?, ?, ?, 'https://cal-access.sos.ca.gov/')");
+  ca.run("g", `${cycle - 1}-${cycle}`, 300_000, 2);
+  ca.run("a0", `${cycle - 1}-${cycle}`, 0, 1); // a filed statement states $0
+  ca.run("ca-cand:x:jane-doe", `${cycle - 1}-${cycle}`, 12_000, 1);
+  sqlite.prepare("INSERT INTO disclosure_checks (official_id, source) VALUES ('an', 'cal-access')").run();
+  return { sqlite, cycle, people: sqlite.prepare("SELECT * FROM officials").all() };
+}
+
+test("money in lists: exactly one short status per person, from the records only", async () => {
+  const { sqlite, cycle, people } = listFixture();
+  const reads = [];
+  const db = d1(sqlite);
+  const counted = { prepare: (sql) => (reads.push(sql), db.prepare(sql)) };
+  const m = await moneyStatuses(counted, [...people, { id: "justice:example" }, { id: "ca-cand:x:jane-doe" }, { id: "ca-cand:x:no-money" }], { cycle });
+  const text = Object.fromEntries(Object.entries(m).map(([k, v]) => [k, v.text]));
+  assert.deepEqual(text, {
+    p: "$5M raised",
+    v: "$5M raised", // the President's ticket's campaign committees
+    c: "Appointed",
+    s1: "$4.2M raised",
+    s0: "$0 reported",
+    sn: "No filings",
+    su: "Not loaded yet", // never matched to the FEC
+    sc: "Not loaded yet", // committees never read
+    g: "$300K raised",
+    a0: "$0 reported",
+    an: "No filings",
+    au: "Not loaded yet",
+    tx: "Not loaded yet", // Texas money isn't on ThePillory yet
+    "justice:example": "Appointed",
+    "ca-cand:x:jane-doe": "$12K raised",
+    "ca-cand:x:no-money": "No filings",
+  });
+  // One indexed read for the officials (and one for the California candidates' keys); never a whole table.
+  assert.equal(reads.filter((q) => /FROM officials o/.test(q)).length, 1);
+  assert.ok(reads.length <= 2, reads.join("\n"));
+  for (const q of reads) assert.doesNotMatch(q, /\b(votes|vote_positions|state_positions|bills|bill_list)\b/);
+  // Short enough for the title's line at 360px: at most 14 characters, every one.
+  for (const v of Object.values(m)) assert.ok(v.text.length <= 14, v.text);
+  assert.equal(shortest(["$999.9M raised", STATUS.notLoaded]), 14);
+  for (const v of Object.values(m)) clean(v.text);
+  // The row: amounts in the text color, the rest in secondary text; one label at the top.
+  assert.equal(amountStatus(m, "s1"), '<span class="list-status row-amount">$4.2M raised</span>');
+  assert.equal(amountStatus(m, "sn"), '<span class="list-status row-reason">No filings</span>');
+  assert.match(moneyListKey(m, cycle), /Campaign money raised, \d{4}–\d{4}/);
+  assert.equal(moneyListKey({}, cycle), "");
+});
+
+function shortest(texts) {
+  return Math.max(...texts.map((t) => t.length));
+}
+
+test('"$0 reported" only with a filed $0, never for missing data', () => {
+  const cycle = 2026;
+  const fed = (rec) => statusOf({ id: "x", chamber: "us-senate" }, rec, { cycle }).text;
+  // A filed FEC total of $0, read: "$0 reported".
+  assert.equal(fed({ f_id: "x", candidate_id: "S1", committee_id: "C1", done_at: "2026-11-01", committees_at: "2026-11-01", t_receipts: 0 }), "$0 reported");
+  // Missing data is never $0: no totals row, a null total, nothing read.
+  assert.equal(fed({ f_id: "x", candidate_id: "S1", committee_id: "C1", done_at: "2026-11-01", committees_at: "2026-11-01", t_receipts: null }), "No filings");
+  assert.equal(fed({ f_id: "x", candidate_id: "S1", committee_id: "C1", done_at: null, committees_at: null }), "Not loaded yet");
+  assert.equal(fed(null), "Not loaded yet");
+  // A $0 total with a leadership PAC that raised money: the amount, never "$0".
+  assert.equal(fed({ f_id: "x", candidate_id: "S1", committee_id: "C1", done_at: "d", committees_at: "d", t_receipts: 0, c_n: 1, lead_r: 9000 }), "$9K raised");
+  const ca = (rec) => statusOf({ id: "y", chamber: "ca-assembly" }, rec, { cycle }).text;
+  assert.equal(ca({ ca_raised: 0, ca_statements: 2 }), "$0 reported");
+  assert.equal(ca({ ca_raised: 0, ca_statements: 0, ca_checked: 1 }), "No filings", "no statement filed: not a $0");
+  assert.equal(ca({ ca_raised: null, ca_statements: 0 }), "Not loaded yet");
+  // Candidates: FEC totals only.
+  assert.equal(candidateStatus({ receipts: 0 }).text, "$0 reported");
+  assert.equal(candidateStatus({ receipts: null }).text, "No filings");
+  assert.equal(candidateStatus(undefined).text, "No filings");
+  assert.equal(candidateStatus({ receipts: 15000 }).text, "$15K raised");
+  // In the code, "$0 reported" is produced only from a filed zero.
+  const src = readFileSync(new URL("../../../functions/_lib/money-line.js", import.meta.url), "utf8");
+  const uses = [...src.matchAll(/say\(STATUS\.zero\)/g)].map((x) => src.slice(src.lastIndexOf("\n", x.index), x.index));
+  assert.equal(uses.length, 3);
+  assert.match(uses[0], /f\.filed && f\.receipts === 0/);
+  assert.match(uses[1], /c\.statements > 0 && c\.raised === 0/);
+  assert.match(uses[2], /if \(r === 0\) return /); // a candidate's FEC totals report $0
+});
+
+test("money in lists: every list carries it, the status stays on the title's line, nothing sorted or totaled by money", () => {
+  const read = (f) => readFileSync(new URL(`../../../${f}`, import.meta.url), "utf8");
+  // Browse, bodies, search, county and district pages, Your representatives, races: moneyStatuses() or candidateStatus().
+  for (const f of ["functions/reps/[[path]].js", "functions/bodies/[[path]].js", "functions/place/[[path]].js", "functions/district/[[path]].js", "functions/_lib/home.js", "functions/_lib/briefing.js", "functions/_lib/people-search.js", "functions/races/[[path]].js"]) {
+    assert.match(read(f), /moneyStatuses\(/, f);
+    assert.match(read(f), /loadSection\("[^"]*money|withMoney|catch \(err\)/, `${f}: inside loadSection`);
+  }
+  assert.match(read("functions/_lib/candidates.js"), /status: candidateStatus\(c\.totals\)/);
+  assert.match(read("functions/_lib/scotus.js"), /STATUS\.appointed/);
+  // The /search/ page: the status on the title's line, the label over each group of people.
+  assert.match(read("assets/app.js"), /"list-status " \+ \(item\.amount > 0 \? "row-amount" : "row-reason"\)/);
+  assert.match(read("assets/app.js"), /"small secondary money-key", moneyLabel/);
+  // CSS: never wraps, the title does.
+  const css = cssText();
+  assert.match(css, /\.row-reason \{[^}]*white-space: nowrap; flex: none;/);
+  assert.match(css, /\.list-status, \.row-end, \.cr-side \{[^}]*flex: none;[^}]*white-space: nowrap;/s);
+  assert.match(css, /\.list-row > div, \.row-main, \.cr-main \{ flex: 1; min-width: 0; overflow-wrap: anywhere; \}/);
+  assert.doesNotMatch(css, /\.row-end:has\(> \.row-reason\)/);
+  // Never sorted, filtered, totaled or ranked by money.
+  for (const f of ["functions/_lib/money-line.js", "functions/_lib/reps-index.js", "functions/reps/[[path]].js", "functions/bodies/[[path]].js"]) {
+    assert.doesNotMatch(read(f), /ORDER BY [^\n`]*\b(receipts|raised|amount)\b|\.sort\([^)]*amount|amount\) - |\.reduce\([^)]*amount/, f);
+  }
 });

@@ -11,6 +11,8 @@
 // The same layout for every justice. No ideology labels, scores, voting blocs or
 // predictions: each decision shows who wrote and who joined each opinion, as the
 // opinion's own syllabus states it, and links to the opinion.
+import { STATUS, amountStatus, moneyListKey } from "./money-line.js";
+import { currentCycle } from "../../workers/sync/src/funding/fec.js";
 import { esc, fmtDate, linkRow, safeUrl, sectionError } from "./render.js";
 import { compactRow, clauseChips, fold, outLink } from "./summary.js";
 import { asset } from "./geo.js";
@@ -133,9 +135,10 @@ function caseRow(term, c, status, clauses) {
   });
 }
 
-/** The justices, by seniority: each a row to their page. */
-export function justiceRows(justices) {
-  return justices.map((j) => linkRow(justiceHref(j.slug), j.name, j.title)).join("");
+/** The justices, by seniority: each a row to their page; `money` adds each one's money status, "Appointed" (docs/funding.md, "Money in lists"). */
+export function justiceRows(justices, { money = false } = {}) {
+  const status = money ? Object.fromEntries(justices.map((j) => [j.slug, { text: STATUS.appointed }])) : null;
+  return `${status && justices.length ? moneyListKey(status, currentCycle()) : ""}${justices.map((j) => linkRow(justiceHref(j.slug), j.name, j.title, status ? amountStatus(status, j.slug) : "")).join("")}`;
 }
 
 /** "The nation": the Supreme Court card. */
@@ -177,7 +180,7 @@ export async function courtPage(env, request, body) {
 ${simple}
 <section class="stack-sm" aria-labelledby="h-justices">
   <h2 class="label" id="h-justices">The justices</h2>
-  <div class="card">${justices ? justiceRows(justices.justices) : '<p class="small secondary">Appears after the Supreme Court data refresh.</p>'}</div>
+  <div class="card">${justices ? justiceRows(justices.justices, { money: true }) : '<p class="small secondary">Appears after the Supreme Court data refresh.</p>'}</div>
   <p class="hint">The Chief Justice, then by when each took the oath, as the Court lists them.</p>
 </section>
 <section class="stack-sm" aria-labelledby="h-term">

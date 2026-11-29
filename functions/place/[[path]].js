@@ -20,6 +20,9 @@ import { topicGrid, placeTopicsHref } from "../_lib/topics.js";
 import { electionIdFor, measuresOnly, loadElection, onTheBallot, statewideRow, contestRow, measureRow, courtRow, courtGroups, judicialContests, judicialRow } from "../_lib/elections.js";
 import { pickYear, yearBar } from "../_lib/history.js";
 import { placePastYear, topicPastYear } from "../_lib/history-pages.js";
+import { moneyStatuses, moneyListKey } from "../_lib/money-line.js";
+import { currentCycle } from "../../workers/sync/src/funding/fec.js";
+import { loadLocalMoney } from "../_lib/local-money.js";
 import { LIVE, loadPlace, officialsFor, allIds, repRow, executiveRows, breadcrumb, districtLabel, districtHref, placeHref, loadDistrictNames } from "../_lib/geo.js";
 import { chamberIds, districtKey } from "../../workers/sync/src/states.js";
 import { statePath } from "../_lib/state-paths.js";
@@ -81,7 +84,9 @@ async function placePage({ request, env, params }) {
     : emptyOfficials;
   const o = oLoaded === FAILED ? emptyOfficials : oLoaded;
   const now = pacificNow();
-  const [votes, meetingsLoaded] = await Promise.all([
+  const cycle = currentCycle();
+  const everyone = [...o.executive, ...o.senators, ...o.house, ...o.stateExecutive, ...o.upper, ...o.lower, ...(live ? o.county : [])];
+  const [votes, meetingsLoaded, moneyLoaded] = await Promise.all([
     db && oLoaded !== FAILED ? loadSection("place votes", () => recentFinalVotes(db, { limit: 5, officialIds: allIds(o) }), { rows: [] }) : { rows: [] },
     db && live
       ? loadSection("place meetings", async () => {
@@ -89,7 +94,10 @@ async function placePage({ request, env, params }) {
           return { meetings, summaries: await summariesFor(db, meetings.map((m) => m.id)) };
         }, { meetings: [], summaries: {} })
       : { meetings: [], summaries: {} },
+    // Each official's money status, one indexed read for the page (money-line.js moneyStatuses()).
+    db && everyone.length ? loadSection("place money", () => moneyStatuses(db, everyone, { cycle, local: () => loadLocalMoney(env, request, c.fips) }), {}) : {},
   ]);
+  const money = moneyLoaded === FAILED ? {} : moneyLoaded;
   const { meetings, summaries } = meetingsLoaded === FAILED ? { meetings: [], summaries: {} } : meetingsLoaded;
   const electionLoaded = await loadSection("place election", () => loadElection(env, request, electionIdFor(place.st)), null);
   const ballot = electionLoaded && electionLoaded !== FAILED && electionLoaded.election.state === place.st ? countyBallot(electionLoaded, c, place) : "";
@@ -98,22 +106,22 @@ async function placePage({ request, env, params }) {
   const group = (title, rows, empty) => `
 <section class="stack-sm">
   <h3 class="label">${title}</h3>
-  ${rows.length ? `<div class="card">${rows.join("")}</div>` : `<p class="small secondary">${empty}</p>`}
+  ${rows.length ? `<div class="card">${moneyListKey(money, cycle)}${rows.join("")}</div>` : `<p class="small secondary">${empty}</p>`}
 </section>`;
   const byDistrict = (layer, officials) =>
     districtNotes(c[layer], layer, place, names).map((d) => {
       const reps = officials.filter((x) => String(x.district_code) === d.key);
       const note = d.full ? "" : "covers part of this county";
       return reps.length
-        ? reps.map((r) => repRow(r, note)).join("")
+        ? reps.map((r) => repRow(r, note, money)).join("")
         : `<a class="list-row link-row" href="${d.href}"><div><div class="list-title">${esc(d.label)}</div><div class="list-meta">${note ? `${note} · ` : ""}representative not loaded yet</div></div><span class="row-end"><span class="chev" aria-hidden="true">›</span></span></a>`;
     });
-  const countyRows = live ? o.county.map((r) => repRow(r)) : [];
+  const countyRows = live ? o.county.map((r) => repRow(r, "", money)) : [];
   const stateRows = [
-    ...(place.st === "CA" ? executiveRows(o.stateExecutive, { href: "/bodies/ca-executive/", label: "California's other statewide offices" }) : executiveRows(o.stateExecutive, { href: `${statePath(place.st)}map/#h-statewide`, label: `${place.name}'s other statewide offices` })),
+    ...(place.st === "CA" ? executiveRows(o.stateExecutive, { href: "/bodies/ca-executive/", label: "California's other statewide offices", money }) : executiveRows(o.stateExecutive, { href: `${statePath(place.st)}map/#h-statewide`, label: `${place.name}'s other statewide offices`, money })),
     ...(place.st === "DC" ? [] : [...byDistrict("sldu", o.upper), ...byDistrict("sldl", o.lower)]),
   ];
-  const federalRows = [...executiveRows(o.executive, { href: "/bodies/us-executive/", label: "The Cabinet" }), ...o.senators.map((r) => repRow(r)), ...byDistrict("cd", o.house)];
+  const federalRows = [...executiveRows(o.executive, { href: "/bodies/us-executive/", label: "The Cabinet", money }), ...o.senators.map((r) => repRow(r, "", money)), ...byDistrict("cd", o.house)];
   // One compact row per chamber: the district numbers, and whether they cover all or part of the county.
   const districtsLine = ["cd", "sldu", "sldl"]
     .filter((l) => c[l] && c[l].length)

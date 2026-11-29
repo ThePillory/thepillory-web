@@ -4,12 +4,14 @@
 //                              ballot order where the certified list gives it,
 //                              otherwise alphabetical (functions/_lib/candidates.js).
 // The same for everyone: kept at the edge for a few minutes.
-import { page, notFound, guard, edgeCached, loadSection } from "../_lib/render.js";
+import { page, notFound, guard, edgeCached, loadSection, FAILED } from "../_lib/render.js";
 import { asset } from "../_lib/geo.js";
 import { STATE_NAME } from "../_lib/districts.js";
 import { todayIn, previewLabel } from "../_lib/election-window.js";
 import { loadCertified } from "../_lib/certified.js";
-import { loadCandidates, certifiedElection, recordsFor, racePage, racesIndexPage, racesHref, YEAR } from "../_lib/candidates.js";
+import { loadCandidates, certifiedElection, recordsFor, racePage, racesIndexPage, racesHref, caCandidateKeys, YEAR } from "../_lib/candidates.js";
+import { moneyStatuses } from "../_lib/money-line.js";
+import { currentCycle } from "../../workers/sync/src/funding/fec.js";
 
 const BACK = ["Preview your state's ballot", "/ballot/"];
 const NONE = "No race at this address.";
@@ -47,7 +49,10 @@ export const onRequestGet = guard(async (context) => {
       const p = racesIndexPage(args);
       return page(p.title, p.main, { tab: "home", back: [previewLabel(st, STATE_NAME[st]), `/ballot/${st.toLowerCase()}/`] });
     }
-    const p = racePage({ ...args, key: parts[2] });
+    // California candidates' Cal-Access money, one indexed read (money-line.js moneyStatuses()).
+    const keys = args.election ? caCandidateKeys(args.election, parts[2]) : [];
+    const caMoney = keys.length && env.DB ? await loadSection("race money", () => moneyStatuses(env.DB, keys.map((id) => ({ id })), { cycle: currentCycle() }), {}) : {};
+    const p = racePage({ ...args, key: parts[2], caMoney: caMoney === FAILED ? null : caMoney });
     if (!p) return notFound(NONE, "home", BACK);
     return page(p.title, p.main, { tab: "home", back: [`Candidates in ${STATE_NAME[st]}`, racesHref(year, st)] });
   });

@@ -43,6 +43,8 @@
 
   // Answers from the server, kept for this page so a query is asked once.
   var asked = {};
+  // "Campaign money raised, [period]": the label over people with a money status (docs/funding.md, "Money in lists").
+  var moneyLabel = "";
   function remote(q) {
     var key = q.toLowerCase();
     if (!asked[key]) {
@@ -50,8 +52,9 @@
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (d) {
           if (!d) return [];
+          if (d.money_label) moneyLabel = d.money_label;
           var item = function (type) {
-            return function (x) { return { type: type, title: x.name, sub: x.sub, url: x.href }; };
+            return function (x) { return { type: type, title: x.name, sub: x.sub, url: x.href, money: x.money, amount: x.amount }; };
           };
           return [].concat(
             (d.officials || []).map(item("Rep")),
@@ -97,11 +100,19 @@
     return node;
   }
 
-  function resultLink(item) {
+  // withMoney: on the results page, a person's money status sits on the title's line, on the right.
+  function resultLink(item, withMoney) {
     var a = el("a", "search-result");
     a.href = item.url;
     a.appendChild(el("span", "search-result-type", item.type));
-    a.appendChild(el("span", "search-result-title", item.title));
+    if (withMoney && item.money) {
+      var line = el("span", "search-result-line");
+      line.appendChild(el("span", "search-result-title", item.title));
+      line.appendChild(el("span", "list-status " + (item.amount > 0 ? "row-amount" : "row-reason"), item.money));
+      a.appendChild(line);
+    } else {
+      a.appendChild(el("span", "search-result-title", item.title));
+    }
     if (item.sub) a.appendChild(el("span", "search-result-sub", item.sub));
     return a;
   }
@@ -204,7 +215,8 @@
         order.forEach(function (type) {
           var section = el("section", "card stack-sm");
           section.appendChild(el("h2", "label", type));
-          groups[type].forEach(function (item) { section.appendChild(resultLink(item)); });
+          if (moneyLabel && groups[type].some(function (item) { return item.money; })) section.appendChild(el("p", "small secondary money-key", moneyLabel));
+          groups[type].forEach(function (item) { section.appendChild(resultLink(item, true)); });
           page.appendChild(section);
         });
       }, 1000);
@@ -436,7 +448,10 @@
         var doc = new DOMParser().parseFromString(html, "text/html");
         var next = doc.getElementById(list.id);
         if (!next) throw new Error("no list");
-        while (next.firstElementChild) list.appendChild(next.firstElementChild);
+        // The next page's rows; its money label (.money-key) is already at the top of this list.
+        Array.prototype.slice.call(next.children).forEach(function (child) {
+          if (!child.classList.contains("money-key")) list.appendChild(child);
+        });
         var more = doc.querySelector('a[data-load-more="' + list.id + '"]');
         if (more) {
           link.href = more.getAttribute("href");

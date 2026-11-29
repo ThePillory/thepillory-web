@@ -8,7 +8,7 @@
 // Quick mode keeps "Your representatives" and Search; Browse is one tap away.
 // Lists are paged in SQL: no request reads every official.
 import { esc, linkRow } from "./render.js";
-import { amountStatus } from "./money-line.js";
+import { amountStatus, moneyListKey } from "./money-line.js";
 import { STATE_NAME } from "./districts.js";
 import { chamberIds, chamberName } from "../../workers/sync/src/states.js";
 
@@ -33,10 +33,10 @@ export async function chamberPage(db, { chamber, state = null, sort = "name", of
   return { rows: results.slice(0, PER_PAGE), more: results.length > PER_PAGE };
 }
 
-/** One person, one compact line: name, then office or district, and party as plain text. */
-export function personRow(o, { office = false } = {}) {
+/** One person, one compact line: name, then office or district, and party as plain text; their money status on the right. */
+export function personRow(o, { office = false, money = null } = {}) {
   const meta = [office ? o.office : null, o.district, o.party ? `Party: ${o.party}` : null].filter(Boolean).join(" · ");
-  return linkRow(`/reps/${o.slug}/`, o.name, meta);
+  return linkRow(`/reps/${o.slug}/`, o.name, meta, amountStatus(money, o.id));
 }
 
 /** A row in "Your representatives": name, then office and district; the amount raised, short, on the right (moneyGlances()). */
@@ -115,8 +115,12 @@ export function sortSwitch(base, sort) {
   return `<nav class="segmented sort-switch" aria-label="Order">${opt("name", "By last name")}${opt("district", "By district")}</nav>`;
 }
 
-/** A paged list: its rows, then "Load more" (app.js appends the next page in place). */
-export function pagedList({ id, page, href, empty = "None loaded yet.", row = personRow }) {
+/**
+ * A paged list: the money label, its rows, then "Load more" (app.js appends the next page's rows in place,
+ * leaving out that page's label). `money`: moneyStatuses() for the rows shown; `cycle` for the label.
+ */
+export function pagedList({ id, page, href, empty = "None loaded yet.", row = (o, m) => personRow(o, { money: m }), money = null, cycle = null }) {
   const more = page.more ? `<a class="btn btn--block load-more" href="${esc(href)}" data-load-more="${esc(id)}">Load more</a>` : "";
-  return `<div class="card people-list" id="${esc(id)}">${page.rows.map((o) => row(o)).join("") || `<p class="secondary small">${esc(empty)}</p>`}</div>${more}`;
+  const rows = page.rows.map((o) => row(o, money)).join("");
+  return `<div class="card people-list" id="${esc(id)}">${rows && cycle ? moneyListKey(money, cycle) : ""}${rows || `<p class="secondary small">${esc(empty)}</p>`}</div>${more}`;
 }

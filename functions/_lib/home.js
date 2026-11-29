@@ -27,7 +27,6 @@
 // gets their state marked "You're here" on the map. Outside the US, or when the
 // region is unknown: the national hub. Kept at the edge once per state;
 // browsers don't keep it. The old ?hub=1 flag and /home/ redirect here.
-import { termRecords } from "./term-limits.js";
 import { page, esc, linkRow, loadSection, FAILED, anyFailed, sectionError } from "./render.js";
 import { pacificNow, addDays } from "./meetings.js";
 import { describe, STATE_NAME, CALAVERAS_FIPS } from "./districts.js";
@@ -35,7 +34,7 @@ import { lookupForm } from "./hub.js";
 import { TOPICS, topicHref, placeTopicsHref } from "./topics.js";
 import { ballotWindow, todayIn, onlyIfNeeded, previewLabel } from "./election-window.js";
 import { quickHomeData, thisWeek, yourReps, weekFeed, quickLinks, THIS_WEEK_DAYS } from "./quick-home.js";
-import { moneyGlances } from "./money-line.js";
+import { moneyStatuses } from "./money-line.js";
 import { loadLocalMoney } from "./local-money.js";
 import { currentCycle } from "../../workers/sync/src/funding/fec.js";
 import { loadElection, ballotFor, ballotHref, electionHref, whenLine, electionIdFor, measuresOnly, ELECTION_BY_STATE } from "./elections.js";
@@ -240,11 +239,10 @@ export async function hub(env, request, url, d, vs) {
   const president = (federalExec === FAILED ? [] : federalExec).find((o) => o.rank === 1) || null;
   const governor = lead ? governorOf(lead.executive) : null;
   const mineList = q ? q.mine : [];
-  // The money in one line under each person, by the same rules as their page (functions/_lib/money-line.js).
-  const money = await loadSection("hub money lines", async () => moneyGlances(db, [president, ...senators, governor, ...mineList], {
+  // Each row's money status, one indexed read (functions/_lib/money-line.js moneyStatuses(), docs/funding.md "Money in lists").
+  const money = await loadSection("hub money lines", () => moneyStatuses(db, [president, ...senators, governor, ...mineList], {
     cycle: currentCycle(),
-    local: mineList.some((o) => o.chamber === "county-board") ? await loadLocalMoney(env, request, CALAVERAS_FIPS).catch(() => []) : null,
-    history: termRecords(env, request),
+    local: () => loadLocalMoney(env, request, CALAVERAS_FIPS),
   }), {});
   const repsHtml = yourReps({
     stateName: vs ? vs.name : null,

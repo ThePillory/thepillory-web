@@ -9,10 +9,10 @@ import { numberKey, searchAll, GLOBAL_LIMIT } from "../../../functions/_lib/peop
 
 function d1() {
   const sqlite = new DatabaseSync(":memory:");
-  sqlite.exec(`CREATE TABLE officials (id TEXT, slug TEXT, name TEXT, last_name TEXT, office TEXT, district TEXT, chamber TEXT, active INTEGER);
+  sqlite.exec(`CREATE TABLE officials (id TEXT, slug TEXT, name TEXT, last_name TEXT, office TEXT, district TEXT, chamber TEXT, active INTEGER, level TEXT, state TEXT, rank INTEGER, term_start TEXT);
     CREATE TABLE bill_list (bill_id TEXT PRIMARY KEY, level TEXT, bill_number TEXT, title TEXT, last_vote TEXT, st TEXT);
     CREATE TABLE meetings (id TEXT, body TEXT, meeting_type TEXT, starts_at TEXT, level TEXT, status TEXT);
-    INSERT INTO officials VALUES ('o1', 'ann-example', 'Ann Example', 'Example', 'U.S. Representative', 'CA-5', 'us-house', 1);
+    INSERT INTO officials VALUES ('o1', 'ann-example', 'Ann Example', 'Example', 'U.S. Representative', 'CA-5', 'us-house', 1, 'federal', 'CA', NULL, NULL);
     INSERT INTO meetings VALUES ('m1', 'Board of Supervisors', 'Regular Meeting', date('now', '+3 days'), 'county', 'scheduled'),
                                 ('m2', 'Board of Supervisors', 'Regular Meeting', date('now', '-400 days'), 'county', 'held');`);
   sqlite.exec(readFileSync(new URL("../migrations/0032_bill_number_search.sql", import.meta.url), "utf8"));
