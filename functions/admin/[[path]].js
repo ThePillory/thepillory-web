@@ -35,7 +35,7 @@
 // Every change writes a bill_analysis_revisions row with the row as it was before.
 import { page, esc, fmtDate, safeUrl, guard } from "../_lib/render.js";
 import { checkAccess } from "../_lib/access.js";
-import { healthData, adminHealthMain, deadLinks } from "../_lib/health-pages.js";
+import { healthData, adminHealthMain, deadLinks, coverageGaps } from "../_lib/health-pages.js";
 import { usageData, adminUsageMain } from "../_lib/usage-pages.js";
 import { adminEmailMain, adminEmailPost, ADMIN_EMAIL } from "../_lib/email-admin.js";
 import { networthScanList, networthScanItem, networthScanChange, networthReviewHref } from "../_lib/networth-review.js";
@@ -1584,8 +1584,8 @@ async function handle(context) {
   if (!env.DB) return missingTables();
   if (parts[0] === "health") {
     if (parts.length !== 1 || request.method !== "GET") return adminPage("Not found", '<header class="page-head"><h1>Not found</h1></header>', 404);
-    const [data, dead] = await Promise.all([healthData(env.DB), deadLinks(env.DB)]);
-    return adminPage("Data sources", adminHealthMain(data, dead));
+    const [data, dead, gaps] = await Promise.all([healthData(env.DB), deadLinks(env.DB), coverageGaps(env.DB)]);
+    return adminPage("Data sources", adminHealthMain(data, dead, gaps));
   }
   if (parts[0] === "email") {
     if (parts.length !== 1) return adminPage("Not found", '<header class="page-head"><h1>Not found</h1></header>', 404);

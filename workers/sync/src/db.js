@@ -54,6 +54,8 @@ import init0052 from "../migrations/0052_agencies.sql";
 import init0053 from "../migrations/0053_money_filings.sql";
 import init0054 from "../migrations/0054_official_committees.sql";
 import init0055 from "../migrations/0055_committee_catchup.sql";
+import init0056 from "../migrations/0056_committee_transfers.sql";
+import init0057 from "../migrations/0057_coverage_gaps.sql";
 import { isHttp, today } from "./util.js";
 import { totals } from "./rollcall.js";
 import { differs } from "./upsert.js";
@@ -115,6 +117,8 @@ const MIGRATIONS = [
   ["0053_money_filings.sql", init0053],
   ["0054_official_committees.sql", init0054],
   ["0055_committee_catchup.sql", init0055],
+  ["0056_committee_transfers.sql", init0056],
+  ["0057_coverage_gaps.sql", init0057],
 ];
 
 // Migrations tools/load_trades.py can also apply (the "Load stock trades"
@@ -139,6 +143,8 @@ const ALREADY_APPLIED = {
   "0050_passages.sql": (db) => hasColumn(db, "bill_list", "passage_date"),
   // Its ALTERs can't run twice; the last column there means the whole migration was applied.
   "0055_committee_catchup.sql": (db) => hasColumn(db, "state_campaign_committees", "office"),
+  // Its ALTERs can't run twice; the last column there means the whole migration was applied.
+  "0056_committee_transfers.sql": (db) => hasColumn(db, "official_committees", "transfers_own_campaign"),
 };
 
 function statements(sql) {

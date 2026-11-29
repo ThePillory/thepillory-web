@@ -248,7 +248,7 @@ SELECT email FROM waitlist WHERE county_fips = '06009';
 
 ## Source health
 
-Government sites move, change format and disappear. The last three steps of every sync watch for that and keep copies (`workers/sync/src/health/`, migration 0034). The list of sources is `src/health/sources.js`. Each source names its sync steps or GitHub workflow, how often it should update, its rows in D1, and what to spot-check.
+Government sites move, change format and disappear. The last steps of every sync watch for that and keep copies (`workers/sync/src/health/`, migration 0034). The list of sources is `src/health/sources.js`. Each source names its sync steps or GitHub workflow, how often it should update, its rows in D1, and what to spot-check.
 
 - **`source-health`**, once a day. For every source:
   - **Did it run?** The last successful pull, from `sync_log` or the workflow's last runs on GitHub (`GITHUB_TOKEN` is needed only if the repository is private).
@@ -263,9 +263,17 @@ Government sites move, change format and disappear. The last three steps of ever
 
 Each step stops at its daily cap and at the round's request budget, so none of them crowds out the regular sync.
 
+**The completeness check** (`coverage-gaps`, `workers/sync/src/coverage/gaps.js`, migration 0057): every official's facts that exist at the source but aren't on the site, weekly (`src/cadence.js`), after the money and disclosure steps and before the page summaries. The same rules for everyone:
+- **Money.** An FEC or Cal-Access committee tied to the official (`official_committees`, `state_campaign_committees` with `state_campaign_totals` in the period) with receipts in the period, but no money line on their page (the FEC's: `raisedParts()` adds up to nothing, joint fundraising committees never counted; California's: no `state_money_cycles` total); or a federal official never read for committees (`funding_progress.committees_at IS NULL`). Why: the `federal-funding` step's last message, or that the California file has no total.
+- **Net worth.** An annual report listed for the official (House Clerk, Senate eFD, OGE 278e, the justices' reports) newer than the latest one read: one row per official, the newest such report, with its status ("Scanned report…", "Filed on paper", "Released only on request").
+- **Trades.** Scanned 278-T reports waiting to be read (`trade_scans` pending), held for a person (disagree), or published with rows held (`unread_rows`), each with its row count. House and Senate PTRs have no person's queue and aren't listed.
+- **Steps.** Any data step (not `page-summaries`, `source-health`, `archive-sources`, `source-copies`, `usage-check` or this one) with no "ok" in `sync_log` for 8 days or more (`STALE_DAYS`), unless its latest run is a skip that says it's current ("not due", "complete", "up to date"); a skip for a key not set counts. With its last message.
+
+It writes `coverage_gaps` (fact, official, item, name, listing group, what's missing, why, since when (the record's own date where it has one, else the first week it was seen), row count, source link) through `syncScope()`: only changed rows; a gap that's fixed is removed (prune), never delete-and-reinsert. Read-only on the sources: indexed queries on the small tables above, `sync_log` by step (`sync_log_step`), never a count of the big tables (`votes`, `vote_positions`, `state_positions`, `bills`, `bill_list`). In weeks with anything missing, one email to `ALERT_TO` (the `ALERT_EMAIL` binding) with the counts by fact and the start of the list. **Admin only:** `/admin/health/` shows it first, under "Missing from the site" (`#missing`): counts first, then the list, the President, Vice President and Cabinet first, then Congress, then California, then the justices and the steps. No public page names an official as missing anything.
+
 **On the site:**
 - **Source links.** `functions/_middleware.js` (with `functions/_lib/source-links.js`) adds "Archived copy ↗" beside each source link that has one. When the original is gone, the page leads with the archived copy, or "Saved copy ↗" (`/saved/<hash>`), and keeps the original linked beside it.
-- **`/admin/health/`** (behind Cloudflare Access) shows every source with what failed and 30 days of history, plus the dead links and their copies.
+- **`/admin/health/`** (behind Cloudflare Access) shows "Missing from the site" (the completeness check above), then every source with what failed and 30 days of history, plus the dead links and their copies.
 - **`/about/data-status/`** (public, linked from the Methodology page) shows each source, what it provides, and when it last updated. It has no error details.
 
 **One-time setup (Cloudflare dashboard).** Do steps 1 and 2 before the change that adds the bindings to `wrangler.toml` is deployed, or the Worker's deploy fails.

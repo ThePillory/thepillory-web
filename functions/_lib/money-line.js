@@ -246,7 +246,8 @@ async function raisedFederal(db, ids, cycle) {
   const inIds = `IN (${ph(ids.length)})`;
   const [totals, committees, progress, fec, reports] = await Promise.all([
     q(`SELECT official_id, receipts, source_url FROM funding_totals WHERE cycle = ? AND official_id ${inIds}`),
-    q(`SELECT official_id, role, receipts FROM official_committees WHERE cycle = ? AND official_id ${inIds}`),
+    // Every column, so this still reads before migration 0056 (transfers_own) is applied.
+    q(`SELECT * FROM official_committees WHERE cycle = ? AND official_id ${inIds}`),
     q(`SELECT official_id, done_at, committees_at FROM funding_progress WHERE cycle = ? AND official_id ${inIds}`),
     db.prepare(`SELECT official_id, candidate_id, committee_id, note FROM fec_candidates WHERE official_id ${inIds}`).bind(...ids).all().catch(() => ({ results: [] })),
     q(`SELECT official_id, MAX(filed) AS filed, source_url FROM money_filings WHERE agency = 'FEC' AND period_end >= (? - 1) || '-01-01' AND official_id ${inIds} GROUP BY official_id`),

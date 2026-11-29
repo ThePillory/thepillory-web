@@ -103,6 +103,8 @@ export const STEP_CADENCE = {
   // Scanned 278-T reports read by AI (the most expensive AI step per run): once a week, up to
   // SCANNED_TRADES_DAILY reports in that run.
   "scanned-trades": weekly,
+  // The completeness check (src/coverage/gaps.js) and its email to ALERT_TO: once a week.
+  "coverage-gaps": weekly,
   // The Time Machine: past years don't change.
   "history-officials": complete,
   "history-orders": complete,

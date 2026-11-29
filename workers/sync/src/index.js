@@ -46,6 +46,7 @@ import { syncScannedTrades } from "./trades/scan-sync.js";
 import { syncIssuesPages } from "./promises/finder-sync.js";
 import { syncOrderTexts, syncOrderCourts } from "./executive/orders-sync.js";
 import { syncSourceHealth, syncArchiveSources, syncSourceCopies } from "./health/sync.js";
+import { syncCoverageGaps } from "./coverage/gaps.js";
 import { newTally, meteredEnv } from "./usage/meter.js";
 import { recordStepUsage, syncUsageCheck } from "./usage/sync.js";
 import { syncHistoryOfficials, syncHistoryOrders, syncHistoryFunding, syncHistoryNominations, syncHistoryVotes, syncLawVotes } from "./history/sync.js";
@@ -126,6 +127,10 @@ const STEPS = [
   // Every recorded vote on the laws listed in data/taxes/corporate-tax-laws.json (the company tax
   // pages' "The laws that set these taxes"), read once each, ahead of the history above.
   ["law-votes", syncLawVotes],
+  // The completeness check, weekly, after the money and disclosure steps: every official's facts that
+  // exist at the source but aren't on the site, for /admin/health/ and one email to ALERT_TO
+  // (src/coverage/gaps.js, docs/data-sync.md "Source health"). Reads what the steps above stored.
+  ["coverage-gaps", (env, db, budget) => syncCoverageGaps(env, db, budget, { steps: STEPS.map(([name]) => name) })],
   // What the pages show, precomputed from everything above (src/summaries.js).
   // Rebuilt only when the votes, bills, outcomes or relevance checks changed.
   ["page-summaries", syncSummaries],
