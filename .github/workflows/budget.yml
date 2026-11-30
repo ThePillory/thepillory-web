@@ -1,0 +1,47 @@
+# Builds data/budget/federal.json and data/budget/agencies.json from OMB's Public Budget Database
+# (tools/build_budget.py): outlays by agency and bureau and total receipts, actual years only (the latest
+# and the 10 before it), each checked against OMB's Historical Table 1.1. Weekly; it downloads the files
+# only when their ETag / Last-Modified changed. Also when the builder changes, and on demand (Actions ->
+# Refresh federal budget data -> Run workflow; "probe" prints the links, headers and a few rows, "check"
+# reads and checks without writing).
+name: Refresh federal budget data
+on:
+  push:
+    paths: ["tools/build_budget.py", ".github/workflows/budget.yml"]
+  schedule:
+    - cron: "41 10 * * 2"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "build, probe (print what was found, write nothing), check (read and check, write nothing) or force (read even if unchanged)"
+        default: "build"
+permissions:
+  contents: write
+# One at a time with every other workflow that commits data (tools/commit_data.sh).
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q openpyxl
+      - name: Tests
+        run: python3 tools/test_build_budget.py
+      - name: Probe
+        if: github.event.inputs.mode == 'probe'
+        run: python3 tools/build_budget.py --probe
+      - name: Check
+        if: github.event.inputs.mode == 'check'
+        run: python3 tools/build_budget.py --check
+      - name: Build from OMB
+        if: github.event.inputs.mode != 'probe' && github.event.inputs.mode != 'check'
+        run: python3 tools/build_budget.py ${{ github.event.inputs.mode == 'force' && '--force' || '' }}
+      - name: The links, headers and a few rows, for fixing the reader
+        if: failure()
+        run: python3 tools/build_budget.py --probe
+      - name: Commit the data
+        if: github.event.inputs.mode != 'probe' && github.event.inputs.mode != 'check'
+        run: bash tools/commit_data.sh "Refresh federal budget data from OMB's Public Budget Database" data/budget
