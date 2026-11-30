@@ -12,6 +12,7 @@
 // predictions: each decision shows who wrote and who joined each opinion, as the
 // opinion's own syllabus states it, and links to the opinion.
 import { STATUS, amountStatus, moneyListKey } from "./money-line.js";
+import { loadBudget, courtSpendsCard } from "./budget.js";
 import { currentCycle } from "../../workers/sync/src/funding/fec.js";
 import { esc, fmtDate, linkRow, safeUrl, sectionError } from "./render.js";
 import { compactRow, clauseChips, fold, outLink } from "./summary.js";
@@ -156,7 +157,7 @@ export function courtCard(justices) {
 // The Court (/bodies/us-supreme-court/)
 
 export async function courtPage(env, request, body) {
-  const [justices, index, current] = await Promise.all([loadJustices(env, request), loadIndex(env, request), loadCurrent(env, request)]);
+  const [justices, index, current, budget] = await Promise.all([loadJustices(env, request), loadIndex(env, request), loadCurrent(env, request), loadBudget(env, request).catch(() => null)]);
   const latestTerm = index && index.terms && index.terms[0] ? await loadTerm(env, request, index.terms[0]) : null;
   const clauses = await constitutionLabels(env, request);
   const latest = latestTerm ? latestTerm.cases.filter((c) => !c.pending_read).slice(0, 5) : [];
@@ -183,6 +184,7 @@ ${simple}
   <div class="card">${justices ? justiceRows(justices.justices, { money: true }) : '<p class="small secondary">Appears after the Supreme Court data refresh.</p>'}</div>
   <p class="hint">The Chief Justice, then by when each took the oath, as the Court lists them.</p>
 </section>
+${courtSpendsCard(budget)}
 <section class="stack-sm" aria-labelledby="h-term">
   <h2 class="label" id="h-term">${index ? esc(termName(index.current_term)) : "This term"}</h2>
   <div class="card">${linkRow(TERM_HREF, "This term", current ? `${pending} ${pending === 1 ? "case" : "cases"} granted for argument and not yet decided` : "Cases the Court will hear")}</div>

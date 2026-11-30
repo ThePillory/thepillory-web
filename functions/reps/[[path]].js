@@ -27,6 +27,7 @@ import { districtsFromCookie, repsWhere, describe, STATE_NAME, CALAVERAS_FIPS } 
 import { lookupForm } from "../_lib/hub.js";
 import { BROWSE, PER_PAGE, chamberPage, personRow, yourRow, yourList, statewideList, repsHref, stateChambers, statePicker, sortSwitch, pagedList } from "../_lib/reps-index.js";
 import { searchPeople } from "../_lib/people-search.js";
+import { loadBudget, congressSpendsCard } from "../_lib/budget.js";
 import { networthFor, networthPoints, networthText, networthSection, rangeText } from "../_lib/networth.js";
 import { tradeSummary, memberTrades, memberReports, memberCommittees, executivePost, tradesSection, quickTradesLine, tradeRow, committeesList, TRADES_PER_PAGE, TRADES_METHOD } from "../_lib/trades.js";
 import { loadJustices } from "../_lib/scotus.js";
@@ -150,7 +151,7 @@ async function browseSection(db, env, request, { browse, st, sort, federalExec }
   let body = "";
   if (browse === "federal") {
     const base = { browse, state: st, sort, anchor: "browse" };
-    const [senate, house] = await Promise.all([fetchPage("us-senate"), fetchPage("us-house")]);
+    const [senate, house, budget] = await Promise.all([fetchPage("us-senate"), fetchPage("us-house"), loadSection("reps budget", () => loadBudget(env, request), null)]);
     const money = await statusesFor(db, env, request, [...rowsOf(federalExec), ...rowsOf(senate), ...rowsOf(house)]);
     body = `
   ${statePicker({ browse, state: st, all: true, label: "Filter by state" })}
@@ -158,7 +159,8 @@ async function browseSection(db, env, request, { browse, st, sort, federalExec }
   <h3 class="label">The President and Cabinet</h3>
   ${federalExec === FAILED ? `<div class="card">${sectionError("")}</div>` : card(federalExec, money)}
   ${list("U.S. Senate", "us-senate", senate, base, congressRow, money)}
-  ${list("U.S. House", "us-house", house, base, congressRow, money, sortSwitch(base, sort))}`;
+  ${list("U.S. House", "us-house", house, base, congressRow, money, sortSwitch(base, sort))}
+  ${budget && budget !== FAILED ? congressSpendsCard(budget) : ""}`;
   } else if (browse === "state") {
     if (!st) {
       body = statePicker({ browse, state: null, label: "Choose a state" });

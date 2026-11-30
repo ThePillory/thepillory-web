@@ -10,6 +10,7 @@
 //   /taxes/companies/<cik>/  one company
 // A Taxpayers | Wealth | Corporations switch at the top of each, like Laws'. The same for
 // every visitor, so kept at the edge for five minutes.
+import { loadBudget, receiptsLine } from "../_lib/budget.js";
 import { page, notFound, notLoaded, esc, guard, edgeCached, loadSection, FAILED, sectionError } from "../_lib/render.js";
 import { loadCompany, listCompanies, listFilters, listHref, listForm, industries, loadedAt, companyRow, companyMain, taxesSwitch, READING, PER_PAGE, TAXES_METHOD, loadLaws, lawsSection } from "../_lib/taxes.js";
 import { fold } from "../_lib/summary.js";
@@ -34,8 +35,12 @@ export const onRequestGet = guard(async (context) => {
 }, { tab: "laws" });
 
 async function taxpayers(env, request) {
-  const data = await loadSection("taxpayers data", () => loadTaxpayers(env, request), null);
-  const main = `${taxpayersMain(data === FAILED ? null : data, taxesSwitch("taxpayers"))}`;
+  const [data, budget] = await Promise.all([
+    loadSection("taxpayers data", () => loadTaxpayers(env, request), null),
+    // The federal receipts figure Home's Taxes row shows (functions/_lib/budget.js).
+    loadSection("taxes budget", () => loadBudget(env, request), null),
+  ]);
+  const main = `${taxpayersMain(data === FAILED ? null : data, taxesSwitch("taxpayers"), { receipts: budget && budget !== FAILED ? receiptsLine(budget) : "" })}`;
   return page("Taxes: who pays", main, { tab: "laws", back: ["Laws", "/laws/"], partial: data === FAILED });
 }
 

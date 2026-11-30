@@ -2,6 +2,7 @@
 // /agencies/ and /agencies/<slug>/. Facts only: each number with its fiscal year, what it counts
 // and its source; reports in their own titles; the same sections in the same order for every
 // agency, each hidden when empty. No grades, rankings across agencies, or good/bad colors.
+import { ombAgencyLine } from "./budget.js";
 import { esc, safeUrl } from "./render.js";
 import { shortMoney, exact } from "./taxes.js";
 import { pairBars, miniBars } from "./charts.js";
@@ -124,7 +125,7 @@ export function searchForm(q = "") {
 
 const moreLink = (href, id) => `<a class="btn btn--block load-more" href="${esc(href)}" data-load-more="${id}">Load more</a>`;
 
-export function indexMain(data) {
+export function indexMain(data, { lead = "" } = {}) {
   if (!data || (!data.q && !data.departments.length && !data.independent.length)) {
     return `<header class="page-head"><h1>Agencies</h1></header>${searchForm()}<section class="card"><p class="secondary">${esc(NOT_LOADED)}</p></section>`;
   }
@@ -139,7 +140,7 @@ export function indexMain(data) {
   // The departments in one card; each department's page lists its agencies.
   const deps = `<section class="card agency-card">${names(data.departments.map((d) => agencyListRow(d, data.fy)))}</section>`;
   // Each section is its heading and cards, 12px apart (section.stack); sections 24px apart.
-  return `${head}${searchForm()}
+  return `${head}${lead}${searchForm()}
 ${data.departments.length ? `<section class="stack"><div class="section-head"><h2>${esc(KIND_HEAD.department)}</h2></div>${amountLabel(data.fy)}${deps}</section>` : ""}
 ${data.independent.length ? `<section class="stack"><div class="section-head"><h2>${esc(KIND_HEAD.independent)}</h2></div><p class="small secondary">${esc(INDEPENDENT_NOTE)} ${amountLabel(data.fy).replace(/^<p class="small secondary">|<\/p>$/g, "")}</p>${ind}</section>` : ""}
 <p class="small secondary">From the Federal Register's list of agencies. <a class="inline-link" href="${METHOD}">How this works ›</a></p>`;
@@ -212,14 +213,17 @@ export function subMoneySection(money, recipients, agency, fy = lastCompleteFy()
   return card("money", "Money", `${big}${chart}${note}${who ? `<div class="agency-subs">${who}</div>` : ""}`);
 }
 
-export function moneySection(money, parts, recipients, agency, fy = lastCompleteFy()) {
+export function moneySection(money, parts, recipients, agency, fy = lastCompleteFy(), omb = null) {
   const years = money.filter((m) => num(m.outlays) != null || num(m.resources) != null);
   if (!years.length && !parts.length && !recipients.length) return "";
   const done = years.filter((m) => m.fy <= fy);
   const latest = done[done.length - 1] || years[years.length - 1];
   const open = latest && latest.fy > fy;
   const big = latest && num(latest.outlays) != null
-    ? `<div class="tax-fig"><p class="hero-num" title="${esc(exact(latest.outlays))}">${esc(shortMoney(latest.outlays))}</p><p class="small secondary">Paid out in fiscal year ${latest.fy}${open ? " so far" : ""} (October ${latest.fy - 1} to September ${latest.fy}), from ${ext(latest.source_url, "USAspending.gov")}.</p></div>`
+    ? `<div class="tax-fig"><p class="hero-num" title="${esc(exact(latest.outlays))}">${esc(shortMoney(latest.outlays))}</p><p class="small secondary">Paid out in fiscal year ${latest.fy}${open ? " so far" : ""} (October ${latest.fy - 1} to September ${latest.fy}), from ${ext(latest.source_url, "USAspending.gov")}.</p>${
+        // OMB's outlays for the same agency and year, when OMB lists that year as actual (functions/_lib/budget.js).
+        omb && !open ? ombAgencyLine(omb.file, omb.agency, latest.fy) : ""
+      }</div>`
     : "";
   const cell = (n) => `<td${num(n) != null ? ` title="${esc(exact(n))}"` : ""}>${esc(shortMoney(n))}</td>`;
   const table = `<table class="agency-table"><thead><tr><th scope="col">Year</th><th scope="col">${COLUMNS.resources}</th><th scope="col">${COLUMNS.obligations}</th><th scope="col">${COLUMNS.outlays}</th></tr></thead><tbody>${years
@@ -281,7 +285,7 @@ export function childrenSection(children) {
 export function agencyMain(d) {
   const a = d.agency;
   const sub = [a.short_name, a.parent_name ? `Part of the ${a.parent_name}` : a.kind === "department" ? "Executive department" : ""].filter(Boolean).map(esc).join(" · ");
-  const sections = [whatItIs(a), leadership(d.leaders, a), (a.kind === "sub-agency" ? subMoneySection(d.money, d.recipients, a) : moneySection(d.money, d.parts, d.recipients, a)), workforceSection(d.workforce), reportsSection(d.reports), rulesSection(d.ruleCounts, d.rules, a), lawsSection(d.bills), childrenSection(d.children)].filter(Boolean);
+  const sections = [whatItIs(a), leadership(d.leaders, a), (a.kind === "sub-agency" ? subMoneySection(d.money, d.recipients, a) : moneySection(d.money, d.parts, d.recipients, a, undefined, d.omb || null)), workforceSection(d.workforce), reportsSection(d.reports), rulesSection(d.ruleCounts, d.rules, a), lawsSection(d.bills), childrenSection(d.children)].filter(Boolean);
   const parent = a.parent_id ? `<p class="small"><a class="inline-link" href="${agencyHref(a.parent_id)}">${esc(a.parent_name)} ›</a></p>` : "";
   return `<div class="tax-page agency-page">
 <header class="page-head"><h1>${esc(a.name)}</h1>${sub ? `<p class="subtitle">${sub}</p>` : ""}${parent}</header>

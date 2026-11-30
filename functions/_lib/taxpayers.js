@@ -180,10 +180,11 @@ function unsoldGainsSection() {
 }
 
 /** The page's main content. */
-export function taxpayersMain(d, switcher) {
+export function taxpayersMain(d, switcher, { receipts = "" } = {}) {
   const head = `<div class="tax-page"><header class="page-head">
   <h1>Taxes</h1>
   <p class="subtitle">Who pays federal and California income taxes, by income, from the IRS's and the Franchise Tax Board's own tables.</p>
+  ${receipts}
 </header>
 ${switcher}`;
   if (!d) return `${head}<section class="card"><p class="small secondary">These tables load weekly from the IRS and the Franchise Tax Board. They aren't loaded yet.</p></section></div>`;
