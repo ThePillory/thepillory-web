@@ -38,7 +38,7 @@ import { checkAccess } from "../_lib/access.js";
 import { healthData, adminHealthMain, deadLinks, coverageGaps } from "../_lib/health-pages.js";
 import { usageData, adminUsageMain } from "../_lib/usage-pages.js";
 import { adminEmailMain, adminEmailPost, ADMIN_EMAIL } from "../_lib/email-admin.js";
-import { networthScanList, networthScanItem, networthScanChange, networthReviewHref, networthUpload } from "../_lib/networth-review.js";
+import { networthScanList, networthScanItem, networthScanChange, networthReviewHref, networthUpload, networthCrop, reviewerFromCookie, reviewerCookie } from "../_lib/networth-review.js";
 import { correctionsList, correctionChange } from "../_lib/corrections-review.js";
 import { measureReviewList, measureReviewItem, measureReviewChange, measureReviewHref } from "../_lib/measure-review.js";
 import { inChunks } from "../_lib/data.js";
@@ -1687,20 +1687,30 @@ async function handle(context) {
         const r = await networthUpload(env, decodeURIComponent(parts[3]), await request.formData(), who.email, url.origin);
         return Response.redirect(`${url.origin}/admin/review/networth/?done=${encodeURIComponent(r.error || r.done)}`, 303);
       }
+      // A held line's picture from the scan (made by tools/networth_scan.py; migration 0059).
+      if (parts.length === 5 && parts[3] === "line" && request.method === "GET") {
+        const bytes = await networthCrop(env.DB, decodeURIComponent(parts[2]), decodeURIComponent(parts[4].replace(/\.jpg$/, "")));
+        if (!bytes) return new Response("No picture of this line", { status: 404, headers: { "Cache-Control": "no-store" } });
+        return new Response(bytes, { headers: { "Content-Type": "image/jpeg", "Cache-Control": "private, max-age=3600", "X-Robots-Tag": "noindex, nofollow" } });
+      }
       if (parts.length !== 3) return adminPage("Not found", '<header class="page-head"><h1>Not found</h1></header>', 404);
       const id = decodeURIComponent(parts[2]);
+      // The reviewer's name, kept on their device so the page asks once (functions/_lib/networth-review.js).
+      const reviewerName = reviewerFromCookie(request.headers.get("Cookie"));
       if (request.method === "POST") {
         const origin = request.headers.get("Origin");
         if (origin && origin !== url.origin) return adminPage("Refused", '<header class="page-head"><h1>Refused</h1></header>', 403);
         const r = await networthScanChange(env.DB, id, await request.formData(), who.email);
         if (r.error) {
-          const v = await networthScanItem(env.DB, env, id, { error: r.error, form: r.form });
+          const v = await networthScanItem(env.DB, env, id, { error: r.error, form: r.form, reviewerName });
           return v ? adminPage(v.title, v.main) : adminPage("Not found", '<header class="page-head"><h1>Not found</h1></header>', 404);
         }
-        return Response.redirect(`${url.origin}${networthReviewHref(id)}?done=${encodeURIComponent(r.done)}`, 303);
+        const headers = new Headers({ Location: `${url.origin}${networthReviewHref(id)}?done=${encodeURIComponent(r.done)}${r.anchor ? `#${encodeURIComponent(r.anchor)}` : ""}`, "Cache-Control": "no-store" });
+        if (r.cookie !== undefined) headers.append("Set-Cookie", reviewerCookie(r.cookie));
+        return new Response(null, { status: 303, headers });
       }
       const pg = parseInt(url.searchParams.get("page") || "", 10);
-      const v = await networthScanItem(env.DB, env, id, { done: url.searchParams.get("done") || "", page: Number.isFinite(pg) ? pg : null });
+      const v = await networthScanItem(env.DB, env, id, { done: url.searchParams.get("done") || "", page: Number.isFinite(pg) ? pg : null, reviewerName });
       return v ? adminPage(v.title, v.main) : adminPage("Not found", '<header class="page-head"><h1>No such report</h1></header>', 404);
     } catch (err) {
       if (/no such table|no such column/i.test(String(err && err.message))) return missingTables();

@@ -134,7 +134,7 @@ class Storing(unittest.TestCase):
         self.assertTrue(sql[0].startswith("DELETE FROM networth_scan_pages"))
         self.assertIn("VALUES ('oge:x', 4, ", sql[3])
         self.assertIn('"idx":0', sql[3], "a line's place on the page is kept, even the first")
-        self.assertTrue(sql[4].endswith(", NULL);"), "a reading without the line stores NULL")
+        self.assertIn(", NULL, NULL, NULL, NULL, 'differ');", sql[4], "a reading without the line stores NULL; no third reading yet: c NULL")
         self.assertNotIn('"inc"', sql[3], "false flags aren't stored")
         self.assertLess(max(len(x) for x in sql), 100_000)
 
@@ -217,6 +217,50 @@ class SettleRule(unittest.TestCase):
         self.assertEqual(out["counts"]["person"], 1)
         self.assertEqual(out["counts"]["third"], 0)
         self.assertEqual([x["v"] for x in out["lines"] if x["n"] == "2"], ["$1,001 - $15,000"])
+
+
+class ReviewPage(unittest.TestCase):
+    """What /admin/review/networth/<report>/ shows beside each held line (migration 0059)."""
+
+    def test_third_line_suggested_and_a_persons_third_choice(self):
+        a = [L(4, "6", "1", "$1,001 - $15,000"), L(4, "6", "2", "$15,001 - $50,000")]
+        b = [L(4, "6", "1", "$15,001 - $50,000"), L(4, "6", "2", "$50,001 - $100,000")]
+        cmp = N.compare_readings(a, b)
+        third = [L(4, "6", "1", "$1,001 - $15,000"), L(4, "6", "2", "$100,001 - $250,000")]
+        text = {4: "1 FUND\n2 BOND"}  # the OCR text shows no values: (b) can't settle line 1
+        out = N.settle_lines(cmp, third, {}, text)
+        k1, k2 = (d["key"] for d in cmp["disagreements"])
+        self.assertEqual(out["thirds"][k1]["v"], "$1,001 - $15,000")
+        d1, d2 = out["open"]
+        self.assertEqual(N.suggest(d1, out["thirds"][k1]), "a", "two of three agree on reading A")
+        self.assertIsNone(N.suggest(d2, out["thirds"][k2]), "no two agree: nothing suggested")
+        # A person picks the third reading for line 2 ("Matches the scan" under it): it settles with its value.
+        out = N.settle_lines(cmp, third, {k1: "a", k2: "c"}, text)
+        self.assertEqual(out["counts"]["person"], 2)
+        self.assertEqual({x["n"]: x["v"] for x in out["lines"]}, {"1": "$1,001 - $15,000", "2": "$100,001 - $250,000"})
+        # "Can't tell" leaves the line held.
+        self.assertEqual(N.settle_lines(cmp, third, {k1: "x"}, text)["counts"]["held"], 2)
+
+    def test_an_agreed_value_the_ocr_text_doesnt_show_is_its_own_held_line(self):
+        a = [L(4, "6", "1", "$1,001 - $15,000")]
+        cmp = N.compare_readings(a, [dict(x) for x in a])
+        out = N.settle_lines(cmp, None, {}, {4: "1 FUND (blurred)"})
+        self.assertEqual([(d["key"], d["kind"]) for d in out["open"]], [("ocr:p4.0", "ocr")])
+        self.assertEqual(N.suggest(out["open"][0], None, False), "a")
+        out = N.settle_lines(cmp, None, {"ocr:p4.0": "a"}, {4: "1 FUND (blurred)"})
+        self.assertEqual((out["counts"]["held"], out["counts"]["person"]), (0, 1))
+
+    def test_find_row_label_and_band(self):
+        words = [(40, 100, 50, 110, "1"), (60, 100, 200, 110, "Apple"), (205, 100, 240, 110, "Inc."), (300, 100, 320, 110, "N/A"),
+                 (400, 100, 520, 110, "$15,001"), (522, 100, 530, 110, "-"), (532, 100, 600, 110, "$50,000"), (60, 112, 200, 122, "(common"),
+                 (205, 112, 240, 122, "stock)"), (40, 130, 50, 140, "2"), (60, 130, 200, 140, "Bond")]
+        row = N.find_row(words, 612, L(4, "6", "1", "$15,001 - $50,000"))
+        self.assertEqual(row["label"], "Apple Inc. (common stock)")
+        self.assertLess(row["top"], 100)
+        self.assertLess(row["bottom"], 130, "the band stops before the next numbered row")
+        self.assertIsNone(N.find_row(words, 612, L(4, "6", "7", "$1")), "a number not on the page: the whole page instead")
+        twice = words + [(40, 160, 50, 170, "1"), (60, 160, 200, 170, "Other")]
+        self.assertEqual(N.find_row(twice, 612, L(4, "6", "1", "$15,001 - $50,000"))["label"], "Apple Inc. (common stock)", "two rows numbered 1: the one showing the value")
 
 
 class Backlog(unittest.TestCase):

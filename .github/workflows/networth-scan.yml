@@ -10,12 +10,18 @@
 # repository variable NETWORTH_SCAN_MONTHLY_DOLLARS (unset or 0: nothing is spent; Settings -> Secrets and
 # variables -> Actions -> Variables). Spend is logged in ai_usage (step "networth-scan").
 #
+# Hourly (publish-queued): a report a person finished settling on /admin/review/networth/<report>/ (the
+# page queues it when the last held line is settled) is checked as "publish" does, with no AI calls, and
+# published, or left held with what blocks it shown on that page. A first job asks D1 whether anything is
+# queued (one query) and the rest runs only then.
+#
 # By hand (Actions -> Read a scanned net worth report -> Run workflow):
 #   backlog-estimate  lists every scanned report waiting, in order, with its pages and estimated cost; spends nothing
 #   backlog           the daily run, now
 #   estimate          one report: counts the tokens and prints the expected cost; spends nothing
 #   read              one report: reads what's missing, then a third reading, then publishes or holds (max_dollars)
 #   publish           one report: applies the lines a person settled on /admin/review/networth/; no AI calls
+#   publish-queued    every report queued by the review page, as the hourly run does
 #   diagnose          one report: lists the lines read differently; writes nothing
 # One report: the President's newest annual report, unless report_id names another (a networth_reports id).
 #
@@ -27,12 +33,13 @@ name: Read a scanned net worth report
 on:
   schedule:
     - cron: "23 13 * * *"
+    - cron: "47 * * * *"
   workflow_dispatch:
     inputs:
       mode:
         description: "backlog-estimate (spends nothing), backlog, estimate, read, publish or diagnose"
         type: choice
-        options: [backlog-estimate, backlog, estimate, read, publish, diagnose]
+        options: [backlog-estimate, backlog, estimate, read, publish, publish-queued, diagnose]
         default: backlog-estimate
       max_dollars:
         description: "This run stops before spending more than this (dollars); the month's cap applies too"
@@ -46,7 +53,40 @@ concurrency:
   group: networth-scan
   cancel-in-progress: false
 jobs:
+  # The hourly run goes on only when a report is queued; every other run always does.
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.q.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: workers/sync/wrangler.toml
+          sparse-checkout-cone-mode: false
+      - id: q
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          EVENT: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+        run: |
+          if [ "$EVENT" != "schedule" ] || [ "$CRON" != "47 * * * *" ]; then echo "run=yes" >> "$GITHUB_OUTPUT"; exit 0; fi
+          DB=$(sed -n 's/^database_id *= *"\(.*\)"/\1/p' workers/sync/wrangler.toml | head -1)
+          SQL="SELECT COUNT(*) AS n FROM networth_scans WHERE status = 'disagree' AND publish_requested IS NOT NULL AND (publish_tried IS NULL OR publish_tried < publish_requested)"
+          N=$(curl -s -X POST "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/d1/database/$DB/query" \
+            -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: application/json" \
+            --data "$(python3 -c 'import json,sys; print(json.dumps({"sql": sys.argv[1]}))' "$SQL")" \
+            | python3 -c 'import json,sys
+          try:
+              d = json.load(sys.stdin); print(d["result"][0]["results"][0]["n"] if d.get("success") else 0)
+          except Exception:
+              print(0)')
+          echo "Reports queued to publish: ${N:-0}"
+          if [ "${N:-0}" -gt 0 ]; then echo "run=yes" >> "$GITHUB_OUTPUT"; else echo "run=no" >> "$GITHUB_OUTPUT"; fi
   scan:
+    needs: gate
+    if: needs.gate.outputs.run == 'yes'
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -62,12 +102,13 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           NETWORTH_SCAN_MONTHLY_DOLLARS: ${{ vars.NETWORTH_SCAN_MONTHLY_DOLLARS || '0' }}
           SPOT_CHECK_RATE_TIEBREAK: ${{ vars.SPOT_CHECK_RATE_TIEBREAK || '0.2' }}
-          MODE: ${{ github.event.inputs.mode || 'backlog' }}
+          MODE: ${{ github.event.schedule == '47 * * * *' && 'publish-queued' || github.event.inputs.mode || 'backlog' }}
           MAX_DOLLARS: ${{ github.event.inputs.max_dollars || '15' }}
           REPORT_ID: ${{ github.event.inputs.report_id }}
         run: |
           case "$MODE" in
             backlog-estimate) python3 tools/networth_scan.py --mode backlog --estimate-only ;;
             backlog) python3 tools/networth_scan.py --mode backlog --max-dollars "$MAX_DOLLARS" --monthly-dollars "$NETWORTH_SCAN_MONTHLY_DOLLARS" ;;
+            publish-queued) python3 tools/networth_scan.py --mode publish-queued ;;
             *) python3 tools/networth_scan.py --mode "$MODE" --max-dollars "$MAX_DOLLARS" --monthly-dollars "$NETWORTH_SCAN_MONTHLY_DOLLARS" --report-id "$REPORT_ID" ;;
           esac

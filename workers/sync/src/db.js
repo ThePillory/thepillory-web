@@ -57,6 +57,7 @@ import init0055 from "../migrations/0055_committee_catchup.sql";
 import init0056 from "../migrations/0056_committee_transfers.sql";
 import init0057 from "../migrations/0057_coverage_gaps.sql";
 import init0058 from "../migrations/0058_scan_third_reading.sql";
+import init0059 from "../migrations/0059_networth_settle_page.sql";
 import { isHttp, today } from "./util.js";
 import { totals } from "./rollcall.js";
 import { differs } from "./upsert.js";
@@ -121,6 +122,7 @@ const MIGRATIONS = [
   ["0056_committee_transfers.sql", init0056],
   ["0057_coverage_gaps.sql", init0057],
   ["0058_scan_third_reading.sql", init0058],
+  ["0059_networth_settle_page.sql", init0059],
 ];
 
 // Migrations tools/load_trades.py can also apply (the "Load stock trades"
@@ -150,6 +152,8 @@ const ALREADY_APPLIED = {
   // Its ALTERs can't run twice; tools/networth_scan.py may add some first. The last column there means the whole
   // migration was applied (and ensureSchema skips any one column already added).
   "0058_scan_third_reading.sql": (db) => hasColumn(db, "trades", "settled"),
+  // tools/networth_scan.py adds 0059's columns itself when it runs first; the last column there means it was applied.
+  "0059_networth_settle_page.sql": (db) => hasColumn(db, "networth_scans", "publish_tried"),
 };
 
 function statements(sql) {

@@ -127,18 +127,41 @@ test("a scanned report that passed every check is shown at once, labeled as read
 });
 
 test("the review page: settle lines, confirm, take down", async () => {
-  const { networthScanList, networthScanItem, networthScanChange } = await import("../../../functions/_lib/networth-review.js");
+  const { networthScanList, networthScanItem, networthScanChange, reviewerFromCookie, reviewerCookie } = await import("../../../functions/_lib/networth-review.js");
   const db = seeded();
   const list = (await networthScanList(db)).main;
   assert.match(list, /Spot checks \(1\)/, "the seeded published report is marked for a spot check");
   assert.match(list, /Published by AI \(0\)/);
   assert.match(list, /Held \(1\)/);
-  const held = (await networthScanItem(db, {}, "oge:v24")).main;
-  assert.match(held, /Read differently \(1\)/);
-  assert.match(held, /Reading A: Line 1: \$1,001 - \$15,000/);
-  assert.match(held, /#page=7/);
+  // Before a name: asked once, and no line cards yet.
+  const first = (await networthScanItem(db, {}, "oge:v24")).main;
+  assert.match(first, /0 of 1 settled/);
+  assert.match(first, /Asked once on this device/);
+  assert.doesNotMatch(first, /rd-pick/, "no line buttons before a name");
   const form = (o) => ({ get: (k) => o[k] ?? null });
-  assert.match((await networthScanChange(db, "oge:v24", form({ action: "settle", reviewer: "A. Reviewer", "p7.0": "b" }))).done, /Every line is settled/);
+  const named = await networthScanChange(db, "oge:v24", form({ action: "name", reviewer: "A. Reviewer" }));
+  assert.equal(named.cookie, "A. Reviewer");
+  assert.equal(reviewerFromCookie(reviewerCookie("A. Reviewer").split(";")[0]), "A. Reviewer", "the cookie keeps the name");
+  assert.match(reviewerCookie(""), /Max-Age=0/, "Not you? clears it");
+  const held = (await networthScanItem(db, {}, "oge:v24", { reviewerName: "A. Reviewer" })).main;
+  assert.match(held, /Settling as A\. Reviewer/);
+  assert.match(held, /Value<\/div><div class="rd-cell rd-diff">\$1,001–\$15,000/, "plain words, and the field that differs highlighted");
+  assert.match(held, /Produced income/);
+  assert.match(held, /Listed elsewhere in the report/);
+  assert.match(held, /No value given/);
+  assert.doesNotMatch(held, /Third reading/, "no third reading stored for this report yet");
+  assert.match(held, /Matches the scan/);
+  assert.match(held, /Can't tell/);
+  assert.match(held, /#page=7/, "no picture yet: the page of the scan is linked");
+  // "Can't tell" keeps it held; picking a reading settles it and queues the report to publish.
+  assert.match((await networthScanChange(db, "oge:v24", form({ action: "pick", reviewer: "A. Reviewer", key: "p7.0", choice: "x" }))).done, /0 of 1 settled/);
+  assert.match((await networthScanChange(db, "oge:v24", form({ action: "pick", reviewer: "A. Reviewer", key: "p7.0", choice: "c" }))).error, /Pick one of the readings/, "no third reading to pick");
+  assert.match((await networthScanChange(db, "oge:v24", form({ action: "pick", reviewer: "A. Reviewer", key: "p7.0", choice: "b" }))).done, /Every line is settled \(1 of 1\)\. Publishing is queued/);
+  assert.ok((await db.prepare("SELECT publish_requested FROM networth_scans WHERE report_id = 'oge:v24'").first()).publish_requested);
+  assert.match((await networthScanItem(db, {}, "oge:v24", { reviewerName: "A. Reviewer" })).main, /Publishing is queued/);
+  // The workflow checked it and it's still held: the page says what blocks it.
+  await db.prepare("UPDATE networth_scans SET publish_tried = datetime('now', '+1 minute'), problems = ? WHERE report_id = 'oge:v24'").bind(JSON.stringify([{ kind: "block", text: "page 7, Part 6 line 1: amount 'x'" }])).run();
+  assert.match((await networthScanItem(db, {}, "oge:v24", { reviewerName: "A. Reviewer" })).main, /Still held after the publish check[\s\S]*Part 6 line 1/);
   // Confirming the published one shows "checked by" on the page.
   assert.match((await networthScanChange(db, "oge:v25", form({ action: "approve", reviewer: "A. Reviewer" }))).error, /Tick the box/);
   assert.match((await networthScanChange(db, "oge:v25", form({ action: "approve", reviewer: "A. Reviewer", compared: "1" }))).done, /Checked by A\. Reviewer/);
@@ -149,14 +172,28 @@ test("the review page: settle lines, confirm, take down", async () => {
 
   // A reading stored a page at a time (migration 0039): pages and open lines in their own rows.
   await db.prepare("INSERT INTO networth_scan_pages (report_id, page, lines) VALUES ('oge:v24', 9, ?)").bind(JSON.stringify([{ sec: "6", n: "4", v: "$15,001 - $50,000", idx: 0 }])).run();
-  await db.prepare("INSERT INTO networth_scan_open (report_id, key, page, idx, a, b) VALUES ('oge:v24', 'p9.1', 9, 1, ?, NULL)").bind(JSON.stringify({ sec: "6", n: "5", v: "$1,001 - $15,000" })).run();
-  await db.prepare("UPDATE networth_scans SET status = 'disagree', settled = NULL WHERE report_id = 'oge:v24'").run();
-  const paged = (await networthScanItem(db, {}, "oge:v24")).main;
-  assert.match(paged, /Read differently \(1\)/);
-  assert.match(paged, /Reading A: Line 5: \$1,001 - \$15,000/);
-  assert.match(paged, /Reading B: \(this reading has no such line\)/);
+  // With the third reading, the one two readings agree on, the line's own words and its picture (migration 0059).
+  await db.prepare("INSERT INTO networth_scan_open (report_id, key, page, idx, a, b, c, suggested, label, kind) VALUES ('oge:v24', 'p9.1', 9, 1, ?, NULL, 'null', 'b', 'Brokerage account', 'differ')").bind(JSON.stringify({ sec: "6", grp: "Example Family Trust", n: "5", v: "$1,001 - $15,000" })).run();
+  await db.prepare("INSERT INTO networth_scan_crops (report_id, key, part, whole, data) VALUES ('oge:v24', 'p9.1', 0, 0, ?)").bind(btoa("\xff\xd8jpeg")).run();
+  await db.prepare("UPDATE networth_scans SET status = 'disagree', settled = NULL, publish_requested = NULL WHERE report_id = 'oge:v24'").run();
+  const paged = (await networthScanItem(db, {}, "oge:v24", { reviewerName: "A. Reviewer" })).main;
+  assert.match(paged, /0 of 1 settled/);
+  assert.match(paged, /Row 2 from the top of page 9/, "where it sits: the row from the top of the page");
+  assert.doesNotMatch(paged, /Line 5/, "never just \"line N\"");
+  assert.match(paged, /Listed under<\/dt><dd>Example Family Trust/, "the heading the form lists it under");
+  assert.match(paged, /Name as printed<\/dt><dd>Brokerage account/);
+  assert.match(paged, /Part 6, numbered 5/);
+  assert.match(paged, /alt="Row 2 from the top of page 9 of the scan"/);
+  assert.match(paged, /Third reading/);
+  assert.match(paged, /Reading B<\/span><span class="chip chip--light chip--sm">Suggested/, "two of three read the line as not there");
+  assert.match(paged, /Not on the page/);
+  assert.match(paged, /src="\/admin\/review\/networth\/oge%3Av24\/line\/p9\.1\.jpg"/);
+  const { networthCrop } = await import("../../../functions/_lib/networth-review.js");
+  assert.deepEqual([...(await networthCrop(db, "oge:v24", "p9.1")).slice(0, 2)], [0xff, 0xd8]);
   assert.match(paged, /Page 9<\/span><span class="cr-meta">1 lines/);
-  assert.match((await networthScanChange(db, "oge:v24", form({ action: "settle", reviewer: "A. Reviewer", "p9.1": "b" }))).done, /Every line is settled/);
+  const r = await networthScanChange(db, "oge:v24", form({ action: "pick", reviewer: "A. Reviewer", key: "p9.1", choice: "c" }));
+  assert.match(r.done, /Every line is settled/);
+  assert.equal(r.cookie, "A. Reviewer");
 });
 
 test("money in short form, and ranges with open ends", () => {

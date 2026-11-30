@@ -47,6 +47,7 @@ Act): never sell, export or put them behind a paid plan.
 import argparse
 import base64
 import datetime
+import html as htmllib
 import json
 import os
 import random
@@ -377,6 +378,14 @@ def ensure_schema(args):
     T.run_sql(args, stmts)
     if stmts[:-1]:
         T.d1(args, command="INSERT OR IGNORE INTO d1_migrations (name) VALUES ('0058_scan_third_reading.sql')")
+    # 0059: the review page's columns and the line pictures (the Worker skips any column already added).
+    have = {t: cols(t) for t in ("networth_scan_open", "networth_scans")}
+    adds = [("networth_scan_open", c, "TEXT") for c in ("c", "suggested", "label", "kind")] + [("networth_scans", c, "TEXT") for c in ("publish_requested", "publish_tried")]
+    stmts = [f"ALTER TABLE {t} ADD COLUMN {c} {ty};" for t, c, ty in adds if c not in have[t]]
+    stmts.append("CREATE TABLE IF NOT EXISTS networth_scan_crops (report_id TEXT NOT NULL, key TEXT NOT NULL, part INTEGER NOT NULL, whole INTEGER NOT NULL DEFAULT 0, data TEXT NOT NULL, PRIMARY KEY (report_id, key, part));")
+    T.run_sql(args, stmts)
+    if stmts[:-1]:
+        T.d1(args, command="INSERT OR IGNORE INTO d1_migrations (name) VALUES ('0059_networth_settle_page.sql')")
 
 
 # ---------------------------------------------------------------------------
@@ -456,7 +465,7 @@ def process(f, args, client, budget, say, mode):
             return "skipped"
         settled = json.loads(prior[0]["settled"]) if prior and prior[0].get("settled") else {}
         # The third reading: only the pages with lines still read differently. Automatic, within the budget.
-        open_pages = {d["page"] for d in cmp["disagreements"] if settled.get(d["key"]) not in ("a", "b")}
+        open_pages = {d["page"] for d in cmp["disagreements"] if settled.get(d["key"]) not in ("a", "b", "c")}
         tplan = chunks(open_pages, args.chunk_pages)
         if mode in ("read", "recheck") and client is not None:
             for first, last in tplan:
@@ -475,10 +484,10 @@ def process(f, args, client, budget, say, mode):
         third, grp = [], {}
         for first, last in tplan:
             third += parse_lines(json.loads(have[(TIEBREAK_LABEL, first)]["reading"]).get("lines", []), sections, first, last, grp)
-    return settle_and_store(f, args, cmp, third, settled, texts, sections, by_sec, ms, say, stopped)
+    return settle_and_store(f, args, cmp, third, settled, texts, sections, by_sec, ms, say, stopped, pdf=pdf, work=work)
 
 
-def settle_and_store(f, args, cmp, third, settled, texts, sections, by_sec, ms, say, stopped=None):
+def settle_and_store(f, args, cmp, third, settled, texts, sections, by_sec, ms, say, stopped=None, pdf=None, work=None):
     page_text = {p: texts[p - 1] for p in sections}
     rule = N.settle_lines(cmp, third, settled, page_text)
     lines, open_dis, counts = rule["lines"], rule["open"], rule["counts"]
@@ -487,13 +496,20 @@ def settle_and_store(f, args, cmp, third, settled, texts, sections, by_sec, ms, 
         problems.append({"kind": "look", "text": f"{counts['third']} lines the first two readings differed on were settled by a third reading ({TIEBREAK_MODEL}): two of the three agree exactly and every value is in the page's OCR text."})
     if rule["ocr_held"]:
         problems.append({"kind": "look", "text": f"{len(rule['ocr_held'])} lines a third reading agreed on are held: the value isn't in the page's OCR text, for example page {rule['ocr_held'][0][0]}: {rule['ocr_held'][0][1]}."})
-    # Lines both readings agreed on: published without a person only when the page's own text backs every value (as before).
-    agreed = [x for x in lines if x.get("how") == "agreed"]
-    misses = N.ocr_misses(agreed, page_text)
-    if misses and not settled:
-        problems.append({"kind": "block", "text": f"{len(misses)} of {len(agreed)} agreed values aren't in the pages' OCR text, for example page {misses[0][0]}: {misses[0][1]}. Held for a person."})
-    elif misses:
-        problems.append({"kind": "look", "text": f"{len(misses)} agreed values aren't in the page's OCR text, for example page {misses[0][0]}: {misses[0][1]}"})
+    # Lines both readings agreed on count without a person only when the page's own text backs every value;
+    # any other is held as its own line for a person to compare with the scan (settle_lines, kind "ocr").
+    ocr_open = [d for d in open_dis if d.get("kind") == "ocr"]
+    if ocr_open:
+        problems.append({"kind": "look", "text": f"{len(ocr_open)} lines both readings agreed on are held: the value isn't in the page's OCR text, for example page {ocr_open[0]['page']}: {N._norm_value((ocr_open[0].get('a') or {}).get('v'))}."})
+    # What the review page shows beside each held line: the third reading, which reading two of three agree on.
+    thirds = rule.get("thirds", {})
+    for d in open_dis:
+        if d.get("kind") == "ocr":
+            d["c"], d["third_read"] = None, False
+        else:
+            d["third_read"] = third is not None and d["key"] in thirds
+            d["c"] = thirds.get(d["key"]) if d["third_read"] else None
+        d["suggested"] = N.suggest(d, d["c"], d["third_read"])
     if open_dis and third is None:
         problems.append({"kind": "look", "text": f"{len(open_dis)} lines read differently are waiting for a third reading{f' ({stopped})' if stopped else ''}."})
     total_lines = len(lines) + len(open_dis)
@@ -506,11 +522,13 @@ def settle_and_store(f, args, cmp, third, settled, texts, sections, by_sec, ms, 
             read_err = str(e)
             problems.append({"kind": "block", "text": read_err})
     publish = summ is not None and not any(p["kind"] == "block" for p in problems)
-    checked = bool(settled) and publish
+    checked = counts["person"] > 0 and publish
     status = "approved" if checked else "agreed" if publish else "disagree"
     # A share of the reports published without a person go to the spot-check queue; nothing waits on it.
     rate = float(os.environ.get("SPOT_CHECK_RATE_TIEBREAK" if counts["third"] else "SPOT_CHECK_RATE", "0.2" if counts["third"] else "0.1"))
     spot = 1 if status == "agreed" and random.random() < rate else 0
+    # The held lines' pictures and their own words from the scan (into each line's "label"), before they're stored.
+    crops = crop_sql(args, f["id"], open_dis, pdf, work, say)
     pages_json = json.dumps({sname: [min(v), max(v)] for sname, v in by_sec.items()})
     spent_cents = sum((r.get("cost_cents") or 0) for r in stored_chunks(args, f["id"]).values())
     stmts = [
@@ -522,6 +540,9 @@ def settle_and_store(f, args, cmp, third, settled, texts, sections, by_sec, ms, 
         + ", datetime('now')) ON CONFLICT(report_id) DO UPDATE SET status = excluded.status, pages = excluded.pages, lines_total = excluded.lines_total, disagreements = excluded.disagreements, reading = excluded.reading, problems = excluded.problems, models = excluded.models, cost_cents = excluded.cost_cents,"
         " spot_check = CASE WHEN networth_scans.status = excluded.status THEN networth_scans.spot_check ELSE excluded.spot_check END, lines_agreed = excluded.lines_agreed, lines_third = excluded.lines_third, lines_held = excluded.lines_held, read_at = excluded.read_at;",
         *storage_sql(f["id"], lines, open_dis),
+        # Checked after the last held line was settled on the review page (a queued publish), or any other run.
+        f"UPDATE networth_scans SET publish_tried = datetime('now') WHERE report_id = {L.lit(f['id'])};",
+        *crops,
     ]
     if publish:
         # The record keeps OGE's own link (an uploaded copy is only what was read).
@@ -565,7 +586,7 @@ def estimate(f, args, client, say):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=("estimate", "read", "tiebreak", "publish", "diagnose", "backlog", "recheck"), default="estimate")
+    ap.add_argument("--mode", choices=("estimate", "read", "tiebreak", "publish", "publish-queued", "diagnose", "backlog", "recheck"), default="estimate")
     ap.add_argument("--report-id", default="", help="a networth_reports id; default: the President's newest annual report")
     ap.add_argument("--max-dollars", type=float, default=15.0)
     ap.add_argument("--monthly-dollars", type=float, default=None, help="the month's cap (NETWORTH_SCAN_MONTHLY_DOLLARS); 0 spends nothing")
@@ -575,7 +596,7 @@ def main():
     args = ap.parse_args()
     log = []
     say = lambda s: (print(s, flush=True), log.append(s))
-    needs_ai = args.mode not in ("diagnose", "publish")
+    needs_ai = args.mode not in ("diagnose", "publish", "publish-queued")
     if needs_ai and not os.environ.get("ANTHROPIC_API_KEY"):
         raise SystemExit("ANTHROPIC_API_KEY isn't set: add it under the repository's Settings -> Secrets and variables -> Actions")
     client = None
@@ -587,6 +608,8 @@ def main():
 
     if args.mode == "backlog":
         return run_backlog(args, client, say, log)
+    if args.mode == "publish-queued":
+        return run_queued(args, say, log)
 
     f = find_report(args)
     if args.mode == "estimate":
@@ -597,6 +620,30 @@ def main():
     budget = Budget(args, args.max_dollars, args.monthly_dollars if args.monthly_dollars and args.monthly_dollars > 0 else None)
     mode = {"tiebreak": "recheck"}.get(args.mode, args.mode)
     process(f, args, client, budget, say, mode)
+    return summary(log)
+
+
+QUEUED = ("SELECT report_id FROM networth_scans WHERE status = 'disagree' AND publish_requested IS NOT NULL "
+          "AND (publish_tried IS NULL OR publish_tried < publish_requested) ORDER BY publish_requested")
+
+
+def run_queued(args, say, log):
+    """
+    Reports a person finished settling on /admin/review/networth/<report>/ (the page sets publish_requested
+    when the last held line is settled): each checked as --mode publish does, with no AI calls, then
+    published or left held with what blocks it (shown on the review page). The workflow checks hourly.
+    """
+    rows = T.d1(args, command=QUEUED)
+    say(f"Reports queued to publish after a person settled every held line: {len(rows)}")
+    for r in rows:
+        args.report_id = r["report_id"]
+        try:
+            res = process(find_report(args), args, None, Budget(args, 0.0, None), say, "publish")
+        except (Exception, SystemExit) as e:  # noqa: BLE001  one report's failure doesn't stop the rest
+            res = "failed"
+            T.run_sql(args, [f"UPDATE networth_scans SET publish_tried = datetime('now'), problems = {L.lit(json.dumps([{'kind': 'block', 'text': f'The publish check failed: {str(e)[:200]}'}]))} WHERE report_id = {L.lit(r['report_id'])};"])
+            say(f"  failed: {str(e)[:300]}")
+        say(f"  {r['report_id']}: {res}")
     return summary(log)
 
 
@@ -657,10 +704,89 @@ def storage_sql(report_id, lines, open_dis):
         by_page.setdefault(x["page"], []).append(slim(x))
     for page, xs in sorted(by_page.items()):
         out.append(f"INSERT INTO networth_scan_pages (report_id, page, lines) VALUES ({rid}, {int(page)}, {L.lit(json.dumps(xs, separators=(',', ':')))});")
+    js = lambda x: "NULL" if x is None else L.lit(json.dumps(x, separators=(",", ":")))
     for d in open_dis:
         a, b = slim(d.get("a")), slim(d.get("b"))
-        out.append(f"INSERT INTO networth_scan_open (report_id, key, page, idx, a, b) VALUES ({rid}, {L.lit(d['key'])}, {int(d['page'])}, {int(d['idx'])}, "
-                   f"{'NULL' if a is None else L.lit(json.dumps(a, separators=(',', ':')))}, {'NULL' if b is None else L.lit(json.dumps(b, separators=(',', ':')))});")
+        # c: the third reading's line; "null" when it read the line as not there; NULL before a third reading.
+        c = L.lit(json.dumps(slim(d.get("c")), separators=(",", ":"))) if d.get("third_read") else "NULL"
+        out.append(f"INSERT INTO networth_scan_open (report_id, key, page, idx, a, b, c, suggested, label, kind) VALUES ({rid}, {L.lit(d['key'])}, {int(d['page'])}, {int(d['idx'])}, "
+                   f"{js(a)}, {js(b)}, {c}, {L.lit(d.get('suggested'))}, {L.lit(d.get('label'))}, {L.lit(d.get('kind') or 'differ')});")
+    return out
+
+
+# ---------------------------------------------------------------------------
+# Pictures of the held lines, for /admin/review/networth/<report>/ (the page can't render a PDF).
+
+CROP_DPI = 150
+PART_CHARS = 60000  # base64 per row, well under D1's 100 KB statement limit
+CROP_MAX_CHARS = 8 * PART_CHARS
+
+
+def page_words(pdf, page, work):
+    """The page's OCR words with their boxes (pdftotext -bbox), in points, and the page's width."""
+    out = Path(work) / f"bbox-{page}.html"
+    subprocess.run(["pdftotext", "-bbox", "-f", str(page), "-l", str(page), str(pdf), str(out)], capture_output=True)
+    if not out.exists():
+        return [], 0, 0
+    doc = out.read_text(errors="replace")
+    m = re.search(r'<page width="([\d.]+)" height="([\d.]+)"', doc)
+    words = [(float(a), float(b), float(c), float(d), htmllib.unescape(t))
+             for a, b, c, d, t in re.findall(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">(.*?)</word>', doc)]
+    return words, (float(m.group(1)) if m else 612.0), (float(m.group(2)) if m else 792.0)
+
+
+def render(pdf, page, row, width, work, name):
+    """A JPEG of the line's band of the page (full width), or the whole page scaled down. -> base64 or None."""
+    base = Path(work) / name
+    k = CROP_DPI / 72
+    cmd = ["pdftoppm", "-f", str(page), "-l", str(page), "-gray", "-jpeg", "-singlefile"]
+    if row:
+        # The line's band, from its first word to its last (the text's own width, so it reads at a phone's size).
+        x0, x1 = row.get("left", 0), row.get("right", width)
+        cmd += ["-r", str(CROP_DPI), "-x", str(int(x0 * k)), "-y", str(int(max(row["top"], 0) * k)), "-W", str(int((x1 - x0) * k) + 1), "-H", str(int((row["bottom"] - row["top"]) * k) + 1), "-jpegopt", "quality=75"]
+    else:
+        cmd += ["-scale-to", "1000", "-jpegopt", "quality=55"]
+    subprocess.run(cmd + [str(pdf), str(base)], capture_output=True)
+    img = Path(f"{base}.jpg")  # pdftoppm -singlefile adds .jpg (the key's dots aren't a suffix)
+    if not img.exists():
+        return None
+    b64 = base64.b64encode(img.read_bytes()).decode()
+    return b64 if len(b64) <= CROP_MAX_CHARS else None
+
+
+def crop_sql(args, report_id, open_dis, pdf, work, say):
+    """
+    Each held line's picture and its own words from the scan's OCR text (into d["label"], stored with the
+    line): only for lines that don't have a picture yet, and the pictures of lines no longer held removed,
+    so a daily re-check writes nothing new.
+    """
+    if not open_dis or pdf is None:
+        return [f"DELETE FROM networth_scan_crops WHERE report_id = {L.lit(report_id)};"] if pdf is not None else []
+    rid = L.lit(report_id)
+    try:
+        have = {r["key"] for r in T.d1(args, command=f"SELECT DISTINCT key FROM networth_scan_crops WHERE report_id = {rid}")}
+    except SystemExit:
+        have = set()
+    keys = {d["key"] for d in open_dis}
+    out = [f"DELETE FROM networth_scan_crops WHERE report_id = {rid} AND key = {L.lit(k)};" for k in sorted(have - keys)]
+    made = 0
+    for page in sorted({d["page"] for d in open_dis}):
+        words, width, _ = page_words(pdf, page, work)
+        for d in (d for d in open_dis if d["page"] == page):
+            line = d.get("a") or d.get("b") or d.get("c")
+            row = N.find_row(words, width, line) if words and isinstance(line, dict) else None
+            d["label"] = row["label"] if row and row["label"] else None
+            if d["key"] in have:
+                continue
+            b64 = render(pdf, page, row, width, work, re.sub(r"[^\w.-]", "_", d["key"]))
+            if not b64:
+                continue
+            made += 1
+            for i in range(0, len(b64), PART_CHARS):
+                out.append(f"INSERT INTO networth_scan_crops (report_id, key, part, whole, data) VALUES ({rid}, {L.lit(d['key'])}, {i // PART_CHARS}, {0 if row else 1}, {L.lit(b64[i:i + PART_CHARS])}) "
+                           "ON CONFLICT(report_id, key, part) DO UPDATE SET whole = excluded.whole, data = excluded.data;")
+    if made:
+        say(f"  {made} pictures of held lines made for the review page")
     return out
 
 
