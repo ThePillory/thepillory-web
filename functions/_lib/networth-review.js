@@ -160,7 +160,6 @@ async function storedReading(db, id, s) {
 }
 
 const flags = (x) => [x.inc ? "income" : "", x.elsewhere ? "reported elsewhere" : "", x.nra ? "not readily ascertainable" : "", x.unsure ? "hard to read" : ""].filter(Boolean).join(", ");
-const lineText = (x) => (x && typeof x === "object" ? `${x.n ? `Line ${x.n}: ` : ""}${x.v || "(no value)"}${flags(x) ? ` (${flags(x)})` : ""}${x.cred ? ` · ${x.cred}` : ""}` : "(this reading has no such line)");
 
 // The reviewer's name, kept on their device so it's asked once (set by functions/admin/[[path]].js).
 export const REVIEWER_COOKIE = "nw_reviewer";
@@ -227,6 +226,10 @@ function lineCard(id, d, n, total, choice, { reviewerName, scanAt }) {
   const readings = readingsOf(d);
   const diff = differingFields(readings);
   const first = d.a || d.b || d.c || {};
+  // Where the line sits: its row on the page, counted from the top (never "line N": the form numbers its lines
+  // within each heading, and the readings count rows), the heading the form lists it under, and its name as printed.
+  const row = `Row ${d.idx + 1} from the top of page ${d.page}`;
+  const heading = readings.map((r) => r.line && r.line.grp).find(Boolean) || "";
   const names = [...new Set(readings.flatMap((r) => fieldsFor(r.line).map(([x]) => x)))];
   const cell = (r, name) => {
     if (!r.line) return `<div class="rd-cell${diff.has(name) ? " rd-diff" : ""}">${name === "Value" ? "Not on the page" : "—"}</div>`;
@@ -236,12 +239,17 @@ function lineCard(id, d, n, total, choice, { reviewerName, scanAt }) {
   const pick = (side, label, cls = "btn") =>
     `<form method="post" action="${networthReviewHref(id)}"><input type="hidden" name="action" value="pick"><input type="hidden" name="key" value="${esc(d.key)}"><input type="hidden" name="choice" value="${side}"><input type="hidden" name="reviewer" value="${esc(reviewerName)}"><button class="${cls} btn--block rd-pick" type="submit"${choice === side ? ' aria-pressed="true"' : ""}>${label}</button></form>`;
   const picture = d.pic
-    ? `<a class="scan-crop-wrap${d.pic === "page" ? " scan-crop-wrap--page" : ""}" href="${networthCropHref(id, d.key)}" target="_blank" rel="noopener"><img class="scan-crop" src="${networthCropHref(id, d.key)}" alt="${esc(`Line ${first.n || ""} on page ${d.page} of the scan`)}" loading="lazy" decoding="async"></a>
+    ? `<a class="scan-crop-wrap${d.pic === "page" ? " scan-crop-wrap--page" : ""}" href="${networthCropHref(id, d.key)}" target="_blank" rel="noopener"><img class="scan-crop" src="${networthCropHref(id, d.key)}" alt="${esc(`${row} of the scan`)}" loading="lazy" decoding="async"></a>
   <p class="hint">${d.pic === "page" ? "The line couldn't be found in the scan's text, so this is the whole page. Tap it to open it full size." : "The picture starts at the line's value; swipe for the start of the line, or tap it to open it full size."}</p>`
     : `<p class="hint">No picture of this line yet: it's made by the next run of the "Read a scanned net worth report" workflow. Meanwhile, open ${scanAt(d.page)}.</p>`;
   return `<section class="card stack-sm settle-card" id="line-${esc(d.key)}">
-  <p class="label">${n} of ${total} · Page ${d.page}${first.n ? ` · Line ${esc(first.n)}` : ""}${first.sec ? ` · Part ${esc(first.sec)}` : ""}</p>
-  ${d.label ? `<p class="rd-asset">${esc(d.label)}</p><p class="hint">The line's own words, as the scan's text reads them.</p>` : ""}
+  <p class="label">${n} of ${total}</p>
+  <p class="rd-asset">${esc(row)}</p>
+  <dl class="rd-where">
+    <dt>Listed under</dt><dd>${heading ? esc(heading) : "No heading above it on the form"}</dd>
+    <dt>Name as printed</dt><dd>${d.label ? esc(d.label) : "Not found in the scan's text: see the picture"}</dd>
+    ${first.sec || first.n ? `<dt>On the form</dt><dd>${[first.sec ? `Part ${esc(first.sec)}` : "", first.n ? `numbered ${esc(first.n)}` : ""].filter(Boolean).join(", ")}</dd>` : ""}
+  </dl>
   ${picture}
   <p class="small">${d.kind === "ocr" ? "Both readings agree, but the scan's text doesn't show this value. Check it against the picture." : "The readings differ. The highlighted field is where."}</p>
   <div class="rd-grid rd-cols-${readings.length}">

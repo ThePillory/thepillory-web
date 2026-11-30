@@ -173,13 +173,17 @@ test("the review page: settle lines, confirm, take down", async () => {
   // A reading stored a page at a time (migration 0039): pages and open lines in their own rows.
   await db.prepare("INSERT INTO networth_scan_pages (report_id, page, lines) VALUES ('oge:v24', 9, ?)").bind(JSON.stringify([{ sec: "6", n: "4", v: "$15,001 - $50,000", idx: 0 }])).run();
   // With the third reading, the one two readings agree on, the line's own words and its picture (migration 0059).
-  await db.prepare("INSERT INTO networth_scan_open (report_id, key, page, idx, a, b, c, suggested, label, kind) VALUES ('oge:v24', 'p9.1', 9, 1, ?, NULL, 'null', 'b', 'Brokerage account', 'differ')").bind(JSON.stringify({ sec: "6", n: "5", v: "$1,001 - $15,000" })).run();
+  await db.prepare("INSERT INTO networth_scan_open (report_id, key, page, idx, a, b, c, suggested, label, kind) VALUES ('oge:v24', 'p9.1', 9, 1, ?, NULL, 'null', 'b', 'Brokerage account', 'differ')").bind(JSON.stringify({ sec: "6", grp: "Example Family Trust", n: "5", v: "$1,001 - $15,000" })).run();
   await db.prepare("INSERT INTO networth_scan_crops (report_id, key, part, whole, data) VALUES ('oge:v24', 'p9.1', 0, 0, ?)").bind(btoa("\xff\xd8jpeg")).run();
   await db.prepare("UPDATE networth_scans SET status = 'disagree', settled = NULL, publish_requested = NULL WHERE report_id = 'oge:v24'").run();
   const paged = (await networthScanItem(db, {}, "oge:v24", { reviewerName: "A. Reviewer" })).main;
   assert.match(paged, /0 of 1 settled/);
-  assert.match(paged, /Line 5 · Part 6/);
-  assert.match(paged, /Brokerage account/);
+  assert.match(paged, /Row 2 from the top of page 9/, "where it sits: the row from the top of the page");
+  assert.doesNotMatch(paged, /Line 5/, "never just \"line N\"");
+  assert.match(paged, /Listed under<\/dt><dd>Example Family Trust/, "the heading the form lists it under");
+  assert.match(paged, /Name as printed<\/dt><dd>Brokerage account/);
+  assert.match(paged, /Part 6, numbered 5/);
+  assert.match(paged, /alt="Row 2 from the top of page 9 of the scan"/);
   assert.match(paged, /Third reading/);
   assert.match(paged, /Reading B<\/span><span class="chip chip--light chip--sm">Suggested/, "two of three read the line as not there");
   assert.match(paged, /Not on the page/);
