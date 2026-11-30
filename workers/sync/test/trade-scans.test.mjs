@@ -415,6 +415,23 @@ test("the Worker records 0025 to 0027 instead of applying them again", async () 
   assert.ok(["0025_executive_trades.sql", "0026_trade_scans.sql", "0027_trade_scans_auto.sql"].every((n) => names.includes(n)));
 });
 
+test("the Worker applies 0058 when tools/networth_scan.py added some of its columns first", async () => {
+  const sqlite = new DatabaseSync(":memory:");
+  const files = migrationFiles().filter((f) => f < "0058");
+  for (const f of files) sqlite.exec(readFileSync(new URL(f, MIG), "utf8"));
+  sqlite.exec("CREATE TABLE d1_migrations (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT UNIQUE, applied_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP)");
+  for (const f of files) sqlite.prepare("INSERT INTO d1_migrations (name) VALUES (?)").run(f);
+  // As the scanner left production: networth_scans' three columns added, nothing recorded.
+  for (const c of ["lines_agreed", "lines_third", "lines_held"]) sqlite.exec(`ALTER TABLE networth_scans ADD COLUMN ${c} INTEGER`);
+  await ensureSchema(d1(sqlite));
+  const cols = (t) => sqlite.prepare(`PRAGMA table_info(${t})`).all().map((c) => c.name);
+  assert.ok(["rows_agreed", "rows_third", "rows_held"].every((c) => cols("trade_scans").includes(c)));
+  assert.ok(cols("trades").includes("settled"));
+  assert.ok(sqlite.prepare("SELECT 1 FROM sqlite_master WHERE name = 'networth_uploads'").get());
+  assert.ok(sqlite.prepare("SELECT 1 FROM d1_migrations WHERE name = '0058_scan_third_reading.sql'").get());
+  await ensureSchema(d1(sqlite)); // and again: nothing left to do
+});
+
 test("the step sends the PDF itself when it can download it, and the link when it can't", async () => {
   const pdf = new TextEncoder().encode("%PDF-1.7 fake report");
   const fetched = [];
