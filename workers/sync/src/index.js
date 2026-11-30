@@ -74,6 +74,13 @@ const STEPS = [
   ["house-votes", syncHouseVotes],
   ["senate-votes", syncSenateVotes],
   ["state-votes", syncStateVotes],
+  // Money first (December 2026): the executive branch's money and disclosures, then members of
+  // Congress's campaign money, right after the officials and the Congress and California votes, so
+  // they get time in a run's first round. When they ran near the end, every round's time was gone
+  // before they started ("run time limit reached", 0 members read). Both stop at the round's time
+  // budget and continue in the next round.
+  ["executive-funding", syncExecutiveFunding],
+  ["federal-funding", syncFederalFunding],
   // Daily updates for the states bulk-loaded from Open States' session files
   // (src/state-votes-api.js), after California's, within STATE_VOTES_API_DAILY.
   ["other-state-votes", syncOtherStateVotes],
@@ -89,9 +96,6 @@ const STEPS = [
   // court records on CourtListener that mention it (src/executive/orders-sync.js).
   ["order-texts", syncOrderTexts],
   ["order-courts", syncOrderCourts],
-  // Executive money and disclosures: small, so they run before federal-funding
-  // rather than wait behind its first load.
-  ["executive-funding", syncExecutiveFunding],
   // Dark money (src/funding/darkmoney-sync.js): outside spenders' donors that are
   // organizations, nonprofits' IRS records, and electioneering communications.
   ["dark-money", syncDarkMoney],
@@ -109,8 +113,6 @@ const STEPS = [
   // Scanned OGE Form 278-T reports, read twice by AI and checked in code; agreed
   // rows wait for a person on /admin/review/trades/ (src/trades/), SCANNED_TRADES_DAILY (5) a day, read in chunks of SCAN_CHUNK_ROWS and judged row by row.
   ["scanned-trades", syncScannedTrades],
-  // Paced and long-running (the first full load takes a few days): last.
-  ["federal-funding", syncFederalFunding],
   // Bills a committee acted on (Congress.gov), so federal-lobbying searches them
   // too, then LD-203 contributions to members (LDA_CONTRIB_DAILY), then the
   // bill searches.
@@ -158,6 +160,21 @@ const STALE_MS = 20 * 60 * 1000; // a round that hasn't finished after this is t
 // that finishes replaces it, and a round that's killed (over the limit) is picked up by it,
 // so the rest of the run still happens (within MAX_ROUNDS / MAX_ANALYSIS_ROUNDS).
 const SAFETY_ALARM_MS = 16 * 60 * 1000;
+// No step starts with less than this left in the round (the same margin Budget keeps before a request).
+const STEP_START_MIN_MS = 5000;
+// The page summaries step starts only with this much of a round left (it takes minutes).
+const SUMMARIES_ROUND_MIN_MS = 5 * 60 * 1000;
+// What a round's line in /status says about how it ended.
+const ENDED = {
+  continued: "stopped at its time budget; the next round started",
+  temporary: "stopped on a temporary error; the next round starts in a few minutes",
+  done: "finished: nothing left for another round",
+  max: `finished with work left after ${MAX_ROUNDS} rounds`,
+  cut: "cut off at Cloudflare's 15-minute limit before it finished; the next round continued",
+  error: "ended the run with an error",
+};
+// The run's own lines in sync_log (a round cut off, an error that ended a run), so it's never silent.
+const RUN_STEP = "sync-run";
 
 // A step that finished earlier in this run (ok, skipped or failed) isn't run again in the run's
 // later rounds: those rounds exist only for the steps that stopped at a budget, and running every
@@ -165,7 +182,7 @@ const SAFETY_ALARM_MS = 16 * 60 * 1000;
 // The page summaries are the exception: they're built from everything above, at most hourly.
 const EVERY_ROUND = new Set(["page-summaries"]);
 
-export async function runSync(rawEnv, { trigger, deadlineMs, runId, doneSteps = [] }) {
+export async function runSync(rawEnv, { trigger, deadlineMs, runId, doneSteps = [], steps = STEPS }) {
   if (!rawEnv.DB) throw new Error("D1 binding DB is missing (see wrangler.toml)");
   const env = withD1Retry(rawEnv); // temporary D1 errors are retried (src/d1retry.js)
   await ensureSchema(env.DB);
@@ -195,8 +212,23 @@ export async function runSync(rawEnv, { trigger, deadlineMs, runId, doneSteps = 
   const summary = [];
   const day = new Date().toISOString().slice(0, 10);
   const done = new Set(doneSteps);
-  for (const [step, fn] of STEPS) {
+  // Steps this round never started because its time was used up: the next round runs them.
+  const unstarted = [];
+  let startedOne = false;
+  for (const [step, fn] of steps) {
     if (done.has(step) && !EVERY_ROUND.has(step)) continue; // finished earlier in this run: nothing logged, nothing read
+    // The round's time is used up: start nothing more (nothing logged, nothing read). Starting steps
+    // past the deadline let the page summaries begin near the end of a round and run past Cloudflare's
+    // 15-minute limit for one alarm, which cut every run off after its first round (Nov 28–30, 2026).
+    // A round always starts at least one step, so every round makes progress.
+    if (startedOne && budget.timeLeft() < STEP_START_MIN_MS) {
+      if (!EVERY_ROUND.has(step)) unstarted.push(step);
+      continue;
+    }
+    // The page summaries take minutes: started only with SUMMARIES_ROUND_MIN_MS left in the round. They're
+    // also built in a round of their own at the end of every run (SyncRunner, the "summaries" phase).
+    if (step === "page-summaries" && budget.timeLeft() < SUMMARIES_ROUND_MIN_MS) continue;
+    startedOne = true;
     const started = new Date().toISOString();
     const before = budget.used;
     let result;
@@ -224,7 +256,11 @@ export async function runSync(rawEnv, { trigger, deadlineMs, runId, doneSteps = 
         result = await fn(stepEnv, stepEnv.DB, budget);
         if (due.catchUp && result) result = { ...result, message: `catch-up outside the cadence (never loaded): ${result.message || ""}` };
       } catch (err) {
-        if (isTemporary(err)) {
+        if (err && err.name === "BudgetExhausted") {
+          // The round's time ran out inside the step: it stopped at its budget (not a failure for the
+          // day) and continues in the next round.
+          result = { status: "partial", message: redact(err.message) };
+        } else if (isTemporary(err)) {
           // A rate limit or an unavailable server, still failing after the
           // retries: not a failure for the day. The step keeps its place and is
           // tried again in a later round (TEMPORARY_RETRY_MS).
@@ -252,15 +288,18 @@ export async function runSync(rawEnv, { trigger, deadlineMs, runId, doneSteps = 
   }
   const temporary = summary.filter((s) => s.status === "partial" && /^temporary error/.test(s.message || ""));
   const partialVotes = summary.filter((s) => (s.step.endsWith("-votes") || ["county-meetings", "bill-outcomes", "bill-passages", "discharge-petitions", "executive-orders", "nominations", "order-texts", "order-courts", "executive-funding", "dark-money", "federal-funding", "committee-bills", "lobbying-contributions", "federal-lobbying", "scanned-trades"].includes(s.step)) && s.status === "partial");
+  const stoppedAtBudget = summary.filter((s) => s.status === "partial" && /request budget used up|run time limit reached/.test(s.message || ""));
   return {
     run_id: run.id,
     trigger,
     requests_used: budget.used,
     steps: summary,
-    more_to_do: partialVotes.length > 0 || temporary.length > 0,
-    // Worth another round now only if a step stopped at this round's request or time
-    // budget. A daily limit (Open States) resets tomorrow; the daily cron picks it up.
-    continue_now: partialVotes.some((s) => /request budget used up|run time limit reached/.test(s.message || "")),
+    unstarted,
+    more_to_do: partialVotes.length > 0 || temporary.length > 0 || unstarted.length > 0,
+    // Worth another round now if any step stopped at this round's request or time budget, or the
+    // round's time ran out before a step started. A daily limit (Open States) resets tomorrow; the
+    // daily cron picks it up.
+    continue_now: stoppedAtBudget.length > 0 || unstarted.length > 0,
     // A step that stopped on a temporary error (after its retries) gets another
     // round after a pause, rather than waiting for tomorrow.
     retry_later: temporary.map((s) => s.step),
@@ -287,11 +326,12 @@ export function keyReport(env) {
   };
 }
 
-function roundSummary(result, round, startedAt) {
+function roundSummary(result, round, startedAt, ended) {
   return {
     round,
     started_at: startedAt,
     finished_at: new Date().toISOString(),
+    ended,
     requests: result.requests_used,
     retries: result.retries || 0,
     steps: result.steps.map((s) => ({ step: s.step, status: s.status, requests: s.requests, message: s.message })),
@@ -356,22 +396,52 @@ export class SyncRunner extends DurableObject {
     return !now.running || now.run_id !== state.run_id;
   }
 
+  // How long a round may run before it stops starting steps: ROUND_MS, or SYNC_ROUND_MS (tests only).
+  roundMs() {
+    return parseInt(this.env.SYNC_ROUND_MS || "", 10) || ROUND_MS;
+  }
+
+  // One line in sync_log for the run itself (a round cut off, an error that ended the run), so a run
+  // never stops silently. Best effort: the database may be the thing that failed.
+  async runLine(state, status, message) {
+    try {
+      const db = withD1Retry(this.env).DB;
+      await ensureSchema(db);
+      await log(db, { id: state.run_id, trigger: state.trigger }, RUN_STEP, status, 0, redact(message), new Date().toISOString());
+    } catch (err) {
+      console.error(`[${state.run_id}] couldn't log the run's own line: ${redact(`${err.name}: ${err.message}`)}`);
+    }
+  }
+
+  // A round that started and never finished was cut off at Cloudflare's 15-minute limit for one alarm
+  // (the safety alarm started this one): kept in /status's rounds and logged to sync_log.
+  async noteCutOff(state, label) {
+    if (!state.round_open) return;
+    const round = label === "sync" ? state.round : `${label} ${label === "analysis" ? state.analysis_round : state.summaries_round || ""}`.trim();
+    state.rounds = [...(state.rounds || []), { round, started_at: state.round_started_at, finished_at: null, ended: ENDED.cut }].slice(-10);
+    await this.runLine(state, "error", `Round ${round}, started ${state.round_started_at}, was cut off at Cloudflare's 15-minute limit before it finished; the run continues.`);
+  }
+
   async alarm() {
     const state = await this.getState();
     if (!state.running) return;
     if (state.phase === "analysis") return this.analysisRound(state);
+    if (state.phase === "summaries") return this.summariesRound(state);
+    await this.noteCutOff(state, "sync");
     state.round += 1;
     noteInterrupted(state);
     state.round_started_at = new Date().toISOString();
     await this.ctx.storage.put("state", state);
     await this.ctx.storage.setAlarm(Date.now() + SAFETY_ALARM_MS);
     try {
-      const result = await runSync(this.env, { trigger: state.trigger, deadlineMs: ROUND_MS, runId: state.run_id, doneSteps: state.done_steps || [] });
+      const result = await runSync(this.env, { trigger: state.trigger, deadlineMs: this.roundMs(), runId: state.run_id, doneSteps: state.done_steps || [], steps: this.steps });
       if (await this.superseded(state)) return;
       state.round_open = false;
       state.done_steps = result.done_steps;
-      state.rounds = [...state.rounds, roundSummary(result, state.round, state.round_started_at)].slice(-10);
-      if ((result.continue_now || result.retry_later.length) && state.round < MAX_ROUNDS) {
+      const more = (result.continue_now || result.retry_later.length) && state.round < MAX_ROUNDS;
+      const ended = more ? (result.continue_now ? ENDED.continued : ENDED.temporary) : result.more_to_do && state.round >= MAX_ROUNDS ? ENDED.max : ENDED.done;
+      state.rounds = [...(state.rounds || []), roundSummary(result, state.round, state.round_started_at, ended)].slice(-10);
+      if (more) {
         // More to fetch and this round only stopped at its budget: keep going.
         // A temporary error alone (a rate limit, a server timing out) waits
         // TEMPORARY_RETRY_MS (5 minutes) first, so the source can recover.
@@ -391,15 +461,19 @@ export class SyncRunner extends DurableObject {
       // D1 overloaded (or another temporary D1 error) outside a step, still failing after
       // src/d1retry.js's retries: the run pauses and tries the round again, instead of ending.
       if (isTransient(err) && state.round < MAX_ROUNDS) {
-        state.rounds = [...state.rounds, { round: state.round, started_at: state.round_started_at, finished_at: new Date().toISOString(), error: redact(`temporary, round tried again: ${err.name}: ${err.message}`) }].slice(-10);
+        const message = redact(`temporary, round tried again: ${err.name}: ${err.message}`);
+        state.rounds = [...(state.rounds || []), { round: state.round, started_at: state.round_started_at, finished_at: new Date().toISOString(), ended: ENDED.temporary, error: message }].slice(-10);
         await this.ctx.storage.put("state", state);
+        await this.runLine(state, "partial", `Round ${state.round} stopped on a temporary error and is tried again in a few minutes: ${message}`);
         await this.ctx.storage.setAlarm(Date.now() + parseInt(this.env.TEMPORARY_RETRY_MS || "300000", 10));
         return;
       }
-      // Caught so the alarm isn't retried in a loop; the error is visible in /status.
+      // Caught so the alarm isn't retried in a loop; the error is in /status and in sync_log.
       state.error = redact(`${err.name}: ${err.message}`);
       state.outcome = "error";
+      state.rounds = [...(state.rounds || []), { round: state.round, started_at: state.round_started_at, finished_at: new Date().toISOString(), ended: ENDED.error, error: state.error }].slice(-10);
       console.error(`[${state.run_id}] run failed: ${state.error}`);
+      await this.runLine(state, "error", `Round ${state.round} ended the run with an error: ${state.error}`);
     }
     // Sync done (or failed): draft analyses for whatever bills are in D1.
     state.phase = "analysis";
@@ -408,13 +482,14 @@ export class SyncRunner extends DurableObject {
   }
 
   async analysisRound(state) {
+    await this.noteCutOff(state, "analysis");
     state.analysis_round = (state.analysis_round || 0) + 1;
     noteInterrupted(state);
     state.round_started_at = new Date().toISOString();
     await this.ctx.storage.put("state", state);
     await this.ctx.storage.setAlarm(Date.now() + SAFETY_ALARM_MS);
     try {
-      const r = await runAnalysis(this.env, { deadlineMs: ROUND_MS, runId: state.run_id, trigger: state.trigger });
+      const r = await runAnalysis(this.env, { deadlineMs: this.roundMs(), runId: state.run_id, trigger: state.trigger });
       if (await this.superseded(state)) return;
       state.round_open = false;
       const prev = state.analysis || { drafted: 0 };
@@ -435,14 +510,42 @@ export class SyncRunner extends DurableObject {
       state.round_open = false;
       state.analysis = { ...(state.analysis || {}), status: "error", error: redact(`${err.name}: ${err.message}`) };
       console.error(`[${state.run_id}] analysis failed: ${state.analysis.error}`);
+      await this.runLine(state, "error", `Analysis round ${state.analysis_round} failed: ${state.analysis.error}`);
     }
-    // The relevance checks just run decide which bills Happening now leaves out.
+    // Then the page summaries, in a round of their own: built at the end of an analysis round, they ran
+    // past Cloudflare's 15-minute limit for one alarm.
+    state.phase = "summaries";
+    await this.ctx.storage.put("state", state);
+    await this.ctx.storage.setAlarm(Date.now() + 1000);
+  }
+
+  // The page summaries (the relevance checks just run decide which bills Happening now leaves out),
+  // alone in a round, then the run ends. Tried twice at most if a round is cut off.
+  async summariesRound(state) {
+    await this.noteCutOff(state, "summaries");
+    state.summaries_round = (state.summaries_round || 0) + 1;
+    if (state.summaries_round > 2) {
+      state.summaries = "not built: cut off twice; the next run builds them";
+      return this.finish(state);
+    }
+    noteInterrupted(state);
+    state.round_started_at = new Date().toISOString();
+    await this.ctx.storage.put("state", state);
+    await this.ctx.storage.setAlarm(Date.now() + SAFETY_ALARM_MS);
     try {
       state.summaries = (await buildSummaries(withD1Retry(this.env).DB)).message;
     } catch (err) {
+      if (await this.superseded(state)) return;
       state.summaries = redact(`error: ${err.name}: ${err.message}`);
       console.error(`[${state.run_id}] page summaries failed: ${state.summaries}`);
+      await this.runLine(state, "error", `Page summaries at the end of the run failed: ${state.summaries}`);
     }
+    if (await this.superseded(state)) return;
+    state.round_open = false;
+    return this.finish(state);
+  }
+
+  async finish(state) {
     state.running = false;
     state.finished_at = new Date().toISOString();
     await this.ctx.storage.put("state", state);
@@ -602,7 +705,9 @@ export default {
           outcome: run.outcome || null,
           analysis: run.analysis || null,
           error: run.error || null,
+          // Each round: when it started and finished and how it ended (ENDED), newest last.
           rounds: run.rounds || [],
+          interrupted_rounds: run.interrupted_rounds || [],
         },
         ...(report.note ? { note: report.note } : {}),
         counts: report.counts,
