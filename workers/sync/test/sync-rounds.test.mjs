@@ -174,3 +174,31 @@ test("the money steps come right after the Congress and California votes, before
     assert.ok(at("federal-funding") < at(slow), `federal-funding before ${slow}`);
   }
 });
+
+test("a later round runs the steps that haven't had a turn first, so long steps don't starve the rest", async () => {
+  const { sqlite, ctx, runner } = setup({ SYNC_ROUND_MS: "60" });
+  const calls = [];
+  let n = 0;
+  runner.steps = [
+    ["long", async () => {
+      calls.push("long");
+      n += 1;
+      await new Promise((r) => setTimeout(r, 120));
+      return n < 3 ? { status: "partial", message: "run time limit reached before the next member" } : { status: "ok", message: "done" };
+    }],
+    ["later", async () => (calls.push("later"), { status: "ok", message: "done" })],
+  ];
+  await runToEnd(runner, ctx);
+  assert.deepEqual(calls.slice(0, 3), ["long", "later", "long"], "round 2 starts with the step that hadn't had a turn");
+  assert.equal(lines(sqlite).filter((l) => l.step === "later").length, 1);
+});
+
+test("a step that hits a temporary error twice in a run waits for tomorrow's run", async () => {
+  const { sqlite, ctx, runner } = setup({ TEMPORARY_RETRY_MS: "1" });
+  let n = 0;
+  runner.steps = [["meetings", async () => (n++, { status: "partial", message: "temporary error, tried again later: UpstreamError: 522 from https://example.org/" })]];
+  const state = await runToEnd(runner, ctx);
+  assert.equal(n, 2, "tried twice in the run, not every round");
+  assert.equal(lines(sqlite).filter((l) => l.step === "meetings").length, 2);
+  assert.ok(state.rounds.filter((r) => typeof r.round === "number").length <= 2);
+});

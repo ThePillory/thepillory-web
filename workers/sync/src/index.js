@@ -175,6 +175,8 @@ const ENDED = {
 };
 // The run's own lines in sync_log (a round cut off, an error that ended a run), so it's never silent.
 const RUN_STEP = "sync-run";
+// How many times in one run a step that stopped on a temporary error is tried (then tomorrow's run).
+const TEMP_TRIES = 2;
 
 // A step that finished earlier in this run (ok, skipped or failed) isn't run again in the run's
 // later rounds: those rounds exist only for the steps that stopped at a budget, and running every
@@ -182,7 +184,7 @@ const RUN_STEP = "sync-run";
 // The page summaries are the exception: they're built from everything above, at most hourly.
 const EVERY_ROUND = new Set(["page-summaries"]);
 
-export async function runSync(rawEnv, { trigger, deadlineMs, runId, doneSteps = [], steps = STEPS }) {
+export async function runSync(rawEnv, { trigger, deadlineMs, runId, doneSteps = [], ranSteps = [], tempTries = {}, steps = STEPS }) {
   if (!rawEnv.DB) throw new Error("D1 binding DB is missing (see wrangler.toml)");
   const env = withD1Retry(rawEnv); // temporary D1 errors are retried (src/d1retry.js)
   await ensureSchema(env.DB);
@@ -212,10 +214,18 @@ export async function runSync(rawEnv, { trigger, deadlineMs, runId, doneSteps = 
   const summary = [];
   const day = new Date().toISOString().slice(0, 10);
   const done = new Set(doneSteps);
+  // Steps that have run at least once in this run, and how many times each stopped on a temporary error.
+  const ran = new Set(ranSteps);
+  const tries = { ...tempTries };
   // Steps this round never started because its time was used up: the next round runs them.
   const unstarted = [];
   let startedOne = false;
-  for (const [step, fn] of steps) {
+  // A later round runs the steps that haven't had a turn yet this run first, in their usual order, then the
+  // ones continuing. Otherwise the same few long steps that stop at the budget each round (federal-funding,
+  // a meetings site that keeps timing out) used every round's time and the steps after them never ran
+  // (coverage-gaps, page-summaries, source health and the usage check, Nov 30, 2026).
+  const order = ran.size ? [...steps.filter(([n]) => !ran.has(n)), ...steps.filter(([n]) => ran.has(n))] : steps;
+  for (const [step, fn] of order) {
     if (done.has(step) && !EVERY_ROUND.has(step)) continue; // finished earlier in this run: nothing logged, nothing read
     // The round's time is used up: start nothing more (nothing logged, nothing read). Starting steps
     // past the deadline let the page summaries begin near the end of a round and run past Cloudflare's
@@ -283,10 +293,15 @@ export async function runSync(rawEnv, { trigger, deadlineMs, runId, doneSteps = 
     }
     // Only a step stopped by this round's budget or a temporary error has more to do today; one
     // at a daily limit continues tomorrow.
-    if (result.status !== "partial" || !/request budget used up|run time limit reached|temporary error/.test(result.message || "")) done.add(step);
+    ran.add(step);
+    // A temporary error gets one more try in this run; a second one waits for tomorrow's run (a source that's
+    // down kept retrying for minutes every round).
+    const temp = result.status === "partial" && /^temporary error/.test(result.message || "");
+    if (temp) tries[step] = (tries[step] || 0) + 1;
+    if (result.status !== "partial" || !/request budget used up|run time limit reached|temporary error/.test(result.message || "") || (temp && tries[step] >= TEMP_TRIES)) done.add(step);
     summary.push({ step, ...result, requests: budget.used - before });
   }
-  const temporary = summary.filter((s) => s.status === "partial" && /^temporary error/.test(s.message || ""));
+  const temporary = summary.filter((s) => s.status === "partial" && /^temporary error/.test(s.message || "") && !done.has(s.step));
   const partialVotes = summary.filter((s) => (s.step.endsWith("-votes") || ["county-meetings", "bill-outcomes", "bill-passages", "discharge-petitions", "executive-orders", "nominations", "order-texts", "order-courts", "executive-funding", "dark-money", "federal-funding", "committee-bills", "lobbying-contributions", "federal-lobbying", "scanned-trades"].includes(s.step)) && s.status === "partial");
   const stoppedAtBudget = summary.filter((s) => s.status === "partial" && /request budget used up|run time limit reached/.test(s.message || ""));
   return {
@@ -305,6 +320,8 @@ export async function runSync(rawEnv, { trigger, deadlineMs, runId, doneSteps = 
     retry_later: temporary.map((s) => s.step),
     retries: budget.retries || 0,
     done_steps: [...done],
+    ran_steps: [...ran],
+    temp_tries: tries,
   };
 }
 
@@ -434,10 +451,12 @@ export class SyncRunner extends DurableObject {
     await this.ctx.storage.put("state", state);
     await this.ctx.storage.setAlarm(Date.now() + SAFETY_ALARM_MS);
     try {
-      const result = await runSync(this.env, { trigger: state.trigger, deadlineMs: this.roundMs(), runId: state.run_id, doneSteps: state.done_steps || [], steps: this.steps });
+      const result = await runSync(this.env, { trigger: state.trigger, deadlineMs: this.roundMs(), runId: state.run_id, doneSteps: state.done_steps || [], ranSteps: state.ran_steps || [], tempTries: state.temp_tries || {}, steps: this.steps });
       if (await this.superseded(state)) return;
       state.round_open = false;
       state.done_steps = result.done_steps;
+      state.ran_steps = result.ran_steps;
+      state.temp_tries = result.temp_tries;
       const more = (result.continue_now || result.retry_later.length) && state.round < MAX_ROUNDS;
       const ended = more ? (result.continue_now ? ENDED.continued : ENDED.temporary) : result.more_to_do && state.round >= MAX_ROUNDS ? ENDED.max : ENDED.done;
       state.rounds = [...(state.rounds || []), roundSummary(result, state.round, state.round_started_at, ended)].slice(-10);
