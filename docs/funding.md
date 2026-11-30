@@ -90,7 +90,7 @@ Nothing at all when none applies (a member with no FEC ID on record, an official
 
 ## Sources and sync
 
-Two steps in the sync Worker (`workers/sync/src/funding/`), last in the daily run:
+Two steps in the sync Worker (`workers/sync/src/funding/`). `federal-funding` runs early in each run, right after the officials and the Congress and California votes (with `executive-funding`), so it gets time in the first round; `federal-lobbying` runs later:
 
 - **`federal-funding`**: the [FEC API](https://api.open.fec.gov/developers/) with its own api.data.gov key (secret `FEC_API_KEY`), so funding and the votes steps don't share one key's hourly limit. Without it, funding borrows `CONGRESS_API_KEY` at half the pace (`FEC_SHARED_MIN_INTERVAL_MS`, 8 s). Members are matched to FEC candidate IDs through the public [congress-legislators](https://github.com/unitedstates/congress-legislators) crosswalk (`unitedstates.github.io`, weekly), then each member's principal campaign committee for the period. Per member and period:
   - `/candidate/{id}/totals/` (all authorized committees),

@@ -123,7 +123,7 @@ test("the counts run at a round's start, at most every few hours, never at its e
   const src = readFileSync(new URL("../src/index.js", import.meta.url), "utf8");
   const body = src.slice(src.indexOf("export async function runSync"), src.indexOf("\n}\n", src.indexOf("export async function runSync")));
   const first = body.indexOf("recordStatusCounts");
-  assert.ok(first > 0 && first < body.indexOf("for (const [step, fn] of STEPS)"), "counted before the steps");
+  assert.ok(first > 0 && first < body.indexOf("for (const [step, fn] of steps)"), "counted before the steps");
   assert.equal(body.indexOf("recordStatusCounts", first + 1), -1, "and nowhere after them");
   const round = Number((src.match(/const ROUND_MS = (\d+) \* 60 \* 1000/) || [])[1]);
   assert.ok(round > 0 && round <= 10, "a round leaves at least 5 minutes before the 15-minute limit");
