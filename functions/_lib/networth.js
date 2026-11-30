@@ -87,7 +87,7 @@ export function networthPoints(allRows) {
   return { before, annual: annualRead, shown, first, label, latest: latest && latest !== first ? latest : null, unread };
 }
 
-/** "$3.2M", "$316K", "−$316K", "$950": one decimal under $10M or $10B. Pure. */
+/** "$3.2M", "$316K", "−$316K", "$950", "$6.8T": one decimal under $10M, $10B or $10T. Pure. */
 export function compactMoney(n) {
   const sign = n < 0 ? "−" : "";
   const a = Math.abs(n);
@@ -95,6 +95,7 @@ export function compactMoney(n) {
     const d = v < 10 ? Math.round(v * 10) / 10 : Math.round(v);
     return `${d}${unit}`;
   };
+  if (a >= 1e12 || Math.round(a / 1e8) >= 1e4) return `${sign}$${one(a / 1e12, "T")}`;
   if (a >= 1e9 || Math.round(a / 1e5) >= 1e4) return `${sign}$${one(a / 1e9, "B")}`;
   if (a >= 1e6 || Math.round(a / 1e3) >= 1000) return `${sign}$${one(a / 1e6, "M")}`;
   if (a >= 1e3) return `${sign}$${Math.round(a / 1e3)}K`;

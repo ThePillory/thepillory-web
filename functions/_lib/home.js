@@ -46,6 +46,7 @@ import { statePath } from "./state-paths.js";
 import { stateMapLite, stateMapFigure } from "./state-map.js";
 import { votesLoaded } from "./coverage.js";
 import { emailLine } from "./email-link.js";
+import { loadBudget, budgetFigure, figureStatus } from "./budget.js";
 
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 
@@ -164,17 +165,24 @@ function electionsLine({ election, ballot }, st, today, hero) {
 </section>`;
 }
 
-// The nation: one row each, the same on every state's page; the people are one tap further.
-function nationSection(vs) {
+// The nation: one row each, the same on every state's page; the people are one tap further. Each row
+// carries one sourced figure in its status slot (functions/_lib/budget.js, OMB's Public Budget Database:
+// outlays, or receipts for Taxes, for the latest actual fiscal year), with the year and source in its
+// gray line, linked to the page that explains it. No figure when the file doesn't have one.
+export function nationSection(vs, budget = null) {
+  const row = (href, title, meta, kind) => {
+    const f = kind ? budgetFigure(budget, kind) : null;
+    return linkRow(href, title, f ? `${meta} · ${f.meta}` : meta, figureStatus(f));
+  };
   return `
 <section class="stack-xs" id="nation" aria-labelledby="h-nation">
   <h2 class="label" id="h-nation">The nation</h2>
   <div class="card">
-    ${linkRow("/bodies/us-executive/", "President & Cabinet", "The President, the Vice President and the Cabinet")}
-    ${linkRow(vs ? `/reps/?state=${vs.st}` : "/reps/?browse=federal", "Congress", vs ? `The Senate and the House, ${vs.name}'s members first` : "The Senate and the House, every member")}
-    ${linkRow("/bodies/us-supreme-court/", "Supreme Court", "The justices, this term's cases and decisions")}
-    ${linkRow("/taxes/", "Taxes", "Who pays income taxes, and what companies report paying")}
-    ${linkRow("/agencies/", "Agencies", "Federal departments: leaders, money, workforce and reports")}
+    ${budgetFigure(budget, "executive") ? row("/agencies/", "President & Cabinet", "The executive branch", "executive") : row("/bodies/us-executive/", "President & Cabinet", "The President, the Vice President and the Cabinet")}
+    ${row(vs ? `/reps/?state=${vs.st}#congress-spends` : "/reps/?browse=federal#congress-spends", "Congress", vs ? `The Senate and the House, ${vs.name}'s members first` : "The Senate and the House, every member", "legislative")}
+    ${row("/bodies/us-supreme-court/", "Supreme Court", "The justices, this term's cases and decisions", "supreme_court")}
+    ${row("/taxes/", "Taxes", "Federal receipts; who pays income taxes, and what companies report paying", "receipts")}
+    ${row("/agencies/", "Agencies", "Federal departments: leaders, money, workforce and reports", "executive")}
   </div>
 </section>`;
 }
@@ -210,7 +218,7 @@ export async function hub(env, request, url, d, vs) {
   // Each section loads on its own: one that can't load shows a short note, and the rest still shows.
   // The state's own page (/states/<name>/) leads with the state's map; / with the U.S. map.
   const statePage = !!(vs && vs.source === "page");
-  const [index, waiting, federalExec, elections, tPlace, dates, yourPlace, quick, lite] = await Promise.all([
+  const [index, waiting, federalExec, elections, tPlace, dates, yourPlace, quick, lite, budget] = await Promise.all([
     loadIndex(env, request),
     loadSection("hub waitlist map", db ? () => waitlistBy(db) : async () => ({ county: {}, state: {} }), { county: {}, state: {} }),
     loadSection("hub executive", db ? () => executiveOfficials(db, "us-executive") : async () => [], []),
@@ -221,6 +229,8 @@ export async function hub(env, request, url, d, vs) {
     elsewhere ? loadSection("hub your place", () => placeName(env, request, elsewhere), null) : null,
     loadSection("hub this week", () => quickHomeData(env, request, { st: feedSt, since, districts: mine, senatorIds: senators.map((o) => o.id), moneyIds: lead && Array.isArray(lead.executive) ? lead.executive.map((o) => o.id) : [] }), null),
     statePage ? loadSection("hub state map", () => stateMapLite(env, request, vs.st, url.searchParams.get("layer")), null) : null,
+    // The nation's figures: one JSON file, read only (functions/_lib/budget.js).
+    loadSection("hub budget", () => loadBudget(env, request), null),
   ]);
   // Links within the page (This week's switch) stay on this page: the state's own address, or /.
   const here = vs && vs.source === "page" ? statePath(vs.st) : "/";
@@ -295,7 +305,7 @@ ${liveCommunities(vs)}
   <button class="intro-dismiss" type="button" data-intro-dismiss aria-label="Dismiss this introduction">×</button>
 </aside>
 ${feed}
-${nationSection(vs)}
+${nationSection(vs, budget === FAILED ? null : budget)}
 ${topicsRow(tPlace === FAILED ? null : tPlace)}
 ${elections === FAILED ? sectionError("Elections") : electionsLine(elections, vs ? vs.st : null, today, hero)}
 ${vs && lead ? comingTo(vs, lead) : ""}
