@@ -292,7 +292,7 @@ export async function committeesPending(db) {
  * sponsor (/committees/?sponsor_candidate_id=), each with its own receipts for the period. Rows with
  * receipts in the period only.
  */
-async function readCommittees(fec, ids, cycle) {
+export async function readCommittees(fec, ids, cycle) {
   const lists = [];
   for (const id of ids.filter(Boolean)) {
     lists.push(await pagesOf(fec, `/candidate/${id}/committees/?per_page=100&sort=-last_file_date`, 2, `committees ${id} (every cycle)`));
@@ -347,7 +347,7 @@ async function lobbyingWaiting(env, db) {
 
 // Who has campaign funding to load: members of Congress, the President and the Vice President (their own
 // committees; the ticket's money is the President's committee). The Cabinet is appointed.
-const FUNDED = "(o.chamber IN ('us-house', 'us-senate') OR (o.chamber = 'us-executive' AND o.rank IN (1, 2)))";
+export const FUNDED = "(o.chamber IN ('us-house', 'us-senate') OR (o.chamber = 'us-executive' AND o.rank IN (1, 2)))";
 
 // The President and Vice President before members of Congress, so the executive branch never waits
 // behind 535 members (nextMembers, committeesPending).

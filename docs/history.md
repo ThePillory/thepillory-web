@@ -59,7 +59,7 @@ These steps live in `workers/sync/src/history/` and run after `federal-lobbying`
 |---|---|
 | `history-officials` | Past Presidents and Vice Presidents since 1993 and California's members of Congress since 2001, as inactive officials (`active = 0`), so votes and pages can link to them. |
 | `history-orders` | Executive orders for each past presidential term since 1994 (Federal Register, by signing date). |
-| `history-funding` | FEC totals for each two-year period for every federal official with an FEC ID (`funding_cycles`). Rechecked every 180 days. |
+| `history-funding` | FEC totals for each two-year period for every federal official with an FEC ID (`funding_cycles`), the President and Vice President included (`allFecIds()`), then each past period's counted committees by the same committee rules as today's (`readCommittees()`: authorized committees, sponsored leadership PACs, joint fundraising committees listed apart; `official_committees` per official and cycle, through `syncScope()`). Needs its own `FEC_API_KEY` Worker secret; without one it skips. `committeePeriodsLeft()` counts the official-periods still to read (accuracy audit, section 16). Rechecked every 180 days. |
 | `history-nominations` | Congress.gov nominations for each earlier Congress back to the 107th (for the Cabinet as confirmed). |
 | `history-votes` | House roll calls (Clerk XML) and Senate roll calls (senate.gov XML) back to 2001, newest first. Positions are kept for every member ThePillory has, active or past, and vote totals for the whole chamber. |
 

@@ -28,7 +28,7 @@ const money = (n) => (n == null ? "" : `${n < 0 ? "−" : ""}$${Math.abs(Math.ro
 
 const SECTIONS = [
   ["spot", "Spot checks", "Picked at random from published reports (10%). Already public; nothing waits on this. Compare the lines with the scan when you have time, then confirm it or take it down."],
-  ["agreed", "Published by AI", "Public as \"Read by AI from the scanned report, auto-checked\": both readings agreed on every line and every value is in the page's OCR text."],
+  ["agreed", "Published by AI", "Public as \"Read by AI from the scanned report, auto-checked\" (both readings agreed on every line and every value is in the page's OCR text) or \"…, settled by a third reading\" (where the first two differed, a third reading agreed exactly with one, and the value is in the page's OCR text). 10% of reports, and 20% of those with any line settled by a third reading, are picked for a spot check here."],
   ["disagree", "Held", "Nothing public: some lines were read differently (or a check failed). Pick the right reading for each; the next run of the \"Read a scanned net worth report\" workflow (mode: publish) publishes it."],
   ["approved", "Confirmed by a person", "Public with \"Checked by [name]\"."],
   ["rejected", "Taken down", "A link to the report again."],
@@ -39,6 +39,65 @@ const BASE = `SELECT s.*, o.name AS official_name, r.low, r.high, r.low_open, r.
 
 const who = (s) => s.official_name || s.official_id;
 
+// ---------------------------------------------------------------------------
+// Reports OGE releases only on request (docs/funding.md, "Net worth"): a person files OGE Form 201 for one
+// (the link is OGE's own request page for it, listed on /admin/health/ under "Missing from the site"), then
+// uploads the copy OGE sends here. It's kept in the R2 bucket SOURCES and read like any scanned report by the
+// "Read a scanned net worth report" workflow's daily run, through the same readings and checks.
+
+export const networthUploadHref = (id) => `/admin/review/networth/upload/${encodeURIComponent(id)}/`;
+const MAX_UPLOAD = 30 * 1024 * 1024;
+
+/** The request-only reports of current officials: each with an upload form. */
+async function requestSection(db) {
+  let rows = [];
+  try {
+    rows = (await db.prepare(`SELECT r.id, r.kind, r.year, r.filed_on, r.report_url, o.name AS official_name, u.uploaded_at, u.uploaded_by
+      FROM networth_reports r JOIN officials o ON o.id = r.official_id AND o.active = 1 LEFT JOIN networth_uploads u ON u.report_id = r.id
+      WHERE r.status = 'request' OR u.report_id IS NOT NULL ORDER BY o.rank, o.name, r.year DESC LIMIT 100`).all()).results;
+  } catch (err) {
+    if (!/no such table|no such column/i.test(String(err && err.message))) throw err;
+    return "";
+  }
+  if (!rows.length) return "";
+  const item = (r) => `<div class="list-row"><div class="stack-xs"><div class="list-title">${esc(r.official_name)}</div>
+    <div class="list-meta">${esc(`${r.kind} report${r.year ? ` (${r.year})` : ""}${r.filed_on ? `, filed ${fmtDate(r.filed_on)}` : ""}`)}${safeUrl(r.report_url) ? ` · <a class="inline-link" href="${esc(r.report_url)}" target="_blank" rel="noopener">Request it from OGE (Form 201) ↗</a>` : ""}</div>
+    ${r.uploaded_at
+      ? `<p class="small secondary">Uploaded ${esc(fmtDate(String(r.uploaded_at).slice(0, 10)))} by ${esc(r.uploaded_by)}: waiting to be read.</p>`
+      : `<form class="stack-xs" method="post" action="${networthUploadHref(r.id)}" enctype="multipart/form-data">
+      <label class="field"><span class="label">The PDF OGE sent</span><input class="input" type="file" name="file" accept="application/pdf" required /></label>
+      <label class="field"><span class="label">Your name</span><input class="input" name="reviewer" maxlength="80" required /></label>
+      <button class="btn" type="submit">Upload</button></form>`}</div></div>`;
+  return `<h2 class="label queue-head">Released only on request (${rows.length})</h2>
+<p class="hint">OGE releases these reports only on request. File OGE Form 201 for one (the link opens OGE's request page for it), then upload the PDF OGE sends: it's read like any scanned report, by the same two readings, third reading and checks, in the next daily run.</p>
+<div class="card">${rows.map(item).join("")}</div>`;
+}
+
+/** An upload of a report OGE released on request: the PDF into SOURCES, then queued to be read. */
+export async function networthUpload(env, id, rawForm, email, origin) {
+  const db = env.DB;
+  const reviewer = clean(rawForm.get("reviewer"), 80);
+  if (!reviewer) return { error: "Enter your name." };
+  const r = await db.prepare("SELECT id, status, report_url FROM networth_reports WHERE id = ?").bind(id).first();
+  if (!r) return { error: "No such report." };
+  if (r.status !== "request") return { error: "Only a report OGE releases on request can be uploaded here." };
+  if (!env.SOURCES) return { error: "The R2 bucket SOURCES isn't bound to the site, so the copy can't be kept." };
+  const file = rawForm.get("file");
+  if (!file || typeof file.arrayBuffer !== "function") return { error: "Choose the PDF." };
+  const body = await file.arrayBuffer();
+  if (!body.byteLength || body.byteLength > MAX_UPLOAD) return { error: `The file must be a PDF of at most ${MAX_UPLOAD / 1024 / 1024} MB.` };
+  if (new TextDecoder().decode(new Uint8Array(body, 0, 4)) !== "%PDF") return { error: "That isn't a PDF." };
+  const hash = [...new Uint8Array(await crypto.subtle.digest("SHA-256", body))].map((b) => b.toString(16).padStart(2, "0")).join("");
+  const key = `sources/${hash}.pdf`;
+  await env.SOURCES.put(key, body, { httpMetadata: { contentType: "application/pdf" }, customMetadata: { source_url: r.report_url || "", downloaded_at: new Date().toISOString(), received_on_request: "1" } });
+  await db.batch([
+    db.prepare(`INSERT INTO networth_uploads (report_id, copy_key, copy_url, uploaded_by) VALUES (?, ?, ?, ?)
+      ON CONFLICT(report_id) DO UPDATE SET copy_key = excluded.copy_key, copy_url = excluded.copy_url, uploaded_by = excluded.uploaded_by, uploaded_at = datetime('now')`).bind(id, key, `${origin}/saved/${hash}.pdf`, reviewer),
+    db.prepare("UPDATE networth_reports SET status = 'scan', reason = 'Received from OGE on request; waiting to be read' WHERE id = ? AND status = 'request'").bind(id),
+  ]);
+  return { done: `Uploaded. It's read in the next daily run of "Read a scanned net worth report", by the same readings and checks as any scanned report.` };
+}
+
 export async function networthScanList(db, { done = "" } = {}) {
   const { results } = await db.prepare(`${BASE} ORDER BY s.read_at DESC LIMIT 200`).all();
   const line = (s) => {
@@ -48,12 +107,13 @@ export async function networthScanList(db, { done = "" } = {}) {
   };
   return {
     title: "Scanned net worth reports",
-    main: `<header class="page-head"><h1>Scanned net worth reports</h1><p class="subtitle">Annual financial disclosure reports posted as scans, read twice by two AI models. A report counts toward "Net worth, as reported" on its own only when both read every line the same way and every value is in the page's own OCR text; otherwise it waits for you to settle the lines.</p></header>
+    main: `<header class="page-head"><h1>Scanned net worth reports</h1><p class="subtitle">Annual financial disclosure reports posted as scans, read by two AI models, with a third reading of the pages they read differently. A report counts toward "Net worth, as reported" on its own only when every line is settled: both readings agree, or the third agrees exactly with one of them, and every value is in the page's own OCR text. Otherwise it waits for you to settle the lines left.</p></header>
 ${done ? `<p class="banner" role="status">${esc(done)}</p>` : ""}
 ${SECTIONS.map(([status, title, note]) => {
   const rows = results.filter((s) => (s.status === "agreed" && s.spot_check ? "spot" : s.status) === status);
   return `<h2 class="label queue-head">${esc(title)} (${rows.length})</h2><p class="hint">${esc(note)}</p>${rows.length ? `<div class="card compact-list">${rows.map(line).join("")}</div>` : '<p class="small secondary">None.</p>'}`;
-}).join("")}`,
+}).join("")}
+${await requestSection(db)}`,
   };
 }
 

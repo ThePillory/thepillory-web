@@ -6,7 +6,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
 import { readFileSync, readdirSync } from "node:fs";
-import { syncCoverageGaps, findGaps, gapsEmail, groupOf, staleStep, networthGaps, tradeGaps, STALE_DAYS } from "../src/coverage/gaps.js";
+import { syncCoverageGaps, findGaps, gapsEmail, groupOf, staleStep, networthGaps, requestGaps, tradeGaps, STALE_DAYS } from "../src/coverage/gaps.js";
 import { stepDue } from "../src/cadence.js";
 import { missingSection } from "../../../functions/_lib/health-pages.js";
 
@@ -122,7 +122,11 @@ test("written only when changed, fixed gaps removed, listing order executive →
   const env = {};
   const r1 = await syncCoverageGaps(env, db, null, { steps: STEPS });
   assert.equal(r1.status, "ok");
-  assert.match(r1.message, /^9 missing \(3 campaign money, 1 net worth, 3 stock trades, 2 sync steps\); 9 new, 0 changed, 0 fixed; not sent: the ALERT_EMAIL binding/);
+  assert.match(r1.message, /^9 missing \(3 campaign money, 1 net worth, 3 stock trades, 2 sync steps\); 9 new, 0 changed, 0 fixed; Campaign money: \d+ of \d+ officials loaded; Net worth: \d+ of \d+ officials with a report read; Being read: \d+ scanned reports; not sent: the ALERT_EMAIL binding/);
+  // The public counts, stored for /about/data-status/: counts only, never a name.
+  const stored = JSON.parse(sqlite.prepare("SELECT value FROM sync_state WHERE key = 'coverage_counts'").get().value);
+  assert.deepEqual(Object.keys(stored).sort(), ["as_of", "money", "networth", "reading"]);
+  assert.doesNotMatch(JSON.stringify(stored), /\[President\]|\[Senator\]|bioguide/);
   const order = sqlite.prepare("SELECT name, grp FROM coverage_gaps ORDER BY grp, name, fact, item").all();
   assert.deepEqual([...new Set(order.map((r) => r.name))], ["[President]", "[Vice President]", "[Senator]", "[Assemblymember]", "federal-funding", "nominations"]);
   // A second run with nothing changed writes nothing.
@@ -148,7 +152,8 @@ test("read-only on the sources, and never counts the big tables", async () => {
   await syncCoverageGaps({}, db, null, { steps: STEPS });
   const sql = db.reads.join("\n");
   assert.doesNotMatch(sql, /\b(votes|vote_positions|state_positions|bills|bill_list)\b/, "never the big tables");
-  assert.doesNotMatch(sql, /COUNT\(/i, "no counts at all");
+  // Counts only over the small tables, for the public coverage lines.
+  for (const q of db.reads.filter((x) => /COUNT\(/i.test(x))) assert.match(q, /FROM (officials|networth_reports|trade_scans|funding_progress)\b/, q);
   // sync_log is read by step, through its index (migration 0057).
   assert.match(readFileSync(new URL("../migrations/0057_coverage_gaps.sql", import.meta.url), "utf8"), /CREATE INDEX IF NOT EXISTS sync_log_step ON sync_log \(step, finished_at\)/);
   const plan = sqlite.prepare("EXPLAIN QUERY PLAN SELECT status, message, finished_at FROM sync_log WHERE step = ? ORDER BY finished_at DESC LIMIT 1").all("x");
@@ -197,15 +202,22 @@ test("the pure rules", () => {
   assert.equal(staleStep(null, { status: "skipped", message: "every member's funding is up to date" }, now), false);
   assert.equal(staleStep(null, null, now), false, "never ran: nothing to say yet");
   // Net worth: one row per official, the newest unread annual report newer than the latest read.
-  const nw = networthGaps([
+  const reports = [
     { id: "a", official_id: "x", kind: "annual", year: 2023, status: "paper" },
-    { id: "b", official_id: "x", kind: "annual", year: 2024, status: "request" },
+    { id: "b", official_id: "x", kind: "annual", year: 2024, status: "scan" },
     { id: "c", official_id: "y", kind: "annual", year: 2024, status: "read" },
-  ]);
+    { id: "d", official_id: "x", kind: "nominee", year: 2025, status: "request", filed_on: "2025-01-10", report_url: "https://extapps2.oge.gov/201/request/d" },
+  ];
+  const nw = networthGaps(reports);
   assert.equal(nw.length, 1);
   assert.equal(nw[0].item, "b");
   assert.match(nw[0].missing, /2024 not read \(2 years newer than the latest read\); none read yet/);
-  assert.equal(nw[0].why, "Released only on request");
+  // Every report OGE releases only on request is its own line, with what to request and OGE's link.
+  const req = requestGaps(reports);
+  assert.deepEqual(req.map((g) => g.item), ["request:d"]);
+  assert.match(req[0].missing, /^Nominee report, filed 2025-01-10: released by OGE only on request\. File OGE Form 201 for it at the link, then upload the copy on \/admin\/review\/networth\//);
+  assert.equal(req[0].why, "Released only on request (OGE Form 201)");
+  assert.equal(req[0].source_url, "https://extapps2.oge.gov/201/request/d");
   assert.deepEqual(tradeGaps([{ report_id: "r", official_id: "p", status: "agreed", unread_rows: "[]" }]), [], "fully read: nothing missing");
 });
 

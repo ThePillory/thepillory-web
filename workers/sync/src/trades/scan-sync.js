@@ -67,6 +67,9 @@ export async function pdfSource(report, budget) {
 }
 
 export const scanModels = (env) => [env.SCAN_MODEL_A || "claude-sonnet-5-5", env.SCAN_MODEL_B || "claude-opus-5-5"];
+/** The third reading, of only the rows the first two read differently; its chunks are stored as "<model>#3". */
+export const thirdModel = (env) => env.SCAN_MODEL_C || "claude-opus-5-5";
+export const THIRD_SUFFIX = "#3";
 const chunkRows = (env) => Math.max(10, parseInt(env.SCAN_CHUNK_ROWS || "80", 10) || 80);
 
 /** An error that stops the whole step for today (the account, not the report): no credit, a bad key. */
@@ -157,9 +160,12 @@ export function rowRanges(ns, size = 80) {
   return out;
 }
 
-/** The second model's reading of only these ranges, resuming from what's stored (a stored chunk that covers a range is used as is). */
-export async function readRows(env, db, report, model, ranges, { call = structuredCall, budget = null } = {}) {
-  const { results } = await db.prepare("SELECT first_n, last_n, reading FROM trade_scan_chunks WHERE report_id = ? AND model = ?").bind(report.report_id, model).all();
+/**
+ * One model's reading of only these ranges, resuming from what's stored (a stored chunk that covers a
+ * range is used as is). `store`: the name its chunks are kept under (the third reading's "<model>#3").
+ */
+export async function readRows(env, db, report, model, ranges, { call = structuredCall, budget = null, store = model } = {}) {
+  const { results } = await db.prepare("SELECT first_n, last_n, reading FROM trade_scan_chunks WHERE report_id = ? AND model = ?").bind(report.report_id, store).all();
   const have = results.map((c) => ({ ...c, reading: JSON.parse(c.reading) }));
   const rows = [];
   for (const [first, last] of ranges) {
@@ -171,7 +177,7 @@ export async function readRows(env, db, report, model, ranges, { call = structur
       chunk = { first_n: first, last_n: last, reading: { rows: Array.isArray(data && data.rows) ? data.rows : [] } };
       await db
         .prepare("INSERT OR REPLACE INTO trade_scan_chunks (report_id, model, first_n, last_n, reading) VALUES (?, ?, ?, ?, ?)")
-        .bind(report.report_id, model, first, last, JSON.stringify(chunk.reading))
+        .bind(report.report_id, store, first, last, JSON.stringify(chunk.reading))
         .run();
       have.push(chunk);
     }
@@ -215,7 +221,19 @@ export async function transcribe(env, db, report, lines, { call = structuredCall
     throw err;
   }
   const b = { rows: again.filter((r) => backedNs.has(r.n)) };
-  const checked = checkReadings(a, b, lines);
+  let checked = checkReadings(a, b, lines);
+  // Rows the first two read differently: a third reading of only those (docs/trades.md). A row settles
+  // when two of the three agree exactly and its date and amount are in the report's own text.
+  if (checked.differ.length) {
+    const third = thirdModel(env);
+    try {
+      const rows3 = await readRows(env, db, report, third, rowRanges(checked.differ, chunkRows(env)), { call, budget, store: `${third}${THIRD_SUFFIX}` });
+      models = [first, second, `${third} (third reading)`];
+      checked = checkReadings(a, b, lines, { third: { rows: rows3.filter((r) => checked.differ.includes(r.n)) }, backs: textBacks });
+    } catch (err) {
+      if (!(err instanceof DraftRefused)) throw err;
+    }
+  }
   const { rows, total, problems } = checked;
   const unread = checked.unread.map((u) => (backedNs.has(u.n) || !a.rows.some((r) => r.n === u.n) ? u : { n: u.n, reason: "The report's own text doesn't confirm it." }));
   problems.push({
@@ -223,9 +241,12 @@ export async function transcribe(env, db, report, lines, { call = structuredCall
     kind: "look",
     text: `${backed.length} of ${a.rows.length} rows read by ${first} matched the report's text layer (date, amount, description) and were read again by ${second}${unbacked ? `; the other ${unbacked} can't be published and link to the report` : ""}.`,
   });
+  const settledByThird = rows.filter((r) => r.settled === "third").length;
+  if (settledByThird) problems.push({ n: null, kind: "look", text: `${settledByThird} rows the first two readings differed on were settled by a third reading: two of the three agree exactly, and the report's own text shows the date and amount.` });
   const status = blocking(problems) || !rows.length ? "disagree" : "agreed";
   if (!rows.length && !blocking(problems)) problems.push({ n: null, kind: "block", text: "No row was read the same way by both readings and confirmed by the report's text." });
-  return { status, rows: status === "agreed" ? rows : [], agreedRows: rows, unread, total, problems, models };
+  const counts = { agreed: rows.length - settledByThird, third: settledByThird, held: unread.length };
+  return { status, rows: status === "agreed" ? rows : [], agreedRows: rows, unread, total, problems, models, counts };
 }
 
 /**
@@ -249,11 +270,37 @@ export async function recheckUnpublished(db) {
   }
 }
 
-const spotRate = (env) => Math.min(1, Math.max(0, parseFloat(env.SPOT_CHECK_RATE || "0.1") || 0));
+/**
+ * Once, when the two-of-three rule arrived: reports held because the two readings differed, and published
+ * reports with rows the readings differed on, go back to 'pending' keeping their chunks, so only the third
+ * reading is new. Never one a person confirmed or took down ('approved', 'rejected'). Returns how many.
+ */
+export const THIRD_RULE_KEY = "scan_third_rule_rechecked";
+export async function recheckForThirdRule(db) {
+  try {
+    if (await getState(db, THIRD_RULE_KEY)) return 0;
+    const r = await db
+      .prepare(
+        `UPDATE trade_scans SET status = 'pending', error = NULL, tries = 0
+         WHERE (status = 'disagree' AND error IS NULL AND EXISTS (SELECT 1 FROM trade_scan_chunks c WHERE c.report_id = trade_scans.report_id))
+            OR (status = 'agreed' AND unread LIKE '%readings differ%')`
+      )
+      .run();
+    await setState(db, THIRD_RULE_KEY, today());
+    return (r && r.meta && r.meta.changes) ?? (r && r.changes) ?? 0;
+  } catch (err) {
+    if (missing(err)) return 0;
+    throw err;
+  }
+}
+
+const spotRate = (env, third = false) =>
+  Math.min(1, Math.max(0, parseFloat(third ? env.SPOT_CHECK_RATE_TIEBREAK || "0.2" : env.SPOT_CHECK_RATE || "0.1") || 0));
 
 export async function syncScannedTrades(env, db, budget, { call, random = Math.random } = {}) {
   const rechecked = await recheckUnpublished(db);
-  const recheckNote = rechecked ? `${rechecked} report(s) read under the earlier rule queued to be checked again; ` : "";
+  const third = await recheckForThirdRule(db);
+  const recheckNote = [rechecked ? `${rechecked} report(s) read under the earlier rule queued to be checked again` : "", third ? `${third} report(s) with rows read differently queued for a third reading` : ""].filter(Boolean).map((x) => `${x}; `).join("");
   if (!env.ANTHROPIC_API_KEY && !call) return { status: "skipped", message: `${recheckNote}no ANTHROPIC_API_KEY` };
   const limit = parseInt(env.SCANNED_TRADES_DAILY || "5", 10);
   const dayKey = `scanned_trades_${today()}`;
@@ -316,13 +363,15 @@ export async function syncScannedTrades(env, db, budget, { call, random = Math.r
     }
     // The rows that passed publish at once; a share is marked for a person's spot check (nothing waits on it).
     const pastEnd = out.problems.some((p) => p.kind === "look" && /past the last row/.test(p.text));
-    const spot = out.status === "agreed" && (pastEnd || random() < spotRate(env)) ? 1 : 0;
+    // Reports with any row settled by a third reading: SPOT_CHECK_RATE_TIEBREAK (20%) of them.
+    const counts = out.counts || { agreed: (out.rows || []).length, third: 0, held: (out.unread || []).length };
+    const spot = out.status === "agreed" && (pastEnd || random() < spotRate(env, counts.third > 0)) ? 1 : 0;
     const record = db
       .prepare(
-        `UPDATE trade_scans SET status = ?, reading = ?, problems = ?, unread = ?, rows_total = ?, models = ?, spot_check = ?, error = NULL, read_at = datetime('now')
+        `UPDATE trade_scans SET status = ?, reading = ?, problems = ?, unread = ?, rows_total = ?, models = ?, spot_check = ?, rows_agreed = ?, rows_third = ?, rows_held = ?, error = NULL, read_at = datetime('now')
          WHERE report_id = ? AND status = 'pending'`
       )
-      .bind(out.status, JSON.stringify(out.agreedRows || out.rows), JSON.stringify(out.problems), JSON.stringify(out.unread), out.total || null, out.models.join(", "), spot, report.report_id);
+      .bind(out.status, JSON.stringify(out.agreedRows || out.rows), JSON.stringify(out.problems), JSON.stringify(out.unread), out.total || null, out.models.join(", "), spot, counts.agreed, counts.third, counts.held, report.report_id);
     const publish =
       out.status === "agreed"
         ? [

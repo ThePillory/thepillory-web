@@ -10,3 +10,18 @@ export function gapCounts(gaps) {
   c.total = (gaps || []).length;
   return c;
 }
+
+/** Where the weekly step keeps the public coverage counts (sync_state). */
+export const COUNTS_KEY = "coverage_counts";
+
+/** The three public lines, counts only: ["Campaign money: 512 of 660 officials loaded", …]. Pure. */
+export function countLines(c) {
+  if (!c) return [];
+  const n = (x) => Number(x || 0).toLocaleString("en-US");
+  return [
+    `Campaign money: ${n(c.money.loaded)} of ${n(c.money.of)} officials loaded`,
+    `Net worth: ${n(c.networth.read)} of ${n(c.networth.of)} officials with a report read`,
+    `Being read: ${n(c.reading)} scanned reports`,
+  ];
+}
+

@@ -25,6 +25,9 @@ import { saveAction, loadNominations, presidentLookup } from "../executive/sync.
 import { parseHouseRoll, houseLegis, congressOfYear, fecCycles } from "./parse.js";
 import { differs } from "../upsert.js";
 import { api } from "../congress-api.js";
+import { syncScope } from "../db.js";
+import { readCommittees, FUNDED } from "../funding/sync.js";
+import { currentCycle } from "../funding/fec.js";
 
 const FIRST_VOTE_YEAR = 2001;
 const FIRST_ORDER_YEAR = 1994;
@@ -168,16 +171,28 @@ export async function syncHistoryOrders(env, db, budget) {
 // ---------------------------------------------------------------------------
 // FEC totals by two-year period
 
+/**
+ * Campaign money over time (docs/history.md): every FEC candidate ID's totals for each two-year period, then,
+ * for every current member of Congress, the President and the Vice President, each past period's committees by
+ * the same rules as the current one (src/funding/committees.js: campaign committees and leadership PACs, joint
+ * fundraising committees listed, own transfers counted once), into official_committees for that period. The
+ * President and Vice President first. Needs FEC_API_KEY (it doesn't share the Congress.gov key's slice), within
+ * HISTORY_DAILY_REQUESTS; a period whose committees were read is marked in history_checks and not read again.
+ */
 export async function syncHistoryFunding(env, db, budget) {
-  if (!env.FEC_API_KEY) return { status: "skipped", message: "FEC_API_KEY is not set" };
+  if (!env.FEC_API_KEY) return { status: "skipped", message: "FEC_API_KEY is not set: campaign money history needs its own FEC key" };
   const cap = await historyCap(env, db);
   let checked = 0;
   let rows = 0;
+  let periods = 0;
+  let committees = 0;
   try {
-    // FEC candidate IDs: members of Congress (fec_candidates, from the funding step), and
-    // past officeholders' from data/history/ (Presidents' "P" IDs, California's delegation).
+    // FEC candidate IDs: members of Congress (fec_candidates, from the funding step, and every other ID the
+    // crosswalk lists for them, such as a senator's earlier House ID), the President and Vice President
+    // (executive.json's), and past officeholders' from data/history/ (Presidents' "P" IDs, California's delegation).
     const ids = new Map();
     for (const r of (await db.prepare("SELECT official_id, candidate_id FROM fec_candidates WHERE candidate_id IS NOT NULL").all()).results) ids.set(r.candidate_id, r.official_id);
+    for (const [fec, official] of await allFecIds(db)) if (!ids.has(fec)) ids.set(fec, official);
     const exec = await siteJson(env, budget, "/data/history/federal-executive.json");
     for (const t of exec.terms || []) for (const f of t.fec || []) if (t.govtrack) ids.set(f, `exec:govtrack:${t.govtrack}`);
     for (const st of LIVE_STATES) {
@@ -208,12 +223,63 @@ export async function syncHistoryFunding(env, db, budget) {
       checked += 1;
       rows += list.length;
     }
+    // Each past period's committees, for the officials whose money pages show them, by the same rules.
+    const fecGet = async (path, label) => {
+      await cap.take("FEC committees");
+      return budget.json(`${FEC}${path}${path.includes("?") ? "&" : "?"}api_key=${encodeURIComponent(env.FEC_API_KEY)}`, {}, label);
+    };
+    for (const p of await committeePeriodsLeft(db)) {
+      const found = await readCommittees(fecGet, p.ids, p.cycle);
+      const w = await syncScope(db, { table: "official_committees", scope: { official_id: p.official_id, cycle: p.cycle }, key: ["committee_id"], stamp: "updated_at", rows: found,
+        cols: ["committee_id", "name", "role", "designation", "committee_type", "receipts", "transfers_own", "transfers_own_campaign", "coverage_end", "source_url"] });
+      await db.batch([...w.stmts, db.prepare("INSERT INTO history_checks (key, note) VALUES (?, ?) ON CONFLICT (key) DO UPDATE SET checked_at = datetime('now'), note = excluded.note").bind(committeeKey(p.official_id, p.cycle), `${found.length} committee(s)`)]);
+      periods += 1;
+      committees += found.length;
+    }
   } catch (err) {
-    if (err instanceof BudgetExhausted) return { status: "partial", message: `${checked} FEC candidate(s) read (${rows} two-year periods). ${err.message}` };
+    const left = await committeePeriodsLeft(db).then((x) => x.length).catch(() => null);
+    const tail = `${checked} FEC candidate(s) read (${rows} two-year periods); ${periods} past period(s) of committees read (${committees} committees)${left != null ? `; ${left} official-period(s) of committees left` : ""}`;
+    if (err instanceof BudgetExhausted) return { status: "partial", message: `${tail}. ${err.message}` };
     if (missing(err)) return { status: "skipped", message: "tables not created yet" };
     throw err;
   }
-  return { status: "ok", message: `${checked} FEC candidate(s) read (${rows} two-year periods); caught up` };
+  return { status: "ok", message: `${checked} FEC candidate(s) read (${rows} two-year periods); ${periods} past period(s) of committees read (${committees} committees); caught up` };
+}
+
+const committeeKey = (official, cycle) => `fec-committees:${official}:${cycle}`;
+
+/** Every FEC candidate ID of current members (the crosswalk saved by federal-funding) and of the President and Vice President (executive.json's). */
+async function allFecIds(db) {
+  const out = new Map();
+  const cross = JSON.parse((await getState(db, "fec_crosswalk")) || "null");
+  const exec = JSON.parse((await getState(db, "executive_fec")) || "{}");
+  const { results } = await db.prepare(`SELECT o.id, o.bioguide_id, o.chamber FROM officials o WHERE o.level = 'federal' AND o.active = 1 AND ${FUNDED}`).all();
+  for (const o of results) {
+    const list = o.chamber === "us-executive" ? exec[o.id] || [] : (cross && cross.ids && cross.ids[o.bioguide_id || o.id.replace(/^bioguide:/, "")]) || [];
+    for (const f of list) out.set(f, o.id);
+  }
+  return out;
+}
+
+/**
+ * The past two-year periods whose committees are still to read, for current members of Congress, the President
+ * and the Vice President: each period the FEC's totals list for one of their IDs (funding_cycles), before the
+ * current one, not read yet (history_checks). The President and Vice President first, then newest first.
+ * -> [{official_id, cycle, ids}]
+ */
+export async function committeePeriodsLeft(db) {
+  const current = currentCycle();
+  const { results } = await db
+    .prepare(
+      `SELECT c.official_id, c.cycle, GROUP_CONCAT(c.fec_id) AS ids, o.chamber, o.rank FROM funding_cycles c
+       JOIN officials o ON o.id = c.official_id AND o.level = 'federal' AND o.active = 1 AND ${FUNDED}
+       WHERE c.cycle < ? AND NOT EXISTS (SELECT 1 FROM history_checks h WHERE h.key = 'fec-committees:' || c.official_id || ':' || c.cycle)
+       GROUP BY c.official_id, c.cycle
+       ORDER BY CASE WHEN o.chamber = 'us-executive' THEN COALESCE(o.rank, 2) ELSE 9 END, c.cycle DESC, c.official_id`
+    )
+    .bind(current)
+    .all();
+  return results.map((r) => ({ official_id: r.official_id, cycle: r.cycle, ids: String(r.ids || "").split(",").filter(Boolean) }));
 }
 
 // ---------------------------------------------------------------------------

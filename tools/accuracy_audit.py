@@ -34,6 +34,7 @@ D1 and the sources; it changes nothing.
 """
 import argparse
 import html as htmlmod
+import datetime
 import json
 import os
 import random
@@ -627,6 +628,38 @@ def coverage(args):
     rows = q(args, "SELECT started_at, status, substr(COALESCE(message, ''), 1, 300) AS message FROM sync_log WHERE step = 'scanned-trades' ORDER BY id DESC LIMIT 15")
     table(rows, ["started_at", "status", "message"], ["Started", "Status", "Message"])
 
+    say("### How each scanned report's lines settled")
+    say()
+    say("(a) both readings agreed exactly; (b) the first two differed, a third reading agreed exactly with one, and every value and date is in the page's own text; held: waiting for a person (migration 0058). Reports read before the rule have no counts.")
+    say()
+    # Before migration 0058 reaches a table (the sync applies it), that table's counts are left out with a note.
+    have = {r["t"] for r in q(args, """SELECT 'networth_scans' AS t FROM pragma_table_info('networth_scans') WHERE name = 'lines_agreed'
+      UNION ALL SELECT 'trade_scans' FROM pragma_table_info('trade_scans') WHERE name = 'rows_agreed'""")}
+    parts = []
+    if "networth_scans" in have:
+        parts.append(("""SELECT 'net worth' AS kind, report_id, status, lines_agreed AS a, lines_third AS b, lines_held AS held, spot_check, read_at
+        FROM networth_scans WHERE lines_agreed IS NOT NULL""",
+                      "SELECT 'net worth' AS kind, COUNT(*) AS reports, SUM(lines_agreed) AS a, SUM(lines_third) AS b, SUM(lines_held) AS held FROM networth_scans WHERE lines_agreed IS NOT NULL"))
+    if "trade_scans" in have:
+        parts.append(("""SELECT 'trades' AS kind, report_id, status, rows_agreed AS a, rows_third AS b, rows_held AS held, spot_check, read_at
+        FROM trade_scans WHERE rows_agreed IS NOT NULL""",
+                      "SELECT 'trades' AS kind, COUNT(*) AS reports, SUM(rows_agreed) AS a, SUM(rows_third) AS b, SUM(rows_held) AS held FROM trade_scans WHERE rows_agreed IS NOT NULL"))
+    for t in ("networth_scans", "trade_scans"):
+        if t not in have:
+            say(f"{t}: not counted yet (migration 0058 isn't applied to it; the next sync after the change is deployed applies it).")
+            say()
+    if parts:
+        rows = q(args, " UNION ALL ".join(p[0] for p in parts) + " ORDER BY read_at DESC LIMIT 60")
+        table(rows, ["kind", "report_id", "status", "a", "b", "held", "spot_check", "read_at"], ["Kind", "Report", "Status", "(a) agreed", "(b) third reading", "Held", "Spot check", "Read"])
+        rows = q(args, " UNION ALL ".join(p[1] for p in parts))
+        table(rows, ["kind", "reports", "a", "b", "held"], ["Kind", "Reports", "(a) agreed", "(b) third reading", "Held"])
+    rows = q(args, """SELECT substr(day, 1, 7) AS month, ROUND(SUM(cost_usd), 2) AS dollars, SUM(calls) AS calls FROM ai_usage
+      WHERE step = 'networth-scan' GROUP BY 1 ORDER BY 1 DESC LIMIT 6""")
+    if rows:
+        say("Scanned net worth reports, spend by month (ai_usage, step networth-scan; capped by NETWORTH_SCAN_MONTHLY_DOLLARS): "
+            + ", ".join(f"{r['month']} ${r['dollars'] or 0:,.2f} ({r['calls']} calls)" for r in rows) + ".")
+        say()
+
     say("### Waiting for a person")
     say()
     rows = q(args, """SELECT 'trades' AS queue, COUNT(*) AS n, MIN(read_at) AS oldest FROM trade_scans WHERE status = 'agreed'
@@ -1134,6 +1167,23 @@ def fec_committees(args):
     (default: the President). Read-only: nothing is written anywhere."""
     say("## 16. FEC committees for one official")
     say()
+    # Campaign money over time (the history-funding step): how much is left, for everyone.
+    cyc = datetime.date.today().year + (datetime.date.today().year % 2)
+    fed = "(o.chamber IN ('us-house', 'us-senate') OR (o.chamber = 'us-executive' AND o.rank IN (1, 2)))"
+    rows = q(args, f"""SELECT
+        (SELECT COUNT(*) FROM officials o WHERE o.level = 'federal' AND o.active = 1 AND {fed}) AS officials,
+        (SELECT COUNT(DISTINCT c.official_id) FROM funding_cycles c JOIN officials o ON o.id = c.official_id WHERE o.active = 1 AND {fed}) AS with_totals,
+        (SELECT COUNT(*) FROM (SELECT DISTINCT c.official_id, c.cycle FROM funding_cycles c JOIN officials o ON o.id = c.official_id WHERE o.active = 1 AND {fed} AND c.cycle < {cyc})) AS periods,
+        (SELECT COUNT(*) FROM (SELECT DISTINCT c.official_id, c.cycle FROM funding_cycles c JOIN officials o ON o.id = c.official_id WHERE o.active = 1 AND {fed} AND c.cycle < {cyc}
+           AND NOT EXISTS (SELECT 1 FROM history_checks h WHERE h.key = 'fec-committees:' || c.official_id || ':' || c.cycle))) AS left_periods""")
+    if rows:
+        r = rows[0]
+        say(f"Campaign money over time (history-funding): {r['with_totals'] or 0} of {r['officials'] or 0} current members of Congress, the President and the Vice President "
+            f"have past FEC totals loaded; {r['periods'] or 0} past official-periods known, {r['left_periods'] or 0} still to read for committees "
+            "(officials with no totals loaded yet aren't counted in either).")
+        say()
+    rows = q(args, "SELECT started_at, status, substr(COALESCE(message, ''), 1, 300) AS message FROM sync_log WHERE step = 'history-funding' ORDER BY id DESC LIMIT 3")
+    table(rows, ["started_at", "status", "message"], ["Started", "Status", "Message"])
     oid = (os.environ.get("FEC_OFFICIAL") or "").strip()
     if oid and not re.fullmatch(r"[A-Za-z0-9:_-]+", oid):
         say("FEC_OFFICIAL isn't an official id.")

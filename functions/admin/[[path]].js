@@ -38,7 +38,7 @@ import { checkAccess } from "../_lib/access.js";
 import { healthData, adminHealthMain, deadLinks, coverageGaps } from "../_lib/health-pages.js";
 import { usageData, adminUsageMain } from "../_lib/usage-pages.js";
 import { adminEmailMain, adminEmailPost, ADMIN_EMAIL } from "../_lib/email-admin.js";
-import { networthScanList, networthScanItem, networthScanChange, networthReviewHref } from "../_lib/networth-review.js";
+import { networthScanList, networthScanItem, networthScanChange, networthReviewHref, networthUpload } from "../_lib/networth-review.js";
 import { correctionsList, correctionChange } from "../_lib/corrections-review.js";
 import { measureReviewList, measureReviewItem, measureReviewChange, measureReviewHref } from "../_lib/measure-review.js";
 import { inChunks } from "../_lib/data.js";
@@ -1680,6 +1680,13 @@ async function handle(context) {
   if (parts[1] === "networth") {
     try {
       if (parts.length === 2) return adminPage(...Object.values(await networthScanList(env.DB, { done: url.searchParams.get("done") || "" })));
+      // A report OGE released on request, uploaded by a person (functions/_lib/networth-review.js networthUpload()).
+      if (parts.length === 4 && parts[2] === "upload" && request.method === "POST") {
+        const origin = request.headers.get("Origin");
+        if (origin && origin !== url.origin) return adminPage("Refused", '<header class="page-head"><h1>Refused</h1></header>', 403);
+        const r = await networthUpload(env, decodeURIComponent(parts[3]), await request.formData(), who.email, url.origin);
+        return Response.redirect(`${url.origin}/admin/review/networth/?done=${encodeURIComponent(r.error || r.done)}`, 303);
+      }
       if (parts.length !== 3) return adminPage("Not found", '<header class="page-head"><h1>Not found</h1></header>', 404);
       const id = decodeURIComponent(parts[2]);
       if (request.method === "POST") {

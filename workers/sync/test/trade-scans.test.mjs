@@ -197,15 +197,19 @@ test("rows the text layer backs and both readings agree on publish at once, labe
   };
   const r = await syncScannedTrades({ SCANNED_TRADES_DAILY: "5" }, db, null, { call, random: () => 0.5 });
   assert.match(r.message, /2 scanned report\(s\) published \(3 of 4 rows transcribed\), 0 didn't agree/);
-  assert.deepEqual(asked.map((x) => x[0]), ["claude-sonnet-5-5", "claude-opus-5-5", "claude-sonnet-5-5", "claude-opus-5-5"]);
+  // The row the first two read differently gets a third reading (of that row only); here the third agrees with
+  // the second, whose amount the report's own text doesn't show, so the row stays held.
+  assert.deepEqual(asked.map((x) => x[0]), ["claude-sonnet-5-5", "claude-opus-5-5", "claude-sonnet-5-5", "claude-opus-5-5", "claude-opus-5-5"]);
   assert.match(asked[0][2], /rows 1 to 80/);
   assert.match(asked[1][2], /rows 1 to 2\b/, "the second model reads the rows the text layer backs");
+  assert.match(asked[4][2], /rows 2 to 2\b/, "the third reading reads only the row read differently");
   const a = sqlite.prepare("SELECT * FROM trade_scans WHERE report_id = 'oge:a'").get();
   const b = sqlite.prepare("SELECT * FROM trade_scans WHERE report_id = 'oge:b'").get();
   assert.equal(a.status, "agreed");
   assert.equal(a.spot_check, 0);
   assert.equal(b.rows_total, 2);
-  assert.match(b.unread, /differ on the amount/);
+  assert.match(b.unread, /differ on the amount.*A third reading agreed with one, but the report's own text doesn't show that date and amount/);
+  assert.deepEqual([b.rows_agreed, b.rows_third, b.rows_held], [1, 0, 1]);
   // Public at once, with no person's check: the rows that passed.
   assert.equal(sqlite.prepare("SELECT COUNT(*) AS n FROM trades WHERE report_id = 'oge:a'").get().n, 2);
   assert.equal(sqlite.prepare("SELECT COUNT(*) AS n FROM trades WHERE report_id = 'oge:b'").get().n, 1, "only the row both readings agree on");
@@ -446,4 +450,37 @@ test("a report agreed under the earlier rule but never confirmed is checked agai
   assert.equal(sqlite.prepare("SELECT COUNT(*) AS n FROM trades WHERE report_id = 'oge:a'").get().n, 2);
   // A published or confirmed one is left alone.
   assert.equal(await recheckUnpublished(db), 0);
+});
+
+test("two of three: a row the first two read differently settles when a third reading agrees with one and the report's text shows its date and amount", async () => {
+  const { textBacks } = await import("../src/trades/scan-sync.js");
+  const a = copy(ROWS);
+  const b = copy(ROWS);
+  b.rows[1].amount = "$50,001 - $100,000"; // the second reading differs on row 2
+  const first = checkReadings(a, b, CLEAN);
+  assert.deepEqual(first.differ, [2]);
+  assert.deepEqual(first.rows.map((r) => r.n), [1], "without a third reading, row 2 is held");
+  // The third agrees with the first, whose date and amount are in the text: settled by a third reading.
+  const third = copy(ROWS);
+  const settled = checkReadings(a, b, CLEAN, { third: { rows: third.rows.filter((r) => r.n === 2) }, backs: textBacks });
+  assert.deepEqual(settled.rows.map((r) => [r.n, r.settled || null, r.amount]), [[1, null, "$1,000,001 - $5,000,000"], [2, "third", "$15,001 - $50,000"]]);
+  assert.deepEqual(settled.unread, []);
+  // The third agrees with neither: held, as before.
+  const neither = copy(ROWS);
+  neither.rows[1].amount = "$100,001 - $250,000";
+  const held = checkReadings(a, b, CLEAN, { third: { rows: neither.rows.filter((r) => r.n === 2) }, backs: textBacks });
+  assert.deepEqual(held.rows.map((r) => r.n), [1]);
+  assert.match(held.unread[0].reason, /A third reading didn't agree with either/);
+  // Two of three, but the report's text doesn't show the date: held.
+  const blurred = { 1: CLEAN[1], 2: "Abbott Labs (ABT)  Sale  (blurred)  $15,001 - $50,000" };
+  const noText = checkReadings(a, b, blurred, { third: { rows: third.rows.filter((r) => r.n === 2) }, backs: textBacks });
+  assert.deepEqual(noText.rows.map((r) => r.n), [1]);
+  assert.match(noText.unread[0].reason, /report's own text doesn't show that date and amount/);
+  // A third reading marked unsure settles nothing.
+  const unsure = copy(ROWS);
+  unsure.rows[1].uncertain = true;
+  assert.deepEqual(checkReadings(a, b, CLEAN, { third: { rows: unsure.rows.filter((r) => r.n === 2) }, backs: textBacks }).rows.map((r) => r.n), [1]);
+  // The label on the page.
+  const html = tradeRow({ asset_name: "Abbott Labs (ABT)", ticker: "ABT", type: "Sale", amount: "$15,001 - $50,000", transaction_date: "2026-05-05", report_url: "https://example.org/b.pdf", transcribed_at: "2026-11-30", settled: "third" });
+  assert.match(html, /Read by AI from the scanned report, settled by a third reading\. See the original/);
 });

@@ -46,7 +46,13 @@ export function tradeRow(t, { member = false } = {}) {
     t.sector || "",
     t.held_in ? `Held in ${t.held_in}` : "",
     filedLate(t),
-    t.transcribed_by ? `Read by AI from the scanned report · Checked by ${t.transcribed_by}. See the original` : t.transcribed_at ? "Read by AI from the scanned report, auto-checked. See the original" : "",
+    t.transcribed_by
+      ? `Read by AI from the scanned report · Checked by ${t.transcribed_by}. See the original`
+      : t.transcribed_at
+        ? t.settled === "third"
+          ? "Read by AI from the scanned report, settled by a third reading. See the original"
+          : "Read by AI from the scanned report, auto-checked. See the original"
+        : "",
   ].filter(Boolean);
   return `<a class="compact-row trade-row" href="${esc(t.report_url)}" target="_blank" rel="noopener">
   <span class="cr-main"><span class="cr-title">${esc(asset)}</span><span class="cr-meta">${[t.type, ...meta].map(esc).join(" · ")}</span></span>
@@ -203,7 +209,7 @@ export const latestTrades = (db, f) =>
 // The member's "Stock trades" section (Money tab)
 
 const NOTE = `Periodic Transaction Reports members file under the STOCK Act, read from the House Clerk and the Senate's eFD site. Amounts are the ranges the law requires, exactly as filed. Owner is as filed (self, spouse, joint, dependent child). These records may not be used for commercial purposes. <a class="inline-link" href="${TRADES_METHOD}">How trades are recorded</a>`;
-const OGE_NOTE = `Periodic Transaction Reports (OGE Form 278-T) filed with the Office of Government Ethics, under the same 45-day rule and amount ranges as Congress. Amounts are shown exactly as filed; owner only where the report states it. Some reports are released by OGE only on request. A report posted as a scan is read by AI, and each row is published only when the report's own text shows the same date, amount and description and a second AI reading agrees with it exactly; every other row stays linked to the scan. These lines say "Read by AI from the scanned report, auto-checked" and open the original report; a person checks a share of them at random, and any found wrong are taken down. These records may not be used for commercial purposes. <a class="inline-link" href="${TRADES_METHOD}">How trades are recorded</a>`;
+const OGE_NOTE = `Periodic Transaction Reports (OGE Form 278-T) filed with the Office of Government Ethics, under the same 45-day rule and amount ranges as Congress. Amounts are shown exactly as filed; owner only where the report states it. Some reports are released by OGE only on request. A report posted as a scan is read by AI, and each row is published only when the report's own text shows the same date, amount and description and a second AI reading agrees with it exactly, or, when the first two differ, a third reading agrees exactly with one of them and the report's text shows its date and amount; every other row stays linked to the scan. These lines say "Read by AI from the scanned report, auto-checked" (or ", settled by a third reading") and open the original report; a person checks a share of them at random, and any found wrong are taken down. These records may not be used for commercial purposes. <a class="inline-link" href="${TRADES_METHOD}">How trades are recorded</a>`;
 
 export function tradesSection(o, { summary, page, reports, committees = [], post = null, offset = 0 }) {
   const exec = o.chamber === "us-executive";

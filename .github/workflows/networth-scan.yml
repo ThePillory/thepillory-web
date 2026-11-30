@@ -1,36 +1,44 @@
-# "Net worth, as reported" from a scanned annual report (OGE Form 278e): reads
-# the report's asset and liability pages twice, with two AI models, and
-# publishes only what both read the same way (tools/networth_scan.py; see
-# docs/funding.md, "Net worth"). By hand only (Actions -> Read a scanned net
-# worth report -> Run workflow), because it costs money:
+# "Net worth, as reported" from scanned annual reports (OGE Form 278e): reads each report's asset and
+# liability pages with two AI models, a third reading of only the pages they read differently, and
+# publishes a line when both readings agree, or when two of the three agree and every value is in the
+# page's own OCR text (tools/networth_scan.py; docs/funding.md, "Net worth"). Every other line waits for a
+# person on /admin/review/networth/.
 #
-#   estimate  counts the tokens and prints the expected cost; spends nothing
-#   read      reads it, stopping before it would pass max_dollars; run again to resume
-#   publish   applies the lines a person settled on /admin/review/networth/ and publishes
+# Daily (the backlog): first every report held for a person is checked again under the current rule (third
+# readings already made cost nothing), then the waiting reports in order (current officeholders' newest
+# report, then their older reports, then former officials'), until the month's spend reaches the
+# repository variable NETWORTH_SCAN_MONTHLY_DOLLARS (unset or 0: nothing is spent; Settings -> Secrets and
+# variables -> Actions -> Variables). Spend is logged in ai_usage (step "networth-scan").
 #
-# The report: the President's newest annual report, unless report_id names
-# another (a networth_reports id, "oge:…").
+# By hand (Actions -> Read a scanned net worth report -> Run workflow):
+#   backlog-estimate  lists every scanned report waiting, in order, with its pages and estimated cost; spends nothing
+#   backlog           the daily run, now
+#   estimate          one report: counts the tokens and prints the expected cost; spends nothing
+#   read              one report: reads what's missing, then a third reading, then publishes or holds (max_dollars)
+#   publish           one report: applies the lines a person settled on /admin/review/networth/; no AI calls
+#   diagnose          one report: lists the lines read differently; writes nothing
+# One report: the President's newest annual report, unless report_id names another (a networth_reports id).
 #
-# These records may not be used for commercial purposes (Ethics in Government
-# Act): never sell, export or put them behind a paid plan.
+# These records may not be used for commercial purposes (Ethics in Government Act): never sell, export or
+# put them behind a paid plan.
 #
-# Needs these repository secrets (Settings -> Secrets and variables -> Actions):
-#   ANTHROPIC_API_KEY                              the Claude API key
-#   CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID   D1 access, as for "Load net worth reports"
+# Needs these repository secrets: ANTHROPIC_API_KEY, CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID.
 name: Read a scanned net worth report
 on:
+  schedule:
+    - cron: "23 13 * * *"
   workflow_dispatch:
     inputs:
       mode:
-        description: "estimate (spends nothing), read, tiebreak (a third reading of only the pages read differently), publish, or diagnose (lists the lines read differently; writes nothing)"
+        description: "backlog-estimate (spends nothing), backlog, estimate, read, publish or diagnose"
         type: choice
-        options: [estimate, read, tiebreak, publish, diagnose]
-        default: estimate
+        options: [backlog-estimate, backlog, estimate, read, publish, diagnose]
+        default: backlog-estimate
       max_dollars:
-        description: "Stop before spending more than this (dollars)"
+        description: "This run stops before spending more than this (dollars); the month's cap applies too"
         default: "15"
       report_id:
-        description: "A networth_reports id (blank: the President's newest annual report)"
+        description: "One report: a networth_reports id (blank: the President's newest annual report)"
         default: ""
 permissions:
   contents: read
@@ -47,12 +55,19 @@ jobs:
         with:
           node-version: 22
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils >/dev/null && pip install -q anthropic
-      - name: Estimate, read or publish
+      - name: Read
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          MODE: ${{ github.event.inputs.mode }}
-          MAX_DOLLARS: ${{ github.event.inputs.max_dollars }}
+          NETWORTH_SCAN_MONTHLY_DOLLARS: ${{ vars.NETWORTH_SCAN_MONTHLY_DOLLARS || '0' }}
+          SPOT_CHECK_RATE_TIEBREAK: ${{ vars.SPOT_CHECK_RATE_TIEBREAK || '0.2' }}
+          MODE: ${{ github.event.inputs.mode || 'backlog' }}
+          MAX_DOLLARS: ${{ github.event.inputs.max_dollars || '15' }}
           REPORT_ID: ${{ github.event.inputs.report_id }}
-        run: python3 tools/networth_scan.py --mode "$MODE" --max-dollars "$MAX_DOLLARS" --report-id "$REPORT_ID"
+        run: |
+          case "$MODE" in
+            backlog-estimate) python3 tools/networth_scan.py --mode backlog --estimate-only ;;
+            backlog) python3 tools/networth_scan.py --mode backlog --max-dollars "$MAX_DOLLARS" --monthly-dollars "$NETWORTH_SCAN_MONTHLY_DOLLARS" ;;
+            *) python3 tools/networth_scan.py --mode "$MODE" --max-dollars "$MAX_DOLLARS" --monthly-dollars "$NETWORTH_SCAN_MONTHLY_DOLLARS" --report-id "$REPORT_ID" ;;
+          esac

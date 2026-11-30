@@ -56,6 +56,7 @@ import init0054 from "../migrations/0054_official_committees.sql";
 import init0055 from "../migrations/0055_committee_catchup.sql";
 import init0056 from "../migrations/0056_committee_transfers.sql";
 import init0057 from "../migrations/0057_coverage_gaps.sql";
+import init0058 from "../migrations/0058_scan_third_reading.sql";
 import { isHttp, today } from "./util.js";
 import { totals } from "./rollcall.js";
 import { differs } from "./upsert.js";
@@ -119,6 +120,7 @@ const MIGRATIONS = [
   ["0055_committee_catchup.sql", init0055],
   ["0056_committee_transfers.sql", init0056],
   ["0057_coverage_gaps.sql", init0057],
+  ["0058_scan_third_reading.sql", init0058],
 ];
 
 // Migrations tools/load_trades.py can also apply (the "Load stock trades"
@@ -144,6 +146,8 @@ const ALREADY_APPLIED = {
   // Its ALTERs can't run twice; the last column there means the whole migration was applied.
   "0055_committee_catchup.sql": (db) => hasColumn(db, "state_campaign_committees", "office"),
   // Its ALTERs can't run twice; the last column there means the whole migration was applied.
+  // Its ALTERs can't run twice; tools/networth_scan.py may add them first. The last column there means the whole migration was applied.
+  "0058_scan_third_reading.sql": (db) => hasColumn(db, "trades", "settled"),
   "0056_committee_transfers.sql": (db) => hasColumn(db, "official_committees", "transfers_own_campaign"),
 };
 
