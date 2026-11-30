@@ -1063,6 +1063,13 @@ def recent_runs(args):
         SUM(CASE WHEN step LIKE 'analysis%' OR step IN ('topics', 'relevance', 'promises', 'plain-summaries') THEN 1 ELSE 0 END) AS ai_lines
       FROM sync_log WHERE started_at >= date('now', '-3 days') GROUP BY run_id, trigger ORDER BY first DESC LIMIT 40""")
     table(rows, ["run_id", "trigger", "first", "last", "lines", "errors", "ai_lines"], ["Run", "Trigger", "First line", "Last line", "Lines", "Errors", "AI step lines"])
+    # The two latest runs line by line, in order, with when each step started and finished: where a round stops.
+    for r in q(args, "SELECT run_id FROM sync_log WHERE step NOT LIKE 'analysis%' GROUP BY run_id ORDER BY MAX(id) DESC LIMIT 2"):
+        say(f"Run {r['run_id']}, every line in order:")
+        say()
+        rows = q(args, f"""SELECT id, step, status, requests, started_at, finished_at, substr(COALESCE(message, ''), 1, 160) AS message
+          FROM sync_log WHERE run_id = '{r['run_id']}' ORDER BY id""")
+        table(rows, ["id", "step", "status", "requests", "started_at", "finished_at", "message"], ["Id", "Step", "Status", "Requests", "Started", "Finished", "Message"])
     rows = q(args, """SELECT started_at, step, status, substr(COALESCE(message, ''), 1, 220) AS message FROM sync_log
       WHERE started_at >= date('now', '-3 days')
         AND (step LIKE 'analysis%' OR step IN ('topics', 'relevance', 'promises', 'plain-summaries', 'page-summaries') OR status = 'error')
