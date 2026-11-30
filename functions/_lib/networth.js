@@ -24,7 +24,13 @@ export async function networthFor(db, officialId) {
                 r.low, r.high, r.low_open, r.high_open, r.residence_mortgages, r.report_url`;
   const run = (sql) => db.prepare(sql).bind(officialId).all().then((x) => x.results);
   try {
-    // A report read by AI from a scan carries its review (migration 0037).
+    // A report read by AI from a scan carries its review (migration 0037) and how its lines settled (0058).
+    return await run(`SELECT ${cols}, s.status AS scan_status, s.reviewed_by, s.lines_third FROM networth_reports r
+      LEFT JOIN networth_scans s ON s.report_id = r.id WHERE r.official_id = ? ORDER BY r.year, r.filed_on`);
+  } catch (err) {
+    if (!missing(err)) throw err;
+  }
+  try {
     return await run(`SELECT ${cols}, s.status AS scan_status, s.reviewed_by FROM networth_reports r
       LEFT JOIN networth_scans s ON s.report_id = r.id WHERE r.official_id = ? ORDER BY r.year, r.filed_on`);
   } catch (err) {
@@ -38,12 +44,15 @@ export async function networthFor(db, officialId) {
   }
 }
 
-/** "Read by AI from the scanned report, auto-checked" or "…, checked by [name]" for a report read by AI; "" otherwise. Pure. */
+/**
+ * For a report read by AI: "Read by AI from the scanned report, auto-checked" (both readings agreed on every
+ * line), "…, settled by a third reading" (some lines settled two of three, with their values in the page's
+ * OCR text), or "…, checked by [name]"; "" otherwise. Pure.
+ */
 export function aiLabel(r) {
   if (r.method !== "ai") return "";
-  return r.scan_status === "approved" && r.reviewed_by
-    ? `Read by AI from the scanned report, checked by ${r.reviewed_by}`
-    : "Read by AI from the scanned report, auto-checked";
+  if (r.scan_status === "approved" && r.reviewed_by) return `Read by AI from the scanned report, checked by ${r.reviewed_by}`;
+  return Number(r.lines_third) > 0 ? "Read by AI from the scanned report, settled by a third reading" : "Read by AI from the scanned report, auto-checked";
 }
 
 const later = (a, b) => ((a.filed_on || "") > (b.filed_on || "") || ((a.filed_on || "") === (b.filed_on || "") && a.amended > b.amended) ? a : b);

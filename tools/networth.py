@@ -911,6 +911,55 @@ def report_from_lines(lines):
     return {"assets": assets, "liabilities": liabs}
 
 
+def settle_lines(cmp, third, person, page_text):
+    """
+    The publishing rule for a scanned report's lines (docs/funding.md, "Net worth"). A line settles when:
+      (a) both readings agree exactly (compare_readings), or
+      (b) the first two differ, a third reading agrees exactly with one of them (tiebreak()), and every
+          dollar value on that line is in the page's own OCR text (ocr_misses()); or
+      a person chose a reading on /admin/review/networth/ (`person`: {key: "a" | "b"}), which wins.
+    A (b) line that agrees on a line not being there settles with nothing to check. Everything else stays
+    open for a person. The report's own checks (report_from_lines, the OCR check of (a) lines) run after.
+    -> {lines, open, counts: {agreed, third, person, held}, third_keys, ocr_held: [(page, value)]}
+    """
+    lines = [dict(x, how="agreed") for x in cmp["lines"]]
+    open_, counts = [], {"agreed": len(cmp["lines"]), "third": 0, "person": 0, "held": 0}
+    for d in cmp["disagreements"]:
+        choice = (person or {}).get(d["key"])
+        if choice in ("a", "b"):
+            counts["person"] += 1
+            # A side with no such line means the line isn't on the page.
+            if isinstance(d.get(choice), dict):
+                lines.append({**d[choice], "idx": d["idx"], "unsure": False, "how": "person"})
+        else:
+            open_.append(d)
+    by_third = tiebreak(open_, third) if third is not None else {}
+    kept, third_keys, ocr_held = [], [], []
+    for d in open_:
+        choice = by_third.get(d["key"])
+        if choice is None:
+            kept.append(d)
+            continue
+        x = d.get(choice)
+        if not isinstance(x, dict):
+            # Two of three readings agree the line isn't on the page.
+            counts["third"] += 1
+            third_keys.append(d["key"])
+            continue
+        cand = {**x, "idx": d["idx"], "unsure": False, "how": "third"}
+        miss = ocr_misses([cand], page_text)
+        if miss:
+            ocr_held += miss
+            kept.append(d)
+            continue
+        counts["third"] += 1
+        third_keys.append(d["key"])
+        lines.append(cand)
+    counts["held"] = len(kept)
+    lines.sort(key=lambda x: (x["page"], x["idx"]))
+    return {"lines": lines, "open": kept, "counts": counts, "third_keys": third_keys, "ocr_held": ocr_held}
+
+
 def ocr_misses(lines, page_text):
     """Agreed values the page's own OCR text layer doesn't show anywhere (a check, not a source): [(page, value)]."""
     squash = lambda t: re.sub(r"[^0-9$]", "", t)

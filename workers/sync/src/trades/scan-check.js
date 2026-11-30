@@ -105,17 +105,25 @@ export function textLayerType(line) {
 
 /**
  * Compare two readings ({rows: [{n, description, type, date, amount, uncertain, note}]})
- * and the text layer ({n: line}). Returns {rows, unread, total, problems}:
+ * and the text layer ({n: line}). Returns {rows, unread, total, problems, differ}:
  * rows are the agreed rows ready to store, unread [{n, reason}] the rest,
- * total the report's row count as read, problems [{n, kind: 'block'|'look', text}].
+ * total the report's row count as read, problems [{n, kind: 'block'|'look', text}],
+ * differ the rows both readings have and read differently (what a third reading reads).
+ *
+ * `third` (a third reading of the rows read differently) and `backs` (scan-sync.js textBacks()):
+ * a row the first two read differently settles when the third agrees exactly with one of them and
+ * not the other (two of three), its date and dollar values are in the report's own text (backs),
+ * and every check below passes. It's marked settled: "third" (docs/trades.md).
  */
-export function checkReadings(a, b, lines = {}) {
+export function checkReadings(a, b, lines = {}, { third = null, backs = null } = {}) {
   const problems = [];
   const block = (n, text) => problems.push({ n, kind: "block", text });
   const look = (n, text) => problems.push({ n, kind: "look", text });
   const byN = (r) => new Map((r && Array.isArray(r.rows) ? r.rows : []).filter((x) => Number.isInteger(Number(x.n)) && Number(x.n) > 0).map((x) => [Number(x.n), x]));
   const A = byN(a);
   const B = byN(b);
+  const C = third ? byN(third) : null;
+  const differs = [];
   if (!A.size || !B.size) {
     block(null, `${!A.size ? "The first reading" : "The second reading"} found no transactions.`);
     return { rows: [], unread: [], total: 0, problems };
@@ -149,39 +157,57 @@ export function checkReadings(a, b, lines = {}) {
       ["description", letters(x.description), letters(y.description), x.description, y.description],
     ];
     const differ = fields.filter(([, p, q]) => p !== q);
+    let row = x;
+    let settled = null;
     if (differ.length) {
-      skip(n, differ.map(([field, , , rawP, rawQ]) => `The readings differ on the ${field} ("${rawP ?? ""}" and "${rawQ ?? ""}").`).join(" "));
+      differs.push(n);
+      // Two of three: a third reading that agrees exactly with one of the first two, and not the other.
+      const z = C && C.get(n);
+      const same = (p, q) => dateKey(p.date) === dateKey(q.date) && typeKey(p.type) === typeKey(q.type) && normAmount(p.amount) === normAmount(q.amount) && letters(p.description) === letters(q.description);
+      const pick = z && !z.uncertain ? (same(z, x) && !same(z, y) ? x : same(z, y) && !same(z, x) ? y : null) : null;
+      const why = differ.map(([field, , , rawP, rawQ]) => `The readings differ on the ${field} ("${rawP ?? ""}" and "${rawQ ?? ""}").`).join(" ");
+      if (!pick) {
+        skip(n, z ? `${why} A third reading didn't agree with either.` : why);
+        continue;
+      }
+      // Its date and dollar values must be in the report's own text.
+      if (!backs || !backs(pick, lines[n])) {
+        skip(n, `${why} A third reading agreed with one, but the report's own text doesn't show that date and amount.`);
+        continue;
+      }
+      row = pick;
+      settled = "third";
+    }
+    if (!isoDate(row.date)) {
+      skip(n, `"${row.date}" isn't a whole date.`);
       continue;
     }
-    if (!isoDate(x.date)) {
-      skip(n, `"${x.date}" isn't a whole date.`);
+    if (!typeLabel(row.type)) {
+      skip(n, `"${row.type}" isn't one of the form's transaction types.`);
       continue;
     }
-    if (!typeLabel(x.type)) {
-      skip(n, `"${x.type}" isn't one of the form's transaction types.`);
+    if (!fullRange(row.amount)) {
+      skip(n, `"${row.amount}" isn't a whole amount range.`);
       continue;
     }
-    if (!fullRange(x.amount)) {
-      skip(n, `"${x.amount}" isn't a whole amount range.`);
-      continue;
-    }
-    if (!letters(x.description)) {
+    if (!letters(row.description)) {
       skip(n, "No description.");
       continue;
     }
     // The form's footnote marker ("See Endnote") isn't part of the asset, as in tools/load_trades.py.
-    const description = String(x.description).replace(/\s+/g, " ").replace(/\s+(?:See\s+)?Endnotes?\b.*$/i, "").trim();
-    const [lo, hi] = amountBounds(x.amount);
+    const description = String(row.description).replace(/\s+/g, " ").replace(/\s+(?:See\s+)?Endnotes?\b.*$/i, "").trim();
+    const [lo, hi] = amountBounds(row.amount);
     rows.push({
       n,
       description,
-      type: typeLabel(x.type),
-      date: isoDate(x.date),
-      amount: normAmount(x.amount),
+      type: typeLabel(row.type),
+      date: isoDate(row.date),
+      amount: normAmount(row.amount),
       amount_min: lo,
       amount_max: hi,
       owner: ownerOf(description),
       ticker: tickerOf(description),
+      ...(settled ? { settled } : {}),
     });
   }
   const textNs = Object.keys(lines).map(Number).sort((p, q) => p - q);
@@ -222,7 +248,7 @@ export function checkReadings(a, b, lines = {}) {
     }
   }
   unread.sort((p, q) => p.n - q.n);
-  return { rows, unread, total, problems };
+  return { rows, unread, total, problems, differ: differs };
 }
 
 /** "84 of 90 rows transcribed." Pure. */

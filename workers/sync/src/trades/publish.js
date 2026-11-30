@@ -8,9 +8,10 @@ export function publishStatements(r, rows) {
   return [
     { sql: "DELETE FROM trades WHERE report_id = ?", binds: [r.id] },
     ...rows.map((t) => ({
-      sql: `INSERT INTO trades (report_id, n, official_id, chamber, state, transaction_date, filed_on, days_to_file, owner, asset_name, ticker, asset_type, type, amount, amount_min, amount_max, sic, sector)
-            VALUES (?, ?, ?, ?, ?, ?, ?, NULL, ?, ?, ?, NULL, ?, ?, ?, ?, (SELECT sic FROM sec_tickers WHERE ticker = ?), (SELECT sector FROM sec_tickers WHERE ticker = ?))`,
-      binds: [r.id, t.n, r.official_id, r.chamber, r.state ?? null, t.date, r.filed_on, t.owner ?? null, t.description, t.ticker ?? null, t.type, t.amount, t.amount_min ?? null, t.amount_max ?? null, t.ticker ?? null, t.ticker ?? null],
+      // settled: "third" for a row settled by a third reading (two of three, its date and amount in the report's own text).
+      sql: `INSERT INTO trades (report_id, n, official_id, chamber, state, transaction_date, filed_on, days_to_file, owner, asset_name, ticker, asset_type, type, amount, amount_min, amount_max, sic, sector, settled)
+            VALUES (?, ?, ?, ?, ?, ?, ?, NULL, ?, ?, ?, NULL, ?, ?, ?, ?, (SELECT sic FROM sec_tickers WHERE ticker = ?), (SELECT sector FROM sec_tickers WHERE ticker = ?), ?)`,
+      binds: [r.id, t.n, r.official_id, r.chamber, r.state ?? null, t.date, r.filed_on, t.owner ?? null, t.description, t.ticker ?? null, t.type, t.amount, t.amount_min ?? null, t.amount_max ?? null, t.ticker ?? null, t.ticker ?? null, t.settled ?? null],
     })),
     { sql: "UPDATE trade_reports SET parsed = 1, trade_count = ?, transcribed_by = NULL, transcribed_at = datetime('now') WHERE id = ?", binds: [rows.length, r.id] },
     ...summaryStatements([r.official_id]),

@@ -180,5 +180,65 @@ class Adding(unittest.TestCase):
         self.assertEqual(N.ocr_misses(lines, texts), [(5, "$15,001 - $50,000")])
 
 
+class SettleRule(unittest.TestCase):
+    """The publishing rule (docs/funding.md, "Net worth"): (a) both agree; (b) two of three agree and the value is in the OCR text."""
+
+    def setUp(self):
+        self.a = [L(4, "6", "1", "$1,001 - $15,000"), L(4, "6", "2", "$15,001 - $50,000"), L(4, "6", "3", "$50,001 - $100,000"), L(4, "6", "4", "$100,001 - $250,000")]
+        self.b = [L(4, "6", "1", "$1,001 - $15,000"), L(4, "6", "2", "$1,001 - $15,000"), L(4, "6", "3", "$100,001 - $250,000"), L(4, "6", "4", "$250,001 - $500,000")]
+        self.cmp = N.compare_readings(self.a, self.b)
+        self.text = {4: "1 FUND $1,001 - $15,000\n2 BOND $15,001 - $50,000\n3 NOTE $50,001 - $100,000\n4 X $100,001 - $250,000"}
+
+    def test_two_of_three_with_the_value_in_the_ocr_text_publishes(self):
+        third = [L(4, "6", "2", "$15,001 - $50,000"), L(4, "6", "3", "$50,001 - $100,000"), L(4, "6", "4", "$500,001 - $1,000,000")]
+        out = N.settle_lines(self.cmp, third, {}, self.text)
+        self.assertEqual(out["counts"]["agreed"], 1)  # line 1: (a)
+        self.assertEqual(out["counts"]["third"], 2)   # lines 2 and 3: (b), two of three, value in the OCR text
+        self.assertEqual(out["counts"]["held"], 1)    # line 4: no two readings agree
+        self.assertEqual({x["n"]: x["how"] for x in out["lines"]}, {"1": "agreed", "2": "third", "3": "third"})
+        self.assertEqual([d["a"]["n"] for d in out["open"]], ["4"])
+
+    def test_two_of_three_but_the_value_isnt_in_the_ocr_text_stays_held(self):
+        text = {4: "1 FUND $1,001 - $15,000\n2 BOND (blurred)\n3 NOTE $50,001 - $100,000"}
+        third = [L(4, "6", "2", "$15,001 - $50,000"), L(4, "6", "3", "$50,001 - $100,000")]
+        out = N.settle_lines(self.cmp, third, {}, text)
+        self.assertEqual(out["counts"]["third"], 1)
+        self.assertIn("2", [d["a"]["n"] for d in out["open"]])
+        self.assertTrue(out["ocr_held"])
+
+    def test_no_third_reading_holds_every_difference(self):
+        out = N.settle_lines(self.cmp, None, {}, self.text)
+        self.assertEqual(out["counts"], {"agreed": 1, "third": 0, "person": 0, "held": 3})
+
+    def test_a_persons_choice_wins_and_an_unsure_third_reading_settles_nothing(self):
+        key = next(d["key"] for d in self.cmp["disagreements"] if d["a"]["n"] == "2")
+        third = [L(4, "6", "3", "$50,001 - $100,000", "U")]  # marked hard to read: never agrees
+        out = N.settle_lines(self.cmp, third, {key: "b"}, self.text)
+        self.assertEqual(out["counts"]["person"], 1)
+        self.assertEqual(out["counts"]["third"], 0)
+        self.assertEqual([x["v"] for x in out["lines"] if x["n"] == "2"], ["$1,001 - $15,000"])
+
+
+class Backlog(unittest.TestCase):
+    def test_order_and_readers(self):
+        rows = [
+            {"id": "oge:old", "official_id": "p", "source": "oge", "kind": "annual", "year": 2019, "newest": 2025, "chamber": "us-executive", "active": 1, "office": "President of the United States", "status": "scan", "report_url": "https://x/1", "filed_on": "2020-05-15"},
+            {"id": "oge:held", "official_id": "p", "source": "oge", "kind": "annual", "year": 2025, "newest": 2025, "chamber": "us-executive", "active": 1, "office": "President of the United States", "status": "scan", "scan_status": "disagree", "report_url": "https://x/2", "filed_on": "2026-06-13"},
+            {"id": "house:9", "official_id": "h", "source": "house", "kind": "annual", "year": 2024, "newest": 2024, "chamber": "us-house", "active": 1, "office": "Representative", "status": "scan", "report_url": "https://x/3", "filed_on": "2025-05-15"},
+            {"id": "oge:sec", "official_id": "c", "source": "oge", "kind": "annual", "year": 2025, "newest": 2025, "chamber": "us-executive", "active": 1, "office": "Secretary", "status": "scan", "report_url": "https://x/4", "filed_on": "2026-05-15"},
+            {"id": "oge:former", "official_id": "f", "source": "oge", "kind": "annual", "year": 2023, "newest": 2023, "chamber": "us-executive", "active": 0, "office": "Secretary", "status": "scan", "report_url": "https://x/5", "filed_on": "2024-05-15"},
+            {"id": "oge:req", "official_id": "c", "source": "oge", "kind": "annual", "year": 2024, "newest": 2025, "chamber": "us-executive", "active": 1, "office": "Secretary", "status": "request", "report_url": "https://x/6", "filed_on": "2025-05-15"},
+            {"id": "oge:done", "official_id": "c", "source": "oge", "kind": "annual", "year": 2023, "newest": 2025, "chamber": "us-executive", "active": 1, "office": "Secretary", "status": "scan", "scan_status": "rejected", "report_url": "https://x/7", "filed_on": "2024-05-15"},
+        ]
+        real = S.T.d1
+        S.T.d1 = lambda args, command=None, file=None: rows if "FROM networth_reports r" in (command or "") else []
+        try:
+            got = S.backlog(None)
+        finally:
+            S.T.d1 = real
+        self.assertEqual([r["id"] for r in got], ["oge:held", "oge:sec", "house:9", "oge:old", "oge:former"])
+        self.assertEqual([r["readable"] for r in got], [True, True, False, True, True])
+
+
 if __name__ == "__main__":
     unittest.main()

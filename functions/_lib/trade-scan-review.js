@@ -25,7 +25,7 @@ const json = (s, fallback) => {
 
 const SECTIONS = [
   ["spot", "Spot checks", "Picked at random from published reports (10%). Already public; nothing waits on this. Compare every row with the scan when you have time, then confirm it or take it down."],
-  ["agreed", "Published by AI", "Public as \"Read by AI from the scanned report, auto-checked\": the rows the report's text backs and both readings agree on. The other rows link to the scan."],
+  ["agreed", "Published by AI", "Public as \"Read by AI from the scanned report, auto-checked\": the rows the report's text backs and both readings agree on; or \"…, settled by a third reading\": rows the first two read differently, where a third reading agreed exactly with one and the report's text shows the date and amount. The other rows link to the scan."],
   ["disagree", "Held", "Nothing published: the readings couldn't be trusted as a set, or the report couldn't be read. Kept as links to the report. The notes say why."],
   ["pending", "Waiting to be read", "The sync Worker reads these, a few a day."],
   ["approved", "Confirmed by a person", "Public with \"Checked by [name]\"."],

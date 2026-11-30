@@ -9,7 +9,7 @@
 import { esc, fmtDate } from "./render.js";
 import { SOURCES } from "../../workers/sync/src/health/sources.js";
 import { savedHref } from "./source-links.js";
-import { FACTS, FACT_LABELS, gapCounts } from "../../workers/sync/src/coverage/labels.js";
+import { FACTS, FACT_LABELS, gapCounts, countLines, COUNTS_KEY } from "../../workers/sync/src/coverage/labels.js";
 
 const missing = (err) => /no such table|no such column/i.test(String(err && err.message));
 const LABEL = { green: "Healthy", yellow: "Needs a look", red: "Broken", unknown: "Not checked" };
@@ -118,8 +118,25 @@ export async function deadLinks(db) {
   return (await rows(db, "SELECT url, source, status, first_dead, archive_url, copy_key FROM source_links WHERE dead_checks >= 2 ORDER BY first_dead DESC LIMIT 100")) || [];
 }
 
-/** The public page: each source, what it provides, when it last updated. */
-export function dataStatusMain(data) {
+/** The public coverage counts the weekly completeness check stores (sync_state), or null. One row by key. */
+export async function coverageCountsStored(db) {
+  const r = await db.prepare("SELECT value FROM sync_state WHERE key = ?").bind(COUNTS_KEY).first();
+  return r && r.value ? JSON.parse(r.value) : null;
+}
+
+/** "Coverage": counts only, never a name, with the date they were counted. */
+function coverageCard(counts) {
+  const lines = countLines(counts);
+  if (!lines.length) return "";
+  return `<section class="card stack-sm" id="coverage" aria-labelledby="h-coverage">
+  <h2 class="list-title" id="h-coverage">Coverage</h2>
+  <ul class="plain-list">${lines.map((l) => `<li class="list-row"><span class="list-title">${esc(l)}</span></li>`).join("")}</ul>
+  <p class="hint">Counted ${esc(when(counts.as_of))}, once a week. Campaign money covers members of Congress, the President and the Vice President (FEC) and California's officials (Cal-Access); net worth, the members of Congress, the executive branch and the justices who file annual financial disclosure reports. Scanned reports are read by AI and checked as described in the <a class="inline-link" href="/about/methodology/#data-status">Methodology</a>.</p>
+</section>`;
+}
+
+/** The public page: each source, what it provides, when it last updated; then the coverage counts. */
+export function dataStatusMain(data, counts = null) {
   const item = (s) => {
     const h = (data && data.latest[s.id]) || {};
     const updated = s.live ? "Looked up live, when you ask" : h.last_ok ? `Last updated ${when(h.last_ok)}` : "Not loaded yet";
@@ -127,6 +144,7 @@ export function dataStatusMain(data) {
   };
   return `<header class="page-head"><p class="label">About</p><h1>Data status</h1>
 <p class="subtitle">Where ThePillory's records come from, and when each source last updated.</p></header>
+${coverageCard(counts)}
 <section class="card"><ul class="plain-list">${SOURCES.map(item).join("")}</ul></section>
 <p class="hint">Each source is checked every day: that it updated on time, that it still answers in the same form, and that records re-read from it still match what's shown here. When an original page disappears, ThePillory links to a copy saved by the Internet Archive or kept by ThePillory. <a class="tap" href="/about/methodology/#data-status">How records are kept current</a></p>`;
 }

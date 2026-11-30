@@ -20,10 +20,10 @@ import { syncScope } from "../db.js";
 import { raisedParts, COUNTED_ROLES } from "../funding/committees.js";
 import { currentCycle } from "../funding/fec.js";
 import { mimeMessage } from "../health/check.js";
-import { redact } from "../util.js";
-import { FACTS, FACT_LABELS, gapCounts } from "./labels.js";
+import { redact, setState } from "../util.js";
+import { FACTS, FACT_LABELS, gapCounts, countLines, COUNTS_KEY } from "./labels.js";
 
-export { FACTS, FACT_LABELS, gapCounts };
+export { FACTS, FACT_LABELS, gapCounts, countLines, COUNTS_KEY };
 
 export const STALE_DAYS = 8;
 
@@ -85,7 +85,8 @@ export function networthGaps(reports) {
   for (const [id, list] of by) {
     const annual = list.filter((r) => r.kind === "annual");
     const read = Math.max(0, ...annual.filter((r) => r.status === "read").map((r) => Number(r.year) || 0));
-    const newer = annual.filter((r) => r.status !== "read" && Number(r.year) > read).sort((a, b) => b.year - a.year || String(b.filed_on || "").localeCompare(String(a.filed_on || "")));
+    // Reports OGE releases only on request are listed on their own (requestGaps()), with what to request.
+    const newer = annual.filter((r) => r.status !== "read" && r.status !== "request" && Number(r.year) > read).sort((a, b) => b.year - a.year || String(b.filed_on || "").localeCompare(String(a.filed_on || "")));
     if (!newer.length) continue;
     const r = newer[0];
     const years = [...new Set(newer.map((x) => x.year))];
@@ -101,6 +102,25 @@ export function networthGaps(reports) {
     });
   }
   return out;
+}
+
+/**
+ * Every report OGE releases only on request (any kind), for a person to file OGE Form 201 for it (the report's
+ * link is OGE's own request page) and upload the copy on /admin/review/networth/, where it's read like any scan.
+ */
+export function requestGaps(reports) {
+  return (reports || [])
+    .filter((r) => r.status === "request")
+    .map((r) => ({
+      fact: "networth",
+      official_id: r.official_id,
+      item: `request:${r.id}`,
+      missing: `${r.kind === "annual" ? `Annual report for ${r.year}` : `${String(r.kind).replace(/^./, (c) => c.toUpperCase())} report`}${r.filed_on ? `, filed ${day(r.filed_on)}` : ""}: released by OGE only on request. File OGE Form 201 for it at the link, then upload the copy on /admin/review/networth/`,
+      why: "Released only on request (OGE Form 201)",
+      since: day(r.filed_on) || null,
+      count: null,
+      source_url: http(r.report_url),
+    }));
 }
 
 /** Scanned 278-T reports waiting to be read, held for a person, or published with rows held. */
@@ -215,17 +235,14 @@ export async function findGaps(db, { steps = [], cycle = currentCycle() } = {}) 
       cycle
     )
   );
-  // Net worth: annual reports (networth_reports is one row per report, a few thousand).
-  gaps.push(
-    ...networthGaps(
-      await all(
-        db,
-        `SELECT r.id, r.official_id, r.kind, r.year, r.status, r.reason, r.filed_on, r.report_url FROM networth_reports r
-         LEFT JOIN officials o ON o.id = r.official_id
-         WHERE r.kind = 'annual' AND (o.active = 1 OR r.official_id LIKE 'justice:%')`
-      )
-    )
+  // Net worth: annual reports, and every report OGE releases only on request (networth_reports is one row per report, a few thousand).
+  const nw = await all(
+    db,
+    `SELECT r.id, r.official_id, r.kind, r.year, r.status, r.reason, r.filed_on, r.report_url FROM networth_reports r
+     LEFT JOIN officials o ON o.id = r.official_id
+     WHERE (r.kind = 'annual' OR r.status = 'request') AND (o.active = 1 OR r.official_id LIKE 'justice:%')`
   );
+  gaps.push(...networthGaps(nw), ...requestGaps(nw));
   // Trades: the scanned 278-T queue (trade_scans_status index).
   gaps.push(
     ...tradeGaps(
@@ -262,8 +279,47 @@ export async function finishGaps(db, gaps, now = today()) {
   });
 }
 
+/**
+ * Public coverage counts (/about/data-status/ and the weekly email): counts only, never a name.
+ *   money     officials whose campaign money is loaded, of those it covers (members of Congress, the President
+ *             and Vice President by the FEC; California's officials by Cal-Access)
+ *   networth  officials with an annual or other report read, of those who file one (members of Congress, the
+ *             executive branch, the justices)
+ *   reading   scanned reports being read (net worth reports waiting or held, trade reports waiting or held)
+ * A few counts over the small tables (officials, funding_progress, networth_reports, trade_scans), once a week.
+ */
+export async function coverageCounts(db, { cycle = currentCycle(), now = today() } = {}) {
+  const one = async (sql, ...args) => {
+    const [r] = await all(db, sql, ...args);
+    return r ? Number(Object.values(r)[0]) || 0 : 0;
+  };
+  const fed = "o.level = 'federal' AND o.active = 1 AND (o.chamber IN ('us-house', 'us-senate') OR (o.chamber = 'us-executive' AND o.rank IN (1, 2)))";
+  const ca = "o.active = 1 AND o.chamber IN ('ca-senate', 'ca-assembly', 'ca-executive')";
+  const filer = "o.active = 1 AND o.chamber IN ('us-house', 'us-senate', 'us-executive')";
+  const [fedAll, fedLoaded, caAll, caLoaded, nwAll, nwRead, justices, justicesRead, nwScan, tradeScan] = await Promise.all([
+    one(`SELECT COUNT(*) FROM officials o WHERE ${fed}`),
+    one(`SELECT COUNT(*) FROM officials o LEFT JOIN fec_candidates f ON f.official_id = o.id LEFT JOIN funding_progress p ON p.official_id = o.id AND p.cycle = ?
+         WHERE ${fed} AND ((f.official_id IS NOT NULL AND f.candidate_id IS NULL) OR (p.done_at IS NOT NULL AND p.committees_at IS NOT NULL))`, cycle),
+    one(`SELECT COUNT(*) FROM officials o WHERE ${ca}`),
+    one(`SELECT COUNT(*) FROM officials o WHERE ${ca} AND (EXISTS (SELECT 1 FROM disclosure_checks d WHERE d.official_id = o.id AND d.source = 'cal-access')
+         OR EXISTS (SELECT 1 FROM state_money_cycles m WHERE m.official_id = o.id AND m.cycle = ?))`, `${cycle - 1}-${cycle}`),
+    one(`SELECT COUNT(*) FROM officials o WHERE ${filer}`),
+    one(`SELECT COUNT(DISTINCT r.official_id) FROM networth_reports r JOIN officials o ON o.id = r.official_id WHERE ${filer} AND r.status = 'read'`),
+    one("SELECT COUNT(DISTINCT official_id) FROM networth_reports WHERE official_id LIKE 'justice:%'"),
+    one("SELECT COUNT(DISTINCT official_id) FROM networth_reports WHERE official_id LIKE 'justice:%' AND status = 'read'"),
+    one("SELECT COUNT(*) FROM networth_reports WHERE status = 'scan'"),
+    one("SELECT COUNT(*) FROM trade_scans WHERE status IN ('pending', 'disagree')"),
+  ]);
+  return {
+    as_of: now,
+    money: { loaded: fedLoaded + caLoaded, of: fedAll + caAll },
+    networth: { read: nwRead + justicesRead, of: nwAll + justices },
+    reading: nwScan + tradeScan,
+  };
+}
+
 /** The weekly email's text when anything is missing (counts first, then the list's start), or null. */
-export function gapsEmail(gaps, siteUrl = "https://thepillory.co", date = today()) {
+export function gapsEmail(gaps, siteUrl = "https://thepillory.co", date = today(), counts = null) {
   if (!gaps.length) return null;
   const c = gapCounts(gaps);
   const lines = FACTS.filter((f) => c[f]).map((f) => `${FACT_LABELS[f]}: ${c[f]}`);
@@ -276,6 +332,7 @@ export function gapsEmail(gaps, siteUrl = "https://thepillory.co", date = today(
       "",
       ...lines,
       "",
+      ...(counts ? [`Coverage, as of ${counts.as_of}:`, ...countLines(counts), ""] : []),
       ...first,
       sorted.length > first.length ? `…and ${sorted.length - first.length} more.` : "",
       "",
@@ -296,8 +353,16 @@ export async function syncCoverageGaps(env, db, budget, { steps = [] } = {}) {
   const w = await syncScope(db, { table: "coverage_gaps", scope: {}, key: ["fact", "official_id", "item"], cols: COLS, stamp: "checked_at", rows: gaps });
   await inBatches(db, w.stmts);
   const c = gapCounts(gaps);
+  // The public counts (/about/data-status/), stored once a week, as of today.
+  let counts = null;
+  try {
+    counts = await coverageCounts(db);
+    await setState(db, COUNTS_KEY, JSON.stringify(counts));
+  } catch (err) {
+    console.warn(`coverage counts: ${redact(String(err && err.message))}`);
+  }
   let mail = "no email: nothing missing";
-  const msg = gapsEmail(gaps, env.SITE_URL || "https://thepillory.co");
+  const msg = gapsEmail(gaps, env.SITE_URL || "https://thepillory.co", today(), counts);
   if (msg) {
     try {
       mail = await sendGapsEmail(env, msg);
@@ -307,7 +372,7 @@ export async function syncCoverageGaps(env, db, budget, { steps = [] } = {}) {
   }
   return {
     status: "ok",
-    message: `${c.total} missing (${FACTS.map((f) => `${c[f]} ${FACT_LABELS[f].toLowerCase()}`).join(", ")}); ${w.inserted} new, ${w.updated} changed, ${w.deleted} fixed; ${mail}`,
+    message: `${c.total} missing (${FACTS.map((f) => `${c[f]} ${FACT_LABELS[f].toLowerCase()}`).join(", ")}); ${w.inserted} new, ${w.updated} changed, ${w.deleted} fixed${counts ? `; ${countLines(counts).join("; ")}` : ""}; ${mail}`,
   };
 }
 

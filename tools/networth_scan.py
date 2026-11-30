@@ -14,20 +14,29 @@ trade reports are read:
   3. Code compares the readings line by line (networth.compare_readings),
      applies the same rules as the text reader (networth.report_from_lines)
      and checks every value against the page's OCR text.
-  4. The two readings agree on every line and every value is in the page's
-     OCR text: the report publishes into networth_reports (method 'ai'),
-     labeled "Read by AI from the scanned report, auto-checked", with no
-     person's check first; SPOT_CHECK_RATE (10%) of them are marked for a
-     person on /admin/review/networth/, and nothing waits on that. Anything
-     else (a line read differently, settled only by a third reading, or a
-     value the OCR text doesn't show) is held: a link until a person settles
-     each line there, and the next run (--mode publish) publishes with
-     "Checked by [name]".
+  4. Pages with lines read differently are read a third time (SCAN_MODEL_C),
+     automatically, within the budget. A line settles (networth.settle_lines)
+     when (a) both readings agree and its value is in the OCR text, or (b) the
+     third agrees exactly with one of the two and its value is in the OCR
+     text, or a person picked a reading on /admin/review/networth/.
+  5. Every line settled: the report publishes into networth_reports (method
+     'ai'), labeled "Read by AI from the scanned report, auto-checked" (or
+     ", settled by a third reading" when any line was (b)), with no person's
+     check first; SPOT_CHECK_RATE (10%), or SPOT_CHECK_RATE_TIEBREAK (20%)
+     with any (b) line, are marked for a spot check nothing waits on. Any
+     other line holds the report for a person; a report a person rejected is
+     never published by this rule.
 
-Spending is capped: --max-dollars stops the run before a call that could go
-past it. --mode estimate counts the input tokens (free) and prints the
-expected cost without reading anything.
+--mode backlog (daily): rechecks every held report under the current rule (no
+new AI calls for pages already read three times), then reads waiting reports
+in order (current officeholders' newest, their older reports, former
+officials'), until the month's spend (ai_usage step "networth-scan") reaches
+--monthly-dollars (NETWORTH_SCAN_MONTHLY_DOLLARS; 0 = nothing spent).
+--estimate-only lists the backlog with pages and estimated cost and spends
+nothing. --max-dollars caps one run.
 
+  python3 tools/networth_scan.py --mode backlog --estimate-only
+  python3 tools/networth_scan.py --mode backlog --monthly-dollars 50
   python3 tools/networth_scan.py --mode estimate
   python3 tools/networth_scan.py --mode read --max-dollars 15
   python3 tools/networth_scan.py --mode publish
@@ -191,7 +200,7 @@ def parse_lines(entries, sections, first, last, grp=None):
 
 
 # ---------------------------------------------------------------------------
-# The report
+# The reports
 
 
 def find_report(args):
@@ -204,7 +213,68 @@ def find_report(args):
         hit = sorted((f for f in reps if f["official_id"] in pres and f["kind"] == "annual" and f["url"]), key=lambda f: (f["year"], f["filed_on"] or ""))[-1:]
     if not hit:
         raise SystemExit("no such report")
-    return hit[0]
+    return with_upload(args, hit[0])
+
+
+def with_upload(args, f):
+    """A report released only on request that a person uploaded (/admin/review/networth/) is read from its uploaded copy."""
+    try:
+        up = T.d1(args, command=f"SELECT copy_url FROM networth_uploads WHERE report_id = {L.lit(f['id'])}")
+    except SystemExit:
+        up = []
+    if up:
+        f = {**f, "report_url": f.get("url") or f.get("request_url"), "url": up[0]["copy_url"], "uploaded": True}
+    return f
+
+
+# Which reports a form reader exists for. Only OGE Form 278e so far: its Parts and the prompt above.
+READABLE = {"oge"}
+GROUP = {"us-executive": 0, "us-house": 1, "us-senate": 1}
+
+
+def current_justices():
+    try:
+        data = json.loads((ROOT / "data" / "scotus" / "justices.json").read_text())
+        return {f"justice:{j['slug']}" for j in data.get("justices") or []}
+    except (OSError, ValueError, KeyError):
+        return set()
+
+
+def backlog(args):
+    """
+    Every scanned annual report waiting, in the order they're read (docs/funding.md, "Net worth"):
+      1. reports held for a person (re-checked under the current rule first; the President's first)
+      2. current officeholders' newest report (the executive branch, Congress, justices)
+      3. each current official's older reports, newest first
+      4. former officials' reports, newest first
+    -> [record], each with tier, group and why it can or can't be read yet.
+    """
+    rows = T.d1(args, command="""SELECT r.id, r.official_id, r.source, r.kind, r.amended, r.year, r.filed_on, r.report_url, r.status, r.reason,
+        o.chamber, o.active, o.office, o.term_start, s.status AS scan_status,
+        (SELECT MAX(x.year) FROM networth_reports x WHERE x.official_id = r.official_id AND x.kind = 'annual') AS newest
+      FROM networth_reports r LEFT JOIN officials o ON o.id = r.official_id LEFT JOIN networth_scans s ON s.report_id = r.id
+      WHERE r.kind = 'annual' AND r.status IN ('scan', 'request')""")
+    justices = current_justices()
+    try:
+        uploads = {u["report_id"]: u["copy_url"] for u in T.d1(args, command="SELECT report_id, copy_url FROM networth_uploads")}
+    except SystemExit:
+        uploads = {}
+    out = []
+    for r in rows:
+        if r.get("scan_status") in ("approved", "rejected"):
+            continue  # a person confirmed or took it down: never read again by this rule
+        if r["status"] == "request" and r["id"] not in uploads:
+            continue  # listed on /admin/health/ to request from OGE; nothing to read yet
+        current = bool(r.get("active")) or r["official_id"] in justices
+        group = GROUP.get(r.get("chamber") or "", 2 if r["official_id"].startswith("justice:") else 3)
+        held = r.get("scan_status") == "disagree"
+        tier = 0 if held else (1 if r["year"] == r["newest"] else 2) if current else 3
+        president = (r.get("office") or "").startswith("President of the United States")
+        url = uploads.get(r["id"]) or r["report_url"]
+        out.append({**r, "url": url, "tier": tier, "group": group, "president": president,
+                    "readable": r["source"] in READABLE, "why_not": None if r["source"] in READABLE else f"no reader for {r['source']} forms yet"})
+    out.sort(key=lambda r: (r["tier"], not r["president"], r["group"], -(r["year"] or 0), r["filed_on"] or ""))
+    return out
 
 
 def empty_beside(have, ms, model, first):
@@ -247,201 +317,328 @@ def read_chunk(client, model, pdf_b64, first, last, sections):
     return data, msg.usage.input_tokens, msg.usage.output_tokens
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=("estimate", "read", "tiebreak", "publish", "diagnose"), default="estimate")
-    ap.add_argument("--report-id", default="", help="a networth_reports id; default: the President's newest annual report")
-    ap.add_argument("--max-dollars", type=float, default=15.0)
-    ap.add_argument("--chunk-pages", type=int, default=6)
-    ap.add_argument("--database", default="pillory")
-    args = ap.parse_args()
-    log = []
-    say = lambda s: (print(s, flush=True), log.append(s))
+# ---------------------------------------------------------------------------
+# Spending: per run (--max-dollars) and per month (NETWORTH_SCAN_MONTHLY_DOLLARS), logged in ai_usage
 
-    f = find_report(args)
-    say(f"Report: {f['id']} ({f['official_id']}, {f['kind']} {f['year']}, filed {f['filed_on']}) {f['url']}")
+
+STEP = "networth-scan"
+
+
+class Budget:
+    def __init__(self, args, run_cap, month_cap=None):
+        self.args, self.run_cap, self.month_cap = args, run_cap, month_cap
+        self.run_spent = 0.0
+        self.month_spent = month_spent(args) if month_cap is not None else 0.0
+
+    def allows(self, likely):
+        if self.run_spent + likely > self.run_cap:
+            return False
+        return self.month_cap is None or self.month_spent + likely <= self.month_cap
+
+    def why_not(self):
+        if self.month_cap is not None and self.month_spent >= self.month_cap - 0.01:
+            return f"the month's cap (NETWORTH_SCAN_MONTHLY_DOLLARS ${self.month_cap:.2f}) is reached: ${self.month_spent:.2f} spent this month"
+        return f"${self.run_spent:.2f} spent this run (cap ${self.run_cap:.2f}); ${self.month_spent:.2f} this month"
+
+    def spend(self, model, inp, out, c):
+        self.run_spent += c
+        self.month_spent += c
+        log_usage(self.args, model, inp, out, c)
+
+
+def month_spent(args):
+    first = datetime.date.today().replace(day=1).isoformat()
+    try:
+        rows = T.d1(args, command=f"SELECT COALESCE(SUM(cost_usd), 0) AS d FROM ai_usage WHERE step = '{STEP}' AND day >= '{first}'")
+    except SystemExit:
+        return 0.0
+    return float(rows[0]["d"] or 0) if rows else 0.0
+
+
+def log_usage(args, model, inp, out, c):
+    """One call into ai_usage (migration 0045): calls, tokens and list-price dollars by day, step and model."""
+    day = datetime.datetime.utcnow().date().isoformat()
+    T.run_sql(args, [
+        "INSERT INTO ai_usage (day, step, model, calls, input_tokens, output_tokens, cost_usd) VALUES ("
+        + ", ".join(L.lit(v) for v in (day, STEP, model, 1, inp, out, round(c, 6)))
+        + ") ON CONFLICT(day, step, model) DO UPDATE SET calls = calls + 1, input_tokens = input_tokens + excluded.input_tokens,"
+        " output_tokens = output_tokens + excluded.output_tokens, cost_usd = cost_usd + excluded.cost_usd;"])
+
+
+def ensure_schema(args):
+    """The migrations this tool writes to, applied here too (the Worker may not have run yet). 0058's ALTERs only when missing."""
+    apply_migrations(args)
+    cols = lambda t: {c["name"] for c in T.d1(args, command=f"PRAGMA table_info({t})")}
+    have = {t: cols(t) for t in ("networth_scans", "trade_scans", "trades")}
+    adds = [("networth_scans", c, "INTEGER") for c in ("lines_agreed", "lines_third", "lines_held")] + \
+           [("trade_scans", c, "INTEGER") for c in ("rows_agreed", "rows_third", "rows_held")] + [("trades", "settled", "TEXT")]
+    stmts = [f"ALTER TABLE {t} ADD COLUMN {c} {ty};" for t, c, ty in adds if c not in have[t]]
+    stmts.append("CREATE TABLE IF NOT EXISTS networth_uploads (report_id TEXT PRIMARY KEY, copy_key TEXT NOT NULL, copy_url TEXT NOT NULL CHECK (copy_url LIKE 'http%'), uploaded_by TEXT NOT NULL, uploaded_at TEXT NOT NULL DEFAULT (datetime('now')));")
+    T.run_sql(args, stmts)
+    if stmts[:-1]:
+        T.d1(args, command="INSERT OR IGNORE INTO d1_migrations (name) VALUES ('0058_scan_third_reading.sql')")
+
+
+# ---------------------------------------------------------------------------
+# One report
+
+
+class Stop(Exception):
+    """The budget doesn't allow the next call: the run stops here and resumes next time."""
+
+
+def call_chunk(client, budget, args, have, f, label, model, pdf, first, last, sections, work, say):
+    pdf_b64 = chunk_pdf(pdf, first, last, work)
+    inp = client.messages.count_tokens(model=model, system=INSTRUCTIONS, messages=[{"role": "user", "content": message(pdf_b64, first, last, sections)}]).input_tokens
+    likely = cost(model, inp, 6000 * (last - first + 1))
+    if not budget.allows(likely):
+        raise Stop(f"Stopped before pages {first}-{last} ({label}): {budget.why_not()}. The next run resumes here.")
+    data, i_tok, o_tok = read_chunk(client, model, pdf_b64, first, last, sections)
+    c = cost(model, i_tok, o_tok)
+    budget.spend(model, i_tok, o_tok, c)
+    T.run_sql(args, [
+        "INSERT OR REPLACE INTO networth_scan_chunks (report_id, model, first_page, last_page, reading, input_tokens, output_tokens, cost_cents) VALUES ("
+        + ", ".join(L.lit(v) for v in (f["id"], label, first, last, json.dumps(data), i_tok, o_tok, round(c * 100))) + ");"])
+    say(f"  {label} pages {first}-{last}: {len(data.get('lines', []))} entries, ${c:.2f} (this run ${budget.run_spent:.2f})")
+    return data
+
+
+def process(f, args, client, budget, say, mode):
+    """
+    Read (what's missing, within the budget), compare, settle by the rule, then publish or hold.
+    mode: read (read what's missing, then a third reading of the pages read differently), recheck (no
+    first or second readings; a third only where it's missing, within the budget), publish (no AI calls),
+    diagnose (writes nothing). Returns the outcome: 'published', 'held', 'stopped' or 'skipped'.
+    """
+    say(f"Report: {f['id']} ({f['official_id']}, {f['kind']} {f['year']}, filed {f.get('filed_on')}) {f['url']}")
+    prior = T.d1(args, command=f"SELECT status, settled FROM networth_scans WHERE report_id = {L.lit(f['id'])}")
+    if prior and prior[0]["status"] in ("approved", "rejected"):
+        say(f"  A person already {'confirmed' if prior[0]['status'] == 'approved' else 'took down'} this report: never republished by this rule.")
+        return "skipped"
     work = tempfile.mkdtemp()
     pdf = Path(work) / "report.pdf"
     pdf.write_bytes(T.get(f["url"], timeout=600))
     texts = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True).stdout.split("\f")
     sections = page_sections(texts)
+    if not sections:
+        say("  No asset or liability pages found in the report's own text: left as a link.")
+        return "skipped"
     plan = chunks(sections, args.chunk_pages)
     by_sec = {}
-    for p, s in sections.items():
-        by_sec.setdefault(s, []).append(p)
-    say(f"{len(texts)} pages; reading {len(sections)}: " + "; ".join(f"{s} (pages {min(v)}-{max(v)})" for s, v in by_sec.items()))
-    est_lines = sum(len(re.findall(r"(?m)^\s*\d+(?:\.\d+)*\.?\s{2,}\S", texts[p - 1])) for p in sections)
-
-    if args.mode != "diagnose" and not os.environ.get("ANTHROPIC_API_KEY"):
-        raise SystemExit("ANTHROPIC_API_KEY isn't set: add it under the repository's Settings -> Secrets and variables -> Actions")
+    for p, sname in sections.items():
+        by_sec.setdefault(sname, []).append(p)
     ms = models()
-    if args.mode != "diagnose":
-        import anthropic  # only this tool needs it (pip install anthropic in the workflow)
-        client = anthropic.Anthropic()
-
-    if args.mode == "estimate":
-        total = 0.0
-        for model in ms:
-            inp = 0
-            for first, last in plan:
-                inp += client.messages.count_tokens(model=model, system=INSTRUCTIONS, messages=[{"role": "user", "content": message(chunk_pdf(pdf, first, last, work), first, last, sections)}]).input_tokens
-            out = int(est_lines * OUT_TOKENS_PER_LINE * 1.3)
-            c = cost(model, inp, out)
-            total += c
-            say(f"{model}: {inp:,} input tokens (counted), about {out:,} output tokens ({est_lines:,} lines in the OCR text): about ${c:.2f}")
-        say(f"Estimated total: ${total:.2f} for both readings, in {len(plan)} chunks of up to {args.chunk_pages} pages")
-        return summary(log)
-
-    if args.mode != "diagnose":
-        apply_migrations(args)
-    prior = T.d1(args, command=f"SELECT status FROM networth_scans WHERE report_id = {L.lit(f['id'])}")
-    if prior and prior[0]["status"] in ("approved", "rejected"):
-        say(f"A person already {'confirmed' if prior[0]['status'] == 'approved' else 'took down'} this report on /admin/review/networth/: nothing to do.")
-        return summary(log)
     have = stored_chunks(args, f["id"])
-    spent = sum((r.get("cost_cents") or 0) for r in have.values()) / 100
-    say(f"Already read: {len(have)} of {len(plan) * len(ms)} chunks (${spent:.2f})")
-    if args.mode == "read":
+    try:
+        if mode == "read":
+            for model in ms:
+                for first, last in plan:
+                    if (model, first) in have and not empty_beside(have, ms, model, first):
+                        continue
+                    retry = (model, first) in have
+                    data = call_chunk(client, budget, args, have, f, model, model, pdf, first, last, sections, work, say)
+                    if retry:
+                        data["retry"] = 1  # read again once because the first answer was empty
+                        T.run_sql(args, [f"UPDATE networth_scan_chunks SET reading = {L.lit(json.dumps(data))} WHERE report_id = {L.lit(f['id'])} AND model = {L.lit(model)} AND first_page = {int(first)};"])
+                    have[(model, first)] = {"reading": json.dumps(data)}
+        if any((m, first) not in have for m in ms for first, _ in plan):
+            say("  Not every chunk is read yet: nothing to compare.")
+            return "stopped" if mode == "read" else "skipped"
+        readings = []
         for model in ms:
+            lines, grp = [], {}
             for first, last in plan:
-                if (model, first) in have and not empty_beside(have, ms, model, first):
-                    continue
-                # Stop before a call that could go past the cap (input counted, output at its likely size).
-                pdf_b64 = chunk_pdf(pdf, first, last, work)
-                inp = client.messages.count_tokens(model=model, system=INSTRUCTIONS, messages=[{"role": "user", "content": message(pdf_b64, first, last, sections)}]).input_tokens
-                likely = cost(model, inp, 6000 * (last - first + 1))
-                if spent + likely > args.max_dollars:
-                    say(f"Stopped before pages {first}-{last} ({model}): ${spent:.2f} spent, the cap is ${args.max_dollars:.2f}. Run again to resume.")
-                    return summary(log)
-                retry = (model, first) in have
-                data, i_tok, o_tok = read_chunk(client, model, pdf_b64, first, last, sections)
-                if retry:
-                    data["retry"] = 1  # read again once because the first answer was empty
-                c = cost(model, i_tok, o_tok)
-                spent += c
-                T.run_sql(args, [
-                    "INSERT OR REPLACE INTO networth_scan_chunks (report_id, model, first_page, last_page, reading, input_tokens, output_tokens, cost_cents) VALUES ("
-                    + ", ".join(L.lit(v) for v in (f["id"], model, first, last, json.dumps(data), i_tok, o_tok, round(c * 100))) + ");"])
-                have[(model, first)] = {"model": model, "first_page": first, "last_page": last, "reading": json.dumps(data)}
-                say(f"  {model} pages {first}-{last}: {len(data.get('lines', []))} entries, ${c:.2f} (total ${spent:.2f})")
-    if any((m, first) not in have for m in ms for first, _ in plan):
-        say("Not every chunk is read yet: nothing to compare.")
-        return summary(log)
-
-    readings = []
-    for model in ms:
-        lines, grp = [], {}
-        for first, last in plan:
-            lines += parse_lines(json.loads(have[(model, first)]["reading"]).get("lines", []), sections, first, last, grp)
-        readings.append(lines)
-    cmp = N.compare_readings(*readings)
-    # The third reading: only the pages with lines read differently.
-    tplan = chunks({d["page"] for d in cmp["disagreements"]}, args.chunk_pages)
-    if args.mode == "tiebreak":
-        for first, last in tplan:
-            if (TIEBREAK_LABEL, first) in have:
-                continue
-            pdf_b64 = chunk_pdf(pdf, first, last, work)
-            inp = client.messages.count_tokens(model=TIEBREAK_MODEL, system=INSTRUCTIONS, messages=[{"role": "user", "content": message(pdf_b64, first, last, sections)}]).input_tokens
-            likely = cost(TIEBREAK_MODEL, inp, 6000 * (last - first + 1))
-            if spent + likely > args.max_dollars:
-                say(f"Stopped before the third reading of pages {first}-{last}: ${spent:.2f} spent, the cap is ${args.max_dollars:.2f}. Run again to resume.")
-                return summary(log)
-            data, i_tok, o_tok = read_chunk(client, TIEBREAK_MODEL, pdf_b64, first, last, sections)
-            c = cost(TIEBREAK_MODEL, i_tok, o_tok)
-            spent += c
-            T.run_sql(args, [
-                "INSERT OR REPLACE INTO networth_scan_chunks (report_id, model, first_page, last_page, reading, input_tokens, output_tokens, cost_cents) VALUES ("
-                + ", ".join(L.lit(v) for v in (f["id"], TIEBREAK_LABEL, first, last, json.dumps(data), i_tok, o_tok, round(c * 100))) + ");"])
-            have[(TIEBREAK_LABEL, first)] = {"reading": json.dumps(data)}
-            say(f"  third reading ({TIEBREAK_MODEL}) pages {first}-{last}: {len(data.get('lines', []))} entries, ${c:.2f} (total ${spent:.2f})")
+                lines += parse_lines(json.loads(have[(model, first)]["reading"]).get("lines", []), sections, first, last, grp)
+            readings.append(lines)
+        cmp = N.compare_readings(*readings)
+        if mode == "diagnose":
+            diagnose(cmp, readings, texts, [])
+            return "skipped"
+        settled = json.loads(prior[0]["settled"]) if prior and prior[0].get("settled") else {}
+        # The third reading: only the pages with lines still read differently. Automatic, within the budget.
+        open_pages = {d["page"] for d in cmp["disagreements"] if settled.get(d["key"]) not in ("a", "b")}
+        tplan = chunks(open_pages, args.chunk_pages)
+        if mode in ("read", "recheck") and client is not None:
+            for first, last in tplan:
+                if (TIEBREAK_LABEL, first) not in have:
+                    data = call_chunk(client, budget, args, have, f, TIEBREAK_LABEL, TIEBREAK_MODEL, pdf, first, last, sections, work, say)
+                    have[(TIEBREAK_LABEL, first)] = {"reading": json.dumps(data)}
+    except Stop as e:
+        say(f"  {e}")
+        if mode == "read" and not all((m, first) in have for m in ms for first, _ in plan):
+            return "stopped"
+        stopped = str(e)
+    else:
+        stopped = None
     third = None
     if tplan and all((TIEBREAK_LABEL, first) in have for first, _ in tplan):
         third, grp = [], {}
         for first, last in tplan:
             third += parse_lines(json.loads(have[(TIEBREAK_LABEL, first)]["reading"]).get("lines", []), sections, first, last, grp)
-    if args.mode == "diagnose":
-        return diagnose(cmp, readings, texts, log)
-    settled = {}
-    try:
-        row = T.d1(args, command=f"SELECT settled, reviewed_by, status FROM networth_scans WHERE report_id = {L.lit(f['id'])}")
-        if row and row[0]["settled"]:
-            settled = json.loads(row[0]["settled"])
-    except SystemExit:
-        pass
-    lines, open_dis = list(cmp["lines"]), []
-    for d in cmp["disagreements"]:
-        choice = settled.get(d["key"])
-        if choice in ("a", "b"):
-            # A person picked the reading that matches the scan; a side with no
-            # such line means the line isn't on the page.
-            if isinstance(d.get(choice), dict):
-                lines.append({**d[choice], "idx": d["idx"], "unsure": False})
-        else:
-            open_dis.append(d)
-    # Lines the third reading settles: it agrees exactly with one reading and
-    # not the other. These don't count as a person's check.
-    by_third = N.tiebreak(open_dis, third) if third is not None else {}
-    if by_third:
-        kept = []
-        for d in open_dis:
-            choice = by_third.get(d["key"])
-            if choice is None:
-                kept.append(d)
-            elif isinstance(d.get(choice), dict):
-                lines.append({**d[choice], "idx": d["idx"], "unsure": False})
-        open_dis = kept
-    lines.sort(key=lambda x: (x["page"], x["idx"]))
+    return settle_and_store(f, args, cmp, third, settled, texts, sections, by_sec, ms, say, stopped)
+
+
+def settle_and_store(f, args, cmp, third, settled, texts, sections, by_sec, ms, say, stopped=None):
+    page_text = {p: texts[p - 1] for p in sections}
+    rule = N.settle_lines(cmp, third, settled, page_text)
+    lines, open_dis, counts = rule["lines"], rule["open"], rule["counts"]
     problems = []
-    if by_third:
-        problems.append({"kind": "look", "text": f"{len(by_third)} lines the first two readings differed on were settled by a third reading ({TIEBREAK_MODEL}): two of the three agree exactly."})
-    misses = N.ocr_misses(lines, {p: texts[p - 1] for p in sections})
-    # Published without a person only when the page's own text backs every value.
+    if counts["third"]:
+        problems.append({"kind": "look", "text": f"{counts['third']} lines the first two readings differed on were settled by a third reading ({TIEBREAK_MODEL}): two of the three agree exactly and every value is in the page's OCR text."})
+    if rule["ocr_held"]:
+        problems.append({"kind": "look", "text": f"{len(rule['ocr_held'])} lines a third reading agreed on are held: the value isn't in the page's OCR text, for example page {rule['ocr_held'][0][0]}: {rule['ocr_held'][0][1]}."})
+    # Lines both readings agreed on: published without a person only when the page's own text backs every value (as before).
+    agreed = [x for x in lines if x.get("how") == "agreed"]
+    misses = N.ocr_misses(agreed, page_text)
     if misses and not settled:
-        problems.append({"kind": "block", "text": f"{len(misses)} of {len(lines)} agreed values aren't in the pages' OCR text, for example page {misses[0][0]}: {misses[0][1]}. Held for a person."})
+        problems.append({"kind": "block", "text": f"{len(misses)} of {len(agreed)} agreed values aren't in the pages' OCR text, for example page {misses[0][0]}: {misses[0][1]}. Held for a person."})
     elif misses:
         problems.append({"kind": "look", "text": f"{len(misses)} agreed values aren't in the page's OCR text, for example page {misses[0][0]}: {misses[0][1]}"})
-    if by_third and not settled:
-        problems.append({"kind": "block", "text": f"{len(by_third)} lines were settled only by a third reading, not by both readings agreeing. Held for a person."})
+    if open_dis and third is None:
+        problems.append({"kind": "look", "text": f"{len(open_dis)} lines read differently are waiting for a third reading{f' ({stopped})' if stopped else ''}."})
     total_lines = len(lines) + len(open_dis)
-    say(f"Compared: {len(cmp['lines'])} lines agreed, {len(cmp['disagreements'])} not ({len(open_dis)} still open after a person's choices)")
+    say(f"  Lines: {counts['agreed']} agreed by both readings (a), {counts['third']} settled by a third reading (b), {counts['person']} by a person, {counts['held']} held")
     summ, read_err = None, None
     if not open_dis:
         try:
-            summ = N.summarize(N.report_from_lines(lines))
+            summ = N.summarize(N.report_from_lines([{k: v for k, v in x.items() if k != "how"} for x in lines]))
         except N.Unreadable as e:
             read_err = str(e)
             problems.append({"kind": "block", "text": read_err})
     publish = summ is not None and not any(p["kind"] == "block" for p in problems)
     checked = bool(settled) and publish
     status = "approved" if checked else "agreed" if publish else "disagree"
-    if args.mode == "publish" and not settled and status != "agreed":
-        say("Nothing to publish.")
     # A share of the reports published without a person go to the spot-check queue; nothing waits on it.
-    spot = 1 if status == "agreed" and random.random() < float(os.environ.get("SPOT_CHECK_RATE", "0.1")) else 0
-    pages_json = json.dumps({s: [min(v), max(v)] for s, v in by_sec.items()})
+    rate = float(os.environ.get("SPOT_CHECK_RATE_TIEBREAK" if counts["third"] else "SPOT_CHECK_RATE", "0.2" if counts["third"] else "0.1"))
+    spot = 1 if status == "agreed" and random.random() < rate else 0
+    pages_json = json.dumps({sname: [min(v), max(v)] for sname, v in by_sec.items()})
+    spent_cents = sum((r.get("cost_cents") or 0) for r in stored_chunks(args, f["id"]).values())
     stmts = [
         # The lines and the open disagreements go in their own rows (one JSON
         # column ran past D1's 100 KB statement limit); networth_scans keeps
         # only the keys of the lines still open.
-        "INSERT INTO networth_scans (report_id, official_id, report_url, year, status, pages, lines_total, disagreements, reading, problems, models, cost_cents, spot_check, read_at) VALUES ("
-        + ", ".join(L.lit(v) for v in (f["id"], f["official_id"], f["url"], f["year"], status, pages_json, total_lines, json.dumps([d["key"] for d in open_dis]), "[]", json.dumps(problems), ", ".join(ms), round(spent * 100), spot))
-        + ", datetime('now')) ON CONFLICT(report_id) DO UPDATE SET status = excluded.status, pages = excluded.pages, lines_total = excluded.lines_total, disagreements = excluded.disagreements, reading = excluded.reading, problems = excluded.problems, models = excluded.models, cost_cents = excluded.cost_cents, read_at = excluded.read_at;",
+        "INSERT INTO networth_scans (report_id, official_id, report_url, year, status, pages, lines_total, disagreements, reading, problems, models, cost_cents, spot_check, lines_agreed, lines_third, lines_held, read_at) VALUES ("
+        + ", ".join(L.lit(v) for v in (f["id"], f["official_id"], f["url"], f["year"], status, pages_json, total_lines, json.dumps([d["key"] for d in open_dis]), "[]", json.dumps(problems), ", ".join(ms), spent_cents, spot, counts["agreed"], counts["third"], counts["held"]))
+        + ", datetime('now')) ON CONFLICT(report_id) DO UPDATE SET status = excluded.status, pages = excluded.pages, lines_total = excluded.lines_total, disagreements = excluded.disagreements, reading = excluded.reading, problems = excluded.problems, models = excluded.models, cost_cents = excluded.cost_cents,"
+        " spot_check = CASE WHEN networth_scans.status = excluded.status THEN networth_scans.spot_check ELSE excluded.spot_check END, lines_agreed = excluded.lines_agreed, lines_third = excluded.lines_third, lines_held = excluded.lines_held, read_at = excluded.read_at;",
         *storage_sql(f["id"], lines, open_dis),
     ]
     if publish:
-        rec = {**f, "kind": f["kind"]}
-        sql = L.row_sql(rec, "read", None, "ai", summ, L.before_office(rec, {}, {}))
-        stmts.append(sql)
-        say(f"Published: {summ['assets']} assets, {summ['liabilities']} liabilities; {N.fmt_money(summ['low'])} to {N.fmt_money(summ['high'])}{' or more' if summ['high_open'] else ''}"
-            f"{' (checked by a person)' if checked else ' (read by AI, auto-checked)'}{'; picked for a spot check' if spot else ''}")
+        # The record keeps OGE's own link (an uploaded copy is only what was read).
+        rec = {**f, "kind": f["kind"], "url": f.get("report_url") or f["url"]}
+        stmts.append(L.row_sql(rec, "read", None, "ai", summ, L.before_office(rec, {}, {})))
+        say(f"  Published: {summ['assets']} assets, {summ['liabilities']} liabilities; {N.fmt_money(summ['low'])} to {N.fmt_money(summ['high'])}{' or more' if summ['high_open'] else ''}"
+            f"{' (checked by a person)' if checked else ' (read by AI, settled by a third reading)' if counts['third'] else ' (read by AI, auto-checked)'}{'; picked for a spot check' if spot else ''}")
     else:
         reason = read_err or (f"Read by AI: {len(open_dis)} lines read differently; waiting for a person" if open_dis else "Read by AI: held for a person (a check didn't pass)")
-        stmts.append(L.row_sql(f, "scan", reason[:300], None, None, 0))
-        say(f"Held: {reason}")
+        stmts.append(L.row_sql({**f, "url": f.get("report_url") or f["url"]}, "scan", reason[:300], None, None, 0))
+        say(f"  Held: {reason}")
     for p in problems:
-        say(f"  {p['kind']}: {p['text']}")
+        say(f"    {p['kind']}: {p['text']}")
     T.run_sql(args, stmts)
+    return "published" if publish else "held"
+
+
+def estimate(f, args, client, say):
+    """Counts one report's input tokens (free) and estimates both readings' cost; spends nothing. -> dollars, pages."""
+    work = tempfile.mkdtemp()
+    pdf = Path(work) / "report.pdf"
+    pdf.write_bytes(T.get(f["url"], timeout=600))
+    texts = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True).stdout.split("\f")
+    sections = page_sections(texts)
+    if not sections:
+        say(f"  {f['id']}: no asset or liability pages found in its text ({len(texts)} pages): can't be estimated or read this way")
+        return 0.0, 0
+    plan = chunks(sections, args.chunk_pages)
+    est_lines = sum(len(re.findall(r"(?m)^\s*\d+(?:\.\d+)*\.?\s{2,}\S", texts[p - 1])) for p in sections)
+    have = stored_chunks(args, f["id"])
+    total = 0.0
+    for model in models():
+        inp = 0
+        for first, last in plan:
+            if (model, first) in have:
+                continue
+            inp += client.messages.count_tokens(model=model, system=INSTRUCTIONS, messages=[{"role": "user", "content": message(chunk_pdf(pdf, first, last, work), first, last, sections)}]).input_tokens
+        total += cost(model, inp, int(est_lines * OUT_TOKENS_PER_LINE * 1.3)) if inp else 0.0
+    return total, len(sections)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--mode", choices=("estimate", "read", "tiebreak", "publish", "diagnose", "backlog", "recheck"), default="estimate")
+    ap.add_argument("--report-id", default="", help="a networth_reports id; default: the President's newest annual report")
+    ap.add_argument("--max-dollars", type=float, default=15.0)
+    ap.add_argument("--monthly-dollars", type=float, default=None, help="the month's cap (NETWORTH_SCAN_MONTHLY_DOLLARS); 0 spends nothing")
+    ap.add_argument("--estimate-only", action="store_true", help="backlog: list and estimate, spend nothing")
+    ap.add_argument("--chunk-pages", type=int, default=6)
+    ap.add_argument("--database", default="pillory")
+    args = ap.parse_args()
+    log = []
+    say = lambda s: (print(s, flush=True), log.append(s))
+    needs_ai = args.mode not in ("diagnose", "publish")
+    if needs_ai and not os.environ.get("ANTHROPIC_API_KEY"):
+        raise SystemExit("ANTHROPIC_API_KEY isn't set: add it under the repository's Settings -> Secrets and variables -> Actions")
+    client = None
+    if needs_ai:
+        import anthropic  # only this tool needs it (pip install anthropic in the workflow)
+        client = anthropic.Anthropic()
+    if args.mode != "diagnose":
+        ensure_schema(args)
+
+    if args.mode == "backlog":
+        return run_backlog(args, client, say, log)
+
+    f = find_report(args)
+    if args.mode == "estimate":
+        c, pages = estimate(f, args, client, say)
+        say(f"{f['id']}: {pages} pages to read; estimated ${c:.2f} for both readings (a third reading of any pages read differently comes on top)")
+        return summary(log)
+    # One report by hand: max_dollars, and the month's cap when one is set (0 turns the daily job off, not hand runs).
+    budget = Budget(args, args.max_dollars, args.monthly_dollars if args.monthly_dollars and args.monthly_dollars > 0 else None)
+    mode = {"tiebreak": "recheck"}.get(args.mode, args.mode)
+    process(f, args, client, budget, say, mode)
+    return summary(log)
+
+
+def run_backlog(args, client, say, log):
+    """
+    The daily job: first every held report re-checked under the current rule (third readings that exist
+    are used; missing ones are read within the budget), then the waiting reports in order, until the
+    month's spend reaches its cap. --estimate-only lists them with page counts and estimated cost.
+    """
+    items = backlog(args)
+    readable = [r for r in items if r["readable"]]
+    say(f"Scanned annual reports waiting: {len(items)} ({sum(1 for r in items if r['tier'] == 0)} held for a person, "
+        f"{sum(1 for r in items if r['tier'] == 1)} current officials' newest, {sum(1 for r in items if r['tier'] == 2)} their older reports, "
+        f"{sum(1 for r in items if r['tier'] == 3)} former officials'); {len(items) - len(readable)} need a form reader that doesn't exist yet "
+        + ", ".join(f"{k}: {sum(1 for r in items if r['source'] == k and not r['readable'])}" for k in sorted({r['source'] for r in items if not r['readable']})))
+    if args.estimate_only:
+        total, cum = 0.0, []
+        for r in readable:
+            c, pages = estimate(r, args, client, say)
+            total += c
+            say(f"  {r['tier']}. {r['id']} ({r['official_id']}, {r['year']}): {pages} pages, about ${c:.2f}; ${total:.2f} so far")
+        say(f"Estimated cost to read every readable report waiting, in this order: ${total:.2f} (third readings come on top, for pages read differently). Spent nothing.")
+        return summary(log)
+    cap = args.monthly_dollars if args.monthly_dollars is not None else float(os.environ.get("NETWORTH_SCAN_MONTHLY_DOLLARS") or 0)
+    budget = Budget(args, args.max_dollars, cap)
+    say(f"This month: ${budget.month_spent:.2f} of ${cap:.2f} (NETWORTH_SCAN_MONTHLY_DOLLARS){'; reading is off' if cap <= 0 else ''}")
+    out = {}
+    for r in readable:
+        mode = "recheck" if r["tier"] == 0 else "read"
+        if mode == "read" and not budget.allows(0.01):
+            say(f"Stopped: {budget.why_not()}.")
+            break
+        f = {**r, "url": r["url"], "report_url": r["report_url"]}
+        try:
+            res = process(f, args, client, budget, say, mode)
+        except Exception as e:  # noqa: BLE001  one report's failure doesn't stop the rest
+            res = "failed"
+            say(f"  failed: {str(e)[:300]}")
+        out[res] = out.get(res, 0) + 1
+        if res == "stopped":
+            break
+    say(f"Done: {', '.join(f'{v} {k}' for k, v in out.items()) or 'nothing to do'}; spent ${budget.run_spent:.2f} this run, ${budget.month_spent:.2f} this month.")
     return summary(log)
 
 
