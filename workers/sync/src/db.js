@@ -146,9 +146,10 @@ const ALREADY_APPLIED = {
   // Its ALTERs can't run twice; the last column there means the whole migration was applied.
   "0055_committee_catchup.sql": (db) => hasColumn(db, "state_campaign_committees", "office"),
   // Its ALTERs can't run twice; the last column there means the whole migration was applied.
-  // Its ALTERs can't run twice; tools/networth_scan.py may add them first. The last column there means the whole migration was applied.
-  "0058_scan_third_reading.sql": (db) => hasColumn(db, "trades", "settled"),
   "0056_committee_transfers.sql": (db) => hasColumn(db, "official_committees", "transfers_own_campaign"),
+  // Its ALTERs can't run twice; tools/networth_scan.py may add some first. The last column there means the whole
+  // migration was applied (and ensureSchema skips any one column already added).
+  "0058_scan_third_reading.sql": (db) => hasColumn(db, "trades", "settled"),
 };
 
 function statements(sql) {
@@ -179,8 +180,16 @@ export async function ensureSchema(db) {
       await db.prepare("INSERT OR IGNORE INTO d1_migrations (name) VALUES (?)").bind(name).run();
       continue;
     }
+    // "ALTER TABLE t ADD COLUMN c" can't run twice, and a loader in GitHub Actions may have added the column
+    // first (tools/networth_scan.py does for 0058): such a statement is skipped when the column is there.
+    const todo = [];
+    for (const q of statements(sql)) {
+      const m = /^ALTER TABLE (\w+) ADD COLUMN (\w+)/i.exec(q);
+      if (m && (await hasColumn(db, m[1], m[2]))) continue;
+      todo.push(q);
+    }
     await db.batch([
-      ...statements(sql).map((q) => db.prepare(q)),
+      ...todo.map((q) => db.prepare(q)),
       db.prepare("INSERT OR IGNORE INTO d1_migrations (name) VALUES (?)").bind(name),
     ]);
   }
