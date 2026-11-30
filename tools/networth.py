@@ -911,26 +911,130 @@ def report_from_lines(lines):
     return {"assets": assets, "liabilities": liabs}
 
 
+def third_lines(disagreements, third):
+    """
+    The third reading's own line for each line read differently, to show beside the first two on
+    /admin/review/networth/: {key: line} when it has exactly one line with that section and number,
+    {key: None} when it has none (it reads the line as not there). Keys with more than one match are
+    left out. No third reading: {}.
+    """
+    if third is None:
+        return {}
+    by = {}
+    for t in third:
+        by.setdefault((t["page"], t["sec"].strip().upper(), _num(t)), []).append(t)
+    out = {}
+    for d in disagreements:
+        keys = {(d["page"], x["sec"].strip().upper(), _num(x)) for x in (d.get("a"), d.get("b")) if x}
+        ts = [t for k in keys for t in by.get(k, [])]
+        if len(ts) <= 1:
+            out[d["key"]] = ts[0] if ts else None
+    return out
+
+
+def suggest(d, t, third_read=True):
+    """
+    Which of the first two readings the third agrees with, for the review page's "Suggested": "a" or
+    "b" (two of three readings agree on it), or None when no two agree. A line both of the first two
+    read the same (held because its value isn't in the OCR text) suggests "a". `t` is the third
+    reading's line (None: it reads the line as not there); third_read False: no third reading yet.
+    """
+    a, b = d.get("a"), d.get("b")
+    if a is not None and b is not None and _same_line(a, b):
+        return "a"
+    if not third_read:
+        return None
+    if t is None:
+        if a is None and b is not None:
+            return "a"
+        if b is None and a is not None:
+            return "b"
+        return None
+    ta = a is not None and _same_line(t, a)
+    tb = b is not None and _same_line(t, b)
+    return "a" if ta and not tb else "b" if tb and not ta else None
+
+
+def find_row(words, page_w, line):
+    """
+    Where one line sits on a scanned page, from the page's OCR words (pdftotext -bbox: [(x0, y0, x1, y1,
+    text)], in points): -> {top, bottom, label} or None when it can't be told apart. The row is the one
+    whose left-column number is the line's number (and, when more than one is, whose band shows the line's
+    dollar values); the band runs to the next numbered row (at most four text lines, for a description that
+    wraps). The label is the row's own words from the scan, the number and the value columns left out.
+    """
+    n = _num(line)
+    nums = [re.sub(r"[^0-9]", "", x) for x in re.findall(r"\$[\d,]+", _norm_value(line.get("v")))]
+    left = [w for w in words if w[0] < page_w * 0.25]
+    numbered = lambda t: re.fullmatch(r"\d+(\.\d+)*\.?", t.strip()) is not None
+    cands = [w for w in left if n and w[4].strip().rstrip(".") == n]
+
+    def band(c):
+        h = max(c[3] - c[1], 6)
+        below = sorted(w[1] for w in left if numbered(w[4]) and w[1] > c[3] + 1 and w is not c)
+        bottom = min(below[0] - 1 if below else c[3] + 4 * h, c[3] + 4 * h)
+        return c[1] - 0.6 * h, max(bottom, c[3] + 0.6 * h)
+
+    def text_in(top, bottom):
+        return [w for w in words if top <= (w[1] + w[3]) / 2 <= bottom]
+
+    def shows_values(top, bottom):
+        squashed = re.sub(r"[^0-9]", "", " ".join(w[4] for w in text_in(top, bottom)))
+        return all(x in squashed for x in nums) if nums else False
+
+    if len(cands) > 1:
+        cands = [c for c in cands if shows_values(*band(c))]
+    if len(cands) != 1:
+        return None
+    top, bottom = band(cands[0])
+    inside = [w for w in text_in(top, bottom) if w is not cands[0]]
+    # The value column starts at the band's first dollar figure ("Over …" / "None (or less …)" too).
+    value_x = min((w[0] for w in inside if "$" in w[4] or w[4].strip().lower() in ("over", "none")), default=page_w)
+    label = [w[4].strip() for w in sorted(inside, key=lambda w: (round(w[1] / 4), w[0]))
+             if w[2] <= value_x and w[4].strip().strip(".").upper() not in ("N/A", "YES", "NO")]
+    span = text_in(top, bottom)
+    left = max(min(w[0] for w in span) - 8, 0)
+    # The picture ends at the line's value (the income columns after it aren't what's compared), when it's found.
+    value_words = [w for w in span if nums and re.sub(r"[^0-9]", "", w[4]) in nums and re.sub(r"[^0-9]", "", w[4])]
+    right = min((max(w[2] for w in value_words) if value_words else max(w[2] for w in span)) + 8, page_w)
+    return {"top": top, "bottom": bottom, "left": left, "right": right, "label": re.sub(r"\s+", " ", " ".join(label)).strip()[:200]}
+
+
 def settle_lines(cmp, third, person, page_text):
     """
     The publishing rule for a scanned report's lines (docs/funding.md, "Net worth"). A line settles when:
-      (a) both readings agree exactly (compare_readings), or
+      (a) both readings agree exactly (compare_readings) and every dollar value on it is in the page's own
+          OCR text, or
       (b) the first two differ, a third reading agrees exactly with one of them (tiebreak()), and every
           dollar value on that line is in the page's own OCR text (ocr_misses()); or
-      a person chose a reading on /admin/review/networth/ (`person`: {key: "a" | "b"}), which wins.
-    A (b) line that agrees on a line not being there settles with nothing to check. Everything else stays
-    open for a person. The report's own checks (report_from_lines, the OCR check of (a) lines) run after.
+      a person chose a reading on /admin/review/networth/ (`person`: {key: "a" | "b" | "c"}, "c" the third
+      reading), which wins; "x" ("Can't tell") leaves the line open.
+    A line both readings agree on whose value the OCR text doesn't show is held as its own line
+    (key "ocr:p<page>.<idx>", a and b the same) for a person to compare with the scan. A (b) line that
+    agrees on a line not being there settles with nothing to check. Everything else stays open for a
+    person. The report's own checks (report_from_lines) run after.
     -> {lines, open, counts: {agreed, third, person, held}, third_keys, ocr_held: [(page, value)]}
     """
-    lines = [dict(x, how="agreed") for x in cmp["lines"]]
-    open_, counts = [], {"agreed": len(cmp["lines"]), "third": 0, "person": 0, "held": 0}
+    person = person or {}
+    thirds = third_lines(cmp["disagreements"], third)
+    lines, ocr_open = [], []
+    for x in cmp["lines"]:
+        key = f"ocr:p{x['page']}.{x['idx']}"
+        if not ocr_misses([x], page_text):
+            lines.append(dict(x, how="agreed"))
+        elif person.get(key) in ("a", "b", "c"):
+            lines.append(dict(x, how="person"))
+        else:
+            ocr_open.append({"key": key, "page": x["page"], "idx": x["idx"], "a": x, "b": x, "kind": "ocr"})
+    open_, counts = [], {"agreed": sum(1 for x in lines if x["how"] == "agreed"), "third": 0, "person": sum(1 for x in lines if x["how"] == "person"), "held": 0}
     for d in cmp["disagreements"]:
-        choice = (person or {}).get(d["key"])
-        if choice in ("a", "b"):
+        choice = person.get(d["key"])
+        if choice in ("a", "b") or (choice == "c" and d["key"] in thirds):
             counts["person"] += 1
+            x = thirds[d["key"]] if choice == "c" else d.get(choice)
             # A side with no such line means the line isn't on the page.
-            if isinstance(d.get(choice), dict):
-                lines.append({**d[choice], "idx": d["idx"], "unsure": False, "how": "person"})
+            if isinstance(x, dict):
+                lines.append({**x, "page": d["page"], "idx": d["idx"], "unsure": False, "how": "person"})
         else:
             open_.append(d)
     by_third = tiebreak(open_, third) if third is not None else {}
@@ -955,9 +1059,13 @@ def settle_lines(cmp, third, person, page_text):
         counts["third"] += 1
         third_keys.append(d["key"])
         lines.append(cand)
+    for d in kept:
+        d.setdefault("kind", "differ")
+    kept += ocr_open
+    kept.sort(key=lambda d: (d["page"], d["idx"]))
     counts["held"] = len(kept)
     lines.sort(key=lambda x: (x["page"], x["idx"]))
-    return {"lines": lines, "open": kept, "counts": counts, "third_keys": third_keys, "ocr_held": ocr_held}
+    return {"lines": lines, "open": kept, "counts": counts, "third_keys": third_keys, "ocr_held": ocr_held, "thirds": thirds}
 
 
 def ocr_misses(lines, page_text):
