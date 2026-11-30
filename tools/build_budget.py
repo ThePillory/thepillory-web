@@ -61,10 +61,13 @@ def norm(s):
 # ---------------------------------------------------------------------------
 # Finding the files
 
+SUBPAGE = re.compile(r"https?://www\.whitehouse\.gov/(?:omb|briefing-room|wp-content)[^\"'#?\s<>]*?budget[^\"'#?\s<>]*", re.I)
+
+
 def pages():
-    """The budget index and each recent budget's page."""
+    """The budget index, each recent budget's page by its usual address, and every budget page the index links to."""
     this = datetime.date.today().year
-    out = [BUDGET_INDEX]
+    out = [BUDGET_INDEX, bh.OMB_PAGE]
     for y in range(this + 2, this - 4, -1):
         out.append(f"{BUDGET_INDEX}budget-fy{y}/")
     return out
@@ -79,12 +82,23 @@ def find_links():
     """{ 'outlays': [(edition, url)], 'receipts': [...] } from the budget pages, newest edition first."""
     found = {"outlays": {}, "receipts": {}}
     tried = []
-    for page in pages():
+    queue = pages()
+    seen = set()
+    while queue and len(seen) < 40:
+        page = queue.pop(0)
+        if page in seen:
+            continue
+        seen.add(page)
         try:
-            html = bh.fetch(page)
+            html = bh.fetch(page).replace("\\/", "/")
         except Exception as e:  # noqa: BLE001
             tried.append(f"{page}: {e}")
             continue
+        # The index's own links to budget pages, one level down (the addresses change from year to year).
+        if page in (BUDGET_INDEX, bh.OMB_PAGE):
+            subs = sorted({m.group(0).rstrip("/") + "/" for m in SUBPAGE.finditer(html) if not m.group(0).lower().endswith((".pdf", ".xlsx", ".csv", ".xls", ".zip"))})
+            tried.append(f"{page}: links to {len(subs)} budget pages: {subs[:25]}")
+            queue.extend(u for u in subs if u not in seen)
         py = edition_of(page)
         for m in LINK.finditer(html):
             url, kind = m.group(0), m.group(1).lower()
