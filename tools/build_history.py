@@ -43,6 +43,7 @@ import csv
 import html
 import io
 import json
+import os
 import re
 import subprocess
 import sys
@@ -70,6 +71,8 @@ GOVERNORS = "https://governors.library.ca.gov/list.html"
 DOF_CHARTS = "https://dof.ca.gov/budget/historical-budget-information/summary-schedules-and-historical-charts/"
 HOUSE_PARTY = "https://history.house.gov/Institution/Party-Divisions/Party-Divisions/"
 SENATE_PARTY = "https://www.senate.gov/history/partydiv.htm"
+# Where this run's "a source refused us" note goes (not committed): the workflow writes it to D1.
+REFUSED_FILE = os.environ.get("HISTORY_REFUSED_FILE", str(ROOT / "history-refused.json"))
 RELFILES = "https://www2.census.gov/geo/relfiles/"
 
 STATES = {
@@ -606,11 +609,15 @@ def census_households():
     return hh
 
 
-def party_control():
-    """Majority party of each chamber, by Congress, as the House and Senate historians list it."""
+def archived(url):
+    """The Internet Archive's newest saved copy of a page, as it was saved (the id_ form: no archive toolbar)."""
+    return f"https://web.archive.org/web/2id_/{url}"
+
+
+def parse_house(t):
+    """The House historian's party divisions table -> {congress: {years, democrats, republicans, majority}} (102nd on)."""
     house = {}
-    t = text_of(fetch(HOUSE_PARTY))
-    for m in re.finditer(r"(\d{3})(?:st|nd|rd|th) \((\d{4})[–-](\d{4})\) 435((?: \d+)+)", t):
+    for m in re.finditer(r"(\d{3})(?:st|nd|rd|th) \((\d{4})[–-](\d{4})\) 435((?: \d+\b)+)", t):
         c = int(m.group(1))
         if c >= 102:
             ns = [int(x) for x in m.group(4).split()]
@@ -622,21 +629,90 @@ def party_control():
                 continue
             d, r = pair
             house[c] = {"years": [int(m.group(2)), int(m.group(3))], "democrats": d, "republicans": r, "majority": "Democrats" if d > r else "Republicans"}
+    return house
+
+
+def parse_senate(t):
+    """The Senate historian's party division page -> {congress: {years, majority, majorities, text}} (102nd on)."""
     senate = {}
-    t = text_of(fetch(SENATE_PARTY))
     for m in re.finditer(r"(\d{3})(?:st|nd|rd|th) Congress \((\d{4})[–-](\d{4})\)(.{0,3000}?)(?=-{10,}|\d{3}(?:st|nd|rd|th) Congress \(|$)", t):
         c = int(m.group(1))
         if c >= 102:
             body = re.sub(r"\s+", " ", m.group(4)).strip()
             maj = re.findall(r"Majority Party(?: \([^)]*\))?: (Democrats|Republicans)", body)
             senate[c] = {"years": [int(m.group(2)), int(m.group(3))], "majority": maj[0] if len(set(maj)) == 1 else None, "majorities": maj, "text": body[:600]}
+    return senate
+
+
+def why(e):
+    """A short reason a page couldn't be read: '403 from history.house.gov', 'timed out', …"""
+    if isinstance(e, urllib.error.HTTPError):
+        return f"{e.code} from {urllib.parse.urlparse(e.url or '').netloc or 'the site'}"
+    return re.sub(r"\s+", " ", f"{type(e).__name__}: {e}")[:160]
+
+
+def same_counts(new, old, fields):
+    """True when every Congress both readings have reads the same (the archived copy must match the last good read)."""
+    new = {str(k): v for k, v in new.items()}
+    old = {str(k): v for k, v in old.items()}
+    return all(all(new[c].get(f) == old[c].get(f) for f in fields) for c in set(new) & set(old))
+
+
+def read_chamber(name, sources, parse, previous, previous_at, fields, fetcher, today):
+    """
+    One chamber's party divisions: the first source that answers and reads (the historian's page, then the
+    Internet Archive's copy of it, only when its counts agree with the last good read). When none does, the
+    last good read from data/history/finances.json is kept, with a note and a refusal for source health;
+    with no earlier copy, the build stops. -> (rows, read_at, source, refused | None)
+    """
+    tried, answered = [], False
+    for url in sources:
+        try:
+            rows = parse(text_of(fetcher(url)))
+        except Exception as e:  # noqa: BLE001  a 403, 404 or timeout: try the next source
+            tried.append((url, why(e)))
+            continue
+        answered = True
+        if not rows:
+            tried.append((url, "no Congresses read from the page"))
+            continue
+        if url != sources[0] and previous and not same_counts(rows, previous, fields):
+            tried.append((url, "the archived copy's counts differ from the last good read"))
+            continue
+        if url != sources[0]:
+            note(f"{name} party divisions read from {url} ({tried[0][1]} from the historian's page)")
+        return rows, today, url, ({"what": f"{name} party divisions", "why": tried[0][1]} if tried else None)
+    first = tried[0][1] if tried else "not read"
+    if not previous and answered:
+        # The page answered but nothing was read from it, and nothing was read before either: as before, no rows.
+        note(f"{name} party divisions: no Congresses read ({'; '.join(f'{u}: {w}' for u, w in tried)})")
+        return {}, None, None, None
+    if not previous:
+        raise SystemExit(f"{name} party divisions not read ({'; '.join(f'{u}: {w}' for u, w in tried)}) and there's no earlier copy in data/history/finances.json")
+    note(f"{name} party divisions not refreshed: {first}; kept the copy from {previous_at or 'an earlier run'}")
+    return {int(c): v for c, v in previous.items()}, previous_at, None, {"what": f"{name} party divisions", "why": first}
+
+
+def party_control(previous=None, fetcher=None, today=None):
+    """
+    Majority party of each chamber, by Congress, as the House and Senate historians list it. A chamber whose
+    page can't be read keeps the last good read (`previous`: finances.json's federal.control); `refused` lists
+    what wasn't refreshed, for source health (yellow on /admin/health/).
+    """
+    fetcher = fetcher or fetch
+    today = today or date.today().isoformat()
+    prev = previous or {}
+    house, house_at, house_url, h_ref = read_chamber("House", [HOUSE_PARTY, archived(HOUSE_PARTY)], parse_house, prev.get("house"), prev.get("house_read_at"),
+                                                     ("democrats", "republicans"), fetcher, today)
+    senate, senate_at, senate_url, s_ref = read_chamber("Senate", [SENATE_PARTY, archived(SENATE_PARTY)], parse_senate, prev.get("senate"), prev.get("senate_read_at"),
+                                                        ("majority",), fetcher, today)
     note(f"party control: House {[(c, h['democrats'], h['republicans']) for c, h in sorted(house.items())]}")
     note(f"party control: Senate {[(c, v['majority'], v['majorities']) for c, v in sorted(senate.items())]}")
-    for c in range(102, 120):
-        if c not in senate:
-            i = t.find(f"{c}th Congress") if c not in (101, 102, 103) else t.find(f"{c}{'st' if c == 101 else 'nd' if c == 102 else 'rd'} Congress")
-            note(f"Senate {c} not read: {t[i:i + 500] if i >= 0 else 'not on the page'}")
-    return {"house": house, "senate": senate, "house_source": HOUSE_PARTY, "senate_source": SENATE_PARTY}
+    return {"house": house, "senate": senate, "house_source": HOUSE_PARTY, "senate_source": SENATE_PARTY,
+            "house_read_at": house_at, "senate_read_at": senate_at,
+            **({"house_read_from": house_url} if house_url and house_url != HOUSE_PARTY else {}),
+            **({"senate_read_from": senate_url} if senate_url and senate_url != SENATE_PARTY else {}),
+            "refused": [r for r in (h_ref, s_ref) if r]}
 
 
 # Factual markers. Each is kept only if its source states it (the `verify` text
@@ -774,7 +850,15 @@ def finances(executive, governor_terms):
     debt = treasury_debt()
     pop = census_population()
     hh = census_households()
-    control = party_control()
+    # The last good read of each chamber's party divisions, kept when a historian's page refuses this run.
+    try:
+        previous = json.loads((OUT / "finances.json").read_text())["federal"]["control"]
+    except (OSError, KeyError, ValueError):
+        previous = None
+    control = party_control(previous)
+    refused = control.pop("refused")
+    # For source health (yellow on /admin/health/): the workflow's next step records it in D1 (tools/source_note.py).
+    Path(REFUSED_FILE).write_text(json.dumps({"day": date.today().isoformat(), "what": [f"{r['what']} ({r['why']})" for r in refused]} if refused else {}))
     ev = events()
     charts = dof_charts()
     cagf = ca_general_fund(charts)

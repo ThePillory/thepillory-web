@@ -22,5 +22,15 @@ jobs:
       - run: sudo apt-get install -y -qq poppler-utils >/dev/null && pip install -q openpyxl xlrd
       - name: Build from official sources
         run: python3 tools/build_history.py
+      # A historian's page that refused GitHub's runners (403) is kept from the last good read; the note goes
+      # to D1 so source health shows it yellow on /admin/health/ (cleared by the next run that reads it).
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Tell source health what wasn't refreshed
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python3 tools/source_note.py history history-refused.json
       - name: Commit the data
         run: bash tools/commit_data.sh "Refresh history data from official sources" data/history
