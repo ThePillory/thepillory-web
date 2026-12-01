@@ -2,7 +2,7 @@
  "_readme": "Committees formed for each of California's November 3, 2026 statewide propositions, their money, and independent spending on each, from the Cal-Access export. Built by tools/build_measure_money.py; never edit by hand.",
  "source": "https://campaignfinance.cdn.sos.ca.gov/dbwebexport.zip",
  "election": "2026-11-03",
- "generated": "2026-11-24",
+ "generated": "2026-12-01",
  "numbers_from": "2026-06-25",
  "measures": {
   "1": {
@@ -122,7 +122,7 @@
      "spender": "Monique Limon Ballot Measure Committee to Advance California",
      "person": false,
      "people": null,
-     "total": 93128.23,
+     "total": 72158.45,
      "filings": 2,
      "first": "2026-10-21",
      "last": "2026-10-23",
@@ -2377,14 +2377,14 @@
        "side": "oppose"
       }
      ],
-     "raised": 423724.25,
-     "spent": 663222.8,
-     "cash_end": 44189.69,
-     "statements": 5,
-     "through": "2026-10-17",
-     "filed": "2026-10-22",
+     "raised": 1114310.54,
+     "spent": 1114310.54,
+     "cash_end": 0.0,
+     "statements": 6,
+     "through": "2026-11-23",
+     "filed": "2026-11-23",
      "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1485228",
-     "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215918&amendid=0",
+     "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3233143&amendid=0",
      "individuals": {
       "total": 0.0,
       "count": 0
@@ -2393,9 +2393,9 @@
       {
        "name": "CALIFORNIA BUSINESS ROUNDTABLE ISSUES PAC",
        "kind": "committee",
-       "total": 250000.0,
-       "count": 8,
-       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215918&amendid=0"
+       "total": 525000.0,
+       "count": 12,
+       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3233143&amendid=0"
       },
       {
        "name": "CALIFORNIA BUSINESS PROPERTIES ASSOCIATION ISSUES PAC",
@@ -8881,7 +8881,7 @@
       }
      ],
      "total": 5000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215918&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3233143&amendid=0"
     }
    ],
    "spent": []
@@ -9548,8 +9548,8 @@
        "side": "oppose"
       }
      ],
-     "total": 250000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215918&amendid=0"
+     "total": 525000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3233143&amendid=0"
     }
    ],
    "spent": []
@@ -13790,7 +13790,7 @@
     {
      "number": "1",
      "side": "support",
-     "total": 93128.23,
+     "total": 72158.45,
      "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1474254"
     }
    ]
