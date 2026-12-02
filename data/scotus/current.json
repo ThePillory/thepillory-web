@@ -73,7 +73,7 @@
     "25-238",
     "25-566"
    ],
-   "name": "VIRAMONTES V. COOK COUNTY / GRANT V. HIGGINS",
+   "name": "KHAYA V. COOK COUNTY / GRANT V. HIGGINS",
    "lower_court": "1USCA-7; 2USCA-2",
    "granted": "6/30/26",
    "argument_date": "12/2/26",
@@ -250,6 +250,25 @@
    "question_presented": [
     "The asylum laws offer protection against removal for certain noncitizens in this country who suffered past persecution or reasonably fear future persecution in their country of nationality. For those “granted asylum,” the immigration laws also provide a pathway to obtain lawful permanent resident (LPR) status. Under 8 U.S.C. § 1159(b), the government \"may adjust to the status of an alien lawfully admitted for permanent residence the status of any alien granted asylum,\" if certain statutory criteria are satisfied. The question presented is:",
     "Whether noncitizens who were \"granted asylum,\" but whose asylum was later terminated, are eligible for adjustment to LPR status under Section 1159(b) (as the Fifth Circuit held), or are categorically ineligible (as the Second and Fourth Circuits held)?"
+   ]
+  },
+  {
+   "dockets": [
+    "25-944"
+   ],
+   "name": "ROBINHOOD MARKETS, INC. V. SODHA",
+   "lower_court": "USCA-9",
+   "granted": "11/13/26",
+   "argument_date": "",
+   "docket_url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-944.html",
+   "decided": false,
+   "qp_url": "https://www.supremecourt.gov/qp/25-00944qp.pdf",
+   "question_presented": [
+    "Section 11(a) of the Securities Act of 1933, which governs public offerings, does not require companies to disclose all material facts in their possession. Instead, Section 11(a) imposes liability for omitting material facts in two limited circumstances. The misleading omissions prong requires disclosure where necessary to make statements in the offering documents not misleading. 15 U.S.C. § 77k(a). And the required statements prong mandates disclosure where required by another provision of the securities laws. Ibid. Item 303 of Regulation S-K, in turn, requires issuers to disclose \"known trends or uncertainties\" that are likely · to affect net proceeds. 17 C.F.R. § 229.303(b)(2)(ii).",
+    "Private plaintiffs often try to show a violation of Section 11(a) by pointing to a failure to disclose interim information. Although SEC regulations do not require issuers to report financial results until 45 days after the end of the fiscal quarter, plaintiffs have increasingly brought suits alleging that a failure to release data early violates both prongs of Section 11(a). This petition presents two questions that have divided the lower courts about Section 11's requirements:",
+    "1. Whether an issuer violates Section 11(a)'s misleading-omissions prong by failing to disclose interim financial data that investors may consider material, without an inquiry into whether the omission rendered any affirmative statement misleading.",
+    "2. Whether an issuer violates Item 303-and thus Section 11(a)'s required-statements prong-by failing to disclose and quantify interim financial data before quarterly reporting deadlines.",
+    "GRANTED LIMITED TO THE FOLLOWING QUESTION: WHETHER AN ISSUER CAN BE FOUND LIABLE UNDER THE MISLEADING-OMISSIONS PRONG OF SECTION 11(a) OF THE SECURITIES ACT OF 1933, 15 U.S.C. 77a et seq., BASED ON A DETERMINATION THAT THE ISSUER FAILED TO DISCLOSE INTERIM FINANCIAL INFORMATION THAT IS MATERIAL WITHIN THE MEANING OF SECTION 11(a), WITHOUT AN ADDITIONAL INQUIRY TO DETERMINE WHETHER THE OMISSION RENDERED ANY AFFIRMATIVE STATEMENT MISLEADING."
    ]
   },
   {
@@ -543,6 +562,24 @@
   },
   {
    "dockets": [
+    "26-239"
+   ],
+   "name": "MULLIN, SEC. OF HOMELAND SECURITY V. REFUGEE AND IMMIGRANT",
+   "lower_court": "USCA-DC",
+   "granted": "11/13/26",
+   "argument_date": "",
+   "docket_url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-239.html",
+   "decided": false,
+   "qp_url": "https://www.supremecourt.gov/qp/26-00239qp.pdf",
+   "question_presented": [
+    "1. Whether Presidential Proclamation No. 10,888, 90 Fed. Reg. 8333 (Jan. 29, 2025), and its implementing guidance- which suspended the entry of certain aliens and precluded their access to statutory provisions that would enable their continued presence in the country, including asylum- are lawful.",
+    "2. Whether 8 U.S.C. 1252(f)(1) bars the classwide relief entered by the district court.",
+    "3. Whether the class definition comports with Article III and Rule 23 of the Federal Rules of Civil Procedure.",
+    "GRANTED LIMITED TO QUESTIONS 1 AND 2 PRESENTED BY THE PETITION."
+   ]
+  },
+  {
+   "dockets": [
     "26-426"
    ],
    "name": "DEPARTMENT OF HOMELAND SECURITY V. D. V. D.",
@@ -574,5 +611,5 @@
    ]
   }
  ],
- "built_on": "2026-12-01"
+ "built_on": "2026-12-02"
 }
