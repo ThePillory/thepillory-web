@@ -3,7 +3,7 @@
  "year": 2026,
  "source": "Federal Election Commission: candidate filings, financial summaries, Schedule A receipts from committees, and Form 1 (campaign website)",
  "source_url": "https://www.fec.gov/data/candidates/?election_year=2026&state=NJ&candidate_status=C",
- "list_built_on": "2026-12-02",
+ "list_built_on": "2026-12-03",
  "built_on": "2026-12-03",
  "senate_up": true,
  "candidates": {
@@ -494,6 +494,90 @@
    "organizations": {
     "items": [
      {
+      "committee_id": "C00003590",
+      "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+      "total": 10000,
+      "count": 2,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00064766",
+      "name": "UNITED PARCEL SERVICE INC. PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00012476",
+      "name": "UNITED ASSOCIATION POLITICAL EDUCATION COMMITTEE (UNITED ASSOCIATION OF JOURNEYMEN AND APP",
+      "total": 10000,
+      "count": 2,
+      "industry": "education"
+     },
+     {
+      "committee_id": "C00008268",
+      "name": "TRANSPORT WORKERS UNION POLITICAL CONTRIBUTIONS COMMITTEE",
+      "total": 10000,
+      "count": 2,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00127779",
+      "name": "PRUDENTIAL FINANCIAL INC. FEDERAL POLITICAL ACTION COMMITTEE (AKA - PRUDENTIAL FEDERAL PAC",
+      "total": 10000,
+      "count": 3,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00023580",
+      "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL",
+      "total": 10000,
+      "count": 2,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00002469",
+      "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS &",
+      "total": 10000,
+      "count": 2,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00001016",
+      "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+      "total": 10000,
+      "count": 2,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00365502",
+      "name": "BWX TECHNOLOGIES, INC POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 3,
+      "industry": "tech"
+     },
+     {
+      "committee_id": "C00797670",
+      "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 2,
+      "industry": "legal"
+     },
+     {
+      "committee_id": "C00000729",
+      "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 2,
+      "industry": "health"
+     },
+     {
+      "committee_id": "C00110338",
+      "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 3,
+      "industry": "agriculture"
+     },
+     {
       "committee_id": "C00113811",
       "name": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION POLITICAL ACTION COMMITTEE",
       "total": 10000,
@@ -583,94 +667,10 @@
       "total": 10000,
       "count": 3,
       "industry": "education"
-     },
-     {
-      "committee_id": "C00696591",
-      "name": "ACROSS THE AISLE PAC",
-      "total": 10000,
-      "count": 4,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00040998",
-      "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 4,
-      "industry": "transportation"
-     },
-     {
-      "committee_id": "C00000885",
-      "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMM",
-      "total": 10000,
-      "count": 4,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00142711",
-      "name": "THE BOEING COMPANY POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 6,
-      "industry": "defense"
-     },
-     {
-      "committee_id": "C00013961",
-      "name": "SHEET METAL AND AIR CONDITIONING CONTRACTORS POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 4,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00490474",
-      "name": "INSURED RETIREMENT INSTITUTE POLITICAL ACTION COMMITTEE (IRI PAC)",
-      "total": 10000,
-      "count": 4,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00077321",
-      "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 4,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00011114",
-      "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
-      "total": 10000,
-      "count": 4,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00141218",
-      "name": "EXELON CORPORATION POLITICAL ACTION COMMITTEE (EXELON PAC)",
-      "total": 10000,
-      "count": 4,
-      "industry": "energy"
-     },
-     {
-      "committee_id": "C00100321",
-      "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
-      "total": 9500,
-      "count": 4,
-      "industry": "defense"
-     },
-     {
-      "committee_id": "C00096156",
-      "name": "HONEYWELL INTERNATIONAL POLITICAL ACTION COMMITTEE",
-      "total": 9500,
-      "count": 4,
-      "industry": "manufacturing"
-     },
-     {
-      "committee_id": "C00039578",
-      "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
-      "total": 8500,
-      "count": 3,
-      "industry": "finance"
      }
     ],
-    "count": 186,
-    "total": 791232.31,
+    "count": 202,
+    "total": 963073.98,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00558320&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -678,9 +678,9 @@
     "url": "https://www.donaldnorcrossforcongress.com/",
     "as_filed": "WWW.DONALDNORCROSSFORCONGRESS.COM",
     "source_url": "https://www.fec.gov/data/committee/C00558320/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6NJ02244": {
@@ -1136,11 +1136,25 @@
    "organizations": {
     "items": [
      {
-      "committee_id": "C00519371",
-      "name": "SOCIETY FOR CARDIOVASCULAR ANGIOGRAPHY AND INTERVENTIONS ASSOCIATION PAC",
+      "committee_id": "C00413955",
+      "name": "AMERICAN ASSOCIATION OF NEUROLOGICAL SURGEONS POLITICAL ACTION COMMITTEE (NEUROSURGERYPAC)",
+      "total": 11000,
+      "count": 6,
+      "industry": "health"
+     },
+     {
+      "committee_id": "C00002469",
+      "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
       "total": 10000,
       "count": 2,
-      "industry": "other"
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00000422",
+      "name": "AMERICAN MEDICAL ASSOCIATION PAC",
+      "total": 10000,
+      "count": 3,
+      "industry": "health"
      },
      {
       "committee_id": "C00110338",
@@ -1148,6 +1162,13 @@
       "total": 10000,
       "count": 2,
       "industry": "agriculture"
+     },
+     {
+      "committee_id": "C00519371",
+      "name": "SOCIETY FOR CARDIOVASCULAR ANGIOGRAPHY AND INTERVENTIONS ASSOCIATION PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "other"
      },
      {
       "committee_id": "C00403881",
@@ -1161,13 +1182,6 @@
       "name": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION PAC",
       "total": 10000,
       "count": 2,
-      "industry": "health"
-     },
-     {
-      "committee_id": "C00413955",
-      "name": "AMERICAN ASSOCIATION OF NEUROLOGICAL SURGEONS POLITICAL ACTION COMMITTEE (NEUROSURGERYPAC)",
-      "total": 10000,
-      "count": 5,
       "industry": "health"
      },
      {
@@ -1187,16 +1201,58 @@
      {
       "committee_id": "C00113803",
       "name": "AMERICAN OSTEOPATHIC INFORMATION ASSOCIATION OSTEOPATHIC PAC",
-      "total": 8000,
-      "count": 6,
+      "total": 10000,
+      "count": 7,
       "industry": "other"
      },
      {
       "committee_id": "C00359539",
       "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOC SKINPAC",
-      "total": 8000,
-      "count": 6,
+      "total": 9500,
+      "count": 7,
       "industry": "education"
+     },
+     {
+      "committee_id": "C00030718",
+      "name": "NATIONAL ASSOCIATION OF REALTORS (REALTORS PAC)",
+      "total": 8000,
+      "count": 4,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00011114",
+      "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES P E O P L E",
+      "total": 7500,
+      "count": 3,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00199257",
+      "name": "GENENPAC",
+      "total": 7500,
+      "count": 3,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00082792",
+      "name": "ELI LILLY AND COMPANY POLITICAL ACTION COMMITTEE",
+      "total": 7500,
+      "count": 3,
+      "industry": "pharma"
+     },
+     {
+      "committee_id": "C00158881",
+      "name": "NEW YORK LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+      "total": 7500,
+      "count": 3,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00948448",
+      "name": "DEMOCRATIC DOCTORS PAC (DEM DOC PAC)",
+      "total": 7000,
+      "count": 2,
+      "industry": "health"
      },
      {
       "committee_id": "C00546234",
@@ -1204,6 +1260,13 @@
       "total": 7000,
       "count": 7,
       "industry": "defense"
+     },
+     {
+      "committee_id": "C00001636",
+      "name": "SMART TD PAC",
+      "total": 6500,
+      "count": 6,
+      "industry": "other"
      },
      {
       "committee_id": "C00009936",
@@ -1227,32 +1290,18 @@
       "industry": "education"
      },
      {
-      "committee_id": "C00002469",
-      "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
-      "total": 5000,
-      "count": 1,
-      "industry": "labor"
+      "committee_id": "C00303024",
+      "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+      "total": 6000,
+      "count": 6,
+      "industry": "defense"
      },
      {
-      "committee_id": "C00027342",
-      "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
-      "total": 5000,
-      "count": 1,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00017194",
-      "name": "INTERNATIONAL UNION OF OPERATING ENGINEERS",
-      "total": 5000,
-      "count": 1,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00001016",
-      "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
-      "total": 5000,
-      "count": 1,
-      "industry": "labor"
+      "committee_id": "C00343137",
+      "name": "POLITICAL ACTION COMMITTEE OF THE AAOS",
+      "total": 5500,
+      "count": 3,
+      "industry": "issue"
      },
      {
       "committee_id": "C00029504",
@@ -1260,59 +1309,10 @@
       "total": 5000,
       "count": 1,
       "industry": "labor"
-     },
-     {
-      "committee_id": "C00012476",
-      "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
-      "total": 5000,
-      "count": 1,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00003590",
-      "name": "UNITED STEEL WORKERS PAC",
-      "total": 5000,
-      "count": 1,
-      "industry": "manufacturing"
-     },
-     {
-      "committee_id": "C00734012",
-      "name": "ASCO ASSOCIATION POLITICAL ACTION COMMITTEE (ASCO ASSOCIATION PAC)",
-      "total": 5000,
-      "count": 1,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00271338",
-      "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
-      "total": 5000,
-      "count": 1,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00344234",
-      "name": "PAC TO THE FUTURE",
-      "total": 5000,
-      "count": 1,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00000885",
-      "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
-      "total": 5000,
-      "count": 1,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00000729",
-      "name": "AMERICAN DENTAL ASSOCIATION PAC",
-      "total": 5000,
-      "count": 1,
-      "industry": "health"
      }
     ],
-    "count": 174,
-    "total": 498874.5,
+    "count": 197,
+    "total": 591611.5,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00859496&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -1320,9 +1320,9 @@
     "url": "https://herbforcongress.com/",
     "as_filed": "HERBFORCONGRESS.COM",
     "source_url": "https://www.fec.gov/data/committee/C00859496/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6NJ03176": {
@@ -2039,9 +2039,9 @@
     "url": "https://maryjoforcongress.com/",
     "as_filed": "MARYJOFORCONGRESS.COM",
     "source_url": "https://www.fec.gov/data/committee/C00858472/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6NJ05221": {
@@ -2954,9 +2954,9 @@
     "url": "https://lanaleguia.com/",
     "as_filed": "LANALEGUIA.COM",
     "source_url": "https://www.fec.gov/data/committee/C00952473/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6NJ07276": {
@@ -3425,9 +3425,9 @@
     "url": "https://www.gregvartan.com/",
     "as_filed": "WWW.GREGVARTAN.COM",
     "source_url": "https://www.fec.gov/data/committee/C00856088/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6NJ08209": {
@@ -4135,6 +4135,62 @@
    "organizations": {
     "items": [
      {
+      "committee_id": "C00030718",
+      "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 4,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00002469",
+      "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+      "total": 10000,
+      "count": 2,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00188193",
+      "name": "WOMEN'S POLITICAL COMMITTEE FEDERAL",
+      "total": 10000,
+      "count": 2,
+      "industry": "issue"
+     },
+     {
+      "committee_id": "C00365536",
+      "name": "CHC BOLD PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00100321",
+      "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
+      "total": 10000,
+      "count": 4,
+      "industry": "defense"
+     },
+     {
+      "committee_id": "C00029447",
+      "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGISTRATION AND EDUCATION PAC",
+      "total": 10000,
+      "count": 3,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00314617",
+      "name": "PLANNED PARENTHOOD ACTION FUND INC PAC, DBA PLANNED PARENTHOOD FEDERAL PAC",
+      "total": 10000,
+      "count": 3,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00000729",
+      "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 3,
+      "industry": "health"
+     },
+     {
       "committee_id": "C00027342",
       "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
       "total": 10000,
@@ -4146,6 +4202,13 @@
       "name": "CA LUV PAC (CALIFORNIA LEADERSHIP UNITED FOR VICTORY PAC)",
       "total": 10000,
       "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00761957",
+      "name": "IN OUR HANDS",
+      "total": 10000,
+      "count": 3,
       "industry": "leadership"
      },
      {
@@ -4219,6 +4282,13 @@
       "industry": "labor"
      },
      {
+      "committee_id": "C00657452",
+      "name": "DEMOCRATIC CONSERVATION ALLIANCE PAC",
+      "total": 10000,
+      "count": 5,
+      "industry": "issue"
+     },
+     {
       "committee_id": "C00329185",
       "name": "QUEST DIAGNOSTICS INCORPORATED POLITICAL ACTION COMMITTEE",
       "total": 10000,
@@ -4238,80 +4308,10 @@
       "total": 10000,
       "count": 3,
       "industry": "issue"
-     },
-     {
-      "committee_id": "C00651042",
-      "name": "MOMS FED UP",
-      "total": 10000,
-      "count": 3,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00040998",
-      "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 4,
-      "industry": "transportation"
-     },
-     {
-      "committee_id": "C00685297",
-      "name": "ELECT DEMOCRATIC WOMEN",
-      "total": 10000,
-      "count": 7,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00892901",
-      "name": "INNOVATION FOR GOOD PAC",
-      "total": 10000,
-      "count": 5,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00844720",
-      "name": "DEMOCRATIC MAJORITY FUND",
-      "total": 10000,
-      "count": 5,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00032995",
-      "name": "AMALGAMATED TRANSIT UNION - COPE",
-      "total": 10000,
-      "count": 4,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00011114",
-      "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
-      "total": 10000,
-      "count": 4,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00035451",
-      "name": "AIR LINE PILOTS ASSOCIATION PAC",
-      "total": 10000,
-      "count": 4,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00488387",
-      "name": "TRI-STATE MAXED-OUT WOMEN",
-      "total": 9500,
-      "count": 5,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00657452",
-      "name": "DEMOCRATIC CONSERVATION ALLIANCE PAC",
-      "total": 9000,
-      "count": 4,
-      "industry": "issue"
      }
     ],
-    "count": 320,
-    "total": 1001400,
+    "count": 360,
+    "total": 1188900,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00887547&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -4319,9 +4319,9 @@
     "url": "https://www.nelliepoufornewjersey.com/",
     "as_filed": "HTTPS://WWW.NELLIEPOUFORNEWJERSEY.COM",
     "source_url": "https://www.fec.gov/data/committee/C00887547/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H4NJ10176": {
@@ -6804,17 +6804,17 @@
    "last_listed": "2026-12-03",
    "totals": {
     "cycle": 2026,
-    "receipts": 8931.33,
-    "disbursements": 6638.74,
-    "cash_on_hand": 2292.59,
-    "individual_unitemized": 3821,
+    "receipts": 8986.33,
+    "disbursements": 8986.33,
+    "cash_on_hand": 0,
+    "individual_unitemized": 3876,
     "individual_itemized": 4200,
     "pac": 0,
     "party": 0,
     "self_funding": 910.33,
     "other": 0,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H4NJ10135/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -6828,9 +6828,9 @@
     "url": "https://www.carmenbucco.com/",
     "as_filed": "WWW.CARMENBUCCO.COM",
     "source_url": "https://www.fec.gov/data/committee/C00927533/",
-    "checked": "2026-10-14"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6NJ03192": {

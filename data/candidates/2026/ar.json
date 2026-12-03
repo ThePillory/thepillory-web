@@ -3,7 +3,7 @@
  "year": 2026,
  "source": "Federal Election Commission: candidate filings, financial summaries, Schedule A receipts from committees, and Form 1 (campaign website)",
  "source_url": "https://www.fec.gov/data/candidates/?election_year=2026&state=AR&candidate_status=C",
- "list_built_on": "2026-12-02",
+ "list_built_on": "2026-12-03",
  "built_on": "2026-12-03",
  "senate_up": true,
  "candidates": {
@@ -896,6 +896,34 @@
       "industry": "finance"
      },
      {
+      "committee_id": "C00493411",
+      "name": "REPUBLICAN MAJORITY FUND",
+      "total": 10000,
+      "count": 2,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00000901",
+      "name": "NATIONAL ASSOCIATION OF HOME BUILDERS PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00303339",
+      "name": "NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENT TRUSTS INC",
+      "total": 10000,
+      "count": 3,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00563726",
+      "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
       "committee_id": "C00105981",
       "name": "INVESTMENT COMPANY INSTITUTE PAC",
       "total": 10000,
@@ -910,155 +938,127 @@
       "industry": "transportation"
      },
      {
-      "committee_id": "C00589119",
-      "name": "SYNCHRONY FINANCIAL EMPLOYEES PAC",
+      "committee_id": "C00284885",
+      "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 2,
+      "industry": "retail"
+     },
+     {
+      "committee_id": "C00039578",
+      "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS PAC",
       "total": 10000,
       "count": 2,
       "industry": "finance"
      },
      {
-      "committee_id": "C00130773",
-      "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL PAC",
+      "committee_id": "C00493361",
+      "name": "RAZOR PAC",
       "total": 10000,
       "count": 2,
-      "industry": "real_estate"
+      "industry": "leadership"
      },
      {
-      "committee_id": "C00170258",
-      "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC",
+      "committee_id": "C00127779",
+      "name": "PRUDENTIAL FINANCIAL INC. FEDERAL PAC",
       "total": 10000,
       "count": 3,
       "industry": "finance"
      },
      {
-      "committee_id": "C00699140",
-      "name": "LSTA INC. PAC",
+      "committee_id": "C00186064",
+      "name": "PNC PAC - FEDERAL",
       "total": 10000,
       "count": 2,
       "industry": "other"
      },
      {
-      "committee_id": "C00792127",
-      "name": "FAIR ISAAC CORPORATION POLITICAL ACTION COMMITTEE (FICO PAC)",
+      "committee_id": "C00005249",
+      "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS POL",
+      "total": 10000,
+      "count": 3,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00030718",
+      "name": "NATIONAL ASSOCIATION OF REALTORS PAC",
+      "total": 10000,
+      "count": 3,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00280222",
+      "name": "KPMG PARTNERS/PRINCIPALS AND EMPLOYEES PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00236489",
+      "name": "KOCH PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "energy"
+     },
+     {
+      "committee_id": "C00874982",
+      "name": "FRANKLIN RESOURCES INC POLITICAL ACTION COMMITTEE (FRANKLIN",
       "total": 10000,
       "count": 2,
       "industry": "issue"
      },
      {
-      "committee_id": "C00364778",
-      "name": "BANK OF AMERICA CORPORATION FEDERAL PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00325332",
-      "name": "AMERICAN SENIORS HOUSING ASSOCIATION (SENIORS HOUSING PAC)",
+      "committee_id": "C00380550",
+      "name": "FMR LLC POLITICAL ACTION COMMITTEE - FEDERAL",
       "total": 10000,
       "count": 3,
-      "industry": "real_estate"
+      "industry": "issue"
      },
      {
-      "committee_id": "C00077321",
-      "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL",
+      "committee_id": "C00008474",
+      "name": "CITIGROUP INC. PAC - FEDERAL",
       "total": 10000,
       "count": 2,
       "industry": "finance"
      },
      {
-      "committee_id": "C00034157",
-      "name": "AFLAC INC. PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00169821",
-      "name": "TYSON FOODS INC. PAC (TYPAC)",
-      "total": 10000,
-      "count": 2,
-      "industry": "agriculture"
-     },
-     {
-      "committee_id": "C00255877",
-      "name": "THE OPTIONS CLEARING CORPORATION PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00193631",
-      "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
+      "committee_id": "C00035006",
+      "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE",
       "total": 10000,
       "count": 3,
-      "industry": "finance"
+      "industry": "energy"
      },
      {
-      "committee_id": "C00254201",
-      "name": "NATIONAL ASSOCIATION OF MORTGAGE BROKERS PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00104299",
-      "name": "JPMORGAN CHASE & CO. FEDERAL PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00076299",
-      "name": "CME GROUP INC. PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00066472",
-      "name": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION PAC",
+      "committee_id": "C00010421",
+      "name": "ASSOCIATED BUILDERS AND CONTRACTORS PAC",
       "total": 10000,
       "count": 3,
-      "industry": "finance"
+      "industry": "construction"
      },
      {
-      "committee_id": "C00365122",
-      "name": "VISA INC. POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 2,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00164145",
-      "name": "UNITED SERVICES AUTOMOBILE ASSOCIATION EMPLOYEE PAC - USAA E",
-      "total": 10000,
-      "count": 2,
-      "industry": "transportation"
-     },
-     {
-      "committee_id": "C00313700",
-      "name": "TRANS UNION LLC PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00197095",
-      "name": "THE NORTHWESTERN MUTUAL LIFE INSURANCE COMPANY FED",
-      "total": 10000,
-      "count": 2,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00148031",
-      "name": "THE CATERPILLAR INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
+      "committee_id": "C00012914",
+      "name": "AMERICAN LAND TITLE ASSOCIATION TITLE INDUSTRY PAC (TIPAC)",
       "total": 10000,
       "count": 2,
       "industry": "manufacturing"
+     },
+     {
+      "committee_id": "C00797670",
+      "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION CO",
+      "total": 10000,
+      "count": 2,
+      "industry": "legal"
+     },
+     {
+      "committee_id": "C00589119",
+      "name": "SYNCHRONY FINANCIAL EMPLOYEES PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "finance"
      }
     ],
-    "count": 278,
-    "total": 1456367.48,
+    "count": 309,
+    "total": 1706367.48,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00551275&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -1066,9 +1066,9 @@
     "url": "https://www.electfrench.com/",
     "as_filed": "WWW.ELECTFRENCH.COM",
     "source_url": "https://www.fec.gov/data/committee/C00551275/",
-    "checked": "2026-10-10"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6AR02294": {
@@ -1658,6 +1658,83 @@
    "organizations": {
     "items": [
      {
+      "committee_id": "C00284885",
+      "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 3,
+      "industry": "retail"
+     },
+     {
+      "committee_id": "C00467431",
+      "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00039578",
+      "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 2,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00296640",
+      "name": "REPUBLICAN MAJORITY FUND",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00030718",
+      "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 3,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00541169",
+      "name": "NATIONAL ASSOCIATION OF MANUFACTURERS PAC (NAM-PAC)",
+      "total": 10000,
+      "count": 2,
+      "industry": "manufacturing"
+     },
+     {
+      "committee_id": "C00563726",
+      "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00426775",
+      "name": "CHARTER COMMUNICATIONS INC. PAC",
+      "total": 10000,
+      "count": 3,
+      "industry": "tech"
+     },
+     {
+      "committee_id": "C00000901",
+      "name": "BUILD PAC OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+      "total": 10000,
+      "count": 2,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00829119",
+      "name": "BACPAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00110338",
+      "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 2,
+      "industry": "agriculture"
+     },
+     {
       "committee_id": "C00109546",
       "name": "VALERO ENERGY CORPORATION PAC",
       "total": 10000,
@@ -1754,87 +1831,10 @@
       "total": 10000,
       "count": 2,
       "industry": "agriculture"
-     },
-     {
-      "committee_id": "C00349373",
-      "name": "GULF STATES TOYOTA INC FEDERAL POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 2,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00363879",
-      "name": "ENTERGY CORPORATION POLITICAL ACTION COMMITTEE (ENPAC)",
-      "total": 10000,
-      "count": 3,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00564377",
-      "name": "CHUGACH ALASKA CORPORATION PAC (CAC PAC)",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00035006",
-      "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
-      "total": 10000,
-      "count": 2,
-      "industry": "energy"
-     },
-     {
-      "committee_id": "C00249532",
-      "name": "AMERICAN SPORTFISHING ASSOCIATION POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 2,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00206136",
-      "name": "AMEREN CORPORATION FEDERAL PAC (AMEREN FEDPAC)",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00007948",
-      "name": "WEYERHAEUSER COMPANY POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 2,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00100321",
-      "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
-      "total": 10000,
-      "count": 5,
-      "industry": "defense"
-     },
-     {
-      "committee_id": "C00002972",
-      "name": "THE NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION ACTION COMMITTEE FOR RURAL ELECTRIFICATION (A",
-      "total": 10000,
-      "count": 6,
-      "industry": "energy"
-     },
-     {
-      "committee_id": "C00169821",
-      "name": "TYSON FOODS INC POLITICAL ACTION COMMITTEE (TYPAC)",
-      "total": 10000,
-      "count": 5,
-      "industry": "agriculture"
-     },
-     {
-      "committee_id": "C00469080",
-      "name": "NATIONAL ALLIANCE OF FOREST OWNERS POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 4,
-      "industry": "agriculture"
      }
     ],
-    "count": 270,
-    "total": 1052800,
+    "count": 301,
+    "total": 1246800,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00548180&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -1842,9 +1842,9 @@
     "url": "https://www.brucewesterman.com/",
     "as_filed": "HTTPS://WWW.BRUCEWESTERMAN.COM",
     "source_url": "https://www.fec.gov/data/committee/C00548180/",
-    "checked": "2026-10-10"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   }
  }

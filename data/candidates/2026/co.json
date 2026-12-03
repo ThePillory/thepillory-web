@@ -3,7 +3,7 @@
  "year": 2026,
  "source": "Federal Election Commission: candidate filings, financial summaries, Schedule A receipts from committees, and Form 1 (campaign website)",
  "source_url": "https://www.fec.gov/data/candidates/?election_year=2026&state=CO&candidate_status=C",
- "list_built_on": "2026-12-02",
+ "list_built_on": "2026-12-03",
  "built_on": "2026-12-03",
  "senate_up": true,
  "candidates": {
@@ -1419,21 +1419,77 @@
    "last_listed": "2026-12-03",
    "totals": {
     "cycle": 2026,
-    "receipts": 4168636.04,
-    "disbursements": 3940003.96,
-    "cash_on_hand": 237767.58,
-    "individual_unitemized": 91241.08,
-    "individual_itemized": 2186754.4,
-    "pac": 705100.55,
+    "receipts": 4184773.41,
+    "disbursements": 3933627.21,
+    "cash_on_hand": 260281.7,
+    "individual_unitemized": 91161.08,
+    "individual_itemized": 2186334.4,
+    "pac": 719100.55,
     "party": 2350,
     "self_funding": 0,
-    "other": 1183190.01,
+    "other": 1185827.38,
     "coverage_end": "2026-10-14",
     "last_report": "PRE-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H4CO03357/?cycle=2026&election_full=false"
    },
    "organizations": {
     "items": [
+     {
+      "committee_id": "C00028787",
+      "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
+      "total": 10000,
+      "count": 2,
+      "industry": "agriculture"
+     },
+     {
+      "committee_id": "C00040998",
+      "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 2,
+      "industry": "transportation"
+     },
+     {
+      "committee_id": "C00607721",
+      "name": "LAND OF OPPORTUNITY PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00236489",
+      "name": "KOCHPAC",
+      "total": 10000,
+      "count": 5,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00540146",
+      "name": "FIRST IN FREEDOM PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00002972",
+      "name": "AMERICA'S ELECTRIC COOPERATIVES PAC",
+      "total": 10000,
+      "count": 4,
+      "industry": "energy"
+     },
+     {
+      "committee_id": "C00797670",
+      "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "legal"
+     },
+     {
+      "committee_id": "C00110338",
+      "name": "AMERICAN CRYSTAL SUGAR COMPANY PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "agriculture"
+     },
      {
       "committee_id": "C00639229",
       "name": "AMERICAN REVIVAL PAC",
@@ -1470,6 +1526,13 @@
       "industry": "leadership"
      },
      {
+      "committee_id": "C00144766",
+      "name": "NATIONAL BEER WHOLESALERS ASSOCIATION PAC",
+      "total": 10000,
+      "count": 4,
+      "industry": "retail"
+     },
+     {
       "committee_id": "C00433060",
       "name": "REPUBLICAN GOVERNANCE GROUP/TUESDAY GROUP PAC",
       "total": 10000,
@@ -1484,11 +1547,32 @@
       "industry": "construction"
      },
      {
+      "committee_id": "C00001388",
+      "name": "DAIRY FARMERS OF AMERICA, INC. PAC; AKA DFA-PAC",
+      "total": 7500,
+      "count": 2,
+      "industry": "agriculture"
+     },
+     {
+      "committee_id": "C00267849",
+      "name": "ALLIED PILOTS ASSOCIATION PAC",
+      "total": 7500,
+      "count": 2,
+      "industry": "labor"
+     },
+     {
       "committee_id": "C00513549",
       "name": "PHILLIPS 66 PAC",
       "total": 7500,
       "count": 3,
       "industry": "other"
+     },
+     {
+      "committee_id": "C00000901",
+      "name": "BUILD PAC OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+      "total": 7500,
+      "count": 3,
+      "industry": "real_estate"
      },
      {
       "committee_id": "C00082040",
@@ -1519,99 +1603,15 @@
       "industry": "transportation"
      },
      {
-      "committee_id": "C00564377",
-      "name": "CHUGACH ALASKA CORPORATION PAC (CAC PAC)",
+      "committee_id": "C00698092",
+      "name": "LET'S ALL KEEP ELECTING REPUBLICANS PAC",
       "total": 6500,
       "count": 2,
       "industry": "other"
-     },
-     {
-      "committee_id": "C00144766",
-      "name": "NATIONAL BEER WHOLESALERS ASSOCIATION PAC",
-      "total": 6500,
-      "count": 3,
-      "industry": "retail"
-     },
-     {
-      "committee_id": "C00770255",
-      "name": "SIX PAC",
-      "total": 6000,
-      "count": 3,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00165159",
-      "name": "REPUBLICAN MAIN STREET PARTNERSHIP POLITICAL ACTION COMMITTEE",
-      "total": 6000,
-      "count": 6,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00096156",
-      "name": "HONEYWELL INTERNATIONAL PAC",
-      "total": 5500,
-      "count": 4,
-      "industry": "manufacturing"
-     },
-     {
-      "committee_id": "C00040998",
-      "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
-      "total": 5000,
-      "count": 1,
-      "industry": "transportation"
-     },
-     {
-      "committee_id": "C00572271",
-      "name": "BUILDING AMERICAS REPUBLICAN REPRESENTATION PAC (BARR PAC)",
-      "total": 5000,
-      "count": 1,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00039578",
-      "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS PAC",
-      "total": 5000,
-      "count": 1,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00832568",
-      "name": "HIGHWATER PAC",
-      "total": 5000,
-      "count": 1,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00797670",
-      "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE PAC",
-      "total": 5000,
-      "count": 1,
-      "industry": "legal"
-     },
-     {
-      "committee_id": "C00193631",
-      "name": "THE FARM CREDIT COUNCIL PAC",
-      "total": 5000,
-      "count": 1,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00022343",
-      "name": "INDEPENDENT INSURANCE AGENTS AND BROKERS OF AMERICA",
-      "total": 5000,
-      "count": 1,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00592089",
-      "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
-      "total": 5000,
-      "count": 1,
-      "industry": "leadership"
      }
     ],
-    "count": 188,
-    "total": 568600.55,
+    "count": 211,
+    "total": 698100.55,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00848333&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -1619,9 +1619,9 @@
     "url": "https://jeffhurdforcolorado.com/",
     "as_filed": "JEFFHURDFORCOLORADO.COM",
     "source_url": "https://www.fec.gov/data/committee/C00848333/",
-    "checked": "2026-10-10"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6CO03212": {
@@ -2081,7 +2081,7 @@
    "totals": null,
    "organizations": null,
    "website": null,
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6CO04202": {
@@ -2264,9 +2264,9 @@
     "url": "https://www.padoraforcongress.com/",
     "as_filed": "WWW.PADORAFORCONGRESS.COM",
     "source_url": "https://www.fec.gov/data/committee/C00832782/",
-    "checked": "2026-10-10"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6CO04228": {
@@ -2678,9 +2678,9 @@
     "url": "https://riverforcolorado.com/",
     "as_filed": "RIVERFORCOLORADO.COM",
     "source_url": "https://www.fec.gov/data/committee/C00855312/",
-    "checked": "2026-10-10"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6CO05308": {
@@ -2983,9 +2983,9 @@
     "url": null,
     "as_filed": null,
     "source_url": "https://www.fec.gov/data/committee/C00864306/",
-    "checked": "2026-10-10"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H8CO06229": {
@@ -3991,6 +3991,13 @@
       "industry": "other"
      },
      {
+      "committee_id": "C00000901",
+      "name": "BUILD PAC OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+      "total": 10000,
+      "count": 2,
+      "industry": "real_estate"
+     },
+     {
       "committee_id": "C00639229",
       "name": "AMERICAN REVIVAL PAC",
       "total": 10000,
@@ -4003,6 +4010,48 @@
       "total": 10000,
       "count": 2,
       "industry": "issue"
+     },
+     {
+      "committee_id": "C00411116",
+      "name": "SPACE EXPLORATION TECHNOLOGIES CORP. PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "tech"
+     },
+     {
+      "committee_id": "C00028787",
+      "name": "NATIONAL CATTLEMENS BEEF ASSOCIATION PAC (NCBA-PAC)",
+      "total": 10000,
+      "count": 3,
+      "industry": "agriculture"
+     },
+     {
+      "committee_id": "C00030718",
+      "name": "NATIONAL ASSOCIATION OF REALTORS PAC",
+      "total": 10000,
+      "count": 4,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00820100",
+      "name": "HELPING EXCEPTIONAL LEADERS ORGANIZE PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00540146",
+      "name": "FIRST IN FREEDOM PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00504530",
+      "name": "CONGRESSIONAL LEADERSHIP FUND PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "finance"
      },
      {
       "committee_id": "C00404392",
@@ -4031,6 +4080,13 @@
       "total": 10000,
       "count": 2,
       "industry": "leadership"
+     },
+     {
+      "committee_id": "C00107235",
+      "name": "PRICEWATERHOUSECOOPERS PAC I",
+      "total": 10000,
+      "count": 3,
+      "industry": "other"
      },
      {
       "committee_id": "C00158881",
@@ -4075,6 +4131,13 @@
       "industry": "issue"
      },
      {
+      "committee_id": "C00110338",
+      "name": "AMERICAN CRYSTAL SUGAR COMPANY PAC",
+      "total": 10000,
+      "count": 3,
+      "industry": "agriculture"
+     },
+     {
       "committee_id": "C00446674",
       "name": "WESTERN SUGAR COOPERATIVE PAC",
       "total": 10000,
@@ -4094,73 +4157,10 @@
       "total": 10000,
       "count": 2,
       "industry": "leadership"
-     },
-     {
-      "committee_id": "C00381954",
-      "name": "ATMOS ENERGY CORPORATION PAC",
-      "total": 10000,
-      "count": 3,
-      "industry": "energy"
-     },
-     {
-      "committee_id": "C00749481",
-      "name": "RAPTOR PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00563726",
-      "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00827881",
-      "name": "CIRCLE THE WAGONS PAC",
-      "total": 10000,
-      "count": 3,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00035006",
-      "name": "CHEVRON EMPLOYEES PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "energy"
-     },
-     {
-      "committee_id": "C00770297",
-      "name": "BAKER PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00267849",
-      "name": "ALLIED PILOTS ASSOCIATION PAC",
-      "total": 10000,
-      "count": 3,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00493221",
-      "name": "THE GUARDIAN FUND",
-      "total": 10000,
-      "count": 3,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00525543",
-      "name": "PROJECT WEST POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 2,
-      "industry": "issue"
      }
     ],
-    "count": 425,
-    "total": 1422427,
+    "count": 473,
+    "total": 1716727,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00849844&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -4168,9 +4168,9 @@
     "url": "https://electgabeevans.com/",
     "as_filed": "ELECTGABEEVANS.COM",
     "source_url": "https://www.fec.gov/data/committee/C00849844/",
-    "checked": "2026-10-10"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6CO08120": {

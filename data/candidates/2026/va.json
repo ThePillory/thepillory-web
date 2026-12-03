@@ -3,7 +3,7 @@
  "year": 2026,
  "source": "Federal Election Commission: candidate filings, financial summaries, Schedule A receipts from committees, and Form 1 (campaign website)",
  "source_url": "https://www.fec.gov/data/candidates/?election_year=2026&state=VA&candidate_status=C",
- "list_built_on": "2026-12-02",
+ "list_built_on": "2026-12-03",
  "built_on": "2026-12-03",
  "senate_up": true,
  "candidates": {
@@ -1598,6 +1598,83 @@
       "industry": "other"
      },
      {
+      "committee_id": "C00010421",
+      "name": "ASSOCIATED BUILDERS AND CONTRACTORS INC. POLITICAL ACTION C",
+      "total": 10000,
+      "count": 3,
+      "industry": "construction"
+     },
+     {
+      "committee_id": "C00882134",
+      "name": "THIN BLUE LINE PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00647354",
+      "name": "TEAM AMERICA - BRINGING AMERICA TOGETHER PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00130773",
+      "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL POLITICAL ACTION COMMIT",
+      "total": 10000,
+      "count": 2,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00023028",
+      "name": "NATIONAL COTTON COUNCIL OF AMERICA COMMITTEE FOR ADVANCEMENT",
+      "total": 10000,
+      "count": 2,
+      "industry": "agriculture"
+     },
+     {
+      "committee_id": "C00504530",
+      "name": "CONGRESSIONAL LEADERSHIP FUND",
+      "total": 10000,
+      "count": 2,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00110338",
+      "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 2,
+      "industry": "agriculture"
+     },
+     {
+      "committee_id": "C00236489",
+      "name": "KOCH INC. PAC (KOCHPAC)",
+      "total": 10000,
+      "count": 2,
+      "industry": "energy"
+     },
+     {
+      "committee_id": "C00030718",
+      "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 5,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00540146",
+      "name": "FIRST IN FREEDOM PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00813063",
+      "name": "LEADERSHIP AND LOYALTY ONLY TO AMERICA PAC",
+      "total": 10000,
+      "count": 4,
+      "industry": "issue"
+     },
+     {
       "committee_id": "C00327189",
       "name": "VALUE IN ELECTING WOMEN POLITICAL ACTION COMMITTEE",
       "total": 10000,
@@ -1666,87 +1743,10 @@
       "total": 10000,
       "count": 2,
       "industry": "issue"
-     },
-     {
-      "committee_id": "C00743435",
-      "name": "FAIRBANKS MORSE LLC PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00564377",
-      "name": "CHUGACH ALASKA CORPORATION PAC (CAC PAC)",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00017525",
-      "name": "AMERICAN NURSES ASSOCIATION PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00029447",
-      "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGI",
-      "total": 10000,
-      "count": 3,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00365502",
-      "name": "BWX TECHNOLOGIES INC PAC",
-      "total": 10000,
-      "count": 3,
-      "industry": "tech"
-     },
-     {
-      "committee_id": "C00811034",
-      "name": "ROCKET LAB USA INC. PAC",
-      "total": 10000,
-      "count": 3,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00404392",
-      "name": "CONSERVATIVE OPPORTUNITY LEADERSHIP AND ENTERPRISE PAC (COLE",
-      "total": 10000,
-      "count": 3,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00493221",
-      "name": "THE GUARDIAN FUND",
-      "total": 10000,
-      "count": 2,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00570226",
-      "name": "SEAL PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00078451",
-      "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GEN",
-      "total": 10000,
-      "count": 5,
-      "industry": "defense"
-     },
-     {
-      "committee_id": "C00225342",
-      "name": "MCQUIREWOODS FEDERAL PAC FUND",
-      "total": 10000,
-      "count": 4,
-      "industry": "finance"
      }
     ],
-    "count": 356,
-    "total": 1244850.68,
+    "count": 394,
+    "total": 1469655.68,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00776120&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -1754,9 +1754,9 @@
     "url": "https://www.jenforcongress.com/",
     "as_filed": "WWW.JENFORCONGRESS.COM",
     "source_url": "https://www.fec.gov/data/committee/C00776120/",
-    "checked": "2026-10-10"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6VA02198": {
@@ -2181,9 +2181,9 @@
     "url": "https://www.nickva2.com/",
     "as_filed": "WWW.NICKVA2.COM",
     "source_url": "https://www.fec.gov/data/committee/C00901546/",
-    "checked": "2026-10-10"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6VA02180": {
@@ -6058,17 +6058,17 @@
    "last_listed": "2026-12-03",
    "totals": {
     "cycle": 2026,
-    "receipts": 256489.11,
-    "disbursements": 232678,
-    "cash_on_hand": 31847.36,
-    "individual_unitemized": 25399.87,
-    "individual_itemized": 144089.24,
+    "receipts": 301055.4,
+    "disbursements": 307861.42,
+    "cash_on_hand": 1230.23,
+    "individual_unitemized": 30593.63,
+    "individual_itemized": 183461.77,
     "pac": 7000,
     "party": 0,
     "self_funding": 80000,
     "other": 0,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H2VA10273/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -6090,9 +6090,9 @@
     "url": "https://beckwithforcongress.com/",
     "as_filed": "BECKWITHFORCONGRESS.COM",
     "source_url": "https://www.fec.gov/data/committee/C00944264/",
-    "checked": "2026-10-10"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6VA10225": {

@@ -3,7 +3,7 @@
  "year": 2026,
  "source": "Federal Election Commission: candidate filings, financial summaries, Schedule A receipts from committees, and Form 1 (campaign website)",
  "source_url": "https://www.fec.gov/data/candidates/?election_year=2026&state=MO&candidate_status=C",
- "list_built_on": "2026-12-02",
+ "list_built_on": "2026-12-03",
  "built_on": "2026-12-03",
  "senate_up": false,
  "candidates": {
@@ -221,9 +221,9 @@
     "url": "https://www.bell4mo.com/",
     "as_filed": "HTTPS://WWW.BELL4MO.COM/",
     "source_url": "https://www.fec.gov/data/committee/C00842336/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H8MO01143": {
@@ -429,9 +429,9 @@
     "url": "https://summers4congress.com/",
     "as_filed": "SUMMERS4CONGRESS.COM",
     "source_url": "https://www.fec.gov/data/committee/C00896233/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6MO02350": {
@@ -1316,6 +1316,13 @@
       "industry": "health"
      },
      {
+      "committee_id": "C00000422",
+      "name": "AMERICAN MEDICAL ASSOCIATION PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "health"
+     },
+     {
       "committee_id": "C00201871",
       "name": "NATIONAL PORK PRODUCERS COUNCIL PORK PAC",
       "total": 10000,
@@ -1351,11 +1358,32 @@
       "industry": "labor"
      },
      {
+      "committee_id": "C00030718",
+      "name": "NATIONAL ASSOCIATION OF REALTORS PAC",
+      "total": 9000,
+      "count": 4,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00010470",
+      "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+      "total": 9000,
+      "count": 5,
+      "industry": "labor"
+     },
+     {
       "committee_id": "C00343459",
       "name": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION PAC",
       "total": 8500,
       "count": 4,
       "industry": "health"
+     },
+     {
+      "committee_id": "C00235739",
+      "name": "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)",
+      "total": 8500,
+      "count": 4,
+      "industry": "transportation"
      },
      {
       "committee_id": "C00010421",
@@ -1372,6 +1400,13 @@
       "industry": "health"
      },
      {
+      "committee_id": "C00005249",
+      "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS POLITICAL ACTION COMM",
+      "total": 7500,
+      "count": 2,
+      "industry": "finance"
+     },
+     {
       "committee_id": "C00431361",
       "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
       "total": 7500,
@@ -1379,11 +1414,25 @@
       "industry": "finance"
      },
      {
-      "committee_id": "C00010470",
-      "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+      "committee_id": "C00359539",
+      "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION PAC (SKINPAC)",
       "total": 7000,
+      "count": 5,
+      "industry": "education"
+     },
+     {
+      "committee_id": "C00144766",
+      "name": "NATIONAL BEER WHOLESALERS ASSOCIATION PAC",
+      "total": 6500,
       "count": 4,
-      "industry": "labor"
+      "industry": "retail"
+     },
+     {
+      "committee_id": "C00197228",
+      "name": "ELEVANCE HEALTH, INC. PAC (ELEVANCE HEALTH PAC)",
+      "total": 6000,
+      "count": 3,
+      "industry": "health"
      },
      {
       "committee_id": "C00004275",
@@ -1393,11 +1442,11 @@
       "industry": "finance"
      },
      {
-      "committee_id": "C00235739",
-      "name": "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)",
-      "total": 6000,
-      "count": 3,
-      "industry": "transportation"
+      "committee_id": "C00005660",
+      "name": "AMERICAN ASSOCIATION OF ORAL & MAXILLOFACIAL SURGEONS PAC",
+      "total": 5500,
+      "count": 4,
+      "industry": "health"
      },
      {
       "committee_id": "C00863217",
@@ -1407,85 +1456,36 @@
       "industry": "issue"
      },
      {
-      "committee_id": "C00000422",
-      "name": "AMERICAN MEDICAL ASSOCIATION PAC",
+      "committee_id": "C00039578",
+      "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS PAC",
+      "total": 5000,
+      "count": 1,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00799494",
+      "name": "RADIOLOGY PARTNERS, INC. PAC",
       "total": 5000,
       "count": 1,
       "industry": "health"
      },
      {
-      "committee_id": "C00797670",
-      "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE PAC",
+      "committee_id": "C00040998",
+      "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION PAC",
       "total": 5000,
       "count": 1,
-      "industry": "legal"
+      "industry": "transportation"
      },
      {
-      "committee_id": "C00479899",
-      "name": "WOOLPERT, INC. PAC",
+      "committee_id": "C00613489",
+      "name": "MISSOURI FARM BUREAU FEDERATION FEDERAL PAC",
       "total": 5000,
       "count": 1,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00519371",
-      "name": "SOCIETY FOR CARDIOVASCULAR ANGIOGRAPHY AND INTERVENTIONS ASSOCIATION PAC",
-      "total": 5000,
-      "count": 1,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00693796",
-      "name": "BUCKEYE LIBERTY PAC",
-      "total": 5000,
-      "count": 1,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00639229",
-      "name": "AMERICAN REVIVAL PAC",
-      "total": 5000,
-      "count": 1,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00085316",
-      "name": "THE CIGNA GROUP EMPLOYEE PAC",
-      "total": 5000,
-      "count": 2,
-      "industry": "health"
-     },
-     {
-      "committee_id": "C00435933",
-      "name": "AMERICAN ACADEMY OF NEUROLOGY BRAINPAC",
-      "total": 5000,
-      "count": 2,
-      "industry": "education"
-     },
-     {
-      "committee_id": "C00131185",
-      "name": "AIRCRAFT OWNERS AND PILOTS ASSOCIATION PAC",
-      "total": 5000,
-      "count": 2,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00144766",
-      "name": "NATIONAL BEER WHOLESALERS ASSOCIATION PAC",
-      "total": 5000,
-      "count": 3,
-      "industry": "retail"
-     },
-     {
-      "committee_id": "C00325332",
-      "name": "AMERICAN SENIORS HOUSING ASSOCIATION (SENIORS HOUSING PAC)",
-      "total": 5000,
-      "count": 3,
-      "industry": "real_estate"
+      "industry": "agriculture"
      }
     ],
-    "count": 133,
-    "total": 371480,
+    "count": 167,
+    "total": 508980,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00870238&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -1493,9 +1493,9 @@
     "url": null,
     "as_filed": null,
     "source_url": "https://www.fec.gov/data/committee/C00870238/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H2MO04207": {
@@ -1755,9 +1755,9 @@
     "url": "https://cassforcongress.com/",
     "as_filed": "CASSFORCONGRESS.COM",
     "source_url": "https://www.fec.gov/data/committee/C00856468/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6MO05247": {
@@ -2239,6 +2239,13 @@
    "organizations": {
     "items": [
      {
+      "committee_id": "C00432252",
+      "name": "REGIONS FINANCIAL PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "finance"
+     },
+     {
       "committee_id": "C00027342",
       "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL",
       "total": 10000,
@@ -2272,6 +2279,62 @@
       "total": 10000,
       "count": 2,
       "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00551812",
+      "name": "BREAD FINANCIAL HOLDINGS INC. PAC",
+      "total": 10000,
+      "count": 3,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00461129",
+      "name": "RGA REINSURANCE COMPANY FEDERAL PAC",
+      "total": 10000,
+      "count": 5,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00023580",
+      "name": "COMMITTEE ON LETTER CARRIERS POLITICAL E",
+      "total": 10000,
+      "count": 2,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00388827",
+      "name": "ROCKET PAC (FKA ROCK HOLDINGS INC. PAC)",
+      "total": 10000,
+      "count": 3,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00030718",
+      "name": "REALTORS POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 4,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00003590",
+      "name": "UNITED STEELWORKERS OF AMERICA POLITICAL",
+      "total": 10000,
+      "count": 2,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00003632",
+      "name": "BRICKLAYERS AND ALLIED CRAFTWORKERS PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00567792",
+      "name": "NARPM PAC",
+      "total": 10000,
+      "count": 3,
+      "industry": "other"
      },
      {
       "committee_id": "C00130773",
@@ -2349,73 +2412,10 @@
       "total": 10000,
       "count": 2,
       "industry": "leadership"
-     },
-     {
-      "committee_id": "C00012914",
-      "name": "TITLE INDUSTRY PAC",
-      "total": 10000,
-      "count": 3,
-      "industry": "manufacturing"
-     },
-     {
-      "committee_id": "C00442913",
-      "name": "BURNS & MCDONNELL PAC",
-      "total": 10000,
-      "count": 3,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00497131",
-      "name": "PURPOSE PAC AKA CORYPAC INC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00107235",
-      "name": "PRICEWATERHOUSECOOPERS PAC",
-      "total": 10000,
-      "count": 4,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00000059",
-      "name": "HALLMARK POLITICAL ACTION COMMITTEE-FEDE",
-      "total": 10000,
-      "count": 2,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00652529",
-      "name": "LOCKTON INC. PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00121319",
-      "name": "THRIVENT FINANCIAL FOR LUTHERANS PAC",
-      "total": 10000,
-      "count": 3,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00127779",
-      "name": "PRUDENTIAL FINANCIAL PAC",
-      "total": 9000,
-      "count": 4,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00170258",
-      "name": "NATIONAL ASSOC. OF MUTUAL INSURANCE COMPANIES PAC",
-      "total": 8000,
-      "count": 5,
-      "industry": "finance"
      }
     ],
-    "count": 233,
-    "total": 846891.11,
+    "count": 253,
+    "total": 990057.77,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00395848&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -2423,9 +2423,9 @@
     "url": "https://www.cleaver4congress.com/",
     "as_filed": "WWW.CLEAVER4CONGRESS.COM",
     "source_url": "https://www.fec.gov/data/committee/C00395848/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6MO05270": {
@@ -2552,9 +2552,9 @@
     "url": "https://www.seansmithformo.com/",
     "as_filed": "WWW.SEANSMITHFORMO.COM",
     "source_url": "https://www.fec.gov/data/committee/C00939900/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6MO06252": {
@@ -3374,17 +3374,17 @@
    "last_listed": "2026-12-03",
    "totals": {
     "cycle": 2026,
-    "receipts": 66639.85,
-    "disbursements": 60168.93,
-    "cash_on_hand": 45851.95,
-    "individual_unitemized": 26365.49,
-    "individual_itemized": 24874.36,
-    "pac": 8250,
+    "receipts": 75584.85,
+    "disbursements": 146613.08,
+    "cash_on_hand": 1113.97,
+    "individual_unitemized": 27685.49,
+    "individual_itemized": 31699.36,
+    "pac": 9050,
     "party": 7150,
     "self_funding": 0,
     "other": 0,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H4MO07156/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -3413,9 +3413,9 @@
     "url": "https://missiheskethforcongress.com/",
     "as_filed": "MISSIHESKETHFORCONGRESS.COM",
     "source_url": "https://www.fec.gov/data/committee/C00859140/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6MO07318": {
@@ -3657,6 +3657,13 @@
       "industry": "agriculture"
      },
      {
+      "committee_id": "C00066472",
+      "name": "AMERICAN PROPERTY CASUALTY INSUR ASSOC PAC",
+      "total": 12500,
+      "count": 4,
+      "industry": "real_estate"
+     },
+     {
       "committee_id": "C00274944",
       "name": "COLLEGE OF AMERICAN PATHOLOGISTS PAC",
       "total": 11000,
@@ -3676,6 +3683,13 @@
       "total": 10000,
       "count": 1,
       "industry": "tech"
+     },
+     {
+      "committee_id": "C00043463",
+      "name": "MANUFACTURED HOUSING INSTITUTE PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "real_estate"
      },
      {
       "committee_id": "C00242040",
@@ -3706,11 +3720,32 @@
       "industry": "agriculture"
      },
      {
+      "committee_id": "C00490474",
+      "name": "INSURED RETIREMENT INSTITUTE PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "other"
+     },
+     {
       "committee_id": "C00358663",
       "name": "AMERICAN RESORT DEVELOPMENT ASSOCIATION RESORT OWNERS COALITION PAC (ARDA ROC PAC)",
       "total": 10000,
       "count": 2,
       "industry": "issue"
+     },
+     {
+      "committee_id": "C00105981",
+      "name": "INVESTMENT COMPANY INSTITUTE PAC",
+      "total": 10000,
+      "count": 3,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00333104",
+      "name": "ARA PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "other"
      },
      {
       "committee_id": "C00197228",
@@ -3727,106 +3762,71 @@
       "industry": "health"
      },
      {
-      "committee_id": "C00004275",
-      "name": "AMERICAN BANKERS ASSOCIATION PAC",
+      "committee_id": "C00233304",
+      "name": "NAIOP PAC",
       "total": 10000,
       "count": 2,
-      "industry": "finance"
+      "industry": "other"
      },
      {
-      "committee_id": "C00039578",
-      "name": "COUNCIL OF INSURANCE AGENTS AND BROKERS PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00255752",
-      "name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS PAC (ASA PAC)",
-      "total": 10000,
-      "count": 2,
-      "industry": "health"
-     },
-     {
-      "committee_id": "C00197715",
-      "name": "AMERICAN PISTACHIO GROWERS PISTACHIO PAC",
+      "committee_id": "C00110338",
+      "name": "AMERICAN CRYSTAL SUGAR COMPANY PAC",
       "total": 10000,
       "count": 2,
       "industry": "agriculture"
      },
      {
-      "committee_id": "C00559302",
-      "name": "FS PAC",
+      "committee_id": "C00797670",
+      "name": "AMERICAN ISRAEL PUBLIC AFFAIRS PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "legal"
+     },
+     {
+      "committee_id": "C00089136",
+      "name": "ALTRIA GROUP INC. PAC",
       "total": 10000,
       "count": 2,
       "industry": "other"
      },
      {
-      "committee_id": "C00433730",
-      "name": "LYNN PAC",
+      "committee_id": "C00004812",
+      "name": "MORTGAGE BANKERS ASSOCIATION PAC (MORPAC)",
       "total": 10000,
       "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00397851",
-      "name": "CENTENE CORPORATION PAC",
-      "total": 10000,
-      "count": 3,
-      "industry": "health"
-     },
-     {
-      "committee_id": "C00018036",
-      "name": "US BANCORP POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 3,
       "industry": "finance"
      },
      {
-      "committee_id": "C00097485",
-      "name": "MERCK & CO., INC., EMPLOYEES PAC (MERCK PAC)",
+      "committee_id": "C00236489",
+      "name": "KOCHPAC - KOCH INDUSTRIES, INC. PAC",
       "total": 10000,
-      "count": 2,
-      "industry": "pharma"
+      "count": 3,
+      "industry": "energy"
      },
      {
-      "committee_id": "C00330019",
-      "name": "FOX PAC",
+      "committee_id": "C00689091",
+      "name": "THE CARLYLE GROUP INC PAC",
       "total": 10000,
-      "count": 2,
+      "count": 3,
       "industry": "other"
      },
      {
-      "committee_id": "C00480863",
-      "name": "NATIONAL SHOOTING SPORTS FOUNDATION, INC. PAC",
+      "committee_id": "C00113811",
+      "name": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION PAC",
       "total": 10000,
       "count": 2,
-      "industry": "media"
+      "industry": "construction"
      },
      {
-      "committee_id": "C00109017",
-      "name": "AT & T INC. EMPLOYEE FEDERAL PAC",
+      "committee_id": "C00114025",
+      "name": "NATIONAL READY MIXED CONCRETE ASSOCIATION PAC (CONCRETEPAC)",
       "total": 10000,
       "count": 2,
-      "industry": "tech"
-     },
-     {
-      "committee_id": "C00889568",
-      "name": "COUPANG INC. COMPANY PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00204099",
-      "name": "JOHN DEERE PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
+      "industry": "construction"
      }
     ],
-    "count": 561,
-    "total": 2733275,
+    "count": 618,
+    "total": 3290275,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00541862&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -3834,9 +3834,9 @@
     "url": "https://electjasonsmith.com/",
     "as_filed": "ELECTJASONSMITH.COM",
     "source_url": "https://www.fec.gov/data/committee/C00541862/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   }
  }

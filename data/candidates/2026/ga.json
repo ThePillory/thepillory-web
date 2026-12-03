@@ -3,7 +3,7 @@
  "year": 2026,
  "source": "Federal Election Commission: candidate filings, financial summaries, Schedule A receipts from committees, and Form 1 (campaign website)",
  "source_url": "https://www.fec.gov/data/candidates/?election_year=2026&state=GA&candidate_status=C",
- "list_built_on": "2026-12-02",
+ "list_built_on": "2026-12-03",
  "built_on": "2026-12-03",
  "senate_up": true,
  "candidates": {
@@ -1589,9 +1589,9 @@
     "url": "https://yuforyou.org/",
     "as_filed": "HTTPS://YUFORYOU.ORG/",
     "source_url": "https://www.fec.gov/data/committee/C00803486/",
-    "checked": "2026-10-10"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6GA01174": {
@@ -1985,6 +1985,48 @@
       "industry": "other"
      },
      {
+      "committee_id": "C00040998",
+      "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "transportation"
+     },
+     {
+      "committee_id": "C00411116",
+      "name": "SPACE EXPLORATION TECHNOLOGIES CORP. PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "tech"
+     },
+     {
+      "committee_id": "C00236489",
+      "name": "KOCHPAC - KOCH INC",
+      "total": 10000,
+      "count": 2,
+      "industry": "energy"
+     },
+     {
+      "committee_id": "C00030718",
+      "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE (RPAC)",
+      "total": 10000,
+      "count": 3,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00450692",
+      "name": "POET PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00012245",
+      "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+      "total": 10000,
+      "count": 2,
+      "industry": "issue"
+     },
+     {
       "committee_id": "C00284885",
       "name": "THE HOME DEPOT POLITICAL ACTION COMMITTEE",
       "total": 10000,
@@ -2041,71 +2083,29 @@
       "industry": "finance"
      },
      {
-      "committee_id": "C00022343",
-      "name": "INSURPAC",
-      "total": 10000,
-      "count": 4,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00477653",
-      "name": "COX ENTERPRISES PAC (COXPAC) INC",
-      "total": 10000,
-      "count": 4,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00035675",
-      "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
-      "total": 9000,
-      "count": 3,
-      "industry": "pharma"
-     },
-     {
-      "committee_id": "C00170258",
-      "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES (NAMIC) PAC",
-      "total": 9000,
-      "count": 5,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00443168",
-      "name": "INTERCONTINENTAL EXCHANGE INC PAC",
-      "total": 8500,
-      "count": 3,
-      "industry": "other"
-     },
-     {
       "committee_id": "C00104802",
       "name": "DELTA AIR LINES PAC",
-      "total": 8500,
-      "count": 4,
+      "total": 10000,
+      "count": 5,
       "industry": "other"
      },
      {
-      "committee_id": "C00227744",
-      "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
-      "total": 8000,
-      "count": 3,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00211318",
-      "name": "DELOITTE PAC",
-      "total": 7500,
+      "committee_id": "C00039578",
+      "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+      "total": 10000,
       "count": 4,
       "industry": "finance"
      },
      {
-      "committee_id": "C00023028",
-      "name": "NATIONAL COTTON COUNCIL OF AMERICA COMMITTEE FOR ADVANCEMENT OF COTTON",
-      "total": 7500,
-      "count": 3,
-      "industry": "agriculture"
+      "committee_id": "C00035451",
+      "name": "AIR LINE PILOTS ASSOCIATION PAC",
+      "total": 10000,
+      "count": 5,
+      "industry": "labor"
      }
     ],
-    "count": 264,
-    "total": 833889.53,
+    "count": 291,
+    "total": 999889.53,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00872473&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -2113,9 +2113,9 @@
     "url": "https://brianjack.com/",
     "as_filed": "HTTPS://BRIANJACK.COM",
     "source_url": "https://www.fec.gov/data/committee/C00872473/",
-    "checked": "2026-10-10"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6GA03204": {
@@ -2214,9 +2214,9 @@
     "url": "https://www.maurakeller.com/",
     "as_filed": "WWW.MAURAKELLER.COM",
     "source_url": "https://www.fec.gov/data/committee/C00903609/",
-    "checked": "2026-10-10"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6GA04129": {
@@ -3840,9 +3840,9 @@
     "url": "https://vincewatkins.org/",
     "as_filed": "VINCEWATKINS.ORG",
     "source_url": "https://www.fec.gov/data/committee/C00851949/",
-    "checked": "2026-10-10"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6GA09268": {
@@ -4340,9 +4340,9 @@
     "url": "https://www.lexydoherty.com/",
     "as_filed": "WWW.LEXYDOHERTY.COM",
     "source_url": "https://www.fec.gov/data/committee/C00852939/",
-    "checked": "2026-10-10"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6GA10175": {
@@ -5472,9 +5472,9 @@
     "url": "https://triciapridemore.org/",
     "as_filed": "TRICIAPRIDEMORE.ORG",
     "source_url": "https://www.fec.gov/data/committee/C00941468/",
-    "checked": "2026-10-10"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6GA11207": {
@@ -7165,9 +7165,9 @@
     "url": "https://clarenceforga.com/",
     "as_filed": "CLARENCEFORGA.COM",
     "source_url": "https://www.fec.gov/data/committee/C00864801/",
-    "checked": "2026-10-10"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6GA14227": {
@@ -7380,9 +7380,9 @@
     "url": "https://jeffcriswell.com/",
     "as_filed": "JEFFCRISWELL.COM",
     "source_url": "https://www.fec.gov/data/committee/C00849802/",
-    "checked": "2026-10-10"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H2GA14119": {
@@ -7749,6 +7749,13 @@
       "industry": "labor"
      },
      {
+      "committee_id": "C00887174",
+      "name": "BLUE VISION",
+      "total": 250,
+      "count": 1,
+      "industry": "other"
+     },
+     {
       "committee_id": "C00630012",
       "name": "EVERY STATE BLUE",
       "total": 188.18,
@@ -7756,8 +7763,8 @@
       "industry": "other"
      }
     ],
-    "count": 4,
-    "total": 13688.18,
+    "count": 5,
+    "total": 13938.18,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00905406&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -7765,9 +7772,9 @@
     "url": null,
     "as_filed": "WWW,SHAWNFORGEORGIA.COM",
     "source_url": "https://www.fec.gov/data/committee/C00905406/",
-    "checked": "2026-10-10"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6GA14250": {

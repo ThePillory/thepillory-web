@@ -3,7 +3,7 @@
  "year": 2026,
  "source": "Federal Election Commission: candidate filings, financial summaries, Schedule A receipts from committees, and Form 1 (campaign website)",
  "source_url": "https://www.fec.gov/data/candidates/?election_year=2026&state=MS&candidate_status=C",
- "list_built_on": "2026-12-02",
+ "list_built_on": "2026-12-03",
  "built_on": "2026-12-03",
  "senate_up": true,
  "candidates": {
@@ -1002,17 +1002,17 @@
    "last_listed": "2026-12-03",
    "totals": {
     "cycle": 2026,
-    "receipts": 928245.03,
-    "disbursements": 1272252.92,
-    "cash_on_hand": 1282156.34,
-    "individual_unitemized": 8897.12,
-    "individual_itemized": 216297.54,
-    "pac": 696291.33,
-    "party": 5500,
+    "receipts": 1141360.15,
+    "disbursements": 1528205.94,
+    "cash_on_hand": 1239318.44,
+    "individual_unitemized": 14797.11,
+    "individual_itemized": 319500.03,
+    "pac": 800103.97,
+    "party": 5700,
     "self_funding": 0,
     "other": 1259.04,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H4MS02068/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -1202,9 +1202,9 @@
     "url": "https://benniegthompson.com/",
     "as_filed": "BENNIEGTHOMPSON.COM",
     "source_url": "https://www.fec.gov/data/committee/C00279851/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-03"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-03",
    "cycle": 2026
   },
   "H6MS02220": {
