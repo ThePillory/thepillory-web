@@ -1596,10 +1596,10 @@
    "name": "Pung v. Isabella County",
    "summary": "The proper baseline for measuring “just compensation” following a fairly conducted tax sale is the auction sale price, not the property’s hypothetical fair market value; Isabella County did not violate the Eighth Amendment Excessive Fines Clause by failing to compensate the taxpayer for his property’s fair market value.",
    "author_code": "A",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/609us1r54_d18e.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/25-95_dc8e.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "ALITO, J., delivered the opinion of the Court, in which ROBERTS, C. J., and SOTOMAYOR, KAGAN, GORSUCH, KAVANAUGH, BARRETT, and JACKSON, JJ., joined, and in which THOMAS, J., joined except as to Part II–B. SOTOMAYOR, J., filed a concurring opinion, in which GORSUCH and JACKSON, JJ., joined. THOMAS, J., filed an opinion concurring in part and concurring in the judgment, in which GORSUCH, J., joined except as to n. 1.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -1680,15 +1680,15 @@
    "provisions": [
     {
      "id": "amend-5",
-     "quote": null
+     "quote": "631 (2023), we held that the Fifth Amendment Takings Clause requires the government to return any surplus proceeds from tax foreclosure sales, i.e., the difference between the sale price and the taxpayer’s debt."
     },
     {
      "id": "amend-8",
-     "quote": null
+     "quote": "We also hold that, following a tax sale, the Eighth Amendment Excessive Fines Clause does not require the government to return more than the surplus proceeds."
     },
     {
      "id": "amend-14",
-     "quote": null
+     "quote": "Shortly after the ratification of the Fourteenth Amendment, a leading treatise surveyed state practices and found several ways of refunding surplus funds—some did so by bond, others through the county treasury—but all refunded only the “surplus” “if the bid exceed the tax.” T."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/25-00095qp.pdf",
@@ -1707,10 +1707,10 @@
    "name": "Blanche v. Lau",
    "summary": "The Immigration and Nationality Act does not require a border officer to have clear and convincing evidence that a lawful permanent resident has committed a crime involving moral turpitude before deeming the resident an applicant for admission.",
    "author_code": "T",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/609us1r53_i4dk.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/25-429_h3ci.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "THOMAS, J., delivered the opinion of the Court, in which ROBERTS, C. J., and ALITO, GORSUCH, KAVANAUGH, and BARRETT, JJ., joined. JACKSON, J., filed a dissenting opinion, in which SOTOMAYOR and KAGAN, JJ., joined.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -1798,10 +1798,10 @@
    "name": "McCarthy v. Hernandez",
    "summary": "The Second Circuit exceeded its authority in holding that Hernandez is entitled to habeas relief under 28 U. S. C. §2254(d)(1); no clearly established federal law required the trial court to instruct the jury about the rule that Justice Kennedy adopted in Missouri v. Seibert, 542 U. S. 600, and the Second Circuit erred in holding otherwise.",
    "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us2r52_k5fm.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/25-748_4g1o.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "PER CURIAM. The Antiterrorism and Effective Death Penalty Act of 1996 (AEDPA) imposes strict limits on federal courts’ power to grant habeas relief to a prisoner convicted in state court. District courts and courts of appeals have sometimes chafed under these restraints, and when they have strayed too far from the modest role that AEDPA prescribes, we have summarily reversed their decisions. See, e.g., Klein v. Martin, 607 U. S. 213 (2026) (per curiam). We must do the same today. The Second Circuit ordered habeas relief in this case based on its holding that a state-court decision was “contrary to” and “involved an unreasonable application” of Missouri v. Seibert, 542 U. S. 600 (2004), because the decision approved a trial judge’s refusal to tell a jury how to apply Seibert—or, more precisely, how to apply what the Second Circuit understood to be the holding in that case. 28 U. S. C. §2254(d)(1). But Seibert said nothing about jury instructions. For this reason and others, the Second Circuit exceeded the role that AEDPA prescribes. I A This case concerns a tragic event that once captured the Nation’s attention. On May 25, 1979, 6-year-old Etan Patz left his family’s apartment in lo",
    "lineup": [],
    "provisions": [],
    "qp_url": null,
@@ -1815,10 +1815,10 @@
    "name": "United States v. Hemani",
    "summary": "Prosecution of Ali Hemani under 18 U. S. C. §922(g)(3)—for knowingly possessing a gun in his home while being an unlawful user of a controlled substance—is inconsistent with the Second Amendment.",
    "author_code": "NG",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us2r51_k4lo.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-1234_new_6k47.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "GORSUCH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, SOTOMAYOR, KAVANAUGH, BARRETT, and JACKSON, JJ., joined. THOMAS, J., filed a concurring opinion. JACKSON, J., filed a concurring opinion, in which SOTOMAYOR, J., joined. ALITO, J., filed an opinion concurring in the judgment, in which KAGAN, J., joined.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -1900,20 +1900,16 @@
    },
    "provisions": [
     {
-     "id": "amend-1",
-     "quote": null
-    },
-    {
      "id": "amend-2",
-     "quote": null
-    },
-    {
-     "id": "amend-5",
-     "quote": null
+     "quote": "Hemani is consistent with the Second Amendment."
     },
     {
      "id": "amend-14",
-     "quote": null
+     "quote": "And, apart from pointing to habitual drunkard laws, the government has not even attempted to prove that any other specific historical principle might justify its prosecution in this case.3 —————— 3 As in Bruen, we need not decide today “whether courts should primarily rely on the prevailing understanding of an individual right when the Fourteenth Amendment was ratified in 1868” or when the Bill of Rights was ratified in 1791."
+    },
+    {
+     "id": "art-1-sec-8-cl-3",
+     "quote": "He surrendered a gun he kept in the house and —————— 1 Because Congress adopted §922(g) pursuant to the Commerce Clause, the statute requires the government to show that a firearm possessed in violation of the statute’s terms “has been shipped or transported in interstate or foreign commerce.” As that element is not in dispute here, we do not discuss it further. pointed agents to some marijuana on the property."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-01234qp.pdf",
@@ -1929,10 +1925,10 @@
    "name": "Hunter v. United States",
    "summary": "An agreement not to appeal a sentence is unenforceable when it would result in a miscarriage of justice—meaning, when it would leave in place the kind of egregious error that would bring the judicial system into disrepute.",
    "author_code": "EK",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us2r50_lkgn.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-1063new_l5gm.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "KAGAN, J., delivered the opinion of the Court, in which ROBERTS, C. J., and ALITO, SOTOMAYOR, GORSUCH, KAVANAUGH, BARRETT, and JACKSON, JJ., joined. GORSUCH, J., filed a concurring opinion, in which SOTOMAYOR and JACKSON, JJ., joined. KAVANAUGH, J., filed a concurring opinion, in which ALITO and BARRETT, JJ., joined. BARRETT, J., filed a concurring opinion. THOMAS, J., filed a dissenting opinion.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -2017,16 +2013,7 @@
      }
     ]
    },
-   "provisions": [
-    {
-     "id": "amend-5",
-     "quote": null
-    },
-    {
-     "id": "art-3",
-     "quote": null
-    }
-   ],
+   "provisions": [],
    "qp_url": "https://www.supremecourt.gov/qp/24-01063qp.pdf",
    "question_presented": [
     "This Court has recognized that \"no appeal waiver serves as an absolute bar to all appellate claims.\" Garza v. Idaho, 586 U.S. 232, 238 (2019). But the Court has \"ma[de] no statement ... on what particular exceptions [to appeal waivers] may be required.\" Id. at 238-39 & n.6.",
@@ -2198,10 +2185,10 @@
    "name": "FS Credit Opportunities Corp. v. Saba Capital Master Fund, Ltd.",
    "summary": "Section 47(b) of the Investment Company Act does not impliedly empower private parties to sue for rescission of contracts that allegedly violate the Act.",
    "author_code": "AB",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us2r47_m64o.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-345_i42k.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "BARRETT, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, GORSUCH, and KAVANAUGH, JJ., joined. KAGAN, J., filed a dissenting opinion. JACKSON, J., filed a dissenting opinion, in which SOTOMAYOR, J., joined, and in which KAGAN, J., joined as to Parts I and II.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -2295,10 +2282,10 @@
    "name": "Abouammo v. United States",
    "summary": "A defendant charged with knowingly falsifying a document with the intent to obstruct a federal investigation in violation of 18 U. S. C. §1519 must be tried in the district where the falsification occurred; the defendant cannot be tried in a different district where the investigation was located because no “conduct constituting the offense” happened there.",
    "author_code": "EK",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us2r46_2c8f.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/25-5146_new_kifl.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "KAGAN, J., delivered the opinion for a unanimous Court.",
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -2316,11 +2303,11 @@
    "provisions": [
     {
      "id": "amend-6",
-     "quote": null
+     "quote": "And the Sixth Amendment reinforces that command, entitling criminal defendants to a jury “of the State and district wherein the crime shall have been committed.” To implement that constitutional rule—meaning, to decide where the crime was committed—courts generally must determine the location of the offense’s “essential conduct elements.” Rodriguez-Moreno, 526 U."
     },
     {
      "id": "art-3",
-     "quote": null
+     "quote": "Article III instructs that “Trial of all Crimes” shall “be held in the State where the said Crimes shall have been committed.” §2, cl. 3."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/25-05146qp.pdf",
@@ -2341,10 +2328,10 @@
    "name": "Hikma Pharmaceuticals USA Inc. v. Amarin Pharma, Inc.",
    "summary": "Amarin has failed to state a claim for actively inducing infringement of its brand-name drug’s patented uses in violation of 35 U. S. C. §271(b), so its complaint cannot withstand Hikma’s motion to dismiss.",
    "author_code": "KJ",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us2r45_i4dk.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-889_5i36.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "JACKSON, J., delivered the opinion for a unanimous Court.",
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -2362,7 +2349,7 @@
    "provisions": [
     {
      "id": "amend-1",
-     "quote": null
+     "quote": "175 (2024), that, “[t]o state a claim that the government violated the First Amendment through coercion of a third party, a plaintiff must plausibly allege conduct that, viewed in context, could be reasonably understood to convey a threat of adverse government action,” id., at 191 (emphasis added)."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-00889qp.pdf",
@@ -2381,10 +2368,10 @@
    "name": "Sripetch v. SEC",
    "summary": "A showing of pecuniary loss to investors is not required before the SEC may obtain a disgorgement award under 15 U. S. C. §78u(d)(5) or §78u(d)(7).",
    "author_code": "NG",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us2r44_j42l.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/25-466_5i26.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "GORSUCH, J., delivered the opinion for a unanimous Court. THOMAS, J., filed a concurring opinion.",
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -2411,7 +2398,7 @@
    "provisions": [
     {
      "id": "amend-7",
-     "quote": null
+     "quote": "109, 123–125 (2024) (holding that, when the SEC seeks penalties, the Seventh Amendment entitles the defendant to a jury trial)."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/25-00466qp.pdf",
@@ -2431,10 +2418,10 @@
    "name": "FCC v. AT&T",
    "summary": "Because forfeiture orders issued under 47 U. S. C. §503(b)(4) do not definitively resolve the parties’ legal obligations, and the FCC’s factual findings in its forfeiture proceedings are not conclusive, it does not violate the Seventh Amendment for the FCC to issue forfeiture orders without the involvement of a jury.",
    "author_code": "R",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us2r43_m648.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/25-406_nmip.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "ROBERTS, C. J., delivered the opinion of the Court, in which ALITO, SOTOMAYOR, KAGAN, GORSUCH, KAVANAUGH, BARRETT, and JACKSON, JJ., joined. THOMAS, J., filed a dissenting opinion.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -2510,15 +2497,11 @@
    "provisions": [
     {
      "id": "amend-6",
-     "quote": null
+     "quote": "In the Sixth Amendment context, we have upheld “the imposition of . . . difficult choices” to forgo a jury trial by pleading guilty, even where the defendant faces a “certainty or probability” that the exercise of his trial right will result in a higher sentence if he is found guilty."
     },
     {
      "id": "amend-7",
-     "quote": null
-    },
-    {
-     "id": "art-3",
-     "quote": null
+     "quote": "We decide whether that enforcement structure violates the Seventh Amendment, which provides that “[i]n Suits at common law, where the value in controversy shall exceed twenty dollars, the right of trial by jury shall be preserved.” I A The Communications Act of 1934 established the Federal Communications Commission."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/25-00406qp.pdf",
@@ -2535,15 +2518,15 @@
    "name": "Allen v. Milligan",
    "summary": "The applications for stay presented to JUSTICE THOMAS and by him referred to the Court are granted; at this preliminary stage, the State has shown that it is entitled to interim relief from the District Court’s injunction.",
    "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us2r42_q8l1.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/25a1314_7m58.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "PER CURIAM. In Louisiana v. Callais, 608 U. S. ___ (2026), to resolve the tension between vote-dilution claims under §2 of the Voting Rights Act of 1965 and our colorblind Constitution, we updated the standards for §2 liability established by Thornburg v. Gingles, 478 U. S. 30 (1986). Under Gingles, to prove a §2 violation, a plaintiff must first establish three preconditions. First, the minority group must be large and geographically compact enough to be a majority in a reasonably configured congressional district, meaning that the district “comports with traditional districting criteria.” Callais, 608 U. S., at ___ (slip op., at Per Curiam 8) (internal quotation marks omitted). Second, the minority group must be politically cohesive. Third, the majority group must vote enough as a bloc to defeat the minority group’s preferred candidate. Ibid. After establishing those three preconditions, the plaintiff must prove that the political process was not equally open to minority voters based on the totality of the circumstances. Ibid. Callais updated these standards. As relevant here, we held that for plaintiffs to satisfy the first Gingles precondition, a plaintiff ’s alternative map “must meet all the State’s legitimate districting objectives” “just as well” as the State’s own map. 608 U. S., at ___ (slip op., at 29) (emphasis added). Those legitimate districting objectives, we held, include “the State’s specified political goals” and “any other goal not prohibited by the Constitution.” Ibid. A plaintiff also “cannot use race as a districting criterion” in preparing the alternative map. Ibid. To prove the second and third preconditions, a plaintiff “must provide an analysis that controls for party affiliation” and “show that voters engage in racial bloc voting that cannot be explained by partisan affiliation.” Id., at ___ (slip op., at 30). These updates, we held, were necessary to avoid requiring congressional maps under §2 that would be unconstitutional racial gerrymanders. After Callais, we vacated District Court injunctions that prevented the State of Alabama from using a congressional map that it enacted in 2023. See Allen v. Caster, 608 U. S. ___ (2026). The District Court had held that the State’s map violated §2 because it had only one district in which black voters were a majority and did not include an additional “[b]lack-opportunity” district. Singleton v. Allen, 782 F. Supp. 3d 1092, 1114, 1309 (ND Ala. 2025). The District Court also concluded that the 2023 map violated the Fourteenth Amendment because it constituted a deliberate “refus[al] to satisfy the remedial requirements” it previously Per Curiam imposed and an attempt to avoid a future judgment requiring the same remedy. Id., at 1355. Two weeks after we vacated its injunction, the District Court entered another injunction on largely the same grounds. State officials immediately applied to this Court for a stay of this injunction. At this preliminary stage, the State has shown that it is entitled to interim relief from the District Court’s injunction. See Abbott v. League of United Latin American Citizens, 607 U. S. ___, ___–___ (2025) (slip op., at 1–2). The State is likely to succeed on the merits as to both claims. As to intentional vote dilution, the District Court did not heed the presumption of legislative good faith, see Alexander v. South Carolina State Conference of the NAACP, 602 U. S. 1, 10 (2024), because it interpreted the State’s legal disagreement with the court’s earlier remedial order as proof of discriminatory animus. Cf. Abbott v. Perez, 585 U. S. 579, 608–609 (2018). And, as to both claims, the District Court’s analysis departed from Callais. Under Callais, the District Court was required to deny relief unless the plaintiffs’ alternative map performed “just as well” with respect to all of the State’s constitutionally permissible districting criteria. 608 U. S., at ___ (slip op., at 29). Yet, the District Court found a violation even though the plaintiffs’ alternative map would not perform just as well as to the State’s constitutionally permissible criteria of keeping together the Gulf Coast community of interest and avoiding the pairing of incumbents. The District Court also failed to follow our instruction in Callais that the mere fact that voters of different races vote for different parties is not relevant to proving racially polarized voting patterns. See id., at ___ (slip op., at 30). The State has also made a strong showing of irreparable harm and that the equities and public interest favor it. We have repeatedly cautioned that lower federal courts should not “alter the election rules on the eve of an election.” Per Curiam Republican National Committee v. Democratic National Committee, 589 U. S. 423, 424 (2020) (per curiam). Here, the District Court interposed itself into Alabama’s ongoing efforts to conduct its imminent 2026 congressional elections under maps that its elected representatives selected. Its view that conducting the elections under court-imposed maps would be more convenient for the State was not a valid justification for that intervention. While federal courts should not impose changes close to an election, ibid., States are free to decide for themselves whether last-minute changes to an election are in their best interests. The applications for stay presented to JUSTICE THOMAS and by him referred to the Court are granted. The May 26, 2026, order of the United States District Court for the Northern District of Alabama, case Nos. 2:21–cv–1530 and 2:21–cv–1291 is stayed pending the timely docketing of the appeal in this Court. Should the jurisdictional statement be timely filed, this order shall remain in effect pending this Court’s action on the appeal. If the appeal is dismissed, or the judgment affirmed, this order shall terminate automatically. In the event jurisdiction is noted or postponed, this order will remain in effect pending the sending down of the judgment of this Court. The May 26, 2026, order of the United States District Court for the Northern District of Alabama, case No. 2:21–cv–1536, is stayed pending the timely filing of a petition for a writ of certiorari. Should the petition for a writ of certiorari be denied, this stay shall terminate automatically. In the event the petition for a writ of certiorari is granted, the stay shall terminate upon the sending down of the judgment of this Court. It is so ordered.",
    "lineup": [],
    "provisions": [
     {
      "id": "amend-14",
-     "quote": null
+     "quote": "The District Court also concluded that the 2023 map violated the Fourteenth Amendment because it constituted a deliberate “refus[al] to satisfy the remedial requirements” it previously Per Curiam imposed and an attempt to avoid a future judgment requiring the same remedy."
     }
    ]
   },
@@ -2554,10 +2537,10 @@
    "name": "Whitton v. Dixon",
    "summary": "The Court of Appeals erred in considering post-trial DNA evidence when assessing whether the Florida Supreme Court reasonably determined that jailhouse informant Ozio’s testimony was immaterial to the jury’s verdict, because evidence not presented to the jury could not have influenced the jury’s verdict and therefore sheds no light on whether Ozio’s testimony influenced that verdict.",
    "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us2r41_4gc5.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/25-580_08m1.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "PER CURIAM. A Florida jury convicted petitioner Gary Richard Whitton of murder and sentenced him to death. During his trial, the State called several witnesses, including a jailhouse informant named Jake Ozio. Ozio was a high school student who, on a spring-break trip in Florida, was arrested and jailed for burglary and possession of a short-barrel shotgun. Ozio testified that, while he was incarcerated with Whitton, he overheard Whitton confess to “ ‘stabb[ing] the bastard.’ ” Whitton v. Secretary, Fla. Dept. of Corrections, 2025 WL 1305158, *2 (CA11, May 6, 2025) (per curiam). Ozio also testified that he had no criminal history prior to his springbreak arrest. That last piece of testimony turned out to be false. Ozio’s juvenile records—which the State had in its possession at the time—showed that he had previously been charged with “assault with bodily injury against his father, terroristic threats against his mother, and at least one other burglary.” Id., at *15. After unsuccessfully pursuing a direct appeal and state postconviction relief, Whitton filed an application for a writ of habeas corpus in Federal District Court. Among other claims, he argued that Ozio’s criminal-history testimony was false, that the prosecution knew the testimony was false, and that there was a reasonable likelihood the testimony affected the jury’s verdict. Whitton claimed that, as a result, his due process rights had been violated under this Court’s decision in Giglio v. United States, 405 U. S. 150 Per Curiam (1972). And he contended, as was additionally necessary for federal habeas relief, that the Giglio error had a “ ‘substantial and injurious effect or influence in determining the jury’s verdict.’ ” Brecht v. Abrahamson, 507 U. S. 619, 623 (1993). The District Court denied relief, finding that any Giglio error “could not have made a difference” to the jury’s verdict because Florida juvenile criminal records are generally inadmissible to attack a witness’s credibility. App. to Pet. for Cert. 79a. The Court of Appeals for the Eleventh Circuit affirmed, but on different reasoning.1 The court agreed with Whitton that Ozio’s criminal-history testimony was false, and that the State knew it to be false. Moreover, the court disagreed with the District Court’s conclusion that any Giglio violation was harmless because of Florida evidence rules about juvenile records. That conclusion, the Court of Appeals explained, was “erroneous” because Florida courts admit such records when a witness opens the door to prior convictions—including by stating that he has none. 2025 WL 1305158, *16. And “impeachment concerning Ozio’s juvenile record,” the Court of Appeals concluded, “would have undermined [Ozio’s] credibility.” Ibid. So the court “[could not] affirm the district court’s decision on its finding of harmless error.” Ibid. The Court of Appeals then considered whether to affirm on another basis advanced by the State: that Whitton was not prejudiced by any Giglio error because Ozio’s testimony as a whole (not just the false part) was immaterial to the jury’s verdict. The court explained that the Florida Supreme Court had made a determination relevant to that issue during Whitton’s state postconviction proceedings. There, the Florida Supreme Court had stated that, even without Ozio’s testimony, the evidence against Whitton was —————— 1 We describe here only the brief part of the Court of Appeals’ lengthy opinion relevant to the issue at hand. Per Curiam “overwhelming.” Whitton v. State, 161 So. 3d 313, 334 (2014). Under the Antiterrorism and Effective Death Penalty Act of 1996, the Court of Appeals owed deference to that state court determination unless it was “ ‘based on an unreasonable determination of the facts in light of the evidence presented.’ ” 2025 WL 1305158, *7 (quoting 28 U. S. C. §2254(d)(2)); see 2025 WL 1305158, *17. That meant the key question for the Court of Appeals was whether the Florida Supreme Court’s determination about the rest of the evidence was a reasonable one. To answer that question, the Court of Appeals did something peculiar: It considered not only the evidence that was presented to the jury at Whitton’s trial, but also evidence the jury never saw. The evidence in question relates to blood stains on Whitton’s boots, which were seized the day after the murder. At Whitton’s trial, an analyst from the Florida Department of Law Enforcement testified that the DNA in the blood stains matched neither the victim’s nor Whitton’s. A decade after Whitton was convicted, however, the State ran another DNA test on the blood stains—and this time, the results revealed a match with the victim’s DNA. Even though that new DNA evidence was not presented at Whitton’s trial, the Court of Appeals took account of it when analyzing the Florida Supreme Court’s determination. In describing the evidence that supported that determination, the Court of Appeals related that Whitton’s boots “were stained with blood that, after later retesting, matched [the victim]’s DNA.” Id., at *18.2 And in rebutting —————— 2 The sentence describing the evidence refers in full to the following: “the motel clerk saw Whitton’s car parked at the motel, and Whitton admitted he was at the motel; Whitton’s boots and his car were stained with blood that, after later retesting, matched [the victim]’s DNA; the blood stains on and inside Whitton’s boots are consistent with ‘a stabbing or a beating’; Whitton could not explain the downward blood spatter on the inside of his boots; and Whitton’s car contained a power and gas receipt and a car wash ticket for 2:37 a.m. October 10, 1990, the night of the murder.” 2025 WL 1305158, *18. Per Curiam Whitton’s arguments (some of which it thought a jury “may well find” “persuasive”), the court again commented on the new DNA evidence. Ibid. Specifically, it observed that, “after retesting the DNA on Whitton’s boots,” the State “confirmed that the inside of Whitton’s right boot contained blood” with DNA “matching the DNA profile of [the victim].” Id., at *19 (internal quotation marks omitted). “In short,” the court said, “the blood-splatter evidence ties Whitton directly and firmly to [the victim]’s murder.” Ibid. After considering that post-trial DNA evidence (in addition to the trial evidence), the Court of Appeals held that it was not “unreasonable for the State court to conclude” that even without any of Ozio’s testimony “there was ‘overwhelming evidence against Whitton.’ ” Ibid. (quoting Whitton, 161 So. 3d, at 334). And so the Court of Appeals affirmed the denial of habeas relief. We vacate the Court of Appeals’ judgment because that court should not have considered the post-trial DNA evidence in assessing whether the Florida Supreme Court reasonably determined that Ozio’s testimony was immaterial to the jury’s verdict. Because the post-trial DNA evidence was not presented to the jury (indeed, did not exist at the time of the trial), that evidence could not have influenced the jury’s verdict. It therefore sheds no light on whether (or to what extent) Ozio’s testimony influenced that verdict. See Brecht, 507 U. S., at 623 (“[T]he standard for determining whether habeas relief must be granted is whether the [constitutional] error had substantial and injurious effect or influence in determining the jury’s verdict” (emphasis added; internal quotation marks omitted)). The Florida Supreme Court did not consider the post-trial DNA evidence in making its determination, and the Court of Appeals should not have done so in evaluating that determination either. We express no view on whether the Florida Supreme Court’s determination was reasonable in light of the evidence that was presented at trial. That is for the Court Per Curiam of Appeals to assess in the first instance. We likewise express no view on the State’s argument that Whitton failed to exhaust his Giglio claim in the state courts. The Court of Appeals “[did] not address” that argument because it concluded that “the claim fails on the merits,” 2025 WL 1305158, *15, n. 10, and we are “a court of review, not of first view,” Cutter v. Wilkinson, 544 U. S. 709, 718, n. 7 (2005). The Court of Appeals is of course free to address that argument on remand. We therefore grant the petition for writ of certiorari, vacate the judgment of the Court of Appeals, and remand the case for further proceedings consistent with this opinion. It is so ordered.",
    "lineup": [],
    "provisions": [],
    "qp_url": null,
@@ -2571,10 +2554,10 @@
    "name": "Rutherford v. United States",
    "summary": "When Congress declines to make a sentencing amendment retroactive—as with the change to 18 U. S. C. §924(c)—the resulting sentencing disparity cannot serve as an “extraordinary and compelling” reason that warrants a sentence reduction under §3582(c)(1)(A)(i).",
    "author_code": "AB",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us2r40_o7kq.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-820_97be.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "BARRETT, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, GORSUCH, and KAVANAUGH, JJ., joined. SOTOMAYOR, J., filed a dissenting opinion, in which KAGAN and JACKSON, JJ., joined.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -2664,10 +2647,10 @@
    "name": "Fernandez v. United States",
    "summary": "A prisoner who collaterally attacks the validity of his conviction must proceed through 28 U. S. C. §2255, not 18 U. S. C. §3582; the supposed invalidity of a conviction is not among the “extraordinary and compelling reasons” that justify compassionate release.",
    "author_code": "AB",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us2r39_5iek.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-556_8m58.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "BARRETT, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, GORSUCH, and KAVANAUGH, JJ., joined. SOTOMAYOR, J., filed an opinion concurring in the judgment, in which KAGAN, J., joined. JACKSON, J., filed a dissenting opinion.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -2756,10 +2739,10 @@
    "name": "Pitchford v. Cain",
    "summary": "In Pitchford’s direct appeal of a capital murder sentence, the Mississippi Supreme Court unreasonably applied the clearly established precedents of Batson v. Kentucky, 476 U. S. 79, to determine that Pitchford waived his opportunity to rebut the prosecutor’s asserted race-neutral reasons for the peremptory strikes of four black prospective jurors.",
    "author_code": "BK",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us2r38_l53m.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-7351_jiel.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "KAVANAUGH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and SOTOMAYOR, KAGAN, and JACKSON, JJ., joined. GORSUCH, J., filed a dissenting opinion, in which THOMAS, ALITO, and BARRETT, JJ., joined.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -2835,7 +2818,7 @@
    "provisions": [
     {
      "id": "amend-14",
-     "quote": null
+     "quote": "79 (1986), this Court held that the Equal Protection Clause bars prosecutors from exercising peremptory challenges based on race."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-07351qp.pdf",
@@ -2858,10 +2841,10 @@
    "name": "Flowers Foods, Inc. v. Brock",
    "summary": "The Federal Arbitration Act’s exemption from compelled arbitration for workers “engaged in . . . interstate commerce,” 9 U. S. C. §1, can apply to a worker who transports goods on an intrastate leg of an interstate journey and who does not cross state lines or interact with vehicles that do.",
    "author_code": "NG",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us2r37_i425.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-935_k53m.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "GORSUCH, J., delivered the opinion for a unanimous Court.",
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -2879,7 +2862,7 @@
    "provisions": [
     {
      "id": "art-1-sec-8-cl-3",
-     "quote": null
+     "quote": "Flowers’s only real answer is to observe that these cases and others like them interpreted the Constitution’s Commerce Clause, not §1 of the FAA."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-00935qp.pdf",
@@ -2895,7 +2878,7 @@
    "name": "Texas v. New Mexico",
    "summary": "",
    "author_code": "D",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us1r36d_21o3.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us1r36d_febh.pdf",
    "parser": 4,
    "exact_text": false,
    "lineup_text": null,
@@ -2909,15 +2892,15 @@
    "name": "Margolin v. NAIJ",
    "summary": "The Fourth Circuit’s decision to vacate and remand based on an issue the parties had not raised in the District Court violated the principle of party presentation, and its judgment is reversed.",
    "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us1r36_n758.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/25-767_7758.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "PER CURIAM. After the Executive Office for Immigration Review adopted a policy regulating immigration judges’ workrelated speech, an association of such judges (respondent here) challenged the policy in federal district court. The District Court held that respondent’s challenge must proceed through the administrative review scheme established by the Civil Service Reform Act. But the Fourth Circuit vacated and remanded based on an issue the parties had not raised. That decision violated the principle of party presentation, and we reverse. I The Executive Office for Immigration Review sets policies governing the immigration courts. See 8 CFR §1003.0 (2024). In October 2021, it implemented a rule requiring immigration judges to obtain supervisory approval for public speeches relating to their official duties. Joint App. in No. 23–2235 (CA4), pp. 56–62. The policy was meant to ensure that employee speech which may be seen as bearing the “imprimatur” of the Office is consistent with its official positions. Id., at 57. Respondent challenged the policy in the Eastern District of Virginia, asserting violations of its members’ First and Fifth Amendment rights. This Court has held that, under the Civil Service Reform Act of 1978 (CSRA), 92 Stat. 1122, Per Curiam 1125, 5 U. S. C. §§1205, 1206, Congress intended federal employees to bring most work-related grievances to the Merit Systems Protection Board (MSPB) and the Special Counsel—not to federal district court. See United States v. Fausto, 484 U. S. 439, 455 (1988); Elgin v. Department of Treasury, 567 U. S. 1, 11–12 (2012). Respondent thus accepted that “the CSRA channels judicial review of challenges to covered employment actions” to the MSPB. Opposition to Motion to Dismiss in No. 1:20–cv–731 (ED Va.), ECF Doc. 72, pp. 2–3. It argued only that its members’ constitutional claims were not the kind of work-related claims that Congress intended to steer out of district court. See id., at 21–30. The District Court dismissed respondent’s claims. The court, like respondent, acknowledged that “Congress intended to preclude district-court jurisdiction” over “covered actions” brought by federal employees. National Assn. of Immigration Judges v. Neal, 693 F. Supp. 3d 549, 569 (ED Va. 2023). And it held that respondent’s claims were indeed “covered” by the CSRA. Id., at 569–581. Respondent appealed. It did “no[t] dispute that the CSRA provides the exclusive avenue for review of certain employment-related claims.” Brief for Appellant in No. 23– 2235 (CA4), ECF Doc. 11–1, p. 18; see also id., at 21–22 (“Congress’s intent to preclude district court jurisdiction is . . . manifest in the CSRA” (internal quotation marks omitted)). It again argued only that its specific claims were not covered under the CSRA’s claim-channeling scheme. See id., at 21–39. The Fourth Circuit vacated and remanded. National Assn. of Immigration Judges v. Owen, 139 F. 4th 293 (2025). Like the District Court, it held that respondent’s claims were covered by the CSRA. Id., at 308–313. And the court recognized our precedent holding that “Congress designed the CSRA to divest district courts of jurisdiction to review legal challenges” like respondent’s. Id., at 313. Per Curiam Nonetheless, it held that factual circumstances had “called into question” whether the CSRA was “functioning as Congress intended.” Id., at 304. Specifically, the court believed that legal challenges to the tenure protection afforded MSPB members and the Special Counsel, and the MSPB’s lack of a quorum, may require a “new examination of Congressional intent” to channel covered claims out of district court. Id., at 308. The court thus remanded for factfinding into the current operation of the MSPB. Id., at 305, 313. The Court of Appeals denied rehearing en banc. National Assn. of Immigration Judges v. Owen, 160 F. 4th 100 (CA4 2025). Judge Quattlebaum, joined by three judges, dissented.* He criticized the panel for “shirk[ing] party presentation principles” by deciding the case on a novel ground “without any party raising the issue and without requesting supplemental briefing.” Id., at 107–108, 118. II Federal courts adhere to the principle of party presentation. See Clark v. Sweeney, 607 U. S. 7, 9–10 (2025) (per curiam). That principle—the “rule that points not argued will not be considered”—distinguishes our adversarial system of justice from an inquisitorial one. United States v. Burke, 504 U. S. 229, 246 (1992) (SCALIA, J., concurring in judgment). Because courts are “essentially passive instruments of government,” we rely on the parties to “frame the issues for decision” and decide “only the questions presented.” United States v. Sineneng-Smith, 590 U. S. 371, 375–376 (2020) (internal quotation marks omitted). We recently reversed the Fourth Circuit for violating this party-presentation principle. In Clark, a state prisoner seeking federal habeas relief argued that his trial counsel was ineffective for failing to investigate whether the entire jury had been tainted by one juror’s unauthorized crime- —————— *Chief Judge Diaz and Judge Niemeyer voted to grant rehearing en banc but did not join Judge Quattlebaum’s dissent. Per Curiam scene visit. 607 U. S., at 8–9. The District Court denied relief, but the Fourth Circuit reversed and granted a new trial. It did so based not on the prisoner’s ineffectiveassistance claim, but instead on “a combination of extraordinary failures from juror to judge to attorney” that deprived the prisoner of his confrontation and impartial-jury rights. Id., at 9 (internal quotation marks omitted). We summarily reversed. By “granting relief ” based on a claim that the prisoner “never asserted and that the State never had the chance to address,” the Fourth Circuit “transgressed the party-presentation principle.” Ibid. So too here. The Fourth Circuit violated the partypresentation principle when it decided “a case different from the one [respondent] advanced.” 160 F. 4th, at 118 (Quattlebaum, J., dissenting from denial of rehearing en banc). As respondent conceded below, our precedent establishes that Congress, through the CSRA, intended to channel covered claims to the MSPB. ECF Doc. 72, pp. 8–9; ECF Doc. 11–1, p. 18. The parties thus confined their arguments to the narrow question whether respondent’s claims were, in fact, covered. Unsatisfied with rejecting respondent’s arguments on that question, however, the Fourth Circuit sua sponte addressed a much broader one and remanded for further proceedings on that question. The court transformed respondent’s argument that the CSRA did not channel its claims into one that the CSRA might not—in light of current conditions—channel any claims. And the court did so without giving either side a chance to address its theory. See Clark, 607 U. S., at 9. That “ ‘drasti[c]’ ” departure from the principle of party presentation “ ‘constitute[d] an abuse of discretion.’ ” Id., at 10 (quoting Sineneng-Smith, 590 U. S., at 375). Federal courts are not “roving commissions,” Broadrick v. Oklahoma, 413 U. S. 601, 611 (1973), licensed to “ ‘sally forth each day looking for wrongs to right,’ ” SinenengSmith, 590 U. S., at 376 (quoting United States v. Samuels, Per Curiam 808 F. 2d 1298, 1301 (CA8 1987) (Arnold, J., concurring in denial of rehearing en banc)). The Court of Appeals lost sight of those principles here. The petition for a writ of certiorari is granted, the judgment of the Fourth Circuit is reversed, and the case is remanded for further proceedings consistent with this opinion. It is so ordered.",
    "lineup": [],
    "provisions": [
     {
      "id": "amend-5",
-     "quote": null
+     "quote": "Respondent challenged the policy in the Eastern District of Virginia, asserting violations of its members’ First and Fifth Amendment rights."
     }
    ],
    "qp_url": null,
@@ -2931,17 +2914,12 @@
    "name": "Hamm v. Smith",
    "summary": "Certiorari dismissed as improvidently granted.",
    "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us1r35_j4el.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-872_ec8f.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "PER CURIAM. The writ of certiorari is dismissed as improvidently granted. It is so ordered.",
    "lineup": [],
-   "provisions": [
-    {
-     "id": "amend-8",
-     "quote": null
-    }
-   ],
+   "provisions": [],
    "qp_url": "https://www.supremecourt.gov/qp/24-00872qp.pdf",
    "question_presented": [
     "Like most States, Alabama requires that offenders prove an IQ of 70 or less to satisfy the intellectual-functioning prong of Atkins v. Virginia. This case was not close: Smith scored 75, 74, 72, 78, and 74 on five full-scale IQ tests. There is no way to conclude from these five numbers that Smith's true IQ is likely to be 70 or below. So the courts below required Smith to prove only that his IQ \"could be\" 70 and required the State to bring evidence \"strong enough\" to \"foreclose\" and \"rule out the possibility\" of intellectual disability. The first question presented is: 1. Whether, under a proper application of Atkins, a State can require a claimant to",
@@ -2958,10 +2936,10 @@
    "name": "M & K Employee Solutions, Inc. v. Trustees of IAM Nat. Pension",
    "summary": "The provisions of ERISA governing the calculation of withdrawal liability from an underfunded Multiemployer Pension Plan— i.e., the withdrawing employer’s share of the plan’s unfunded vested benefits—do not require that actuarial assumptions underlying the calculation be selected on or before the statutory measurement date.  29 U. S. C. §§1391, 1393.",
    "author_code": "KJ",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us1r34_f2bh.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/23-1209_i3kn.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "JACKSON, J., delivered the opinion for a unanimous Court.",
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -2991,10 +2969,10 @@
    "name": "Havana Docks Corp. v. Royal Caribbean Cruises, Ltd.",
    "summary": "In action filed by the Havana Docks Corporation pursuant to Title III of the Cuban Liberty and Democratic Solidarity Act, 22 U. S. C. §6021 et seq., related to its property interest in the operation of docks at the Port of Havana, respondent cruise lines’ use of the docks is sufficient to establish that they used “property which was confiscated by the Cuban Government;” Havana Docks is not required to establish that the cruise lines “trafficked” in Havana Dock’s property interest.",
    "author_code": "T",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us1r33_fcgj.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-983_c07d.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "THOMAS, J., delivered the opinion of the Court, in which ROBERTS, C. J., and ALITO, SOTOMAYOR, GORSUCH, KAVANAUGH, BARRETT, and JACKSON, JJ., joined. SOTOMAYOR, J., filed a concurring opinion, in which KAVANAUGH, J., joined. KAGAN, J., filed a dissenting opinion.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -3071,12 +3049,7 @@
      }
     ]
    },
-   "provisions": [
-    {
-     "id": "amend-7",
-     "quote": null
-    }
-   ],
+   "provisions": [],
    "qp_url": "https://www.supremecourt.gov/qp/24-00983qp.pdf",
    "question_presented": [
     "The LIBERTAD Act is an essential pillar of United States foreign policy toward Cuba's hostile and anti-American regime. Title III of that Act creates a private right of action for United States nationals who have a claim to property confiscated by that regime against persons who traffic in that property. 22 U.S.C. § 6082(a)(1). The Act specifies that such trafficking \"undermines the foreign policy of the United States\" by, among other things, \"provid[ing] badly needed financial benefit\" to the Cuban regime. Id. § 6081(6).",
@@ -3091,10 +3064,10 @@
    "name": "Montgomery v. Caribe Transport II, LLC",
    "summary": "A claim that one company negligently hired another to transport goods is not preempted by the Federal Aviation Administration Authorization Act because States retain authority to regulate safety “with respect to motor vehicles” under the Act.  49 U. S. C. §14501(c)(2)(A).",
    "author_code": "AB",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us1r32_g3bi.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-1238_1b7d.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "BARRETT, J., delivered the opinion for a unanimous Court. KAVANAUGH, J., filed a concurring opinion, in which ALITO, J., joined.",
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -3142,10 +3115,10 @@
    "name": "Jules v. Andre Balazs Properties",
    "summary": "A federal court that has previously stayed claims in a pending action under §3 of the Federal Arbitration Act has jurisdiction to confirm or vacate a resulting arbitral award on those claims as prescribed in §9 and §10 of the Act.",
    "author_code": "SS",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us1r31_8759.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/25-83_3e04.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "SOTOMAYOR, J., delivered the opinion for a unanimous Court.",
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -3177,10 +3150,10 @@
    "name": "First Choice Women’s Resource Centers, Inc. v. Davenport",
    "summary": "In a 42 U. S. C. §1983 suit challenging a subpoena issued by the New Jersey Attorney General demanding documents and donor information, First Choice has established a present injury to its First Amendment associational rights sufficient to confer Article III standing.",
    "author_code": "NG",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us1r30_3f14.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-781_pok0.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "GORSUCH, J., delivered the opinion for a unanimous Court.",
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -3198,15 +3171,15 @@
    "provisions": [
     {
      "id": "amend-1",
-     "quote": null
+     "quote": "First Choice filed a complaint under that statute, arguing, among other things, that the Attorney General’s demand for information about its donors violated its First Amendment rights."
     },
     {
      "id": "amend-5",
-     "quote": null
+     "quote": "But even setting aside the question whether a Takings Clause rule might be properly transposed into the First Amendment context, the rule Mr."
     },
     {
      "id": "art-3",
-     "quote": null
+     "quote": "Given the absence of any state court order compelling production, the district court reasoned, First Choice had yet to suffer any injury from the subpoena and thus lacked Article III standing to challenge it in federal court."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-00781qp.pdf",
@@ -3225,10 +3198,10 @@
    "name": "Louisiana v. Callais",
    "summary": "Because the Voting Rights Act of 1965, 52 U. S. C. §10301 et seq., did not require Louisiana to create an additional majority-minority district, no compelling interest justified the State’s use of race in creating SB8, and that map is an unconstitutional racial gerrymander.",
    "author_code": "A",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us1r29_n648.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-109_new_jifl.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "ALITO, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, GORSUCH, KAVANAUGH, and BARRETT, JJ., joined. THOMAS, J., filed a concurring opinion, in which GORSUCH, J., joined. KAGAN, J., filed a dissenting opinion, in which SOTOMAYOR and JACKSON, JJ., joined.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -3308,15 +3281,11 @@
    "provisions": [
     {
      "id": "amend-14",
-     "quote": null
+     "quote": "A three-judge court in the Western District of Louisiana held that the new map violated the Equal Protection Clause, and the State appealed to this Court."
     },
     {
      "id": "amend-15",
-     "quote": null
-    },
-    {
-     "id": "art-1-sec-8-cl-18",
-     "quote": null
+     "quote": "I A Ratified in 1870, the Fifteenth Amendment provides that the “right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of race, color, or previous condition of servitude.” For many years afterward, however, States “heavily suppressed” the right of black citizens to vote."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-00109qp.pdf",
@@ -3337,10 +3306,10 @@
    "name": "Enbridge Energy, LP v. Nessel",
    "summary": "Because 28 U. S. C. §1446(b)(1)’s text, structure, and context are inconsistent with equitable tolling, Enbridge’s removal of the case to federal court outside the statute’s 30-day deadline was untimely.",
    "author_code": "SS",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us1r28_i4dk.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-783_bqm2.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "SOTOMAYOR, J., delivered the opinion for a unanimous Court.",
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -3369,10 +3338,10 @@
    "name": "Hencely v. Fluor Corp.",
    "summary": "The Court of Appeals for the Fourth Circuit erred in finding Winston Hencely’s state-law tort claims preempted where the Federal Government neither ordered nor authorized Fluor Corporation’s challenged conduct.",
    "author_code": "T",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us1r27_bq7c.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-924_3d9g.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "THOMAS, J., delivered the opinion of the Court, in which SOTOMAYOR, KAGAN, GORSUCH, BARRETT, and JACKSON, JJ., joined. ALITO, J., filed a dissenting opinion, in which ROBERTS, C. J., and KAVANAUGH, J., joined.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -3447,12 +3416,8 @@
    },
    "provisions": [
     {
-     "id": "amend-4",
-     "quote": null
-    },
-    {
      "id": "art-6-cl-2",
-     "quote": null
+     "quote": "A The Supremacy Clause provides that the Constitution, federal statutes, and treaties are “the supreme Law of the Land; . . . any Thing in the Constitution or Laws of any State to the Contrary notwithstanding.” Art."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-00924qp.pdf",
@@ -3470,15 +3435,15 @@
    "name": "District of Columbia v. R.W.",
    "summary": "Because Officer Vanterpool clearly had reasonable suspicion to stop R. W., the judgment of the District of Columbia Court of Appeals is reversed, and the case is remanded.",
    "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us1r26_ppl4.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/25-248_8m58.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "PER CURIAM. In the wee hours of a winter morning in Washington, D. C., District of Columbia Metropolitan Police Officer Clifford Vanterpool received a radio dispatch call directing him to check out a suspicious vehicle at a specific address. Officer Vanterpool reached the apartment building at that address around 2:00 a.m. As he turned his marked police vehicle into the parking lot, he saw two people immediately flee from a car, “unprovoked,” after “[p]olice had not done anything other than simply pull up.” App. to Pet. for Cert. 48a. The runners left open at least one of the car doors. The driver then began to back out of the parking space, rear door still open. Officer Vanterpool decided to investigate. He parked directly behind the car, left his own vehicle, ordered the driver, R. W., to put his hands up, and drew his service weapon. R. W. raised a “single argument” on appeal—that Officer Vanterpool lacked reasonable articulable suspicion sufficient to justify the seizure. In re R.W., 334 A. 3d 593, 599 (D. C. 2025). The District of Columbia Court of Appeals held that Officer Vanterpool, by stopping R. W. without reasonable suspicion, violated the Fourth Amendment. We disagree. When an officer makes a “brief investigatory stop[ ] of persons or vehicles that fall[s] short of [a] traditional arrest,” the Fourth Amendment “is satisfied if the officer’s action is supported by reasonable suspicion to believe that criminal activity ‘ “may be afoot.” ’ ” United States v. Arvizu, 534 U. S. 266, 273 (2002) (quoting United States v. Sokolow, 490 U. S. Per Curiam 1, 7 (1989)). In assessing whether an officer had reasonable suspicion, a reviewing court must “look at the ‘totality of the circumstances’ of each case”—an analysis that precludes the “evaluation and rejection” of “factors in isolation from each other.” Arvizu, 534 U. S., at 273–274. Because the D. C. Court of Appeals departed from these principles—and because Officer Vanterpool clearly had reasonable suspicion to stop R. W.—we reverse. I Largely based on evidence found after Officer Vanterpool told R. W. to put his hands up, the District of Columbia charged R. W. (a minor at the time) with unauthorized use of a motor vehicle, felony receipt of stolen property, unlawful entry of a motor vehicle, and operating a vehicle in the District of Columbia without a permit. Before trial, R. W. moved to suppress the evidence obtained after he was stopped. Following a suppression hearing, the trial court denied R. W.’s motion, relying on four facts to conclude that the officer had reasonable suspicion to stop R. W.: (1) the officer had received a radio dispatch call regarding a suspicious vehicle at a specified address, (2) the officer saw “ ‘two persons fleeing from a vehicle’ ” upon his arrival, (3) “ ‘[i]t was almost 2 a.m.,’ ” and (4) as the officer approached the car, it began “ ‘backing out of the parking space . . . while the rear driver’s side door [was] still open.’ ” 334 A. 3d, at 599. After a bench trial, the trial court adjudicated R. W. delinquent on all counts and assigned R. W. to one year of probation with conditions. On appeal, the D. C. Court of Appeals reversed the denial of the motion to suppress and vacated the delinquency adjudication.* The court “first assess[ed] the legitimacy and —————— *The District of Columbia conceded that “Officer Vanterpool seized R. W. when he first asked R. W. to put his hands up,” so the D. C. Court of Appeals decided only “whether the facts then known by Officer Per Curiam weight of each of the factors bearing on reasonable suspicion” before “weigh[ing] that information all together.” Id., at 600 (internal quotation marks omitted). In the first step of this analysis, it held that the trial court had erred by considering two factors: the radio dispatch call and the flight of R. W.’s companions. It “excis[ed]” those factors from the analysis. Id., at 597. It then concluded that, without more, the remaining facts—the late hour and the car’s movement—did not give rise to reasonable suspicion. After the D. C. Court of Appeals ruled, the District of Columbia sought certiorari. II The question is whether the facts available to Officer Vanterpool—before he ordered R. W. to put his hands up— warranted the stop. In other words, we ask whether Officer Vanterpool had a reasonable suspicion that R. W. was engaged in criminal wrongdoing. Sokolow, 490 U. S., at 7–8. Such reasonable suspicion arises when, based on the “ ‘totality of the circumstances,’ ” the detaining officer had a “ ‘particularized and objective basis’ ” for suspecting criminal wrongdoing. Arvizu, 534 U. S., at 273 (quoting United States v. Cortez, 449 U. S. 411, 417 (1981)). Reasonable suspicion “ ‘depends on the factual and practical considerations of everyday life on which reasonable and prudent men, not legal technicians, act.’ ” Kansas v. Glover, 589 U. S. 376, 380 (2020) (quoting Prado Navarette v. California, 572 U. S. 393, 402 (2014)). It permits officers to make “ ‘commonsense judgments and inferences about human behavior.’ ” Glover, 589 U. S., at 380–381 (quoting Illinois v. Wardlow, 528 U. S. 119, 125 (2000)). On the facts of this case, Officer Vanterpool clearly had reasonable suspicion to stop R. W. Already on alert from —————— Vanterpool created an objectively reasonable suspicion that criminal activity was afoot.” 334 A. 3d, at 599 (citing Terry v. Ohio, 392 U. S. 1, 21 (1968)). Per Curiam the late-night dispatch call about a suspicious vehicle, the officer observed every person in R. W.’s car respond strangely to an approaching police car. Two people took off running. We have observed that “unprovoked flight upon noticing the police . . . . is certainly suggestive” of wrongdoing. Id., at 124. The driver, R. W., did not run from the car, but his companions’ flight cast his presence in a suspicious light. After all, we have observed that “ ‘a car passenger . . . will often be engaged in a common enterprise with the driver, and have the same interest in concealing the fruits or the evidence of their wrongdoing.’ ” Maryland v. Pringle, 540 U. S. 366, 373 (2003) (quoting Wyoming v. Houghton, 526 U. S. 295, 304–305 (1999)). We need not determine whether that connection alone supported reasonable suspicion because R. W. was in the driver’s seat and—after the passengers fled from the car— began backing out of the parking space, ignoring the car’s open back door. For most drivers, it would be a surprising event for their back-seat passengers to exit the car and run headlong away from them. But we doubt that most would respond by putting their car into reverse and attempting to drive away without at least checking whether the doors were closed. R. W.’s own actions—combined with the panicked flight of his companions—strongly suggested that he was (like them) engaged in unlawful conduct he wished to hide from police. See Sibron v. New York, 392 U. S. 40, 66 (1968) (recognizing that “deliberately furtive actions and flight at the approach of . . . law officers are strong indicia of mens rea”). III The D. C. Court of Appeals reached a different conclusion by “excis[ing]” the radio dispatch and the conduct of R. W.’s companions from the analysis, and considering only “the lateness of the hour and the slight movement of the car.” 334 A. 3d, at 597. The totality-of-the-circumstances test, Per Curiam however, “precludes this sort of divide-and-conquer analysis.” Arvizu, 534 U. S., at 274. As our precedents have recognized, “the whole is often greater than the sum of its parts—especially when the parts are viewed in isolation.” District of Columbia v. Wesby, 583 U. S. 48, 60–61 (2018). Indeed, this case reveals the perils of reviewing facts piecemeal and without context. Take the passengers’ flight from the car. We have little doubt that, in some circumstances, an officer could not reasonably attribute his suspicion of a fleeing individual to bystanders milling nearby. Cf. Ybarra v. Illinois, 444 U. S. 85, 91 (1979) (recognizing that “a person’s mere propinquity to others independently suspected of criminal activity does not, without more, give rise to probable cause to search that person”). But the “whole picture” here tells a different story. Cortez, 449 U. S., at 417. After watching two people flee from a suspicious car, a reasonable officer surely would question the driver’s next move. Why would the driver hurriedly back up the car without even closing a car door left open by his fleeing companions? Perhaps one could imagine an innocent explanation for such unusual behavior—the court below, for example, surmised that R. W. “may not even have noticed that his companions left the door open.” 334 A. 3d, at 605. “But we have consistently recognized that reasonable suspicion ‘need not rule out the possibility of innocent conduct.’ ” Navarette, 572 U. S., at 403 (quoting Arvizu, 534 U. S., at 277). Based on everything the officer observed on the night in question, he drew the “commonsense inference” that all three people in the car—including the driver—were trying to hide wrongdoing from the police. Glover, 589 U. S., at 381. “[T]he Fourth Amendment requires . . . that a court ‘slosh [its] way through’ a ‘factbound morass.’ ” Barnes v. Felix, 605 U. S. 73, 80 (2025) (quoting Scott v. Harris, 550 U. S. 372, 383 (2007)). There may be no “ ‘easy-to-apply legal Per Curiam test’ ” or “ ‘on/off switch’ ” in this context, Barnes, 605 U. S., at 80 (quoting Scott, 550 U. S., at 382–383), but one thing is clear: “The ‘totality of the circumstances’ requires courts to consider ‘the whole picture,’ ” Wesby, 583 U. S., at 60 (quoting Cortez, 449 U. S., at 417). The D. C. Court of Appeals expressly declined to do that. 334 A. 3d, at 599. It instead considered only the observations that “(1) it was 2:00 a.m. and (2) R. W. reversed a few feet in a parking spot while the vehicle’s rear door was open.” Id., at 605. Expressly “excis[ed]” from its analysis was, for example, the compelling fact that two individuals fled the vehicle as soon as they spotted the police car. Pretending that the most revealing aspect of the encounter did not happen is incompatible with the totality-of-the-circumstances approach required by our precedents. * * * The petition for certiorari and R. W.’s motion to proceed in forma pauperis are granted, the judgment of the District of Columbia Court of Appeals is reversed, and the case is remanded for further proceedings not inconsistent with this opinion. It is so ordered. JUSTICE SOTOMAYOR would deny the petition for a writ of certiorari.",
    "lineup": [],
    "provisions": [
     {
      "id": "amend-4",
-     "quote": null
+     "quote": "without reasonable suspicion, violated the Fourth Amendment."
     }
    ],
    "qp_url": null,
@@ -3492,10 +3457,10 @@
    "name": "Chevron USA Inc. v. Plaquemines Parish",
    "summary": "Chevron has plausibly alleged a close relationship between its challenged crude-oil production and the performance of its federal aviation gas refining duties and has therefore satisfied the “relating to” requirement of the federal officer removal statute, 28 U. S. C. §1442(a)(1).",
    "author_code": "T",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/608us1r25_2q24.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-813_3e04.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "THOMAS, J., delivered the opinion of the Court, in which ROBERTS, C. J., and SOTOMAYOR, KAGAN, GORSUCH, KAVANAUGH, and BARRETT, JJ., joined. JACKSON, J., filed an opinion concurring in the judgment. ALITO, J., took no part in the decision of the case.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -3571,7 +3536,7 @@
    "provisions": [
     {
      "id": "art-3",
-     "quote": null
+     "quote": "121, 129 (1989); see id., at 136–137 (grounding this requirement in Article III of the Constitution)."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-00813qp.pdf",
@@ -3590,10 +3555,10 @@
    "name": "Chiles v. Salazar",
    "summary": "Colorado’s law banning conversion therapy, as applied to petitioner’s talk therapy, regulates speech based on viewpoint, and the lower courts erred by failing to apply sufficiently rigorous First Amendment scrutiny.",
    "author_code": "NG",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us2r24_4315.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-539new_3fb4.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "GORSUCH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, SOTOMAYOR, KAGAN, KAVANAUGH, and BARRETT, JJ., joined. KAGAN, J., filed a concurring opinion, in which SOTOMAYOR, J., joined. JACKSON, J., filed a dissenting opinion.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -3673,15 +3638,11 @@
    "provisions": [
     {
      "id": "amend-1",
-     "quote": null
-    },
-    {
-     "id": "amend-14",
-     "quote": null
+     "quote": "In this case, we consider her First Amendment challenge to a state law regulating what she may say when speaking with her clients."
     },
     {
      "id": "art-3",
-     "quote": null
+     "quote": "Chiles had Article III standing to pursue her asapplied pre-enforcement challenge. 116 F. 4th 1178, 1199, 1201 (2024); Civ."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-00539qp.pdf",
@@ -3700,10 +3661,10 @@
    "name": "Rico v. United States",
    "summary": "The Sentencing Reform Act of 1984 does not authorize a rule automatically extending a defendant’s term of supervised release when the defendant fails to report to a probation officer.",
    "author_code": "NG",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us2r23_4g15.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-1056_qn12.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "GORSUCH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, SOTOMAYOR, KAGAN, KAVANAUGH, BARRETT, and JACKSON, JJ., joined. ALITO, J., filed a dissenting opinion.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -3790,10 +3751,10 @@
    "name": "Cox Communications, Inc. v. Sony Music Entertainment",
    "summary": "Internet service provider Cox Communications neither induced its users’ infringement of copyrighted works nor provided a service tailored to infringement, and accordingly Cox is not contributorily liable for the infringement of Sony’s copyrights.",
    "author_code": "T",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us2r22_k4lo.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-171_new_3dq3.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "THOMAS, J., delivered the opinion of the Court, in which ROBERTS, C. J., and ALITO, KAGAN, GORSUCH, KAVANAUGH, and BARRETT, JJ., joined. SOTOMAYOR, J., filed an opinion concurring in the judgment, in which JACKSON, J., joined.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -3883,15 +3844,15 @@
    "name": "Zorn v. Linton",
    "summary": "Because the Second Circuit failed to identify a case where an officer using a routine wristlock on a protester after issuing a verbal warning, without more, was held to have violated the Constitution, Sergeant Jacob Zorn was entitled to qualified immunity; the Second Circuit’s contrary conclusion was erroneous.",
    "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us2r21_2bo2.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/25-297_bqm2.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "PER CURIAM. On the Governor’s inauguration day in Vermont, protesters staged a sit-in at the state capitol. When the capitol closed for the day, police officers told them that they would be arrested for trespassing. They refused to leave. As officers removed the protesters one by one, Sergeant Jacob Zorn asked Shela Linton to stand up and warned her that he would eventually have to use force to remove her. She refused to stand. Zorn took Linton’s arm, put it behind her back, placed pressure on her wrist, and lifted her to her feet. Linton sued Zorn for using excessive force, claiming that the arrest left her with arm injuries and psychological disorders. The Second Circuit held that Zorn was not entitled to qualified immunity. We reverse. I On January 8, 2015, Vermont hosted the inauguration for Governor Peter Shumlin in the capitol.1 About 200 protesters attended, and some of them staged a sit-in to demand universal healthcare. Shela Linton joined them. She planned to refuse to leave and anticipated being forcibly removed. “That’s the point of the sit-in part of the protest,” she later explained. Deposition of S. Linton in No. 5:18–cv– 5 (D Vt., June 3, 2022), ECF Doc. 74–4, p. 127. —————— 1 Because this case comes here on Zorn’s motion for summary judgment, we view the facts in the light most favorable to the nonmoving party, Linton. City and County of San Francisco v. Sheehan, 575 U. S. 600, 603 (2015). Per Curiam When the capitol closed to the public for the night, 29 protesters remained in the legislative chamber, sitting on the floor with their arms linked. At that point, police officers explained that they would arrest the protesters for trespass if they did not leave. The officers dealt with them one at a time; some stood up and were escorted out of the chamber without force, but others refused to stand and had to be lifted to their feet or dragged out. After removing more than a dozen protesters, the officers turned to Linton. Sergeant Jacob Zorn crouched down to speak with her, but she remained seated with her arms interlocked with those of her fellow protesters. As Linton passively resisted, Zorn unlinked her arm from another protester’s, put it behind her back in a rear wristlock, and twisted her arm.2 Linton exclaimed “ ‘ ow, ow, ow,’ ” while Zorn repeatedly implored her to “ ‘please stand up.’ ” App. to Pet. for Cert. 47–48. After Linton responded, “ ‘I will not stand up,’ ” Zorn told her that he would ask “ ‘one more time’ ” and then would use more pain compliance. Id., at 48. Linton refused, so Zorn placed pressure on her wrist and lifted her up by her underarm. Linton yelled as she stood up. Once on her feet, Linton continued to jerk her arms and fell back to the floor. Zorn asked her to stand up again, and when she did not, three officers picked her up by her arms and legs and carried her outside. Linton alleged resulting physical and psychological injuries including post-traumatic stress disorder. Linton sued Zorn under Rev. Stat. §1979, 42 U. S. C. §1983, claiming that Zorn violated her Fourth Amendment —————— 2 A rear wristlock is a technique that officers use to gain control over a resistant person by gripping his wrist, placing it behind his back, and bending it backward. See U.S. Dept. of Justice, Use of Force by Police: Overview of National and Local Data 49 (Oct. 1999) (summarizing data showing that “[w]hen the suspects used slight resistance, most incidents involved officer use of verbal commands, handcuffing, or wrist/arm locks”). Per Curiam right against excessive use of force. The District Court granted summary judgment for Zorn after concluding that he was entitled to qualified immunity. The District Court reasoned that it was not clearly established at the time of the encounter that, in these circumstances, lifting Linton while putting pressure on her wrist violated the Fourth Amendment. The Second Circuit reversed. It held that its decision in Amnesty America v. West Hartford, 361 F. 3d 113 (2004), clearly established that the “gratuitous” use of a rear wristlock on a protester passively resisting arrest constitutes excessive force. 135 F. 4th 19, 35 (2025). It remanded for a jury trial against Zorn. Judge Cabranes dissented. “The case before us is not an exceptional case,” Judge Cabranes reasoned, but “a routine arrest and removal.” Id., at 41. II Government officials enjoy qualified immunity from suit under §1983 unless their conduct violates clearly established law. Rivas-Villegas v. Cortesluna, 595 U. S. 1, 5 (2021) (per curiam). “A right is clearly established when it is ‘sufficiently clear that every reasonable official would have understood that what he is doing violates that right.’ ” Ibid. A right is not clearly established if existing precedent does not place the constitutional question “ ‘beyond debate.’ ” Ibid. To find that a right is clearly established, courts generally “need to identify a case where an officer acting under similar circumstances . . . was held to have violated” the Constitution. Escondido v. Emmons, 586 U. S. 38, 43 (2019) (per curiam) (internal quotation marks omitted). The relevant precedent must define the right with a “high degree of specificity,” so that “every reasonable official would interpret it to establish the particular rule the plaintiff seeks to apply.” District of Columbia v. Wesby, 583 U. S. 48, 63 (2018) (internal quotation marks omitted). Per Curiam Principles stated generally, such as that “an officer may not use unreasonable and excessive force,” do not suffice. Kisela v. Hughes, 584 U. S. 100, 105 (2018) (per curiam). In short, officers receive qualified immunity unless they could have “read” the relevant precedent beforehand and “know[ n]” that it proscribed their specific conduct. City and County of San Francisco v. Sheehan, 575 U. S. 600, 616 (2015). The Second Circuit contravened these principles. Amnesty America did not clearly establish that Zorn’s specific conduct violated the Fourth Amendment.3 Whether any particular use of force violates the Fourth Amendment depends on “the facts and circumstances of each particular case,” Graham v. Connor, 490 U. S. 386, 396 (1989), including whether the officer gave “warnings” before using force, Barnes v. Felix, 605 U. S. 73, 80 (2025). In Amnesty America, the court considered a wide range of allegations of excessive force. The officers rammed a protester’s head into a wall, dragged another protester across the ground, and used rear wristlocks on two more protesters to lift them up before throwing one of them to the ground. 361 F. 3d, at 123. Nothing indicated that the officers gave the protesters any warning that they would use such force. Amnesty America did not hold that any of those actions violated the Fourth Amendment, let alone all of them. Instead, it remanded for a jury trial because, while a “reasonable jury could . . . find that the officers gratuitously inflicted pain,” it was also “entirely possible that a reasonable jury would find . . . that the police officers’ use of force was objectively reasonable given the circumstances.” Id., at 124 (emphasis added). Relevant here, Amnesty America even relied on a decision approving the practice of warning —————— 3 We assume without deciding that “controlling Circuit precedent” can clearly establish law for qualified-immunity purposes. Rivas-Villegas v. Cortesluna, 595 U. S. 1, 5 (2021) (per curiam). Per Curiam protesters and then using wristlocks to move them. Ibid. (citing Forrester v. San Diego, 25 F. 3d 804, 807–808 (CA9 1994)). Reasonable officials would not “interpret [Amnesty America] to establish” that using a routine wristlock to move a resistant protester after warning her, without more, violates the Constitution. Wesby, 583 U. S., at 63; see Sheehan, 575 U. S., at 615–616. Zorn repeatedly warned Linton that he would have to use more force if she did not stand up, and when she did not do so, he used a wristlock to bring Linton to her feet. See App. to Pet. for Cert. 47–49. Amnesty America never “held” that such conduct alone “violated” the Fourth Amendment. Emmons, 586 U. S., at 43 (internal quotation marks omitted). If anything, it implied the opposite. See Amnesty America, 361 F. 3d, at 124 (citing Forrester, 25 F. 3d, at 807–808). And its statement that officers who had engaged in a wide range of aggressive conduct may have used excessive force did not “put [Zorn] on notice that his specific conduct was unlawful.” Rivas-Villegas, 595 U. S., at 6. The Second Circuit concluded otherwise by reading Amnesty America to establish the general principle “that the gratuitous use of pain compliance techniques—such as a rear-wristlock—on a protestor who is passively resisting arrest constitutes excessive force.” 135 F. 4th, at 35 (case below). But that principle, even assuming Amnesty America established it, lacks the “high degree of specificity” needed to make it “clear” to officers which actions violate the law. Wesby, 583 U. S., at 63 (internal quotation marks omitted). It does not “obviously resolve” whether using a rear wristlock to move a noncompliant protester after repeated warnings violates the Fourth Amendment, id., at 64, as it fails to specify which circumstances make the use of force “gratuitous.” Because the Second Circuit failed to identify a case where an officer taking similar actions in similar circumstances Per Curiam “was held to have violated” the Constitution, Emmons, 586 U. S., at 43 (internal quotation marks omitted), Zorn was entitled to qualified immunity. We grant his petition for writ of certiorari and reverse the judgment of the Second Circuit. It is so ordered.",
    "lineup": [],
    "provisions": [
     {
      "id": "amend-4",
-     "quote": null
+     "quote": "§1983, claiming that Zorn violated her Fourth Amendment —————— 2 A rear wristlock is a technique that officers use to gain control over a resistant person by gripping his wrist, placing it behind his back, and bending it backward."
     }
    ],
    "qp_url": null,
@@ -3905,10 +3866,10 @@
    "name": "Olivier v. City of Brandon",
    "summary": "Petitioner Gabriel Olivier’s suit seeking purely prospective relief—an injunction stopping officials from enforcing an ordinance in the future—can proceed, notwithstanding his prior conviction for violating that ordinance; Heck v. Humphrey, 512 U. S. 477 (1994), does not hold otherwise.",
    "author_code": "EK",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us2r20_h315.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-993_10n2.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "KAGAN, J., delivered the opinion for a unanimous Court.",
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -3926,15 +3887,15 @@
    "provisions": [
     {
      "id": "amend-1",
-     "quote": null
+     "quote": "He therefore filed this suit, alleging that the city ordinance infringes the First Amendment."
     },
     {
      "id": "amend-4",
-     "quote": null
+     "quote": "A person convicted of resisting arrest—defined as preventing an officer from effecting a lawful arrest—brings a §1983 action for damages against the arresting officer for violation of his Fourth Amendment right not to be unreasonably seized."
     },
     {
      "id": "amend-14",
-     "quote": null
+     "quote": "641 (1997), a state prisoner alleged that procedures used in a disciplinary hearing—which had deprived him of good-time credits and thus lengthened his sentence—violated his Fourteenth Amendment due process rights."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-00993qp.pdf",
@@ -3954,10 +3915,10 @@
    "name": "Urias-Orellana v. Bondi",
    "summary": "The Immigration and Nationality Act requires application of the substantial-evidence standard to the Board of Immigration Appeals’ agency’s determination whether a given set of undisputed facts rises to the level of persecution under 8 U. S. C. §1101(a)(42)(A).",
    "author_code": "KJ",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us2r19_3e04.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-777_9ol1.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "JACKSON, J., delivered the opinion for a unanimous Court.",
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -3989,10 +3950,10 @@
    "name": "Galette v. New Jersey Transit Corp.",
    "summary": "The New Jersey Transit Corporation is not an arm of the State of New Jersey and thus is not entitled to share in New Jersey’s interstate sovereign immunity.",
    "author_code": "SS",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us2r18_d18f.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-1021_p860.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "SOTOMAYOR, J., delivered the opinion for a unanimous Court.",
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -4010,7 +3971,7 @@
    "provisions": [
     {
      "id": "amend-1",
-     "quote": null
+     "quote": "374 (1995) (First Amendment); Osborn v."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-01021qp.pdf",
@@ -4026,23 +3987,23 @@
    "name": "Mirabelli v. Bonta",
    "summary": "The application filed by parents and teachers to vacate the Ninth Circuit’s stay of the District Court’s injunction pending appeal is granted as to the parents under the four-factor test in Alabama Assn. of Realtors v. Department of Health and Human Servs., 594 U. S. 758, 763 (2021) (per curiam).",
    "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us2r17_bqmc.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/25a810_b97d.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "PER CURIAM. Before us is an application to vacate a Court of Appeals order staying a permanent injunction entered by a District Court on behalf of parents and teachers who claim that certain California policies violate their rights under the Free Exercise Clause of the First Amendment and the Due Process Clause of the Fourteenth Amendment. The parents object that these policies prevent schools from telling them about their children’s efforts to engage in gender transitioning at school unless the children consent to parental notification. The parents also take issue with California’s requirement that schools use children’s preferred names and pronouns regardless of their parents’ wishes. The teachers object to their compelled participation in the implementation of the State’s policies. I This case began in the United States District Court for the Southern District of California in 2023 when two teachers sued seeking an exemption from their school district’s policies regarding students’ gender. During litigation, the school district claimed that state law, as interpreted by the California attorney general and Department of Education, required it to adopt these policies. So the teachers added state officials as defendants, and parents of California schoolchildren joined the lawsuit as plaintiffs. Relying on Per Curiam their own experiences and guidance documents issued by state officials, plaintiffs alleged that California’s policies permitted disclosure of a student’s gender transitioning at school only if the student consented. Plaintiffs claimed that these policies violated their rights under the Free Exercise Clause of the First Amendment and the Due Process Clause of the Fourteenth Amendment. Two of the parent plaintiffs, John and Jane Poe, have religious objections to gender transitioning but were not told by their daughter’s school when she began to present as a boy and use a male name and male pronouns during her seventh-grade year. In parent-teacher meetings, no one told the Poes about their daughter’s transitioning or referred to her using the male name and pronouns that were used at school. At the beginning of their daughter’s eighthgrade year, she attempted suicide and was hospitalized. Only then did her parents learn from a doctor that she had gender dysphoria and had been presenting as a boy at school. Just months after being discharged, the Poes’ daughter was rehospitalized and held there involuntarily because she was at risk for self-harm. At a new school in ninth grade, she once again began identifying as a boy. Contrary to the Poes’ instructions, teachers and school officials continued to use a male name and pronouns for their daughter, citing their obligations under California state law. The Poes have placed their daughter in therapy and obtained psychiatric care for her. Like the Poes, plaintiffs John and Jane Doe object to gender transitioning, but since fifth grade, their daughter has sometimes identified as a boy. When their daughter was in seventh grade, the Does confronted the school principal about their daughter’s transitioning. They believed the school was using a male name and pronouns for their daughter behind their backs. The principal explained that state law prohibited the school from sharing information about a child’s transitioning with the child’s parents Per Curiam without the child’s consent. The Does believed that the risk of leaving their daughter in that school was too great, so they transferred their daughter to a new public school because sending her to a private school was financially and logistically infeasible. The Does have also placed their daughter in therapy. In 2025, defendants asserted that the guidance documents on which plaintiffs had relied were no longer operative and that the claims against certain state defendants should be dismissed as moot. But the State had promulgated a new required training curriculum that similarly directed teachers not to tell parents about their children’s gender identity without the children’s consent. Defendants then withdrew their mootness argument, and the District Court declined to impose sanctions. Later, plaintiffs sought classwide relief, and the District Court certified a class with separate subclasses for parents and teachers. One subclass of parents comprises all those who object to the challenged policies, while a separate subclass is limited to those who seek a religious exemption. App. to Emergency Application 90a (App.). Two similar subclasses of teachers were also certified. Id., at 89a–90a. After discovery, the court granted summary judgment for all plaintiffs and entered a permanent injunction in their favor. The injunction prevents the schools from “misleading” parents about their children’s gender presentation at school and their social transitioning efforts. Id., at 24a. It also requires the schools to follow parents’ directions regarding their children’s names and pronouns. And it compels defendants to include in state-created or approved instructional materials a notice of the rights protected by the injunction. The Ninth Circuit granted defendants’ motion to stay the injunction pending appeal. It began by raising procedural objections to the District Court’s injunction. It claimed that the District Court had granted class certification without Per Curiam undertaking the “ ‘rigorous analysis’ ” required by Federal Rule of Civil Procedure 23. App. 7a (quoting Wal-Mart Stores, Inc. v. Dukes, 564 U. S. 338, 351 (2011)). And it stated that the injunction appeared to be overly broad because it “covers every parent of California’s millions of public school students and every public school employee in the state.” App. 6a. As a result, it opined, the injunction seemed to grant relief to uninjured class members who lacked Article III standing. The Ninth Circuit also expressed doubts about the District Court’s decision on the merits. On the free exercise issue, it relied on a not-precedential Sixth Circuit decision and brushed aside Mahmoud v. Taylor, 606 U. S. 522 (2025), as “a narrow decision focused on uniquely coercive ‘curricular requirements.’ ” App. 10a–11a (citing Doe No. 1 v. Bethel Local School Dist. Bd. of Educ., 2025 WL 2453836, *7 (CA6, Aug. 26, 2025)). The Ninth Circuit expressed skepticism about the parents’ and teachers’ Fourteenth Amendment due process claim because it viewed those claims as seeking to expand the protection afforded by established precedent. When the Ninth Circuit stayed the injunction, the parents and teachers filed this application seeking vacatur of the Ninth Circuit’s stay pending appeal. II We grant the application and vacate the stay with respect to the parents because this aspect of the stay is not “justified under the governing four-factor test.” Alabama Assn. of Realtors v. Department of Health and Human Servs., 594 U. S. 758, 763 (2021) (per curiam) (citing Nken v. Holder, 556 U. S. 418, 434 (2009)). Likelihood of success on the merits. We conclude that the parents who seek religious exemptions are likely to succeed on the merits of their Free Exercise Clause claim. California’s policies likely trigger strict scrutiny under that Per Curiam provision because they substantially interfere with the “right of parents to guide the religious development of their children.” Mahmoud, 606 U. S., at 559 (citing Wisconsin v. Yoder, 406 U. S. 205 (1972)). The parents who assert a free exercise claim have sincere religious beliefs about sex and gender, and they feel a religious obligation to raise their children in accordance with those beliefs. California’s policies violate those beliefs and “impos[e] the kind of burden on religious exercise that Yoder found unacceptable.” 606 U. S., at 550. Indeed, the intrusion on parents’ free exercise rights here—unconsented facilitation of a child’s gender transition—is greater than the introduction of LGBTQ storybooks we considered sufficient to trigger strict scrutiny in Mahmoud. See id., at 563. California’s policies will likely not survive the strict scrutiny that Mahmoud demands. The State argues that its policies advance a compelling interest in student safety and privacy. But those policies cut out the primary protectors of children’s best interests: their parents. See Troxel v. Granville, 530 U. S. 57, 68–69 (2000) (plurality opinion). California’s policies also appear to fail the narrow-tailoring requirement. The State’s interest in safety could be served by a policy that allows religious exemptions while precluding gender-identity disclosure to parents who would engage in abuse. For these reasons, the parents who object to the California policies on free exercise grounds are likely to succeed on the merits. The same is true for the subclass of parents who object to those policies on due process grounds. Under long-established precedent, parents—not the State—have primary authority with respect to “the upbringing and education of children.” Pierce v. Society of Sisters, 268 U. S. 510, 534– 535 (1925); accord, Meyer v. Nebraska, 262 U. S. 390, 399– 400 (1923). The right protected by these precedents includes the right not to be shut out of participation in decisions regarding their children’s mental health. Parham v. Per Curiam J. R., 442 U. S. 584, 602 (1979). Gender dysphoria is a condition that has an important bearing on a child’s mental health, but when a child exhibits symptoms of gender dysphoria at school, California’s policies conceal that information from parents and facilitate a degree of gender transitioning during school hours. These policies likely violate parents’ rights to direct the upbringing and education of their children. Irreparable harm. The denial of plaintiffs’ constitutional rights during the potentially protracted appellate process constitutes irreparable harm. Roman Catholic Diocese of Brooklyn v. Cuomo, 592 U. S. 14, 19 (2020) (per curiam). Balance of equities. Finally, the “equities do not justify depriving [the parents] of the District Court’s judgment in their favor.” Alabama Assn. of Realtors, 594 U. S., at 765. Everyone agrees that children’s safety is the overriding equity. And the injunction here promotes child safety by guaranteeing fit parents a role in some of the most consequential decisions in their children’s lives. The injunction also permits the State to shield children from unfit parents by enforcing child-abuse laws and removing children from parental custody in appropriate cases. III The Ninth Circuit’s procedural objections to the injunction are unlikely to prevail. First, the parents protected by the injunction very likely have standing because they are objects of the challenged exclusion policies. See Diamond Alternative Energy, LLC v. EPA, 606 U. S. 100, 114 (2025). Contrary to the Ninth Circuit’s suggestion, the injunction does not provide relief for all the parents of California public school students, but only for those parents who object to the challenged policies or seek religious exemptions. Per Curiam Second, class certification was likely proper. The District Court addressed the requirements for certification under Rule 23 and explained why it concluded that they were met. * * * The application to vacate the Ninth Circuit’s stay presented to JUSTICE KAGAN and by her referred to the Court is granted as to the parents but is otherwise denied. JUSTICE THOMAS and JUSTICE ALITO would grant the application in full. JUSTICE SOTOMAYOR would deny the application in full.",
    "lineup": [],
    "provisions": [
     {
      "id": "amend-1",
-     "quote": null
+     "quote": "Before us is an application to vacate a Court of Appeals order staying a permanent injunction entered by a District Court on behalf of parents and teachers who claim that certain California policies violate their rights under the Free Exercise Clause of the First Amendment and the Due Process Clause of the Fourteenth Amendment."
     },
     {
      "id": "amend-14",
-     "quote": null
+     "quote": "Before us is an application to vacate a Court of Appeals order staying a permanent injunction entered by a District Court on behalf of parents and teachers who claim that certain California policies violate their rights under the Free Exercise Clause of the First Amendment and the Due Process Clause of the Fourteenth Amendment."
     },
     {
      "id": "art-3",
-     "quote": null
+     "quote": "As a result, it opined, the injunction seemed to grant relief to uninjured class members who lacked Article III standing."
     }
    ]
   },
@@ -4053,10 +4014,10 @@
    "name": "Villarreal v. Texas",
    "summary": "A trial court’s qualified conferral order that prohibits only discussion of the defendant’s testimony for its own sake during a midtestimony overnight recess permissibly balances the defendant’s Sixth Amendment right to counsel against the burden of offering unaltered trial testimony and does not violate the Constitution.",
    "author_code": "KJ",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us2r16_869c.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-557_l5gm.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "JACKSON, J., delivered the opinion of the Court, in which ROBERTS, C. J., and ALITO, SOTOMAYOR, KAGAN, KAVANAUGH, and BARRETT, JJ., joined. ALITO, J., filed a concurring opinion. THOMAS, J., filed an opinion concurring in the judgment, in which GORSUCH, J., joined.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -4135,11 +4096,7 @@
    "provisions": [
     {
      "id": "amend-6",
-     "quote": null
-    },
-    {
-     "id": "amend-14",
-     "quote": null
+     "quote": "Both are longstanding and fundamental, as the right forms the heart of the Sixth Amendment’s right to counsel and the burden serves the central truth-seeking function of a trial."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-00557qp.pdf",
@@ -4155,10 +4112,10 @@
    "name": "Geo Group, Inc. v. Menocal",
    "summary": "Because the Court’s decision in Yearsley v. W. A. Ross Constr. Co., 309 U. S. 18 (1940), provides federal contractors a potential merits defense rather than an immunity from suit, a pretrial order denying Yearsley protection is not immediately appealable.",
    "author_code": "EK",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us2r15_bqmc.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-758_2dp3.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "KAGAN, J., delivered the opinion of the Court, in which ROBERTS, C. J., and SOTOMAYOR, GORSUCH, KAVANAUGH, BARRETT, and JACKSON, JJ., joined, and in which THOMAS, J., joined as to Parts I and III. THOMAS, J., filed an opinion concurring in part and concurring in the judgment. ALITO, J., filed an opinion concurring in the judgment.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -4234,12 +4191,7 @@
      }
     ]
    },
-   "provisions": [
-    {
-     "id": "amend-5",
-     "quote": null
-    }
-   ],
+   "provisions": [],
    "qp_url": "https://www.supremecourt.gov/qp/24-00758qp.pdf",
    "question_presented": [
     "Under 28 U.S.C. § 1291, the courts of appeals \"have jurisdiction of appeals from all final decisions of the district courts.\" This Court has held that certain orders are immediately appealable under Section 1291 even though they do not terminate the litigation. Such \"collateral orders\" include orders denying claims of absolute immunity, qualified immunity, and state sovereign immunity.",
@@ -4254,10 +4206,10 @@
    "name": "Hain Celestial Group, Inc. v. Palmquist",
    "summary": "Because the District Court’s erroneous dismissal of Whole Foods Market did not cure the jurisdictional defect that existed when this case was removed to federal court, the Fifth Circuit correctly vacated the judgment in favor of Hain Celestial Group.",
    "author_code": "SS",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us2r14_1a72.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-724_igdj.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "SOTOMAYOR, J., delivered the opinion for a unanimous Court. THOMAS, J., filed a concurring opinion.",
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -4297,10 +4249,10 @@
    "name": "Postal Service v. Konan",
    "summary": "The United States retains sovereign immunity for claims arising out of the intentional nondelivery of mail because both “miscarriage” and “loss” of mail under the Federal Tort Claims Act’s postal exception, 28 U. S. C. §2680(b), can occur as a result of the Postal Service’s intentional failure to deliver the mail.",
    "author_code": "T",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us2r13_m64n.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-351_7648.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "THOMAS, J., delivered the opinion of the Court, in which ROBERTS, C. J., and ALITO, KAVANAUGH, and BARRETT, JJ., joined. SOTOMAYOR, J., filed a dissenting opinion, in which KAGAN, GORSUCH, and JACKSON, JJ., joined.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -4388,10 +4340,10 @@
    "name": "Learning Resources, Inc. v. Trump",
    "summary": "The International Emergency Economic Powers Act, 91 Stat. 1626, does not authorize the President to impose tariffs.",
    "author_code": "R",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us2r12_8nj9.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-1287_new_3135.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "ROBERTS, C. J., announced the judgment of the Court and delivered the opinion of the Court with respect to Parts I, II–A–1, and II–B, in which SOTOMAYOR, KAGAN, GORSUCH, BARRETT, and JACKSON, JJ., joined, and an opinion with respect to Parts II–A–2 and III, in which GORSUCH and BARRETT, JJ., joined. GORSUCH, J., and BARRETT, J., filed concurring opinions. KAGAN, J., filed an opinion concurring in part and concurring in the judgment, in which SOTOMAYOR and JACKSON, JJ., joined. JACKSON, J., filed an opinion concurring in part and concurring in the judgment. THOMAS, J., filed a dissenting opinion. KAVANAUGH, J., filed a dissenting opinion, in which THOMAS and ALITO, JJ., joined.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -4482,15 +4434,11 @@
    "provisions": [
     {
      "id": "art-1-sec-8-cl-3",
-     "quote": null
+     "quote": "First, it contends that IEEPA confers the power to impose tariffs because early commentators and this Court’s cases discuss tariffs in the context of the Constitution’s Commerce Clause."
     },
     {
      "id": "art-3",
-     "quote": null
-    },
-    {
-     "id": "art-2",
-     "quote": null
+     "quote": "We claim only, as we must, the limited role assigned to us by Article III of the Constitution."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-01287qp.pdf",
@@ -4508,10 +4456,10 @@
    "name": "Klein v. Martin",
    "summary": "Because the Court of Appeals for the Fourth Circuit affirmed the award of a new trial based on reasoning that departed from the strict standards that govern the grant of federal habeas relief to prisoners convicted in state court prescribed by the Antiterrorism and Effective Death Penalty Act of 1996, the Court grants the State’s petition for a writ of certiorari and reverses the judgment below.",
    "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us1r11_7l48.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/25-51_4g15.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "PER CURIAM. Under the Antiterrorism and Effective Death Penalty Act of 1996 (AEDPA), strict standards govern the grant of federal habeas relief to prisoners convicted in state court. Faithful application of those standards sometimes puts federal district courts and courts of appeals in the disagreeable position of having to deny relief in cases they would have analyzed differently if they had been in the shoes of the relevant state court. But federal courts are dutybound to comply with AEDPA, and we have granted summary relief when the lower courts have departed from the role AEDPA assigns. See, e.g., Clark v. Sweeney, 607 U. S. ___ (2025) (per curiam); Dunn v. Reeves, 594 U. S. 731 (2021) (per curiam); Mays v. Hines, 592 U. S. 385 (2021) (per curiam); Virginia v. LeBlanc, 582 U. S. 91 (2017) (per curiam); White v. Wheeler, 577 U. S. 73 (2015) (per curiam). This is such a case. Respondent Charles Brandon Martin was convicted in a Maryland court for the attempted murder of one of his girlfriends, Jodi Torok. The evidence against him was strong, his conviction was affirmed on appeal, and an appellate court held in a state postconviction proceeding that the State’s failure to disclose",
    "lineup": [],
    "provisions": [],
    "qp_url": null,
@@ -4525,10 +4473,10 @@
    "name": "Berk v. Choy",
    "summary": "Delaware law requiring a plaintiff suing for medical malpractice to provide an affidavit from a medical professional attesting to the suit’s merit, Del. Code, Tit. 18, §6853(a)(1), conflicts with a valid Federal Rule of Civil Procedure and does not apply in federal court.",
    "author_code": "AB",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us1r10_5hek.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-440_1b82.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "BARRETT, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, SOTOMAYOR, KAGAN, GORSUCH, and KAVANAUGH, JJ., joined. JACKSON, J., filed an opinion concurring in the judgment.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -4620,10 +4568,10 @@
    "name": "Ellingburg v. United States",
    "summary": "Restitution under the Mandatory Victims Restitution Act of 1996 is criminal punishment for purposes of the Ex Post Facto Clause.",
    "author_code": "BK",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us1r09_4fb4.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-482_d1oe.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "KAVANAUGH, J., delivered the opinion for a unanimous Court. THOMAS, J., filed a concurring opinion, in which GORSUCH, J., joined.",
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -4669,10 +4617,10 @@
    "name": "Coney Island Auto Parts Unlimited, Inc. v. Burton",
    "summary": "Federal Rule of Civil Procedure 60(c)(1)’s reasonable-time limit applies to a motion alleging that a judgment is void under Rule 60(b)(4).",
    "author_code": "A",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us1r08_f2q3.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-808_lkgn.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "ALITO, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, KAGAN, GORSUCH, KAVANAUGH, BARRETT, and JACKSON, JJ., joined. SOTOMAYOR, J., filed an opinion concurring in the judgment.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -4762,10 +4710,10 @@
    "name": "Barrett v. United States",
    "summary": "Congress did not clearly authorize convictions under both 18 U. S. C. §§924(c)(1)(A)(i) and (j) for a single act that violates both provisions—therefore, one act that violates both may spawn only one conviction; the part of the Second Circuit’s judgment that held otherwise is reversed.",
    "author_code": "KJ",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us1r07_7647.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-5774new_f20h.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "JACKSON, J., delivered the opinion of the Court with respect to Parts I, II, III, IV–A, and IV–B, and an opinion with respect to Part IV–C, in which ROBERTS, C. J., and SOTOMAYOR and KAGAN, JJ., joined. GORSUCH, J., filed an opinion concurring in part.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -4813,7 +4761,7 @@
    "provisions": [
     {
      "id": "amend-5",
-     "quote": null
+     "quote": "The Court of Appeals rejected Barrett’s argument that the Double Jeopardy Clause —————— 3 The remaining five years, not relevant here, came from a consecutive mandatory minimum sentence on a different §924(c) count. required the District Court to stay that course when the case returned for resentencing."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-05774qp.pdf",
@@ -4835,10 +4783,10 @@
    "name": "Case v. Montana",
    "summary": "Under the standard set in Brigham City v. Stuart, 547 U. S. 398, 400, the Fourth Amendment allows police officers to enter a home without a warrant if they have an “objectively reasonable basis for believing” that someone inside needs emergency assistance; that standard was met here.",
    "author_code": "EK",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us1r06_19m1.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-624_b07d.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "KAGAN, J., delivered the opinion for a unanimous Court. SOTOMAYOR, J., and GORSUCH, J., filed concurring opinions.",
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -4874,7 +4822,7 @@
    "provisions": [
     {
      "id": "amend-4",
-     "quote": null
+     "quote": "Case moved to suppress all evidence obtained as a result of the home entry, arguing that the police had violated the Fourth Amendment by coming into his house without a warrant."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-00624qp.pdf",
@@ -4890,10 +4838,10 @@
    "name": "Bost v. Illinois Bd. of Elections",
    "summary": "As a candidate for office, Congressman Bost has standing to challenge the rules that govern the counting of votes in his election.",
    "author_code": "R",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us1r05_e2q3.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-568new_4gcj.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "ROBERTS, C. J., delivered the opinion of the Court, in which THOMAS, ALITO, GORSUCH, and KAVANAUGH, JJ., joined. BARRETT, J., filed an opinion concurring in the judgment, in which KAGAN, J., joined. JACKSON, J., filed a dissenting opinion, in which SOTOMAYOR, J., joined.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -4970,12 +4918,8 @@
    },
    "provisions": [
     {
-     "id": "amend-1",
-     "quote": null
-    },
-    {
      "id": "art-3",
-     "quote": null
+     "quote": "II Under Article III of the Constitution, plaintiffs must have a “personal stake” in a case to have standing to sue."
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-00568qp.pdf",
@@ -4992,10 +4936,10 @@
    "name": "Bowe v. United States",
    "summary": "Title 28 U. S. C. §2244(b)(3)(E) does not bar this Court’s review of a federal prisoner’s request to file a second or successive §2255 motion for postconviction relief, and §2244(b)(1) does not apply to second or successive motions filed under §2255(h) by federal prisoners challenging their convictions or sentences.",
    "author_code": "SS",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us1r04_n7ip.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-5438_o7kq.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "SOTOMAYOR, J., delivered the opinion of the Court, in which ROBERTS, C. J., and KAGAN, KAVANAUGH and JACKSON, JJ., joined. JACKSON, J., filed a concurring opinion. GORSUCH, J., filed a dissenting opinion, in which THOMAS and ALITO, JJ., joined, and in which BARRETT, J., joined as to Part I.",
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -5092,10 +5036,10 @@
    "name": "Doe v. Dynamic Physical Therapy, LLC",
    "summary": "Because a State lacks the power to confer immunity from federal causes of action, the Louisiana Court of Appeal’s judgment that a plaintiff’s federal claims are barred by a Louisiana statute immunizing health care providers from civil liability during public health emergencies is reversed.",
    "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us1r03_1o23.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/25-180_8m59.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "PER CURIAM. Louisiana immunizes healthcare providers from civil liability during public health emergencies. La. Rev. Stat. Ann. §29:771(B)(2)(c)(i) (West 2022). Below, the Louisiana Court of Appeal held that this state statute barred plaintiff ’s federal claims. 2024–0723, pp. 11–12 (1 Cir. 12/27/24), 404 So. 3d 1008, 1017–1018, writ denied, 2025–00105 (La. 4/29/25), 407 So. 3d 623. That decision is incorrect. Defining the scope of liability under state law is the State’s prerogative. But a State has no power to confer immunity from federal causes of action. See, e.g., Howlett v. Rose, 496 U. S. 356, 383 (1990); Haywood v. Drown, 556 U. S. 729, 740 (2009); Williams v. Reed, 604 U. S. 168, 174 (2025). “[T]he Judges in every State” are bound to follow federal law, “any Thing in the Constitution or Laws of any state to the Contrary notwithstanding.” U. S. Const., Art. VI, cl. 2. Plaintiff ’s federal claims may well fail on other federal grounds. Cf. Cummings v. Premier Rehab Keller, 596 U. S. 212, 222 (2022). But that is for the Louisiana courts to decide in the first instance. The petition for certiorari is granted, the judgment of the Louisiana Court of Appeal is reversed, and the c",
    "lineup": [],
    "provisions": [],
    "qp_url": null,
@@ -5109,10 +5053,10 @@
    "name": "Clark v. Sweeney",
    "summary": "The Fourth Circuit departed from the principle of party presentation and abused its discretion in granting a new trial.",
    "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us1r02_5426.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/25-52_4gd5.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "PER CURIAM. A Maryland jury found Jeremiah Sweeney guilty of second-degree murder and several other crimes. Sweeney’s convictions were affirmed on appeal, and his bid for postconviction relief in state court was unsuccessful. Sweeney sought habeas relief in Federal District Court, and that court, too, denied relief. But the Fourth Circuit reversed and ordered a new trial, relying on a claim that Sweeney never asserted. Because the Court of Appeals departed dramatically from the principle of party presentation, we reverse. I According to the State’s witnesses at trial, Jeremiah Sweeney was arguing one night with neighbors about stolen marijuana. He eventually opened fire, missing his intended targets but killing a bystander who was about 75 yards away. At issue during trial was whether Sweeney could have been the shooter given his location and the angle of the bullet wound. After the State rested its case, Juror 4’s curiosity got the best of him, and he decided to check out the crime scene for himself. Shortly after jury deliberations began, Juror 4 told the jury about his visit, and the jury promptly reported his visit to the court. The parties conferred and eventually agreed that",
    "lineup": [],
    "provisions": [],
    "qp_url": null,
@@ -5126,15 +5070,15 @@
    "name": "Pitts v. Mississippi",
    "summary": "A defendant’s Sixth Amendment right to meet his accusers face to face may not be denied without case-specific findings of necessity, notwithstanding Mississippi’s right-to-screening statute, Miss. Code Ann. §99–43–101(2)(g).",
    "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/25pdf/607us1r01_kjfm.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/25pdf/24-1159_k536.pdf",
    "parser": 4,
-   "exact_text": false,
-   "lineup_text": null,
+   "exact_text": true,
+   "lineup_text": "PER CURIAM. Ordinarily, the Sixth Amendment’s Confrontation Clause “guarantees the defendant a face-to-face meeting with witnesses appearing before the trier of fact.” Coy v. Iowa, 487 U. S. 1012, 1016 (1988). In child-abuse cases, however, that rule sometimes gives way. Consistent with the Sixth Amendment, a court may screen a child witness from the defendant when “necessary to protect [the child] from trauma that would be caused by testifying in the physical presence of the defendant, at least where such trauma would impair the child’s ability to communicate.” Maryland v. Craig, 497 U. S. 836, 857 (1990). Still, before invoking this procedure, a court must proceed with care. It must “hear evidence” and make a “casespecific” finding of “[t]he requisite . . . necessity.” Id., at 855. Simply pointing to a state statute that authorizes screening, even one premised on “generalized finding[s]” of necessity, will not suffice. Coy, 487 U. S., at 1021. Because the Mississippi Supreme Court departed from these principles, we reverse. I In May 2020, A. G. C. spent a weekend visiting her father, Jeffrey Pitts. After returning home, A. G. C. told her mother that she had been sexually abused.",
    "lineup": [],
    "provisions": [
     {
      "id": "amend-6",
-     "quote": null
+     "quote": "Ordinarily, the Sixth Amendment’s Confrontation Clause “guarantees the defendant a face-to-face meeting with witnesses appearing before the trier of fact.” Coy v."
     }
    ],
    "qp_url": null,
@@ -5142,5 +5086,5 @@
    "qp_checked": true
   }
  ],
- "built_on": "2026-12-03"
+ "built_on": "2026-12-04"
 }

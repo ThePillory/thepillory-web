@@ -3,6 +3,16 @@
  "source_url": "https://www.supremecourt.gov/opinions/slipopinion/19",
  "cases": [
   {
+   "r": "26",
+   "date": "2020-04-20",
+   "docket": "18-5924",
+   "name": "Ramos v. Louisiana",
+   "summary": "The Louisiana Court of Appeal’s holding that nonunanimous jury verdicts are constitutional is reversed.",
+   "author_code": "NG",
+   "pdf": "https://www.supremecourt.gov/opinions/19pdf/18-5924_n6io.pdf",
+   "pending_read": true
+  },
+  {
    "r": "25",
    "date": "2020-04-20",
    "docket": "18-916",
@@ -284,196 +294,6 @@
     "A subsidiary question is whether Title VII bans retaliation in federal employment.",
     "GRANTED LIMITED TO THE FOLLOWING QUESTION: WHETHER THE FEDERALSECTOR PROVISION OF THE AGE DISCRIMINATION IN EMPLOYMENT ACT OF 1967, WHICH PROVIDES THAT PERSONNEL ACTIONS AFFECTING AGENCY EMPLOYEES AGED 40 YEARS OR OLDER SHALL BE MADE FREE FROM ANY “DISCRIMINATION BASED ON AGE,” 29 U.S.C. §633a(a), REQUIRES A PLAINTIFF TO PROVE THAT AGE WAS A BUT-FOR CAUSE OF THE CHALLENGED PERSONNEL ACTION.",
     "ORDER OF JANUARY 17, 2020: THE PARTIES ARE DIRECTED TO FILE SUPPLEMENTAL LETTER BRIEFS ADDRESSING THE FOLLOWING QUESTION: WHAT PROSPECTIVE ADMINISTRATIVE OR JUDICIAL RELIEF MAY A FEDERAL EMPLOYEE OBTAIN UNDER LAWS OTHER THAN THE ADEA, INCLUDING UNDER THE CIVIL SERVICE LAWS OR THE CONSTITUTION, AGAINST AGE-RELATED POLICIES, PRACTICES, ACTIONS, OR STATEMENTS THAT WERE NOT THE BUT-FOR CAUSE OF AN ADVERSE EMPLOYMENT ACTION AGAINST THE COMPLAINING EMPLOYEE?"
-   ],
-   "qp_checked": true
-  },
-  {
-   "r": "21",
-   "date": "2020-04-06",
-   "docket": "18-556",
-   "name": "Kansas v. Glover",
-   "summary": "When a police officer lacks information negating an inference that a person driving is the vehicle’s owner, an investigative traffic stop made after running the vehicle’s license plate and learning that the registered owner’s driver’s license has been revoked is reasonable under the Fourth Amendment.",
-   "author_code": "T",
-   "pdf": "https://www.supremecourt.gov/opinions/19pdf/18-556_e1pf.pdf",
-   "parser": 4,
-   "exact_text": true,
-   "lineup_text": "THOMAS, J., delivered the opinion of the Court, in which ROBERTS, C. J., and GINSBURG, BREYER, ALITO, KAGAN, GORSUCH, and KAVANAUGH, JJ., joined. KAGAN, J., filed a concurring opinion, in which GINSBURG, J., joined. SOTOMAYOR, J., filed a dissenting opinion.",
-   "lineup": {
-    "unanimous": false,
-    "justices": [
-     {
-      "justice": "Thomas",
-      "roles": [
-       "majority"
-      ],
-      "wrote": [
-       "majority"
-      ]
-     },
-     {
-      "justice": "Roberts",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Ginsburg",
-      "roles": [
-       "concurrence",
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Breyer",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Alito",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Kagan",
-      "roles": [
-       "concurrence",
-       "majority"
-      ],
-      "wrote": [
-       "concurrence"
-      ]
-     },
-     {
-      "justice": "Gorsuch",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Kavanaugh",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Sotomayor",
-      "roles": [
-       "dissent"
-      ],
-      "wrote": [
-       "dissent"
-      ]
-     }
-    ]
-   },
-   "provisions": [
-    {
-     "id": "amend-4",
-     "quote": "This case presents the question whether a police officer violates the Fourth Amendment by initiating an investigative traffic stop after running a vehicle’s license plate and learning that the registered owner has a revoked driver’s license."
-    }
-   ],
-   "qp_url": "https://www.supremecourt.gov/qp/18-00556qp.pdf",
-   "question_presented": [
-    "A Kansas officer ran a registration check on a pickup truck and learned that the registered owner's license had been revoked. Suspecting that the owner was unlawfully driving, the officer stopped the truck, confirmed that the owner was driving, and issued the owner a citation for being a habitual violator of Kansas traffic laws. The Kansas Supreme Court, breaking with 12 state supreme courts and 4 federal circuits, held the stop violated the Fourth Amendment.",
-    "The question presented is whether, for purposes of an investigative stop under the Fourth Amendment, it is reasonable for an officer to suspect that the registered owner of a vehicle is the one driving the vehicle absent any information to the contrary."
-   ],
-   "qp_checked": true
-  },
-  {
-   "r": "20",
-   "date": "2020-03-30",
-   "docket": "18-565",
-   "name": "CITGO Asphalt Refining Co. v. Frescati Shipping Co.",
-   "summary": "The plain language of the safe-berth clause in the parties’ subcharter agreement—requiring petitioners to designate a safe berth for a vessel to load and discharge cargo—establishes a warranty of safety.",
-   "author_code": "SS",
-   "pdf": "https://www.supremecourt.gov/opinions/19pdf/18-565_3d93.pdf",
-   "parser": 4,
-   "exact_text": true,
-   "lineup_text": "SOTOMAYOR, J., delivered the opinion of the Court, in which ROBERTS, C. J., and GINSBURG, BREYER, KAGAN, GORSUCH, and KAVANAUGH, JJ., joined. THOMAS, J., filed a dissenting opinion, in which ALITO, J., joined.",
-   "lineup": {
-    "unanimous": false,
-    "justices": [
-     {
-      "justice": "Sotomayor",
-      "roles": [
-       "majority"
-      ],
-      "wrote": [
-       "majority"
-      ]
-     },
-     {
-      "justice": "Roberts",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Ginsburg",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Breyer",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Kagan",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Gorsuch",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Kavanaugh",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Thomas",
-      "roles": [
-       "dissent"
-      ],
-      "wrote": [
-       "dissent"
-      ]
-     },
-     {
-      "justice": "Alito",
-      "roles": [
-       "dissent"
-      ],
-      "wrote": []
-     }
-    ]
-   },
-   "provisions": [],
-   "qp_url": "https://www.supremecourt.gov/qp/18-00565qp.pdf",
-   "question_presented": [
-    "Whether under federal maritime law a safe berth clause in a voyage charter contract is a guarantee of a ship's safety, as the Third Circuit below and the Second Circuit have held, or a duty of due diligence, as the Fifth Circuit has held."
    ],
    "qp_checked": true
   },
@@ -1566,5 +1386,5 @@
    "qp_checked": true
   }
  ],
- "built_on": "2026-12-03"
+ "built_on": "2026-12-04"
 }
