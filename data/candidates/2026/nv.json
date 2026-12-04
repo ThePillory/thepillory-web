@@ -4,7 +4,7 @@
  "source": "Federal Election Commission: candidate filings, financial summaries, Schedule A receipts from committees, and Form 1 (campaign website)",
  "source_url": "https://www.fec.gov/data/candidates/?election_year=2026&state=NV&candidate_status=C",
  "list_built_on": "2026-12-03",
- "built_on": "2026-12-03",
+ "built_on": "2026-12-04",
  "senate_up": false,
  "candidates": {
   "H8NV01113": {
@@ -18,7 +18,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H8NV01113/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 22289.31,
@@ -61,7 +61,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4NV01237/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 77860,
@@ -88,9 +88,9 @@
     "url": "https://www.michaelborisfornevada.com/",
     "as_filed": "WWW.MICHAELBORISFORNEVADA.COM",
     "source_url": "https://www.fec.gov/data/committee/C00945279/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-04"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-04",
    "cycle": 2026
   },
   "H6NV01331": {
@@ -104,7 +104,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV01331/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 2632235.03,
@@ -323,7 +323,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV01349/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 31711.66,
@@ -366,7 +366,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV01356/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 82398.18,
@@ -409,7 +409,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV01315/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 87343.95,
@@ -452,7 +452,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV01323/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 9412.13,
@@ -495,7 +495,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H8NV03036/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 2055144.17,
@@ -714,7 +714,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV02362/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 1054466.93,
@@ -933,7 +933,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV02289/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 68339.41,
@@ -976,7 +976,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4NV04108/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 2934107.53,
@@ -995,6 +995,20 @@
    "organizations": {
     "items": [
      {
+      "committee_id": "C00570226",
+      "name": "SEAL PAC SUPPORTING ELECTING AMERICAN LEADERS PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00130658",
+      "name": "CPAC ACTION PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "other"
+     },
+     {
       "committee_id": "C00693796",
       "name": "BUCKEYE LIBERTY PAC",
       "total": 10000,
@@ -1002,18 +1016,25 @@
       "industry": "leadership"
      },
      {
+      "committee_id": "C00847087",
+      "name": "MOUNTAINEER PAC",
+      "total": 5000,
+      "count": 1,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00338756",
+      "name": "CHESAPEAKE PAC",
+      "total": 5000,
+      "count": 1,
+      "industry": "other"
+     },
+     {
       "committee_id": "C00467431",
       "name": "THE EYE OF THE TIGER PAC",
       "total": 5000,
       "count": 1,
       "industry": "leadership"
-     },
-     {
-      "committee_id": "C00570226",
-      "name": "SEAL PAC SUPPORTING ELECTING AMERICAN LEADERS PAC",
-      "total": 5000,
-      "count": 1,
-      "industry": "other"
      },
      {
       "committee_id": "C00749481",
@@ -1058,6 +1079,83 @@
       "industry": "leadership"
      },
      {
+      "committee_id": "C00770255",
+      "name": "SIX PAC",
+      "total": 3500,
+      "count": 1,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00859546",
+      "name": "OHIO VALLEY LEADERSHIP PAC",
+      "total": 3500,
+      "count": 1,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00914366",
+      "name": "NO FAIL MISSION PAC",
+      "total": 3500,
+      "count": 1,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00894352",
+      "name": "HEBREW HAMMER PAC",
+      "total": 3500,
+      "count": 1,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00634519",
+      "name": "DEFEND FREEDOM PAC",
+      "total": 3500,
+      "count": 1,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00916825",
+      "name": "BECAUSE REAL AMERICANS NEVER DOUBT OUR NATION",
+      "total": 3500,
+      "count": 1,
+      "industry": "issue"
+     },
+     {
+      "committee_id": "C00922062",
+      "name": "GOBER PAC",
+      "total": 3500,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00295527",
+      "name": "CITIZENS UNITED POLITICAL VICTORY FUND",
+      "total": 3500,
+      "count": 2,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00456756",
+      "name": "U.S. CHAMBER OF COMMERCE MEMBERS SUPER PAC",
+      "total": 2500,
+      "count": 1,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00513549",
+      "name": "PHILLIPS 66 PAC",
+      "total": 2500,
+      "count": 1,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00764886",
+      "name": "LASTING INVESTMENTS STRENGTHENING AMERICA PAC",
+      "total": 2500,
+      "count": 1,
+      "industry": "leadership"
+     },
+     {
       "committee_id": "C00925305",
       "name": "JUST ELECT SUPER STARS PAC",
       "total": 2500,
@@ -1065,71 +1163,15 @@
       "industry": "leadership"
      },
      {
-      "committee_id": "C00295527",
-      "name": "CITIZENS UNITED POLITICAL VICTORY FUND",
-      "total": 2500,
-      "count": 1,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00394957",
-      "name": "SCALISE FOR CONGRESS",
+      "committee_id": "C00689208",
+      "name": "RVFPAC",
       "total": 2000,
       "count": 1,
       "industry": "leadership"
-     },
-     {
-      "committee_id": "C00558825",
-      "name": "MILLER-MEEKS FOR CONGRESS",
-      "total": 2000,
-      "count": 1,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00864488",
-      "name": "MIKE KENNEDY FOR UTAH",
-      "total": 2000,
-      "count": 1,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00788414",
-      "name": "ERIC BURLISON FOR CONGRESS",
-      "total": 2000,
-      "count": 1,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00545749",
-      "name": "EMMER FOR CONGRESS",
-      "total": 2000,
-      "count": 1,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00492579",
-      "name": "AMERICAN PRINCIPLES",
-      "total": 1000,
-      "count": 1,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00830083",
-      "name": "AMERICAN HOMES 4 RENT TRS, LLC PAC (AMH PAC)",
-      "total": 1000,
-      "count": 1,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00481200",
-      "name": "NATIONAL ASSOCIATION FOR GUN RIGHTS INC PAC",
-      "total": 500,
-      "count": 1,
-      "industry": "issue"
      }
     ],
-    "count": 19,
-    "total": 66500,
+    "count": 52,
+    "total": 149999,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00901710&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -1137,9 +1179,9 @@
     "url": null,
     "as_filed": null,
     "source_url": "https://www.fec.gov/data/committee/C00901710/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-04"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-04",
    "cycle": 2026
   },
   "H6NV02297": {
@@ -1153,7 +1195,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV02297/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 96420.73,
@@ -1211,7 +1253,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV02420/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 36819.39,
@@ -1243,7 +1285,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV02347/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 19731.66,
@@ -1286,7 +1328,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4NV02185/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 1232973.81,
@@ -1313,9 +1355,9 @@
     "url": "https://www.kiddfornevada.com/",
     "as_filed": "WWW.KIDDFORNEVADA.COM",
     "source_url": "https://www.fec.gov/data/committee/C00873620/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-04"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-04",
    "cycle": 2026
   },
   "H6NV02396": {
@@ -1329,7 +1371,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV02396/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 460999.26,
@@ -1443,7 +1485,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV02446/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 46544.48,
@@ -1486,7 +1528,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV02305/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 13030.86,
@@ -1529,7 +1571,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV03220/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 335685.76,
@@ -1572,7 +1614,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV03196/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 191276.54,
@@ -1615,7 +1657,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV03253/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 27465.05,
@@ -1666,7 +1708,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV03287/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 831038.7,
@@ -1717,7 +1759,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV03238/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 350000,
@@ -1760,7 +1802,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV03246/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": null,
    "organizations": null,
    "website": null,
@@ -1778,7 +1820,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV04020/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 5942431.93,
@@ -1997,7 +2039,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4NV03175/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 42404.45,
@@ -2024,9 +2066,9 @@
     "url": "https://stevelondonforcongress.com/",
     "as_filed": "STEVELONDONFORCONGRESS.COM",
     "source_url": "https://www.fec.gov/data/committee/C00845529/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-04"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-04",
    "cycle": 2026
   },
   "H6NV03212": {
@@ -2040,7 +2082,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV03212/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 1076398.73,
@@ -2083,7 +2125,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4NV03225/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 4835730.27,
@@ -2123,6 +2165,41 @@
       "industry": "leadership"
      },
      {
+      "committee_id": "C00639229",
+      "name": "AMERICAN REVIVAL PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00570226",
+      "name": "SEAL PAC SUPPORTING ELECTING AMERICAN LEADERS PAC",
+      "total": 7500,
+      "count": 3,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00483487",
+      "name": "BRETTPAC - THE LEADERSHIP PAC OF US REPRESENTATIVE BRETT GUTHRIE",
+      "total": 7000,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00368696",
+      "name": "RESPONSIBILITY AND FREEDOM WORK PAC (RFWPAC)",
+      "total": 5000,
+      "count": 1,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00504530",
+      "name": "CLF",
+      "total": 5000,
+      "count": 1,
+      "industry": "other"
+     },
+     {
       "committee_id": "C00467431",
       "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
       "total": 5000,
@@ -2158,20 +2235,6 @@
       "industry": "leadership"
      },
      {
-      "committee_id": "C00639229",
-      "name": "AMERICAN REVIVAL PAC",
-      "total": 5000,
-      "count": 1,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00570226",
-      "name": "SEAL PAC SUPPORTING ELECTING AMERICAN LEADERS PAC",
-      "total": 5000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
       "committee_id": "C00822767",
       "name": "RUDY FOR INDIANA",
       "total": 4000,
@@ -2193,6 +2256,34 @@
       "industry": "leadership"
      },
      {
+      "committee_id": "C00823351",
+      "name": "REPUBLICANS UNITED TO DEFEND YOU PAC",
+      "total": 2500,
+      "count": 1,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00753384",
+      "name": "TEXAS RED",
+      "total": 2500,
+      "count": 1,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00390161",
+      "name": "EUREKA POLITICAL ACTION COMMITTEE",
+      "total": 2500,
+      "count": 1,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00757922",
+      "name": "EXPECT MORE LEADERSHIP PAC",
+      "total": 2500,
+      "count": 1,
+      "industry": "leadership"
+     },
+     {
       "committee_id": "C00631051",
       "name": "ABRAHAM LINCOLN PAC",
       "total": 2500,
@@ -2207,78 +2298,29 @@
       "industry": "leadership"
      },
      {
-      "committee_id": "C00908624",
-      "name": "FRIENDS OF JIM KINGSTON",
+      "committee_id": "C00842765",
+      "name": "CELESTE FOR CONGRESS",
       "total": 2000,
       "count": 1,
       "industry": "leadership"
      },
      {
-      "committee_id": "C00394957",
-      "name": "SCALISE FOR CONGRESS",
+      "committee_id": "C00926345",
+      "name": "CONSERVATIVE TOM SELL FOR CONGRESS",
       "total": 2000,
       "count": 1,
       "industry": "leadership"
      },
      {
-      "committee_id": "C00599464",
-      "name": "SMUCKER FOR CONGRESS",
-      "total": 2000,
-      "count": 1,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00482737",
-      "name": "AUSTIN SCOTT FOR CONGRESS INC",
-      "total": 2000,
-      "count": 1,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00931709",
-      "name": "CLAY FULLER FOR CONGRESS, INC",
-      "total": 2000,
-      "count": 1,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00416594",
-      "name": "JIM JORDAN FOR CONGRESS",
-      "total": 2000,
-      "count": 1,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00545749",
-      "name": "EMMER FOR CONGRESS",
-      "total": 2000,
-      "count": 1,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00501643",
-      "name": "DAVID ROUZER FOR CONGRESS",
-      "total": 2000,
-      "count": 1,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00483487",
-      "name": "BRETTPAC - THE LEADERSHIP PAC OF US REPRESENTATIVE BRETT GUTHRIE",
-      "total": 2000,
-      "count": 1,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00725465",
-      "name": "CLIFF BENTZ FOR CONGRESS",
+      "committee_id": "C00796086",
+      "name": "NATHANIEL MORAN FOR CONGRESS",
       "total": 2000,
       "count": 1,
       "industry": "leadership"
      }
     ],
-    "count": 37,
-    "total": 270905.38,
+    "count": 54,
+    "total": 319405.38,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00900910&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -2286,9 +2328,9 @@
     "url": "https://martyforcongress.vote/",
     "as_filed": "MARTYFORCONGRESS.VOTE",
     "source_url": "https://www.fec.gov/data/committee/C00900910/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-04"
    },
-   "funding_checked": "2026-11-08",
+   "funding_checked": "2026-12-04",
    "cycle": 2026
   },
   "H6NV03204": {
@@ -2302,7 +2344,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV03204/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 4864562.94,
@@ -2521,7 +2563,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV03295/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 2802,
@@ -2564,7 +2606,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV03261/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 47841.64,
@@ -2607,7 +2649,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H2NV04011/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 4077555.45,
@@ -2826,7 +2868,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV04137/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 350000,
@@ -2869,7 +2911,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NV04111/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-03",
+   "last_listed": "2026-12-04",
    "totals": {
     "cycle": 2026,
     "receipts": 1217196.83,
