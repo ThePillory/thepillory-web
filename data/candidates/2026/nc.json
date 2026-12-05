@@ -1555,21 +1555,42 @@
    "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
-    "receipts": 2039910.71,
-    "disbursements": 1499256.01,
-    "cash_on_hand": 1278165.09,
-    "individual_unitemized": 82752.91,
-    "individual_itemized": 1082645.98,
-    "pac": 837451.14,
+    "receipts": 2129770.71,
+    "disbursements": 1692327.03,
+    "cash_on_hand": 1174954.07,
+    "individual_unitemized": 85793.91,
+    "individual_itemized": 1115117.98,
+    "pac": 889451.14,
     "party": 3612.99,
     "self_funding": 0,
-    "other": 33447.69,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 35794.69,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H0NC02125/?cycle=2026&election_full=false"
    },
    "organizations": {
     "items": [
+     {
+      "committee_id": "C00030718",
+      "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 3,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00002469",
+      "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS &",
+      "total": 10000,
+      "count": 2,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00001016",
+      "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+      "total": 10000,
+      "count": 2,
+      "industry": "labor"
+     },
      {
       "committee_id": "C00396895",
       "name": "GILEAD SCIENCES INC HEALTHCARE POLICY PAC",
@@ -1599,6 +1620,20 @@
       "industry": "issue"
      },
      {
+      "committee_id": "C00552778",
+      "name": "LIVE OAK BANK POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 3,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00426775",
+      "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 4,
+      "industry": "tech"
+     },
+     {
       "committee_id": "C00027342",
       "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
       "total": 10000,
@@ -1613,6 +1648,20 @@
       "industry": "labor"
      },
      {
+      "committee_id": "C00238725",
+      "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+      "total": 10000,
+      "count": 5,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00012880",
+      "name": "AMERICAN PHYSICAL THERAPY ASSOCIATION PHYSICAL THERAPY POLITICAL ACTION COMMITTEE (PT-PAC)",
+      "total": 10000,
+      "count": 7,
+      "industry": "issue"
+     },
+     {
       "committee_id": "C00011114",
       "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
       "total": 10000,
@@ -1625,6 +1674,13 @@
       "total": 9000,
       "count": 3,
       "industry": "manufacturing"
+     },
+     {
+      "committee_id": "C00343137",
+      "name": "POLITICAL ACTION COMMITTEE OF THE AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS--PAC OF AAO",
+      "total": 8500,
+      "count": 3,
+      "industry": "health"
      },
      {
       "committee_id": "C00114132",
@@ -1648,32 +1704,11 @@
       "industry": "health"
      },
      {
-      "committee_id": "C00238725",
-      "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
-      "total": 8000,
-      "count": 4,
-      "industry": "other"
-     },
-     {
       "committee_id": "C00359539",
       "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION POLITICAL ACTION COMMITTEE (SKINPAC)",
       "total": 7500,
       "count": 2,
       "industry": "education"
-     },
-     {
-      "committee_id": "C00343137",
-      "name": "POLITICAL ACTION COMMITTEE OF THE AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS--PAC OF AAO",
-      "total": 7500,
-      "count": 2,
-      "industry": "health"
-     },
-     {
-      "committee_id": "C00552778",
-      "name": "LIVE OAK BANK POLITICAL ACTION COMMITTEE",
-      "total": 7500,
-      "count": 2,
-      "industry": "finance"
      },
      {
       "committee_id": "C00227744",
@@ -1683,6 +1718,20 @@
       "industry": "finance"
      },
      {
+      "committee_id": "C00284885",
+      "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+      "total": 7500,
+      "count": 3,
+      "industry": "retail"
+     },
+     {
+      "committee_id": "C00292318",
+      "name": "THERMO FISHER SCIENTIFIC INC. PAC",
+      "total": 7500,
+      "count": 5,
+      "industry": "other"
+     },
+     {
       "committee_id": "C00140061",
       "name": "NATIONAL EMERGENCY MEDICINE POLITICAL ACTION COMMITTEE / AMERICAN COLLEGE OF EMERGENCY PHY",
       "total": 7500,
@@ -1690,64 +1739,15 @@
       "industry": "health"
      },
      {
-      "committee_id": "C00012245",
-      "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+      "committee_id": "C00030809",
+      "name": "NATIONAL COMMUNITY PHARMACISTS ASSOCIATION - PAC",
       "total": 7500,
       "count": 4,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00024521",
-      "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
-      "total": 7500,
-      "count": 4,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00007542",
-      "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
-      "total": 7500,
-      "count": 3,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00004275",
-      "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
-      "total": 7500,
-      "count": 3,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00426775",
-      "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
-      "total": 7000,
-      "count": 3,
-      "industry": "tech"
-     },
-     {
-      "committee_id": "C00292318",
-      "name": "THERMO FISHER SCIENTIFIC INC. PAC",
-      "total": 7000,
-      "count": 4,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00012880",
-      "name": "AMERICAN PHYSICAL THERAPY ASSOCIATION PHYSICAL THERAPY POLITICAL ACTION COMMITTEE (PT-PAC)",
-      "total": 6500,
-      "count": 5,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00040923",
-      "name": "METLIFE INC. EMPLOYEES' POLITICAL PARTICIPATION FUND A",
-      "total": 6000,
-      "count": 2,
-      "industry": "finance"
+      "industry": "pharma"
      }
     ],
-    "count": 207,
-    "total": 685800,
+    "count": 231,
+    "total": 807800,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00729277&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -1757,7 +1757,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00729277/",
     "checked": "2026-11-10"
    },
-   "funding_checked": "2026-11-10",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "H6NC03211": {
@@ -1923,17 +1923,17 @@
    "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
-    "receipts": 2897749.02,
-    "disbursements": 2225520.31,
-    "cash_on_hand": 2255691,
-    "individual_unitemized": 31914.02,
-    "individual_itemized": 1156140.83,
-    "pac": 1255549,
+    "receipts": 3539033.09,
+    "disbursements": 3427444.47,
+    "cash_on_hand": 1695050.91,
+    "individual_unitemized": 33562.32,
+    "individual_itemized": 1227878.37,
+    "pac": 1418049,
     "party": 0,
     "self_funding": 0,
-    "other": 454145.17,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 859543.4,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H0NC03172/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -1944,6 +1944,55 @@
       "total": 10000,
       "count": 1,
       "industry": "health"
+     },
+     {
+      "committee_id": "C00895706",
+      "name": "TEAMHEALTH HOLDINGS INC PAC (TEAMHEALTH PROVIDERS PAC)",
+      "total": 10000,
+      "count": 2,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00343137",
+      "name": "POLITICAL ACTION COMMITTEE OF THE AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS--PAC OF AAOS",
+      "total": 10000,
+      "count": 3,
+      "industry": "health"
+     },
+     {
+      "committee_id": "C00245548",
+      "name": "NATIONAL MARINE MANUFACTURERS ASSOCIATION AND MARINE RETAILERS ASSOCIATION BOAT PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "retail"
+     },
+     {
+      "committee_id": "C00030718",
+      "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 3,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00540146",
+      "name": "FIRST IN FREEDOM PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00000901",
+      "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+      "total": 10000,
+      "count": 3,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00010868",
+      "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+      "total": 10000,
+      "count": 5,
+      "industry": "construction"
      },
      {
       "committee_id": "C00064766",
@@ -2063,59 +2112,10 @@
       "total": 10000,
       "count": 2,
       "industry": "labor"
-     },
-     {
-      "committee_id": "C00255752",
-      "name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS POLITICAL ACTION COMMITTEE (ASA PAC)",
-      "total": 10000,
-      "count": 2,
-      "industry": "health"
-     },
-     {
-      "committee_id": "C00797670",
-      "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 2,
-      "industry": "legal"
-     },
-     {
-      "committee_id": "C00110338",
-      "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 3,
-      "industry": "agriculture"
-     },
-     {
-      "committee_id": "C00246736",
-      "name": "SEABOARD CORPORATION PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00005249",
-      "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS POLITICAL ACTION COMM",
-      "total": 10000,
-      "count": 2,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00008839",
-      "name": "AMERICAN PODIATRIC MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 2,
-      "industry": "health"
-     },
-     {
-      "committee_id": "C00445817",
-      "name": "AMERICAN COLLEGE OF RADIATION ONCOLOGY, INC. POLITICAL ACTION COMMITEE (ACRO PAC)",
-      "total": 10000,
-      "count": 2,
-      "industry": "education"
      }
     ],
-    "count": 283,
-    "total": 1034699,
+    "count": 310,
+    "total": 1213449,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00697649&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -2125,7 +2125,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00697649/",
     "checked": "2026-11-10"
    },
-   "funding_checked": "2026-11-10",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "H6NC03187": {

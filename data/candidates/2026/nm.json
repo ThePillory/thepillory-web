@@ -1095,21 +1095,35 @@
    "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
-    "receipts": 1578389.15,
-    "disbursements": 1468917.18,
-    "cash_on_hand": 517397.54,
-    "individual_unitemized": 134971.67,
-    "individual_itemized": 1125339.99,
-    "pac": 294950,
+    "receipts": 1694494.12,
+    "disbursements": 1812428.92,
+    "cash_on_hand": 289990.77,
+    "individual_unitemized": 143036.44,
+    "individual_itemized": 1184880.19,
+    "pac": 339950,
     "party": 0,
     "self_funding": 0,
-    "other": 23127.49,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 26627.49,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H0NM03102/?cycle=2026&election_full=false"
    },
    "organizations": {
     "items": [
+     {
+      "committee_id": "C00002469",
+      "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+      "total": 10000,
+      "count": 2,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00753947",
+      "name": "LA BAMBA PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
+     },
      {
       "committee_id": "C00250167",
       "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS (IBEW) 1245 POWER PAC",
@@ -1132,6 +1146,20 @@
       "industry": "leadership"
      },
      {
+      "committee_id": "C00718395",
+      "name": "RESISTANCE PAC",
+      "total": 10000,
+      "count": 3,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00027623",
+      "name": "AMERICAN FEDERATION OF STATE COUNTY AND MUNICIPAL EMPLOYEES",
+      "total": 7500,
+      "count": 3,
+      "industry": "other"
+     },
+     {
       "committee_id": "C00564377",
       "name": "CHUGACH ALASKA CORPORATION PAC (CAC PAC)",
       "total": 6500,
@@ -1139,11 +1167,25 @@
       "industry": "other"
      },
      {
-      "committee_id": "C00002469",
-      "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+      "committee_id": "C00314617",
+      "name": "PLANNED PARENTHOOD ACTION FUND",
       "total": 5000,
       "count": 1,
-      "industry": "labor"
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C70002563",
+      "name": "NATIONAL ASSOCIATION OF REALTORS PAC",
+      "total": 5000,
+      "count": 1,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00001388",
+      "name": "DAIRY FARMERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE; AKA DFA-PAC",
+      "total": 5000,
+      "count": 1,
+      "industry": "agriculture"
      },
      {
       "committee_id": "C00001016",
@@ -1174,13 +1216,6 @@
       "industry": "other"
      },
      {
-      "committee_id": "C00753947",
-      "name": "LA BAMBA PAC",
-      "total": 5000,
-      "count": 1,
-      "industry": "leadership"
-     },
-     {
       "committee_id": "C00617803",
       "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
       "total": 5000,
@@ -1209,13 +1244,6 @@
       "industry": "leadership"
      },
      {
-      "committee_id": "C00718395",
-      "name": "RESISTANCE PAC",
-      "total": 5000,
-      "count": 1,
-      "industry": "other"
-     },
-     {
       "committee_id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS PAC",
       "total": 5000,
@@ -1223,71 +1251,43 @@
       "industry": "real_estate"
      },
      {
-      "committee_id": "C00488387",
-      "name": "TRI-STATE MAXED-OUT WOMEN",
+      "committee_id": "C00829895",
+      "name": "TAKE BACK THE HOUSE PAC",
       "total": 5000,
-      "count": 2,
-      "industry": "issue"
+      "count": 3,
+      "industry": "other"
      },
      {
-      "committee_id": "C00023028",
-      "name": "NATIONAL COTTON COUNCIL OF AMERICA COMMITTEE FOR THE ADVANCEMENT OF COTTON",
-      "total": 5000,
-      "count": 2,
-      "industry": "agriculture"
-     },
-     {
-      "committee_id": "C00027623",
-      "name": "AMERICAN FEDERATION OF STATE COUNTY AND MUNICIPAL EMPLOYEES",
+      "committee_id": "C00772848",
+      "name": "NO VOTE LEFT BEHIND PAC",
       "total": 5000,
       "count": 2,
       "industry": "other"
      },
      {
-      "committee_id": "C00024521",
-      "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+      "committee_id": "C00144766",
+      "name": "NATIONAL BEER WHOLESALERS ASSOCIATION",
+      "total": 5000,
+      "count": 2,
+      "industry": "retail"
+     },
+     {
+      "committee_id": "C00077321",
+      "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
+      "total": 5000,
+      "count": 2,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00488387",
+      "name": "TRI-STATE MAXED-OUT WOMEN",
       "total": 5000,
       "count": 2,
       "industry": "issue"
-     },
-     {
-      "committee_id": "C00497073",
-      "name": "LOBO PAC",
-      "total": 5000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00007922",
-      "name": "LABORERS INTERNATIONAL UNION",
-      "total": 5000,
-      "count": 2,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00035451",
-      "name": "AIR LINE PILOTS ASSOCIATION INT'L",
-      "total": 5000,
-      "count": 2,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00685297",
-      "name": "ELECT DEMOCRATIC WOMEN",
-      "total": 4500,
-      "count": 5,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00003251",
-      "name": "THE NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
-      "total": 4000,
-      "count": 2,
-      "industry": "labor"
      }
     ],
-    "count": 69,
-    "total": 212250,
+    "count": 89,
+    "total": 293750,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00704049&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -1297,7 +1297,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00704049/",
     "checked": "2026-11-10"
    },
-   "funding_checked": "2026-11-10",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "H6NM03083": {

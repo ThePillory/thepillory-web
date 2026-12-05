@@ -2297,17 +2297,17 @@
    "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
-    "receipts": 2476528.64,
-    "disbursements": 2438488.09,
-    "cash_on_hand": 1123989.45,
-    "individual_unitemized": 65099.63,
-    "individual_itemized": 598455.53,
-    "pac": 1260500,
+    "receipts": 2703133.87,
+    "disbursements": 2981407.71,
+    "cash_on_hand": 807675.06,
+    "individual_unitemized": 85090.29,
+    "individual_itemized": 714234.33,
+    "pac": 1338500,
     "party": 0,
     "self_funding": 0,
-    "other": 552473.48,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 565309.25,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H0OK05205/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -2318,6 +2318,41 @@
       "total": 10000,
       "count": 2,
       "industry": "energy"
+     },
+     {
+      "committee_id": "C00030718",
+      "name": "RPAC - NATIONAL ASSOCIATION OF REALTORS",
+      "total": 10000,
+      "count": 4,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00404392",
+      "name": "CONSERVATIVE OPPORTUNITY LEADERSHIP AND ENTERPRISE PAC - COLEPAC",
+      "total": 10000,
+      "count": 3,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00639229",
+      "name": "AMERICAN REVIVAL PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00797670",
+      "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "legal"
+     },
+     {
+      "committee_id": "C00110338",
+      "name": "AMERICAN CRYSTAL SUGAR COMPANY PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "agriculture"
      },
      {
       "committee_id": "C00147173",
@@ -2390,6 +2425,13 @@
       "industry": "tech"
      },
      {
+      "committee_id": "C00281212",
+      "name": "BAE SYSTEMS INC. PAC (BAE SYSTEMS USA PAC)",
+      "total": 10000,
+      "count": 6,
+      "industry": "defense"
+     },
+     {
       "committee_id": "C00238725",
       "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
       "total": 10000,
@@ -2404,11 +2446,25 @@
       "industry": "defense"
      },
      {
+      "committee_id": "C00023028",
+      "name": "COMMITTEE FOR THE ADVANCEMENT OF COTTON",
+      "total": 10000,
+      "count": 3,
+      "industry": "agriculture"
+     },
+     {
       "committee_id": "C00358663",
       "name": "AMERICAN RESORT DEVELOPMENT ASSOCIATION RESORT OWNERS COALITION PAC (ARDA-ROC PAC)",
       "total": 10000,
       "count": 3,
       "industry": "issue"
+     },
+     {
+      "committee_id": "C00077321",
+      "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS PAC (AICPA PAC)",
+      "total": 10000,
+      "count": 3,
+      "industry": "finance"
      },
      {
       "committee_id": "C00360354",
@@ -2430,66 +2486,10 @@
       "total": 10000,
       "count": 5,
       "industry": "retail"
-     },
-     {
-      "committee_id": "C00496307",
-      "name": "MARATHON PETROLEUM CORPORATION EMPLOYEES PAC (MPAC)",
-      "total": 10000,
-      "count": 3,
-      "industry": "energy"
-     },
-     {
-      "committee_id": "C00346353",
-      "name": "CRH AMERICAS, INC. PAC",
-      "total": 10000,
-      "count": 5,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00039578",
-      "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS PAC",
-      "total": 10000,
-      "count": 5,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00268904",
-      "name": "TRINITY INDUSTRIES EMPLOYEE PAC - TIEPAC",
-      "total": 10000,
-      "count": 4,
-      "industry": "manufacturing"
-     },
-     {
-      "committee_id": "C00158881",
-      "name": "NEW YORK LIFE INSURANCE COMPANY PAC",
-      "total": 10000,
-      "count": 4,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00040394",
-      "name": "THE WILLIAMS COMPANIES, INC. PAC",
-      "total": 10000,
-      "count": 4,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00142711",
-      "name": "THE BOEING COMPANY PAC",
-      "total": 10000,
-      "count": 9,
-      "industry": "defense"
-     },
-     {
-      "committee_id": "C00097568",
-      "name": "EMPLOYEES OF RTX CORPORATION PAC",
-      "total": 8000,
-      "count": 8,
-      "industry": "defense"
      }
     ],
-    "count": 269,
-    "total": 948250,
+    "count": 312,
+    "total": 1207250,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00703843&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -2499,7 +2499,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00703843/",
     "checked": "2026-11-10"
    },
-   "funding_checked": "2026-11-10",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "H6OK05301": {

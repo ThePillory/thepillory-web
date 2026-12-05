@@ -21,17 +21,17 @@
    "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
-    "receipts": 3865511.27,
-    "disbursements": 3474692.98,
-    "cash_on_hand": 390818.29,
-    "individual_unitemized": 146877.57,
-    "individual_itemized": 3639548.44,
-    "pac": 78750,
+    "receipts": 4392827.62,
+    "disbursements": 3576496.71,
+    "cash_on_hand": 816330.91,
+    "individual_unitemized": 154979.95,
+    "individual_itemized": 4101052.44,
+    "pac": 135850,
     "party": 0,
     "self_funding": 0,
-    "other": 335.26,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 945.23,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H6CT01206/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -39,9 +39,37 @@
      {
       "committee_id": "C00418897",
       "name": "VOTEVETS",
-      "total": 10000,
-      "count": 2,
+      "total": 15000,
+      "count": 3,
       "industry": "other"
+     },
+     {
+      "committee_id": "C00027342",
+      "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
+      "total": 5000,
+      "count": 1,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00001016",
+      "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+      "total": 5000,
+      "count": 1,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00000901",
+      "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+      "total": 5000,
+      "count": 1,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00010868",
+      "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+      "total": 5000,
+      "count": 1,
+      "industry": "construction"
      },
      {
       "committee_id": "C00150045",
@@ -58,15 +86,92 @@
       "industry": "other"
      },
      {
+      "committee_id": "C00872879",
+      "name": "STAND UP PAC",
+      "total": 5000,
+      "count": 2,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00876094",
+      "name": "UNITY FIRST PAC",
+      "total": 3500,
+      "count": 1,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00958793",
+      "name": "RELAY PAC",
+      "total": 3500,
+      "count": 1,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00409730",
+      "name": "NEW DEMOCRAT COALITION ACTION FUND",
+      "total": 2500,
+      "count": 1,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00453290",
+      "name": "CONNECTICUT ASSOCIATION OF OPTOMETRISTS INC PAC; THE",
+      "total": 2500,
+      "count": 1,
+      "industry": "health"
+     },
+     {
+      "committee_id": "C00589309",
+      "name": "BLUE MOMENTUM PAC",
+      "total": 2500,
+      "count": 1,
+      "industry": "leadership"
+     },
+     {
       "committee_id": "C00467373",
       "name": "RADIOLOGICAL SOCIETY OF CONNECTICUT FEDERAL PAC",
       "total": 2500,
       "count": 1,
       "industry": "health"
+     },
+     {
+      "committee_id": "C00495952",
+      "name": "SCHNEIDER FOR CONGRESS",
+      "total": 2000,
+      "count": 1,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00574970",
+      "name": "FAIR SHOT PAC",
+      "total": 2000,
+      "count": 1,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00670034",
+      "name": "SHARICE FOR CONGRESS",
+      "total": 1000,
+      "count": 1,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00551168",
+      "name": "PUGET PAC",
+      "total": 1000,
+      "count": 1,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00880062",
+      "name": "ELECT DEMS NOW PAC",
+      "total": 1000,
+      "count": 1,
+      "industry": "other"
      }
     ],
-    "count": 4,
-    "total": 22500,
+    "count": 19,
+    "total": 74000,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00913897&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -74,9 +179,9 @@
     "url": "https://www.lukebronin.com/",
     "as_filed": "HTTPS://WWW.LUKEBRONIN.COM/",
     "source_url": "https://www.fec.gov/data/committee/C00913897/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-10",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "H2CT03102": {
@@ -160,9 +265,9 @@
     "url": "https://ruthfortuneforcongress.com/",
     "as_filed": "RUTHFORTUNEFORCONGRESS.COM",
     "source_url": "https://www.fec.gov/data/committee/C00910034/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-10",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "H6CT01222": {
@@ -218,9 +323,9 @@
     "url": "https://voteforjillian.com/",
     "as_filed": "HTTPS://VOTEFORJILLIAN.COM",
     "source_url": "https://www.fec.gov/data/committee/C00917104/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-10",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "H8CT01046": {
@@ -480,9 +585,9 @@
     "url": "https://votejackperry.com/",
     "as_filed": "HTTPS://VOTEJACKPERRY.COM/",
     "source_url": "https://www.fec.gov/data/committee/C00912774/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-10",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "H6CT02196": {
@@ -499,17 +604,17 @@
    "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
-    "receipts": 314977.26,
-    "disbursements": 218265.18,
-    "cash_on_hand": 96712.08,
-    "individual_unitemized": 27902.26,
-    "individual_itemized": 30775,
+    "receipts": 318572.98,
+    "disbursements": 318572.98,
+    "cash_on_hand": 0,
+    "individual_unitemized": 29512.78,
+    "individual_itemized": 32260.2,
     "pac": 3500,
-    "party": 7800,
+    "party": 8300,
     "self_funding": 240000,
     "other": 5000,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "coverage_end": "2026-11-30",
+    "last_report": "TERMINATION REPORT 2026",
     "source_url": "https://www.fec.gov/data/candidate/H6CT02196/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -538,9 +643,9 @@
     "url": "https://votegeorgeforcongress.com/",
     "as_filed": "VOTEGEORGEFORCONGRESS.COM",
     "source_url": "https://www.fec.gov/data/committee/C00914481/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-10",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "H2CT02112": {
@@ -851,9 +956,9 @@
     "url": "https://kylegauck.com/",
     "as_filed": "HTTPS://KYLEGAUCK.COM",
     "source_url": "https://www.fec.gov/data/committee/C00899179/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-10",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "H0CT03072": {
@@ -1113,9 +1218,9 @@
     "url": null,
     "as_filed": null,
     "source_url": "https://www.fec.gov/data/committee/C00913251/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-10",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "H6CT03178": {
@@ -1156,9 +1261,9 @@
     "url": "https://www.lanciaforcongress2026.com/",
     "as_filed": "WWW.LANCIAFORCONGRESS2026.COM",
     "source_url": "https://www.fec.gov/data/committee/C00905125/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-10",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "H6CT03194": {
@@ -1199,9 +1304,9 @@
     "url": "https://www.riceforct.com/",
     "as_filed": "WWW.RICEFORCT.COM",
     "source_url": "https://www.fec.gov/data/committee/C00921460/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-10",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "H6CT04143": {
@@ -1218,17 +1323,17 @@
    "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
-    "receipts": 59216.32,
-    "disbursements": 32551.59,
-    "cash_on_hand": 26664.73,
-    "individual_unitemized": 3730.47,
-    "individual_itemized": 30485.85,
+    "receipts": 60669.64,
+    "disbursements": 46530.71,
+    "cash_on_hand": 14138.93,
+    "individual_unitemized": 4142.77,
+    "individual_itemized": 31526.87,
     "pac": 0,
     "party": 0,
     "self_funding": 25000,
     "other": 0,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H6CT04143/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -1242,9 +1347,9 @@
     "url": null,
     "as_filed": null,
     "source_url": "https://www.fec.gov/data/committee/C00935031/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-10",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "H8CT04172": {
@@ -1547,9 +1652,9 @@
     "url": null,
     "as_filed": null,
     "source_url": "https://www.fec.gov/data/committee/C00941310/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-10",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "H2CT05230": {
@@ -1633,9 +1738,9 @@
     "url": "https://debarrosforcongress.org/",
     "as_filed": "DEBARROSFORCONGRESS.ORG",
     "source_url": "https://www.fec.gov/data/committee/C00899898/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-10",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "H8CT05245": {
@@ -1871,21 +1976,28 @@
    "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
-    "receipts": 465963.04,
-    "disbursements": 412194.61,
-    "cash_on_hand": 53768.43,
-    "individual_unitemized": 98389.04,
-    "individual_itemized": 274804.07,
-    "pac": 27233.53,
+    "receipts": 511953.71,
+    "disbursements": 509230.08,
+    "cash_on_hand": 2723.63,
+    "individual_unitemized": 102783.75,
+    "individual_itemized": 293736.1,
+    "pac": 44233.53,
     "party": 999,
     "self_funding": 600,
-    "other": 63937.4,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 69601.33,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H6CT05231/?cycle=2026&election_full=false"
    },
    "organizations": {
     "items": [
+     {
+      "committee_id": "C00540146",
+      "name": "FIRST IN FREEDOM PAC",
+      "total": 5000,
+      "count": 1,
+      "industry": "leadership"
+     },
      {
       "committee_id": "C00570226",
       "name": "SEAL PAC SUPPORTING ELECTING AMERICAN LEADERS PAC",
@@ -1896,9 +2008,23 @@
      {
       "committee_id": "C00694323",
       "name": "WINRED",
-      "total": 1947.28,
+      "total": 2483.53,
+      "count": 2,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00767640",
+      "name": "RANGER PAC",
+      "total": 1000,
       "count": 1,
       "industry": "other"
+     },
+     {
+      "committee_id": "C00686816",
+      "name": "AMERICA RELOADED",
+      "total": 1000,
+      "count": 1,
+      "industry": "leadership"
      },
      {
       "committee_id": "C00809012",
@@ -1920,10 +2046,17 @@
       "total": 1000,
       "count": 1,
       "industry": "issue"
+     },
+     {
+      "committee_id": "C00506907",
+      "name": "ASPIRE PAC",
+      "total": 750,
+      "count": 1,
+      "industry": "other"
      }
     ],
-    "count": 5,
-    "total": 9947.28,
+    "count": 9,
+    "total": 18233.53,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00935692&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -1931,9 +2064,9 @@
     "url": "https://chrissheaforcongress.com/",
     "as_filed": "CHRISSHEAFORCONGRESS.COM",
     "source_url": "https://www.fec.gov/data/committee/C00935692/",
-    "checked": "2026-10-11"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-10",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   }
  }
