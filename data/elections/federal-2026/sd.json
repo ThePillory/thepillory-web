@@ -3,7 +3,7 @@
  "year": 2026,
  "source": "Federal Election Commission, candidate filings (statutory candidates active in 2026)",
  "source_url": "https://www.fec.gov/data/candidates/?election_year=2026&state=SD&candidate_status=C",
- "built_on": "2026-12-04",
+ "built_on": "2026-12-05",
  "senate_up": true,
  "senate": [
   {
@@ -20,7 +20,7 @@
    "party": "INDEPENDENT",
    "incumbent": false,
    "url": "https://www.fec.gov/data/candidate/S6SD01117/",
-   "committee": "C00903641"
+   "committee": null
   },
   {
    "id": "S6SD01133",

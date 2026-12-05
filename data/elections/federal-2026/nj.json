@@ -3,7 +3,7 @@
  "year": 2026,
  "source": "Federal Election Commission, candidate filings (statutory candidates active in 2026)",
  "source_url": "https://www.fec.gov/data/candidates/?election_year=2026&state=NJ&candidate_status=C",
- "built_on": "2026-12-04",
+ "built_on": "2026-12-05",
  "senate_up": true,
  "senate": [
   {
@@ -21,6 +21,14 @@
    "incumbent": false,
    "url": "https://www.fec.gov/data/candidate/S4NJ00524/",
    "committee": "C00864496"
+  },
+  {
+   "id": "S0NJ00258",
+   "name": "FERNANDEZ, VERONICA",
+   "party": "INDEPENDENT",
+   "incumbent": false,
+   "url": "https://www.fec.gov/data/candidate/S0NJ00258/",
+   "committee": "C00953778"
   },
   {
    "id": "S6NJ00438",
