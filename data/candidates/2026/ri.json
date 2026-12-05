@@ -3,8 +3,8 @@
  "year": 2026,
  "source": "Federal Election Commission: candidate filings, financial summaries, Schedule A receipts from committees, and Form 1 (campaign website)",
  "source_url": "https://www.fec.gov/data/candidates/?election_year=2026&state=RI&candidate_status=C",
- "list_built_on": "2026-12-03",
- "built_on": "2026-12-04",
+ "list_built_on": "2026-12-04",
+ "built_on": "2026-12-05",
  "senate_up": true,
  "candidates": {
   "S6RI00288": {
@@ -18,20 +18,20 @@
    "fec_url": "https://www.fec.gov/data/candidate/S6RI00288/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
-    "receipts": 125116.13,
-    "disbursements": 32498.85,
-    "cash_on_hand": 92617.28,
-    "individual_unitemized": 210.61,
+    "receipts": 125220.93,
+    "disbursements": 118332.71,
+    "cash_on_hand": 6888.22,
+    "individual_unitemized": 315.41,
     "individual_itemized": 2084.59,
     "pac": 0,
     "party": 0,
     "self_funding": 122050,
     "other": 770.93,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/S6RI00288/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -45,9 +45,9 @@
     "url": "https://bahryforsenate.com/",
     "as_filed": "BAHRYFORSENATE.COM",
     "source_url": "https://www.fec.gov/data/committee/C00949982/",
-    "checked": "2026-10-15"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-09",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "S6RI00270": {
@@ -61,7 +61,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/S6RI00270/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 26855.72,
@@ -88,9 +88,9 @@
     "url": "https://www.burbridgeforri.com/",
     "as_filed": "HTTPS://WWW.BURBRIDGEFORRI.COM/",
     "source_url": "https://www.fec.gov/data/committee/C00902601/",
-    "checked": "2026-10-15"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-09",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "S4RI00051": {
@@ -104,7 +104,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/S4RI00051/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 207230.98,
@@ -162,20 +162,20 @@
    "fec_url": "https://www.fec.gov/data/candidate/S6RI00163/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
-    "receipts": 3727368.44,
-    "disbursements": 3432028.32,
-    "cash_on_hand": 1883532.16,
-    "individual_unitemized": 35722.51,
-    "individual_itemized": 2240527.55,
-    "pac": 1326950,
+    "receipts": 3922010.36,
+    "disbursements": 4559636.23,
+    "cash_on_hand": 950566.17,
+    "individual_unitemized": 37355.95,
+    "individual_itemized": 2308562.55,
+    "pac": 1449350,
     "party": 0,
     "self_funding": 0,
-    "other": 124168.38,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 126741.86,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/S6RI00163/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -186,6 +186,48 @@
       "total": 11000,
       "count": 5,
       "industry": "other"
+     },
+     {
+      "committee_id": "C00003251",
+      "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+      "total": 10000,
+      "count": 3,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00005249",
+      "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00126763",
+      "name": "NATIONAL ASSOCIATION OF CONVENIENCE STORES POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 2,
+      "industry": "retail"
+     },
+     {
+      "committee_id": "C00004812",
+      "name": "MORTGAGE BANKERS ASSOCIATION PAC (MORPAC)",
+      "total": 10000,
+      "count": 2,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00076810",
+      "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
+      "total": 10000,
+      "count": 3,
+      "industry": "issue"
+     },
+     {
+      "committee_id": "C00384818",
+      "name": "CVS HEALTH PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "health"
      },
      {
       "committee_id": "C00012245",
@@ -312,62 +354,20 @@
       "total": 10000,
       "count": 2,
       "industry": "leadership"
-     },
-     {
-      "committee_id": "C00227546",
-      "name": "MICROSOFT CORPORATION STAKEHOLDERS VOLUNTARY PAC - MSVPAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "tech"
-     },
-     {
-      "committee_id": "C00633156",
-      "name": "I GOT YOUR BACK PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00392738",
-      "name": "HOOPS PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00567693",
-      "name": "HAWAII PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00629311",
-      "name": "GRANITE VALUES PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00493700",
-      "name": "BLUE HEN FEDERAL PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
      }
     ],
-    "count": 257,
-    "total": 1120750,
+    "count": 279,
+    "total": 1254000,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00238907&two_year_transaction_period=2026&line_number=F3-11C"
    },
    "website": {
-    "url": "https://www.jackreed.com/",
-    "as_filed": "WWW.JACKREED.COM",
+    "url": "https://jackreed.com/",
+    "as_filed": "HTTPS://JACKREED.COM",
     "source_url": "https://www.fec.gov/data/committee/C00238907/",
-    "checked": "2026-10-15"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-09",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "H4RI01265": {
@@ -381,7 +381,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4RI01265/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 1952763.16,
@@ -600,7 +600,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6RI01153/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 15435.44,
@@ -643,7 +643,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H2RI02184/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 1612494.98,
@@ -862,7 +862,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6RI02318/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 3885928.85,
@@ -905,7 +905,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6RI02326/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 245833.49,
@@ -956,7 +956,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6RI01161/",
    "listed": true,
    "first_listed": "2026-10-17",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 13117.74,

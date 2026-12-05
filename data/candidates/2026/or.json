@@ -3,8 +3,8 @@
  "year": 2026,
  "source": "Federal Election Commission: candidate filings, financial summaries, Schedule A receipts from committees, and Form 1 (campaign website)",
  "source_url": "https://www.fec.gov/data/candidates/?election_year=2026&state=OR&candidate_status=C",
- "list_built_on": "2026-12-03",
- "built_on": "2026-12-04",
+ "list_built_on": "2026-12-04",
+ "built_on": "2026-12-05",
  "senate_up": true,
  "candidates": {
   "S8OR00207": {
@@ -18,24 +18,31 @@
    "fec_url": "https://www.fec.gov/data/candidate/S8OR00207/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
-    "receipts": 5376935.12,
-    "disbursements": 3022683.51,
-    "cash_on_hand": 6621250.26,
-    "individual_unitemized": 1249148.3,
-    "individual_itemized": 2877693.19,
-    "pac": 577645,
+    "receipts": 5566454.67,
+    "disbursements": 3214238.65,
+    "cash_on_hand": 6619214.67,
+    "individual_unitemized": 1294589.02,
+    "individual_itemized": 2967191.8,
+    "pac": 612645,
     "party": 0,
     "self_funding": 0,
-    "other": 672448.63,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 692028.85,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/S8OR00207/?cycle=2026&election_full=false"
    },
    "organizations": {
     "items": [
+     {
+      "committee_id": "C00004036",
+      "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+      "total": 11000,
+      "count": 4,
+      "industry": "labor"
+     },
      {
       "committee_id": "C00416743",
       "name": "VICTORY NOW PAC",
@@ -58,8 +65,22 @@
       "industry": "leadership"
      },
      {
+      "committee_id": "C00286807",
+      "name": "PROFESSIONAL AVIATION SAFETY SPECIALISTS PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "transportation"
+     },
+     {
       "committee_id": "C00403592",
       "name": "NARRAGANSETT BAY PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00392738",
+      "name": "HOOPS PAC",
       "total": 10000,
       "count": 2,
       "industry": "leadership"
@@ -121,6 +142,20 @@
       "industry": "leadership"
      },
      {
+      "committee_id": "C00003251",
+      "name": "NATIONAL EDUCATION ASSOCIATION (NEA)",
+      "total": 10000,
+      "count": 3,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00030718",
+      "name": "NATIONAL ASSOCIATION OF REALTORS (RPAC)",
+      "total": 10000,
+      "count": 3,
+      "industry": "real_estate"
+     },
+     {
       "committee_id": "C00002766",
       "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB GENERAL FUND",
       "total": 10000,
@@ -175,45 +210,10 @@
       "total": 10000,
       "count": 2,
       "industry": "other"
-     },
-     {
-      "committee_id": "C00525600",
-      "name": "OFF THE SIDELINES PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00769109",
-      "name": "HEALTH JOBS JUSTICE",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00412791",
-      "name": "FORWARD TOGETHER PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00028860",
-      "name": "AMERICAN FEDERATION OF TEACHERS",
-      "total": 10000,
-      "count": 2,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00422774",
-      "name": "ADVANCING DEMOCRACY AND MOBILIZATION PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
      }
     ],
-    "count": 81,
-    "total": 476500,
+    "count": 91,
+    "total": 548875,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00437277&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -221,9 +221,9 @@
     "url": "https://www.jeffmerkley.com/",
     "as_filed": "WWW.JEFFMERKLEY.COM",
     "source_url": "https://www.fec.gov/data/committee/C00437277/",
-    "checked": "2026-10-15"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-09",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "S4OR00156": {
@@ -237,7 +237,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/S4OR00156/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 11293.12,
@@ -280,24 +280,31 @@
    "fec_url": "https://www.fec.gov/data/candidate/S6OR05218/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
-    "receipts": 311173.65,
-    "disbursements": 266975.96,
-    "cash_on_hand": 44197.69,
-    "individual_unitemized": 127260.27,
-    "individual_itemized": 167128.49,
-    "pac": 14250,
-    "party": 0,
+    "receipts": 356606.32,
+    "disbursements": 348080.45,
+    "cash_on_hand": 8525.87,
+    "individual_unitemized": 136514.54,
+    "individual_itemized": 195483.38,
+    "pac": 17050,
+    "party": 5000,
     "self_funding": 0,
-    "other": 2534.89,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 2558.4,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/S6OR05218/?cycle=2026&election_full=false"
    },
    "organizations": {
     "items": [
+     {
+      "committee_id": "C00725465",
+      "name": "CLIFF BENTZ FOR CONGRESS",
+      "total": 2000,
+      "count": 1,
+      "industry": "leadership"
+     },
      {
       "committee_id": "C00346353",
       "name": "CRH AMERICAS, INC. PAC",
@@ -320,8 +327,8 @@
       "industry": "leadership"
      }
     ],
-    "count": 3,
-    "total": 4500,
+    "count": 4,
+    "total": 6500,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00941559&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -329,9 +336,9 @@
     "url": "https://davidbrocksmithfororegon.com/",
     "as_filed": "DAVIDBROCKSMITHFOROREGON.COM",
     "source_url": "https://www.fec.gov/data/committee/C00941559/",
-    "checked": "2026-10-15"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-09",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "H2OR01133": {
@@ -345,7 +352,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H2OR01133/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 1025138.44,
@@ -564,7 +571,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4OR01121/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 30686,
@@ -607,7 +614,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6OR01308/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 17728.49,
@@ -650,7 +657,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6OR02322/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 276514.73,
@@ -701,7 +708,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H0OR02127/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 1339191.81,
@@ -920,7 +927,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6OR02298/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 6474,
@@ -971,7 +978,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6OR02306/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 7797.19,
@@ -1014,7 +1021,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6OR02280/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 20409.36,
@@ -1057,7 +1064,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6OR02231/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 71006.14,
@@ -1100,7 +1107,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6OR02215/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 27274.2,
@@ -1143,7 +1150,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4OR03192/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 1297974.78,
@@ -1362,7 +1369,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6OR03189/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 13924.76,
@@ -1405,7 +1412,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6OR04245/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 75517.05,
@@ -1456,7 +1463,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6OR04260/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 921875.97,
@@ -1535,7 +1542,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H2OR04095/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 1652428.49,
@@ -1754,7 +1761,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6OR05242/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 682238.95,
@@ -1797,7 +1804,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4OR05304/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 4737331.62,
@@ -2016,7 +2023,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6OR05234/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 15181.29,
@@ -2059,7 +2066,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6OR06018/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 16417.61,
@@ -2102,7 +2109,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H2OR01240/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 13376.84,
@@ -2145,7 +2152,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H2OR06066/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 1984298.52,

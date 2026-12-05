@@ -3,8 +3,8 @@
  "year": 2026,
  "source": "Federal Election Commission: candidate filings, financial summaries, Schedule A receipts from committees, and Form 1 (campaign website)",
  "source_url": "https://www.fec.gov/data/candidates/?election_year=2026&state=NH&candidate_status=C",
- "list_built_on": "2026-12-03",
- "built_on": "2026-12-04",
+ "list_built_on": "2026-12-04",
+ "built_on": "2026-12-05",
  "senate_up": true,
  "candidates": {
   "S6NH00166": {
@@ -18,7 +18,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/S6NH00166/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 2255699.62,
@@ -186,9 +186,9 @@
     "url": "https://scottbrown.com/",
     "as_filed": "SCOTTBROWN.COM",
     "source_url": "https://www.fec.gov/data/committee/C00909622/",
-    "checked": "2026-10-15"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-09",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "S6NH00174": {
@@ -202,7 +202,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/S6NH00174/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 48502.53,
@@ -229,9 +229,9 @@
     "url": "https://www.votedaninnis.com/",
     "as_filed": "WWW.VOTEDANINNIS.COM",
     "source_url": "https://www.fec.gov/data/committee/C00912097/",
-    "checked": "2026-10-15"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-09",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "S6NH00182": {
@@ -245,7 +245,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/S6NH00182/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 558788.3,
@@ -272,9 +272,9 @@
     "url": "https://karishmaforsenate.com/",
     "as_filed": "KARISHMAFORSENATE.COM",
     "source_url": "https://www.fec.gov/data/committee/C00916668/",
-    "checked": "2026-10-15"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-09",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "S6NH00141": {
@@ -288,24 +288,80 @@
    "fec_url": "https://www.fec.gov/data/candidate/S6NH00141/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
-    "receipts": 23703648.39,
-    "disbursements": 22126866.8,
-    "cash_on_hand": 1984365.82,
-    "individual_unitemized": 7146627.92,
-    "individual_itemized": 13933474.4,
-    "pac": 1360044.09,
-    "party": 64250,
+    "receipts": 26373741.88,
+    "disbursements": 26645692.66,
+    "cash_on_hand": 135633.45,
+    "individual_unitemized": 8112705.6,
+    "individual_itemized": 15291489.77,
+    "pac": 1460942.35,
+    "party": 64750,
     "self_funding": 0,
-    "other": 1199251.98,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 1443854.16,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/S6NH00141/?cycle=2026&election_full=false"
    },
    "organizations": {
     "items": [
+     {
+      "committee_id": "C00250753",
+      "name": "AUTO CARE ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 3,
+      "industry": "issue"
+     },
+     {
+      "committee_id": "C00003251",
+      "name": "NEA FUND FOR CHILDREN & PUBLIC EDUCATION",
+      "total": 10000,
+      "count": 3,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00552539",
+      "name": "MAKE IT WORK PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00359539",
+      "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOC POLITICAL ACTION COMMITTEE (SKINPAC)",
+      "total": 10000,
+      "count": 6,
+      "industry": "education"
+     },
+     {
+      "committee_id": "C00079541",
+      "name": "REPRODUCTIVE FREEDOM FOR ALL PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "issue"
+     },
+     {
+      "committee_id": "C00761957",
+      "name": "IN OUR HANDS",
+      "total": 10000,
+      "count": 4,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00753947",
+      "name": "LA BAMBA PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00028860",
+      "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+      "total": 10000,
+      "count": 2,
+      "industry": "labor"
+     },
      {
       "committee_id": "C00271338",
       "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
@@ -424,66 +480,10 @@
       "total": 10000,
       "count": 2,
       "industry": "leadership"
-     },
-     {
-      "committee_id": "C00832147",
-      "name": "MITTEN PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00436022",
-      "name": "MODERATE DEMOCRATS PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00416743",
-      "name": "VICTORY NOW PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00785816",
-      "name": "LIFTOFF PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00507574",
-      "name": "MOTOR CITY PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00525600",
-      "name": "OFF THE SIDELINES PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00544254",
-      "name": "PERIMETER PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00007880",
-      "name": "AMERICA'S CREDIT UNIONS PAC OF CREDIT UNION NATIONAL ASSOCIATION, INC",
-      "total": 10000,
-      "count": 2,
-      "industry": "labor"
      }
     ],
-    "count": 210,
-    "total": 1103372.76,
+    "count": 236,
+    "total": 1281894.09,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00660464&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -491,9 +491,9 @@
     "url": "https://www.chrispappas.org/",
     "as_filed": "WWW.CHRISPAPPAS.ORG",
     "source_url": "https://www.fec.gov/data/committee/C00660464/",
-    "checked": "2026-10-15"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-09",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "S6NH00190": {
@@ -507,7 +507,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/S6NH00190/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 100112.19,
@@ -534,9 +534,9 @@
     "url": "https://www.jaredfornh.com/",
     "as_filed": "WWW.JAREDFORNH.COM",
     "source_url": "https://www.fec.gov/data/committee/C00920223/",
-    "checked": "2026-10-15"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-09",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "S6NH00208": {
@@ -550,20 +550,20 @@
    "fec_url": "https://www.fec.gov/data/candidate/S6NH00208/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
-    "receipts": 5681528.08,
-    "disbursements": 3936990.86,
-    "cash_on_hand": 1711396.49,
-    "individual_unitemized": 643022.02,
-    "individual_itemized": 2571158.15,
-    "pac": 574000,
+    "receipts": 6074374.93,
+    "disbursements": 5743735.2,
+    "cash_on_hand": 297499,
+    "individual_unitemized": 699870.34,
+    "individual_itemized": 2793553.55,
+    "pac": 634000,
     "party": 62000,
     "self_funding": 0,
-    "other": 1831347.91,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 1884951.04,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/S6NH00208/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -623,6 +623,27 @@
       "total": 10000,
       "count": 1,
       "industry": "leadership"
+     },
+     {
+      "committee_id": "C00438291",
+      "name": "DENALI LEADERSHIP PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00491654",
+      "name": "CITIZENS FOR PROSPERITY IN AMERICA TODAY PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00357863",
+      "name": "BOSTON SCIENTIFIC CORPORATION POLITICAL ACTION COMMITTEE (BS",
+      "total": 10000,
+      "count": 2,
+      "industry": "issue"
      },
      {
       "committee_id": "C00571000",
@@ -721,31 +742,10 @@
       "total": 10000,
       "count": 2,
       "industry": "leadership"
-     },
-     {
-      "committee_id": "C00863373",
-      "name": "BEST AT BRINGING ENTREPRENEURIAL RESULTS NEVER IMAGINED OR E",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00832501",
-      "name": "AMERICAN EXCELLENCE PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
-     },
-     {
-      "committee_id": "C00560821",
-      "name": "QSR LEADERS POLITICAL ACTION COMMITTEE INC",
-      "total": 7000,
-      "count": 2,
-      "industry": "issue"
      }
     ],
-    "count": 66,
-    "total": 416500,
+    "count": 97,
+    "total": 554000,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00924092&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -753,9 +753,9 @@
     "url": "https://www.sununusenator.com/",
     "as_filed": "WWW.SUNUNUSENATOR.COM",
     "source_url": "https://www.fec.gov/data/committee/C00924092/",
-    "checked": "2026-10-15"
+    "checked": "2026-12-05"
    },
-   "funding_checked": "2026-11-09",
+   "funding_checked": "2026-12-05",
    "cycle": 2026
   },
   "H6NH01438": {
@@ -769,7 +769,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NH01438/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 80728.9,
@@ -812,7 +812,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NH01347/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 250318.16,
@@ -855,7 +855,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NH01339/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 652034.28,
@@ -906,7 +906,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4NH01276/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 24604.13,
@@ -949,7 +949,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NH01362/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 114031.44,
@@ -1007,7 +1007,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NH01388/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 487911.12,
@@ -1058,7 +1058,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NH01420/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 6762643.49,
@@ -1144,7 +1144,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NH01396/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 177619.67,
@@ -1195,7 +1195,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NH01370/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 54567.38,
@@ -1253,7 +1253,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NH01412/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 604475.36,
@@ -1346,7 +1346,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NH01321/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 3247792.08,
@@ -1565,7 +1565,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H8NH01186/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 4107138.64,
@@ -1777,7 +1777,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NH01354/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 1357904.53,
@@ -1828,7 +1828,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NH02261/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 48248.29,
@@ -1871,7 +1871,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4NH02399/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 5012908.51,
@@ -2090,7 +2090,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6NH02287/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 170940.99,
@@ -2141,7 +2141,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H2NH02260/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-04",
+   "last_listed": "2026-12-05",
    "totals": {
     "cycle": 2026,
     "receipts": 1443795.73,
