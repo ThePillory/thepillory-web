@@ -2712,7 +2712,42 @@
    "summary": "A suit to enjoin IRS Notice 2016–66 does not trigger the Anti-Injunction Act even though a violation of the Notice may result in a tax penalty.",
    "author_code": "EK",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r34_mlho.pdf",
-   "pending_read": true,
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": true,
+    "justices": [
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "concurrence"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "concurrence"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     }
+    ]
+   },
+   "provisions": [],
    "qp_url": "https://www.supremecourt.gov/qp/19-00930qp.pdf",
    "question_presented": [
     "Whether the Anti-Injunction Act’s bar on lawsuits for the purpose of restraining the assessment or collection of taxes also bars challenges to unlawful regulatory mandates issued by administrative agencies that are not taxes."
@@ -2727,7 +2762,63 @@
    "summary": "Neither the holding nor logic of Cady v. Dombrowski, 413 U. S. 433, justifies the removal of Caniglia’s firearms from his home by police officers under a “community caretaking exception” to the Fourth Amendment’s warrant requirement.",
    "author_code": "T",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r33_4i29.pdf",
-   "pending_read": true,
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": true,
+    "justices": [
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "concurrence"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "concurrence"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "concurrence"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "concurrence"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-4",
+     "quote": null
+    }
+   ],
    "qp_url": "https://www.supremecourt.gov/qp/20-00157qp.pdf",
    "question_presented": [
     "Whether the \"community caretaking'' exception to the Fourth Amendment's warrant requirement extends to the home"
@@ -2742,7 +2833,82 @@
    "summary": "A notice to appear sufficient to trigger the Illegal Immigration Reform and Immigrant Responsibility Act of 1996’s stop-time rule is a single document containing all the information about an individual’s removal hearing specified in 8 U. S. C. §1229(a)(1).",
    "author_code": "NG",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r32_21o3.pdf",
-   "pending_read": true,
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Barrett",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [],
    "qp_url": "https://www.supremecourt.gov/qp/19-00863qp.pdf",
    "question_presented": [
     "The Attorney General can cancel removal of certain immigrants under 8 U.S.C. § 1229b (a) and (b). To be eligible for cancellation of removal, a non-permanent resident must have ten years of continuous presence in the United States, and a permanent resident must have seven years of continuous residence. Id. § 1229b(a)(2), (b)(l)(A). Under the \"stop-time rule,\" the government can end those periods of continuous residence by serving \"a notice to appear under section 1229(a),\" which, in turn, defines \"a 'notice to appear\"' as \"written notice ... specifying\" specific information related to the initiation of a removal proceeding. Id. §§ 1229b (d)(l), 1229(a)(l). In Pereira v. Sessions, 138 S. Ct. 2105, 2117 (2018), this Court held that only notice \"in accordance with'' section 1229(a)'s definition triggers the stop-time rule.",
@@ -2759,7 +2925,16 @@
    "summary": "The requirement under 28 U. S. C. §2254(a) that a habeas petitioner be “in custody pursuant to the judgment of a State court” is not met if the state judgment is simply a necessary predicate to a federal conviction.",
    "author_code": "PC",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r31_g314.pdf",
-   "pending_read": true,
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": [],
+   "provisions": [
+    {
+     "id": "amend-6",
+     "quote": null
+    }
+   ],
    "qp_url": null,
    "question_presented": [],
    "qp_checked": true
@@ -2772,7 +2947,97 @@
    "summary": "A discretionary sentencing system is both constitutionally necessary and constitutionally sufficient to sentence a defendant who committed a homicide when he or she was under 18 to life without parole; a separate factual finding of permanent incorrigibility is not required.",
    "author_code": "BK",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r30_4315.pdf",
-   "pending_read": true,
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Barrett",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-6",
+     "quote": null
+    },
+    {
+     "id": "amend-8",
+     "quote": null
+    },
+    {
+     "id": "amend-14",
+     "quote": null
+    }
+   ],
    "qp_url": "https://www.supremecourt.gov/qp/18-01259qp.pdf",
    "question_presented": [
     "Whether the Eighth Amendment requires the sentencing authority to make a finding that a juvenile is permanently incorrigible before imposing a sentence of life without parole."
@@ -2787,7 +3052,93 @@
    "summary": "Principles of issue-exhaustion do not require Social Security disability claimants to argue at the agency level that the administrative law judges hearing their disability claims were unconstitutionally appointed.",
    "author_code": "SS",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r29_b97c.pdf",
-   "pending_read": true,
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "concurrence in the judgment",
+       "majority in part"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "concurrence in the judgment",
+       "majority in part"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Barrett",
+      "roles": [
+       "concurrence in the judgment",
+       "majority in part"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "concurrence in the judgment",
+       "majority in part"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "art-2-sec-2-cl-2",
+     "quote": null
+    }
+   ],
    "qp_url": "https://www.supremecourt.gov/qp/19-01442qp.pdf",
    "question_presented": [
     "Whether claimants seeking disability benefits under the Social Security Act must exhaust Appointments Clause challenges before the Administrative Law Judge as a prerequisite to obtaining judicial review."
@@ -2802,7 +3153,30 @@
    "summary": "Section 13(b) of the Federal Trade Commission Act does not authorize the Commission to seek, or a court to award, equitable monetary relief such as restitution or disgorgement.",
    "author_code": "B",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r28_758b.pdf",
-   "pending_read": true
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": true,
+    "justices": [
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/19-00508qp.pdf",
+   "question_presented": [
+    "The Federal Trade Commission Act, Pub. L. No. 63- 203, 38 Stat. 717 (1914) (codified as amended at 15 U.S.C.§§ 41 et seq.), generally \"empower[s] and direct[s]\" the Federal Trade Commission \"to prevent\" persons from using \"unfair or deceptive acts or practices in or affecting commerce.\" 15 U.S.C. §45(a)(2). By its terms, § 13 (b) of the Act authorizes the Commission to seek \"preliminary injunction[s]\" and, \"in proper cases,\" \"permanent injunction[s].\" 15 U.S.C. §53(b). The question presented is:",
+    "Whether §13(b) of the Act, by authorizing \"injunction[s],\" also authorizes the Commission to demand monetary relief such as restitution - and if so, the scope of the limits or requirements for such relief."
+   ],
+   "qp_checked": true
   },
   {
    "r": "27",
@@ -2812,7 +3186,16 @@
    "summary": "California is enjoined from enforcing that State’s COVID–19 restrictions on private gatherings as applied to applicants’ at-home religious exercise pending disposition of the appeal in the United States Court of Appeals for the Ninth Circuit and disposition of the petition for a writ of certiorari, if any.",
    "author_code": "PC",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r27_o759.pdf",
-   "pending_read": true
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": [],
+   "provisions": [
+    {
+     "id": "amend-1",
+     "quote": null
+    }
+   ]
   },
   {
    "r": "26",
@@ -2822,7 +3205,98 @@
    "summary": "Google’s limited copying of the Java SE Application Programming Interface allowed programmers to put their accrued talents to work in a transformative program and constituted a fair use of that material under copyright law.",
    "author_code": "B",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r26_f29g.pdf",
-   "pending_read": true
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Barrett",
+      "roles": [
+       "took no part"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-7",
+     "quote": null
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/18-00956qp.pdf",
+   "question_presented": [
+    "The Copyright Act provides that, while \"original works of authorship\" are generally eligible for copyright protection, 17 U.S.C. 102(a), \"[i]n no case does copyright protection for an original work of authorship extend to any idea, procedure, process, system, method of operation, concept, principle, or discovery, regardless of the form in which it is described, explained, illustrated, or embodied in such work,\" 17 U.S.C. 102(b). The Act also makes clear that \"the fair use of a copyrighted work * * * is not an infringement of copyright.\" 17 U.S.C. 107.",
+    "As is relevant here, software interfaces are lines of computer code that allow developers to operate prewritten libraries of code used to perform particular tasks. Since the earliest days of software development, developers have used interfaces to access essential tools for building new computer programs. Contravening that longstanding practice, the Federal Circuit in this case held both that a software interface is copyrightable and that petitioner's use of a software interface in a new computer program cannot constitute fair use as a matter of law.",
+    "The questions presented are:",
+    "1. Whether copyright protection extends to a software interface.",
+    "2. Whether, as the jury found, petitioner's use of a software interface in the context of creating a new computer program constitutes fair use. PRESS RELEASE OF MARCH 16, 2020 IN KEEPING WITH PUBLIC HEALTH PRECAUTIONS RECOMMENDED IN RESPONSE TO COVID-19, THE SUPREME COURT IS POSTPONING THE ORAL ARGUMENTS CURRENTLY SCHEDULED FOR THE MARCH SESSION.",
+    "4/13/2020: ARGUMENT TO BE RESCHEDULED FOR THE OCTOBER TERM 2020",
+    "ORDER OF MAY 5, 2020 THE PARTIES ARE DIRECTED TO FILE SUPPLEMENTAL LETTER BRIEFS ADDRESSING THE APPROPRIATE STANDARD OF REVIEW FOR THE SECOND QUESTION PRESENTED, INCLUDING BUT NOT LIMITED TO THE IMPLICATIONS OF THE SEVENTH AMENDMENT, IF ANY, ON THAT STANDARD."
+   ],
+   "qp_checked": true
   },
   {
    "r": "25",
@@ -2832,7 +3306,24 @@
    "summary": "Florida fails to establish that Georgia’s overconsumption of interstate waters was either a substantial factor contributing to, or the sole cause of, Florida’s injuries.",
    "author_code": "AB",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r25_086c.pdf",
-   "pending_read": true
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": true,
+    "justices": [
+     {
+      "justice": "Barrett",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     }
+    ]
+   },
+   "provisions": []
   },
   {
    "r": "24",
@@ -2842,7 +3333,39 @@
    "summary": "The Federal Communications Commission’s 2017 decision to repeal or modify three of its media ownership rules was not arbitrary or capricious for purposes of the Administrative Procedure Act.",
    "author_code": "BK",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r24_19m2.pdf",
-   "pending_read": true
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": true,
+    "justices": [
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "concurrence"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/19-01231qp.pdf",
+   "question_presented": [
+    "To preserve competition and viewpoint diversity, the Federal Communications Commission (FCC) has historically restricted the ability of broadcasters to own multiple outlets in a single market. In Section 202(h) of the Telecommunications Act of 1996, as amended, 47 U.S.C. 303 note, Congress directed the FCC to review these ownership rules every four years to \"determine whether any of such rules are necessary in the public interest as the result of competition,\" and to \"repeal or modify any regulation [the FCC] determines to be no longer in the public interest.\" In 2003, the FCC sought to relax certain ownership rules that it had determined were no longer necessary in light of dramatically changed market conditions. In a series of three appeals spanning the past 17 years, however, the same divided panel of the United States Court of Appeals for the Third Circuit has repeatedly vacated the FCC's attempts to reform its ownership rules. The effect of those decisions has been to maintain in effect decadesold FCC ownership restrictions that the agency believes to be outmoded. In the decision below, the panel majority vacated the FCC's revised ownership rules and other regulatory changes solely on the ground that the agency had not adequately analyzed the potential effect of the regulatory changes on female and minority ownership of broadcast stations. The question presented is as follows:",
+    "Whether the court of appeals erred in vacating as arbitrary and capricious the FCC orders under review, which, among other things, relaxed the agency's crossownership restrictions to accommodate changed market conditions."
+   ],
+   "qp_checked": true
   },
   {
    "r": "23",
@@ -2852,7 +3375,88 @@
    "summary": "To qualify as an “automatic telephone dialing system” under the Telephone Consumer Protection Act of 1991, a device must have the capacity either to store, or to produce, a telephone number using a random or sequential number generator.",
    "author_code": "SS",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r23_1bn2.pdf",
-   "pending_read": true
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Barrett",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/19-00511qp.pdf",
+   "question_presented": [
+    "Congress enacted the Telephone Consumer Protection Act of 1991 (\"TCP A\") to prohibit calls made to a cell phone without consent using an \"automatic telephone dialing system\" (\"ATDS\"). That prohibition exempts calls made \"to collect a debt owed to or guaranteed by the United States\" or \"made for emergency purposes.\" 47 U.S. §227 (b)(l )(A)(iii). Here, Petitioner was sued for violating this prohibition and defended on the ground, inter alia, that the prohibition unconstitutionally discriminated on the basis of content and that the text messages at issue here did not involve an ATDS. The Ninth Circuit agreed that the TCPA was unconstitutional, but denied Petitioner any relief by taking the extra ordinary step of rewriting the TCPA to prohibit more speech by eliminating the government-debt-collection exception. To make matters worse, the Ninth Circuit adopted a counter-textual and expansive definition of an ATDS that encompasses any device that can store and automatically dial telephone numbers - even if that device cannot store or produce them “using a random or sequential number generator,\" as the statutory definition requires, id. §227(b)(1)(A). That holding- which conflicts with the Third and D.C. Circuits - sweeps into the TCPA's prohibition almost any call or text made from any modern smartphone.",
+    "The questions presented are: 1. Whether the TCPA's prohibition on calls made using an ATDS is an unconstitutional restriction of speech, and if so whether the proper remedy is to broaden the prohibition to abridge more speech. 2. Whether the definition of ATDS in the TCPA encompasses any device that can \"store\" and \"automatically dial\" telephone numbers, even if the device does not \"us[e] a random or sequential number generator.\""
+   ],
+   "qp_checked": true
   },
   {
    "r": "22",
@@ -2862,7 +3466,14 @@
    "summary": "The Sixth Circuit erred in revisiting on federal habeas review the decision of a Tennessee court supported by ample evidence that did not exceed the possibility of fairminded disagreement.",
    "author_code": "PC",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r22_jgkn.pdf",
-   "pending_read": true
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": [],
+   "provisions": [],
+   "qp_url": null,
+   "question_presented": [],
+   "qp_checked": true
   },
   {
    "r": "21",
@@ -2872,7 +3483,104 @@
    "summary": "The connection between plaintiffs’ product-liability claims arising from car accidents occurring in each plaintiff’s State of residence and Ford’s activities in those States is sufficient to support specific jurisdiction in the respective State courts even though the automobiles involved in the accidents were manufactured and sold elsewhere.",
    "author_code": "EK",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r21_p86a.pdf",
-   "pending_read": true
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Barrett",
+      "roles": [
+       "took no part"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-14",
+     "quote": null
+    },
+    {
+     "id": "art-1-sec-8-cl-3",
+     "quote": null
+    },
+    {
+     "id": "art-4-sec-1",
+     "quote": null
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/19-00368qp.pdf",
+   "question_presented": [
+    "The Due Process Clause permits a state court to exercise specific personal jurisdiction over a non-resident defendant only when the plaintiff’s claims “arise out of or relate to\" the defendant's forum activities. Burger King Corp. v. Rudzewicz, 471 U.S. 462, 472 (1985) (internal quotation marks omitted).",
+    "The question presented is:",
+    "Whether the “arise out of or relate to\" requirement is met when none of the defendant's forum contacts caused the plaintiff’s claims, such that the plaintiff’s claims would be the same even if the defendant had no forum contacts."
+   ],
+   "qp_checked": true
   },
   {
    "r": "20",
@@ -2882,7 +3590,104 @@
    "summary": "Application of physical force to the body of a person with intent to restrain is a seizure even if the person does not submit and is not subdued.",
    "author_code": "R",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r20_o759.pdf",
-   "pending_read": true
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Barrett",
+      "roles": [
+       "took no part"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-2",
+     "quote": null
+    },
+    {
+     "id": "amend-4",
+     "quote": null
+    },
+    {
+     "id": "amend-14",
+     "quote": null
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/19-00292qp.pdf",
+   "question_presented": [
+    "Police officers shot Petitioner, but she drove away and temporarily eluded capture. In this excessive force suit, the district court granted summary judgment for the officers on the ground that no Fourth Amendment \"seizure\" occurred. The Tenth Circuit affirmed, reasoning that an officer's application of physical force is not a seizure if the person upon whom the force is applied is able to evade apprehension.",
+    "The question presented is:",
+    "Is an unsuccessful attempt to detain a suspect by use of physical force a \"seizure\" within the meaning of the Fourth Amendment, as the Eighth; Ninth, and Eleventh Circuits and the New Mexico Supreme Court hold, or must physical force be successful in detaining a suspect to constitute a \"seizure,\" as the Tenth Circuit and the D.C. Court of Appeals hold?",
+    "PRESS RELEASE OF MARCH 16, 2020 IN KEEPING WITH PUBLIC HEALTH PRECAUTIONS RECOMMENDED IN RESPONSE TO COVID-19, THE SUPREME COURT IS POSTPONING THE ORAL ARGUMENTS CURRENTLY SCHEDULED FOR THE MARCH SESSION.",
+    "4/13/2020: ARGUMENT TO BE RESCHEDULED FOR THE OCTOBER TERM 2020"
+   ],
+   "qp_checked": true
   },
   {
    "r": "19",
@@ -2892,7 +3697,102 @@
    "summary": "A request for nominal damages satisfies the redressability element necessary for Article III standing where a plaintiff’s claim is based on a completed violation of a legal right.",
    "author_code": "T",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r19_8mjp.pdf",
-   "pending_read": true
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "concurrence",
+       "majority"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     },
+     {
+      "justice": "Barrett",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-1",
+     "quote": null
+    },
+    {
+     "id": "art-3",
+     "quote": null
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/19-00968qp.pdf",
+   "question_presented": [
+    "While a student at Georgia Gwinnett College, Petitioner Chike Uzuegbunam began distributing religious literature on campus. College officials stopped him because he was outside the 0.0015% of campus where \"free speech expression\" was allowed. When Chike reserved a free speech space and again tried to evangelize, officials stopped him because someone complained which, under College policy, converted Chike's speech to \"disorderly conduct\" (i .e., \"disturb[ing] the peace and/or comfort of person(s)\"). Facing discipline if he continued, Chike sued. Another student, Petitioner Joseph Bradford, self-censored after hearing how officials mistreated Chike.",
+    "Chike and Joseph raised constitutional claims against Respondents' enforcement of their policies, seeking damages and prospective equitable relief to remedy the censorship and chill. After Respondents changed their speech policies post-filing, mooting all equitable claims, the lower courts held that Chike and Joseph did not adequately plead compensatory damages, and their nominal-damages claims were moot.",
+    "Six circuit s hold that a government's policy change does not moot nominaldamages claims. Two circuits hold such claims moot if the government changes a policy it has never enforced against the plaintiff. The Eleventh Circuit alone holds that, absent compensatory damages, government officials are never liable for violating constitutional rights if they change their policy after being sued. The question presented is:",
+    "Whether a government's post-filing change of an unconstitutional policy moots nominal-damages claims that vindicate the government's past, completed violation of a plaintiffs constitutional right."
+   ],
+   "qp_checked": true
   },
   {
    "r": "18",
@@ -2902,7 +3802,87 @@
    "summary": "The deliberative process privilege protects from disclosure under FOIA in-house draft biological opinions that are both predecisional and deliberative, even if the drafts reflect the agencies’ last views about a proposal.",
    "author_code": "AB",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r18_7l48.pdf",
-   "pending_read": true
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Barrett",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/19-00547qp.pdf",
+   "question_presented": [
+    "Whether Exemption 5 of the Freedom of Information Act, 5 U.S.C. 552(b)(5) (2012), by incorporating the deliberative process privilege, protects against compelled disclosure a federal agency's draft documents that were prepared as part of a formal interagency consultation process under Section 7 of the Endangered Species Act of 1973, 16 U.S.C. 1536, and that concerned a proposed agency action that was later modified in the consultation process."
+   ],
+   "qp_checked": true
   },
   {
    "r": "17",
@@ -2912,7 +3892,97 @@
    "summary": "A nonpermanent resident seeking to cancel a lawful removal order fails to carry his burden of showing that he has not been convicted of a disqualifying offense when the statutory conviction on his record is ambiguous regarding whether a disqualifying offense formed the basis of his conviction.",
    "author_code": "NG",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r17_l537.pdf",
-   "pending_read": true
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Barrett",
+      "roles": [
+       "took no part"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-6",
+     "quote": null
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/19-00438qp.pdf",
+   "question_presented": [
+    "A noncitizen may not apply for relief from deportation, including asylum and cancellation of removal, if he has been convicted of a disqualifying offense listed in the Immigration and Nationality Act. The categorical approach (including its \"modified\" variant) governs the analysis of potentially disqualifying convictions. Under that approach, a conviction for a state offense does not carry immigration consequences unless it \"necessarily\" establishes all elements of the potentially corresponding federal offense. Moncrieffe v. Holder, 569 U.S. 184, 190-91 (2013).",
+    "Accordingly, four courts of appeals hold that a state conviction does not bar relief from removal if the state-court record is merely ambiguous as to whether the conviction involved the elements of the corresponding federal offense. In their view, ambiguity means the conviction does not \"necessarily\" establish the elements of the federal offense. Four other courts of appeals-including the Eighth Circuit below-take the opposite view. They hold that a merely ambiguous conviction is nonetheless disqualifying because the immigration laws place an evidentiary burden of proof on noncitizens to establish eligibility for relief.",
+    "The question presented is:",
+    "Whether a criminal conviction bars a noncitizen from applying for relief from removal when the record of conviction is merely ambiguous as to whether it corresponds to an offense listed in the Immigration and Nationality Act.",
+    "PRESS RELEASE OF MARCH 16, 2020 IN KEEPING WITH PUBLIC HEALTH PRECAUTIONS RECOMMENDED IN RESPONSE TO COVID-19, THE SUPREME COURT IS POSTPONING THE ORAL ARGUMENTS CURRENTLY SCHEDULED FOR THE MARCH SESSION.",
+    "4/13/2020: ARGUMENT TO BE RESCHEDULED FOR THE OCTOBER TERM 2020"
+   ],
+   "qp_checked": true
   },
   {
    "r": "16",
@@ -2922,8 +3992,45 @@
    "summary": "The District Court’s order dismissing King’s Federal Tort Claims Act claims was a judgment on the merits that can trigger the Act’s judgment bar to block his Bivens claims.  See 28 U. S. C. §2676; Bivens v. Six Unknown Fed. Narcotics Agents, 403 U. S. 388.",
    "author_code": "T",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r16_1971.pdf",
-   "pending_read": true
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": true,
+    "justices": [
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "concurrence"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-4",
+     "quote": null
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/19-00546qp.pdf",
+   "question_presented": [
+    "The Federal Tort Claims Act (FTCA), 28 U.S.C. 1346(b), 2671 et seq., waives the sovereign immunity of the United States and creates a cause of action for damages for certain torts committed by federal employees \"under circumstances where the United States, if a private person, would be liable to the claimant in accordance with the law of the place where the act or omission occurred.\" 28 U.S.C. 1346(b)(1). The FTCA also imposes a judgment bar, which provides that \"[t]he judgment in an action under section 1346(b) of this title shall constitute a complete bar to any action by the claimant, by reason of the same subject matter, against the employee of the government whose act or omission gave rise to the claim.\" 28 U.S.C. 2676.",
+    "The question presented is whether a final judgment in favor of the United States in an action brought under Section 1346(b)(1), on the ground that a private person would not be liable to the claimant under state tort law for the injuries alleged, bars a claim under Bivens v. Six Unknown Named Agents of Federal Bureau of Narcotics, 403 U.S. 388 (1971), that is brought by the same claimant, based on the same injuries, and against the same governmental employees whose acts gave rise to the claimant's FTCA claim."
+   ],
+   "qp_checked": true
   }
  ],
- "built_on": "2026-12-04"
+ "built_on": "2026-12-05"
 }
