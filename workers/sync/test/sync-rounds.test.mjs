@@ -202,3 +202,45 @@ test("a step that hits a temporary error twice in a run waits for tomorrow's run
   assert.equal(lines(sqlite).filter((l) => l.step === "meetings").length, 2);
   assert.ok(state.rounds.filter((r) => typeof r.round === "number").length <= 2);
 });
+
+test("analysis rounds cut off again and again stop at the cap, then the run ends", async () => {
+  const { sqlite, ctx, runner } = setup();
+  await runner.fetch(new Request("https://sync-runner/start?trigger=manual"));
+  const state = await runner.getState();
+  // As a run looked when every analysis round was cut off at the limit and restarted by its safety alarm.
+  Object.assign(state, { phase: "analysis", analysis_round: 10, round_open: true, round_started_at: new Date().toISOString() });
+  await ctx.storage.put("state", state);
+  for (let i = 0; i < 5 && ctx.alarm !== null; i++) await runner.alarm();
+  const end = await runner.getState();
+  assert.equal(end.running, false, "the run ended instead of looping");
+  const msgs = lines(sqlite).filter((l) => l.step === "sync-run").map((l) => l.message);
+  assert.ok(msgs.some((m) => /cut off at Cloudflare's 15-minute limit/.test(m)));
+  assert.ok(msgs.some((m) => /Analysis stopped after 10 rounds/.test(m)));
+});
+
+test("the daily run replaces a run older than 6 hours even while its rounds keep restarting, and says so", async () => {
+  const { sqlite, ctx, runner } = setup();
+  await runner.fetch(new Request("https://sync-runner/start?trigger=manual"));
+  const old = await runner.getState();
+  Object.assign(old, { phase: "analysis", analysis_round: 3, started_at: new Date(Date.now() - 7 * 3600e3).toISOString(), round_started_at: new Date().toISOString() });
+  await ctx.storage.put("state", old);
+  const res = await (await runner.fetch(new Request("https://sync-runner/start?trigger=cron"))).json();
+  assert.equal(res.status, "started");
+  assert.equal(res.replaced, old.run_id);
+  const line = lines(sqlite).find((l) => l.step === "sync-run");
+  assert.match(line.message, /was replaced by a cron run after running more than 6 hours; it was in the analysis phase, round 3/);
+  // A run younger than that, mid-round, is still left alone.
+  const again = await (await runner.fetch(new Request("https://sync-runner/start?trigger=cron"))).json();
+  assert.equal(again.status, "already running");
+});
+
+test("a run older than 6 hours ends at its next alarm, logged", async () => {
+  const { sqlite, ctx, runner } = setup();
+  await runner.fetch(new Request("https://sync-runner/start?trigger=manual"));
+  const s = await runner.getState();
+  Object.assign(s, { phase: "summaries", started_at: new Date(Date.now() - 7 * 3600e3).toISOString() });
+  await ctx.storage.put("state", s);
+  await runner.alarm();
+  assert.equal((await runner.getState()).running, false);
+  assert.match(lines(sqlite).find((l) => l.step === "sync-run").message, /stopped after running more than 6 hours \(in the summaries phase\)/);
+});
