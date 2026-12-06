@@ -6296,7 +6296,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00883272/",
     "checked": "2026-11-11"
    },
-   "funding_checked": "2026-11-11",
+   "funding_checked": "2026-12-06",
    "cycle": 2026
   },
   "H6TX10304": {
@@ -12055,21 +12055,42 @@
    "last_listed": "2026-12-06",
    "totals": {
     "cycle": 2026,
-    "receipts": 3049506.14,
-    "disbursements": 3327165.93,
-    "cash_on_hand": 1683212.32,
-    "individual_unitemized": 102683.7,
-    "individual_itemized": 599947.99,
-    "pac": 1397383.1,
-    "party": 0,
+    "receipts": 3382436.38,
+    "disbursements": 3742148.35,
+    "cash_on_hand": 1601160.14,
+    "individual_unitemized": 118677.68,
+    "individual_itemized": 675363.55,
+    "pac": 1508383.1,
+    "party": 97797.56,
     "self_funding": 0,
-    "other": 949491.35,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 982214.49,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H0TX24209/?cycle=2026&election_full=false"
    },
    "organizations": {
     "items": [
+     {
+      "committee_id": "C00797670",
+      "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION CO",
+      "total": 10500,
+      "count": 3,
+      "industry": "legal"
+     },
+     {
+      "committee_id": "C00678722",
+      "name": "AMERICAN MEDICAL REHABILITATION PROVIDERS ASSOCIATION INC. P",
+      "total": 10000,
+      "count": 4,
+      "industry": "health"
+     },
+     {
+      "committee_id": "C00109546",
+      "name": "VALERO ENERGY CORPORATION POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 2,
+      "industry": "energy"
+     },
      {
       "committee_id": "C00012245",
       "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
@@ -12092,11 +12113,32 @@
       "industry": "agriculture"
      },
      {
+      "committee_id": "C00109017",
+      "name": "AT&T INC. FEDERAL POLITICAL ACTION COMMITTEE (AT&T FEDERAL P",
+      "total": 10000,
+      "count": 2,
+      "industry": "tech"
+     },
+     {
       "committee_id": "C00563726",
       "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
       "total": 10000,
       "count": 2,
       "industry": "leadership"
+     },
+     {
+      "committee_id": "C00327189",
+      "name": "VALUE IN ELECTING WOMEN POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 2,
+      "industry": "issue"
+     },
+     {
+      "committee_id": "C00030718",
+      "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 4,
+      "industry": "real_estate"
      },
      {
       "committee_id": "C00089458",
@@ -12197,57 +12239,15 @@
       "industry": "health"
      },
      {
-      "committee_id": "C00084491",
-      "name": "INTERNATIONAL FRANCHISE ASSOCIATION FRANCHISING POLITICAL AC",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00369751",
-      "name": "DELL TECHNOLOGIES INC. POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 2,
-      "industry": "tech"
-     },
-     {
-      "committee_id": "C00130773",
-      "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL POLITICAL ACTION COMMIT",
-      "total": 10000,
-      "count": 3,
-      "industry": "real_estate"
-     },
-     {
-      "committee_id": "C00144766",
-      "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMI",
-      "total": 10000,
-      "count": 3,
-      "industry": "retail"
-     },
-     {
-      "committee_id": "C00433060",
-      "name": "REPUBLICAN GOVERNANCE GROUP/TUESDAY GROUP PAC",
-      "total": 10000,
-      "count": 8,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00199497",
-      "name": "VIZIENT INC. POLITICAL ACTION COMMITTEE",
+      "committee_id": "C00343137",
+      "name": "POLITICAL ACTION COMMITTEE OF THE AMERICAN ASSOCIATION OF OR",
       "total": 10000,
       "count": 4,
       "industry": "issue"
-     },
-     {
-      "committee_id": "C00158881",
-      "name": "NEW YORK LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 4,
-      "industry": "finance"
      }
     ],
-    "count": 309,
-    "total": 1102311.1,
+    "count": 339,
+    "total": 1285361.1,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00714865&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -12257,7 +12257,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00714865/",
     "checked": "2026-11-11"
    },
-   "funding_checked": "2026-11-11",
+   "funding_checked": "2026-12-06",
    "cycle": 2026
   },
   "H6TX24180": {
@@ -14444,7 +14444,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00931261/",
     "checked": "2026-11-11"
    },
-   "funding_checked": "2026-11-11",
+   "funding_checked": "2026-12-06",
    "cycle": 2026
   },
   "H6TX31136": {
@@ -14907,7 +14907,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00693051/",
     "checked": "2026-11-11"
    },
-   "funding_checked": "2026-11-11",
+   "funding_checked": "2026-12-06",
    "cycle": 2026
   },
   "H6TX31078": {

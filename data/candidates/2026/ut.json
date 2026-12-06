@@ -879,21 +879,28 @@
    "last_listed": "2026-12-06",
    "totals": {
     "cycle": 2026,
-    "receipts": 2796221.05,
-    "disbursements": 2722159.95,
-    "cash_on_hand": 1608084.04,
-    "individual_unitemized": 6374.45,
-    "individual_itemized": 1068096.75,
-    "pac": 1602250,
+    "receipts": 2921450.02,
+    "disbursements": 2827316.83,
+    "cash_on_hand": 1628156.13,
+    "individual_unitemized": 7229.58,
+    "individual_itemized": 1128496.75,
+    "pac": 1640250,
     "party": 0,
     "self_funding": 0,
-    "other": 119499.85,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 145473.69,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H0UT01205/?cycle=2026&election_full=false"
    },
    "organizations": {
     "items": [
+     {
+      "committee_id": "C00040998",
+      "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "total": 15000,
+      "count": 4,
+      "industry": "transportation"
+     },
      {
       "committee_id": "C00379628",
       "name": "NUCOR CORPORATION POLITICAL ACTION COMMITTEE",
@@ -914,6 +921,27 @@
       "total": 15000,
       "count": 3,
       "industry": "tech"
+     },
+     {
+      "committee_id": "C00433060",
+      "name": "REPUBLICAN GOVERNANCE GROUP/TUESDAY GROUP PAC",
+      "total": 12000,
+      "count": 5,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00003764",
+      "name": "NATIONAL RESTAURANT ASSOCIATION PAC",
+      "total": 10000,
+      "count": 3,
+      "industry": "agriculture"
+     },
+     {
+      "committee_id": "C00563726",
+      "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
      },
      {
       "committee_id": "C00007880",
@@ -956,13 +984,6 @@
       "total": 10000,
       "count": 2,
       "industry": "real_estate"
-     },
-     {
-      "committee_id": "C00040998",
-      "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 3,
-      "industry": "transportation"
      },
      {
       "committee_id": "C00208322",
@@ -1047,31 +1068,10 @@
       "total": 10000,
       "count": 2,
       "industry": "health"
-     },
-     {
-      "committee_id": "C00380550",
-      "name": "FMR LLC PAC (FIDELITY PAC)",
-      "total": 10000,
-      "count": 2,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00281212",
-      "name": "BAE SYSTEMS USA PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "defense"
-     },
-     {
-      "committee_id": "C00394650",
-      "name": "JBS USA FOOD COMPANY PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "agriculture"
      }
     ],
-    "count": 364,
-    "total": 1421500,
+    "count": 390,
+    "total": 1565500,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00738872&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -1081,7 +1081,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00738872/",
     "checked": "2026-11-11"
    },
-   "funding_checked": "2026-11-11",
+   "funding_checked": "2026-12-06",
    "cycle": 2026
   },
   "H4UT02395": {
