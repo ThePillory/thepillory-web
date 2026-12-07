@@ -21,17 +21,17 @@
    "last_listed": "2026-12-07",
    "totals": {
     "cycle": 2026,
-    "receipts": 4281272.38,
-    "disbursements": 4309403.85,
-    "cash_on_hand": 1035589.14,
-    "individual_unitemized": 935289.6,
-    "individual_itemized": 1253926.32,
-    "pac": 1775455.67,
+    "receipts": 4478179.24,
+    "disbursements": 4485160.82,
+    "cash_on_hand": 1056739.03,
+    "individual_unitemized": 975730.04,
+    "individual_itemized": 1295115.82,
+    "pac": 1860455.67,
     "party": 37.68,
     "self_funding": 0,
-    "other": 316563.11,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 346840.03,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H0WA08046/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -223,7 +223,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00459099/",
     "checked": "2026-11-16"
    },
-   "funding_checked": "2026-11-16",
+   "funding_checked": "2026-12-07",
    "cycle": 2026
   },
   "H6WA01220": {
@@ -369,21 +369,28 @@
    "last_listed": "2026-12-07",
    "totals": {
     "cycle": 2026,
-    "receipts": 2625476.25,
-    "disbursements": 2335436.78,
-    "cash_on_hand": 537475.94,
-    "individual_unitemized": 137499.17,
-    "individual_itemized": 908387.7,
-    "pac": 1536825,
+    "receipts": 2845798.91,
+    "disbursements": 2579581.71,
+    "cash_on_hand": 513653.67,
+    "individual_unitemized": 145131.63,
+    "individual_itemized": 995077.9,
+    "pac": 1642825,
     "party": 0,
     "self_funding": 0,
-    "other": 42764.38,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 62764.38,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H0WA02080/?cycle=2026&election_full=false"
    },
    "organizations": {
     "items": [
+     {
+      "committee_id": "C00114108",
+      "name": "AMERICAN SOCIETY OF TRAVEL ADVISORS, INC. PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "other"
+     },
      {
       "committee_id": "C00089458",
       "name": "NATIONAL STONE, SAND AND GRAVEL ASSOCIATION ROCKPAC",
@@ -418,6 +425,76 @@
       "total": 10000,
       "count": 2,
       "industry": "energy"
+     },
+     {
+      "committee_id": "C00411116",
+      "name": "SPACE EXPLORATION TECHNOLOGIES CORP PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "tech"
+     },
+     {
+      "committee_id": "C00360669",
+      "name": "SOUTHWEST AIRLINES PILOTS ASSOCIATION PAC (SWAPA PAC)",
+      "total": 10000,
+      "count": 3,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00001636",
+      "name": "SMART TD PAC",
+      "total": 10000,
+      "count": 4,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00130773",
+      "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER PAC (NMHC PAC)",
+      "total": 10000,
+      "count": 3,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00027359",
+      "name": "INT'L ASSOCIATION OF BRIDGE, STRUCTURAL, ORNAMENTAL AND REINFORCING IRON WORKERS (IPAL)",
+      "total": 10000,
+      "count": 2,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00103903",
+      "name": "HDR, INC. EMPLOYEE OWNERS PAC",
+      "total": 10000,
+      "count": 3,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00660894",
+      "name": "GARMIN INTERNATIONAL INC. POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 2,
+      "industry": "issue"
+     },
+     {
+      "committee_id": "C00088591",
+      "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "defense"
+     },
+     {
+      "committee_id": "C00797670",
+      "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 2,
+      "industry": "legal"
+     },
+     {
+      "committee_id": "C00035451",
+      "name": "AIR LINE PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 2,
+      "industry": "labor"
      },
      {
       "committee_id": "C00131185",
@@ -469,99 +546,22 @@
       "industry": "labor"
      },
      {
-      "committee_id": "C00366070",
-      "name": "FAA MANAGERS ASSOCIATION INC. PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00267849",
-      "name": "ALLIED PILOTS ASSOCIATION PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00402669",
-      "name": "SERCO INC. POLITICAL ACTION COMMITTEE (SERCO PAC)",
-      "total": 10000,
-      "count": 2,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00008748",
-      "name": "SEMPRA ENERGY EMPLOYEES PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "energy"
-     },
-     {
-      "committee_id": "C00166512",
-      "name": "SALTCHUK RESOURCES, INC. POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 2,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00238725",
-      "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 2,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00024869",
-      "name": "GENERAL ELECTRIC COMPANY AEROSPACE EMPLOYEE POLITICAL ACTION COMMITTEE (GE AEROSPACE PAC)",
-      "total": 10000,
-      "count": 3,
-      "industry": "energy"
-     },
-     {
-      "committee_id": "C00014878",
-      "name": "GENERAL AVIATION MANUFACTURERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "committee_id": "C00341602",
+      "name": "SOUTHWEST AIRLINES CO POLITICAL ACTION COMMITTEE (SWAPAC)",
       "total": 10000,
       "count": 3,
       "industry": "transportation"
      },
      {
-      "committee_id": "C00029504",
-      "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
-      "total": 10000,
-      "count": 2,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00082917",
-      "name": "ASSOCIATED GENERAL CONTRACTORS OF AMERICA POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 3,
-      "industry": "construction"
-     },
-     {
-      "committee_id": "C00024349",
-      "name": "ALASKA AIR GROUP INC. POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 2,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00421230",
-      "name": "AIRBUS AMERICAS INC PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00024752",
-      "name": "MATSON, INC. FEDERAL ELECTION COMMITTEE",
+      "committee_id": "C00366070",
+      "name": "FAA MANAGERS ASSOCIATION INC. PAC",
       "total": 10000,
       "count": 2,
       "industry": "other"
      }
     ],
-    "count": 282,
-    "total": 1157275,
+    "count": 333,
+    "total": 1504825,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00345546&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -571,7 +571,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00345546/",
     "checked": "2026-11-16"
    },
-   "funding_checked": "2026-11-16",
+   "funding_checked": "2026-12-07",
    "cycle": 2026
   },
   "H6WA02202": {
@@ -3674,17 +3674,17 @@
    "last_listed": "2026-12-07",
    "totals": {
     "cycle": 2026,
-    "receipts": 1892575.68,
-    "disbursements": 1864401.08,
-    "cash_on_hand": 608762.35,
-    "individual_unitemized": 77889.38,
-    "individual_itemized": 938539.06,
-    "pac": 868379.67,
+    "receipts": 2019133.17,
+    "disbursements": 2101524.55,
+    "cash_on_hand": 498196.37,
+    "individual_unitemized": 80632.72,
+    "individual_itemized": 996353.21,
+    "pac": 933379.67,
     "party": 0,
     "self_funding": 0,
-    "other": 7767.57,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 8767.57,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H0WA10034/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -3876,7 +3876,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00732826/",
     "checked": "2026-11-16"
    },
-   "funding_checked": "2026-11-16",
+   "funding_checked": "2026-12-07",
    "cycle": 2026
   },
   "H6WA02228": {
