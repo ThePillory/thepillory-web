@@ -3,8 +3,8 @@
  "year": 2026,
  "source": "Federal Election Commission: candidate filings, financial summaries, Schedule A receipts from committees, and Form 1 (campaign website)",
  "source_url": "https://www.fec.gov/data/candidates/?election_year=2026&state=ND&candidate_status=C",
- "list_built_on": "2026-12-05",
- "built_on": "2026-12-06",
+ "list_built_on": "2026-12-06",
+ "built_on": "2026-12-07",
  "senate_up": false,
  "candidates": {
   "H4ND00079": {
@@ -18,7 +18,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4ND00079/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-06",
+   "last_listed": "2026-12-07",
    "totals": {
     "cycle": 2026,
     "receipts": 25927.07,
@@ -61,7 +61,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4ND00061/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-06",
+   "last_listed": "2026-12-07",
    "totals": {
     "cycle": 2026,
     "receipts": 2107166.08,
@@ -280,26 +280,34 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6ND01049/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-06",
+   "last_listed": "2026-12-07",
    "totals": {
     "cycle": 2026,
-    "receipts": 370969,
-    "disbursements": 328860.24,
-    "cash_on_hand": 42108.76,
-    "individual_unitemized": 184085.87,
-    "individual_itemized": 175943,
-    "pac": 10025,
+    "receipts": 417908.1,
+    "disbursements": 389541.07,
+    "cash_on_hand": 28367.03,
+    "individual_unitemized": 204700.47,
+    "individual_itemized": 201467.5,
+    "pac": 10825,
     "party": 0,
     "self_funding": 15,
     "other": 900.13,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H6ND01049/?cycle=2026&election_full=false"
    },
    "organizations": {
-    "items": [],
-    "count": 0,
-    "total": 0,
+    "items": [
+     {
+      "committee_id": "C90022351",
+      "name": "IBEW PAC",
+      "total": 5000,
+      "count": 1,
+      "industry": "labor"
+     }
+    ],
+    "count": 1,
+    "total": 5000,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00935494&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -307,9 +315,9 @@
     "url": "https://hammerfornd.com/",
     "as_filed": "HAMMERFORND.COM",
     "source_url": "https://www.fec.gov/data/committee/C00935494/",
-    "checked": "2026-10-13"
+    "checked": "2026-12-07"
    },
-   "funding_checked": "2026-11-11",
+   "funding_checked": "2026-12-07",
    "cycle": 2026
   }
  }
