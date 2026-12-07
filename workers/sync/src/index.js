@@ -156,6 +156,10 @@ const ROUND_MS = 10 * 60 * 1000;
 const MAX_ROUNDS = 20; // safety cap on automatic continuation per run
 const MAX_ANALYSIS_ROUNDS = 10; // same, for the analysis step
 const STALE_MS = 20 * 60 * 1000; // a round that hasn't finished after this is treated as dead
+// A whole run (sync, analysis and summaries rounds) longer than this is finished, and the daily cron
+// replaces it: an analysis round cut off at the 15-minute limit again and again restarted from its safety
+// alarm with no cap, each time looking "already running", so no daily run started (Nov 30 to Dec 2, 2026).
+const RUN_MAX_MS = 6 * 60 * 60 * 1000;
 // Each round first sets an alarm this far ahead, past the 15-minute alarm limit: a round
 // that finishes replaces it, and a round that's killed (over the limit) is picked up by it,
 // so the rest of the run still happens (within MAX_ROUNDS / MAX_ANALYSIS_ROUNDS).
@@ -371,10 +375,15 @@ export class SyncRunner extends DurableObject {
       const since = Date.parse(state.round_started_at || state.started_at || 0);
       // restart=1 replaces a run in progress (e.g. after a deploy, so new code takes over).
       const restart = url.searchParams.get("restart") === "1";
-      if (state.running && Date.now() - since < STALE_MS && !restart) {
+      const tooOld = state.running && Date.now() - Date.parse(state.started_at || 0) >= RUN_MAX_MS;
+      if (state.running && Date.now() - since < STALE_MS && !restart && !tooOld) {
         return Response.json({ status: "already running", run_id: state.run_id, started_at: state.started_at, round: state.round });
       }
       const replaced = state.running ? state.run_id : null;
+      // Never silent: the run being replaced gets its own line, saying where it was.
+      if (replaced) {
+        await this.runLine(state, "error", `Run ${state.run_id}, started ${state.started_at}, was replaced by a ${trigger} run${restart ? " (restart)" : tooOld ? " after running more than 6 hours" : " (its last round had stopped)"}; it was in the ${state.phase || "sync"} phase, round ${state.phase === "analysis" ? state.analysis_round || 0 : state.phase === "summaries" ? state.summaries_round || 0 : state.round || 0}.`);
+      }
       const next = {
         running: true,
         run_id: crypto.randomUUID(),
@@ -442,6 +451,12 @@ export class SyncRunner extends DurableObject {
   async alarm() {
     const state = await this.getState();
     if (!state.running) return;
+    // A run that has gone on too long ends here, logged, whatever phase it's in.
+    if (Date.now() - Date.parse(state.started_at || 0) >= RUN_MAX_MS) {
+      state.outcome = `stopped after running more than 6 hours (in the ${state.phase || "sync"} phase)`;
+      await this.runLine(state, "error", `Run ${state.run_id}, started ${state.started_at}, ${state.outcome}; the next daily run starts fresh.`);
+      return this.finish(state);
+    }
     if (state.phase === "analysis") return this.analysisRound(state);
     if (state.phase === "summaries") return this.summariesRound(state);
     await this.noteCutOff(state, "sync");
@@ -502,6 +517,16 @@ export class SyncRunner extends DurableObject {
 
   async analysisRound(state) {
     await this.noteCutOff(state, "analysis");
+    // The cap counts rounds cut off at the limit too (each restarted from its safety alarm), not only finished ones.
+    if ((state.analysis_round || 0) >= MAX_ANALYSIS_ROUNDS) {
+      state.round_open = false;
+      state.analysis = { ...(state.analysis || {}), status: state.analysis && state.analysis.status ? state.analysis.status : "stopped", note: `stopped after ${MAX_ANALYSIS_ROUNDS} analysis rounds` };
+      await this.runLine(state, "partial", `Analysis stopped after ${MAX_ANALYSIS_ROUNDS} rounds; the next run continues it.`);
+      state.phase = "summaries";
+      await this.ctx.storage.put("state", state);
+      await this.ctx.storage.setAlarm(Date.now() + 1000);
+      return;
+    }
     state.analysis_round = (state.analysis_round || 0) + 1;
     noteInterrupted(state);
     state.round_started_at = new Date().toISOString();
