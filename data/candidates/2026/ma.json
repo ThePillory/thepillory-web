@@ -3,8 +3,8 @@
  "year": 2026,
  "source": "Federal Election Commission: candidate filings, financial summaries, Schedule A receipts from committees, and Form 1 (campaign website)",
  "source_url": "https://www.fec.gov/data/candidates/?election_year=2026&state=MA&candidate_status=C",
- "list_built_on": "2026-12-06",
- "built_on": "2026-12-07",
+ "list_built_on": "2026-12-08",
+ "built_on": "2026-12-08",
  "senate_up": true,
  "candidates": {
   "S8MA00268": {
@@ -18,7 +18,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/S8MA00268/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 239098.16,
@@ -61,7 +61,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/S6MA00270/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 80010,
@@ -104,7 +104,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/S6MA00262/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 16497.8,
@@ -147,7 +147,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/S6MA00304/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 1711279.8,
@@ -198,7 +198,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/S4MA00028/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 5985385.37,
@@ -417,7 +417,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/S6MA00296/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 6669667.62,
@@ -636,7 +636,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/S6MA00254/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 79354.35,
@@ -679,7 +679,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/S6MA00288/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 295712.96,
@@ -722,7 +722,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4MA01091/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 1592498.1,
@@ -765,24 +765,143 @@
    "fec_url": "https://www.fec.gov/data/candidate/H8MA02041/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
-    "receipts": 3112617.01,
-    "disbursements": 5095425.77,
-    "cash_on_hand": 1878102.25,
-    "individual_unitemized": 11280.15,
-    "individual_itemized": 698027,
-    "pac": 2091536,
+    "receipts": 3404690.11,
+    "disbursements": 5756100.22,
+    "cash_on_hand": 1509500.9,
+    "individual_unitemized": 13015.15,
+    "individual_itemized": 758602,
+    "pac": 2253536,
     "party": 0,
     "self_funding": 0,
-    "other": 311773.86,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 379536.96,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H8MA02041/?cycle=2026&election_full=false"
    },
    "organizations": {
     "items": [
+     {
+      "committee_id": "C00689091",
+      "name": "THE CARLYLE GROUP INC. PAC (AKA 'CARLYLE PAC')",
+      "total": 10000,
+      "count": 2,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00639138",
+      "name": "SAZERAC COMPANY, INC. PAC (SAZERACPAC)",
+      "total": 10000,
+      "count": 4,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00042002",
+      "name": "REYNOLDS AMERICAN INC. POLITICAL ACTION COMMITTEE; RAI PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "issue"
+     },
+     {
+      "committee_id": "C00113811",
+      "name": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION POLITICAL ACTION COMMITTEE (NECAPAC)",
+      "total": 10000,
+      "count": 3,
+      "industry": "construction"
+     },
+     {
+      "committee_id": "C00144766",
+      "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 2,
+      "industry": "retail"
+     },
+     {
+      "committee_id": "C00486217",
+      "name": "LPL FINANCIAL LLC POLITICAL ACTION COMMITTEE (LPL PAC)",
+      "total": 10000,
+      "count": 2,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00147975",
+      "name": "KIDSPAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00490474",
+      "name": "INSURED RETIREMENT INSTITUTE POLITICAL ACTION COMMITTEE (IRI PAC)",
+      "total": 10000,
+      "count": 2,
+      "industry": "issue"
+     },
+     {
+      "committee_id": "C00022343",
+      "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURP",
+      "total": 10000,
+      "count": 2,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00024869",
+      "name": "GENERAL ELECTRIC COMPANY AEROSPACE EMPLOYEE POLITICAL ACTION COMMITTEE (GE AEROSPACE PAC)",
+      "total": 10000,
+      "count": 2,
+      "industry": "energy"
+     },
+     {
+      "committee_id": "C00559302",
+      "name": "FS PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00477653",
+      "name": "COX ENTERPRISES PAC (COXPAC) INC",
+      "total": 10000,
+      "count": 3,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00540518",
+      "name": "CAPITAL GROUP COMPANIES INC POLITICAL ACTION COMMITTEE; THE",
+      "total": 10000,
+      "count": 2,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00129932",
+      "name": "AMERICAN RESORT DEVELOPMENT ASSOCIATION POLITICAL ACTION COMMITTEE (ARDA-PAC)",
+      "total": 10000,
+      "count": 2,
+      "industry": "issue"
+     },
+     {
+      "committee_id": "C00000422",
+      "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 2,
+      "industry": "health"
+     },
+     {
+      "committee_id": "C00343459",
+      "name": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "health"
+     },
+     {
+      "committee_id": "C00007880",
+      "name": "AMERICA'S CREDIT UNIONS PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "labor"
+     },
      {
       "committee_id": "C00284885",
       "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
@@ -838,129 +957,10 @@
       "total": 10000,
       "count": 3,
       "industry": "finance"
-     },
-     {
-      "committee_id": "C00430256",
-      "name": "MOLINA HEALTHCARE, INC. PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "health"
-     },
-     {
-      "committee_id": "C00007922",
-      "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
-      "total": 10000,
-      "count": 3,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00215046",
-      "name": "FMR LLC POLITICAL ACTION COMMITTEE STATE FEDERAL (FIDELITY PAC)",
-      "total": 10000,
-      "count": 4,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00097568",
-      "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 3,
-      "industry": "defense"
-     },
-     {
-      "committee_id": "C00104802",
-      "name": "DELTA AIR LINES PAC",
-      "total": 10000,
-      "count": 3,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00406801",
-      "name": "AVANGRID POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 2,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00040279",
-      "name": "ABBOTT LABORATORIES EMPLOYEE POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 2,
-      "industry": "pharma"
-     },
-     {
-      "committee_id": "C00333104",
-      "name": "THE AMERICAN SOCIETY OF PENSION PROFESSIONALS AND ACTUARIES POLITICAL ACTION COMMITTEE (ASPPA-NAPA PAC) A/K/A AMERICAN RETIREMENT ASSOCIATION POLITICAL ACTION COMMITTEE (ARA PAC)",
-      "total": 10000,
-      "count": 2,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00007542",
-      "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL A",
-      "total": 10000,
-      "count": 2,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00010868",
-      "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
-      "total": 10000,
-      "count": 2,
-      "industry": "construction"
-     },
-     {
-      "committee_id": "C00817585",
-      "name": "WESTERN ALLIANCE BANCORPORATION POLITICAL ACTION COMMITTEE (WABPAC)",
-      "total": 10000,
-      "count": 2,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00374066",
-      "name": "SMITH & NEPHEW, INC. PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00303339",
-      "name": "NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENT TRUSTS, INC. POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 3,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00005249",
-      "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS POLITICAL ACTION COMM",
-      "total": 10000,
-      "count": 2,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00104299",
-      "name": "JPMORGAN CHASE & CO. FEDERAL POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 3,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00271007",
-      "name": "HUMANA INC. POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 2,
-      "industry": "health"
-     },
-     {
-      "committee_id": "C00103903",
-      "name": "HDR, INC. PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
      }
     ],
-    "count": 357,
-    "total": 1557500,
+    "count": 379,
+    "total": 1821036,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00226522&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -970,7 +970,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00226522/",
     "checked": "2026-11-23"
    },
-   "funding_checked": "2026-11-23",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "H6MA01120": {
@@ -984,7 +984,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MA01120/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 391790.76,
@@ -1027,7 +1027,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4MA03022/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 1107274.39,
@@ -1246,7 +1246,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MA03100/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 9257.88,
@@ -1289,20 +1289,20 @@
    "fec_url": "https://www.fec.gov/data/candidate/H8MA03106/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
-    "receipts": 1878706.73,
-    "disbursements": 1542590.81,
-    "cash_on_hand": 1791267.16,
+    "receipts": 1995206.93,
+    "disbursements": 1601384.74,
+    "cash_on_hand": 1848973.43,
     "individual_unitemized": 0,
-    "individual_itemized": 862549.84,
-    "pac": 991250,
+    "individual_itemized": 907050.04,
+    "pac": 1063250,
     "party": 0,
     "self_funding": 0,
     "other": 24906.89,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H8MA03106/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -1494,7 +1494,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00655647/",
     "checked": "2026-11-23"
    },
-   "funding_checked": "2026-11-23",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "H0MA04192": {
@@ -1508,20 +1508,20 @@
    "fec_url": "https://www.fec.gov/data/candidate/H0MA04192/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
-    "receipts": 3935406.36,
-    "disbursements": 1441803.79,
-    "cash_on_hand": 7476829.34,
-    "individual_unitemized": 35685.86,
-    "individual_itemized": 2379208.91,
-    "pac": 897250,
+    "receipts": 4138930.14,
+    "disbursements": 1491520.63,
+    "cash_on_hand": 7630636.28,
+    "individual_unitemized": 36520.86,
+    "individual_itemized": 2429177.91,
+    "pac": 965250,
     "party": 2000,
     "self_funding": 0,
-    "other": 621261.59,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 705981.37,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H0MA04192/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -1713,7 +1713,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00721449/",
     "checked": "2026-11-30"
    },
-   "funding_checked": "2026-11-30",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "H6MA04124": {
@@ -1727,7 +1727,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MA04124/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 25009.75,
@@ -1770,7 +1770,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MA04132/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 82142.86,
@@ -1813,7 +1813,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MA04140/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 26619.26,
@@ -1856,7 +1856,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4MA05084/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 5026057.81,
@@ -2075,7 +2075,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MA05105/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 120804.49,
@@ -2118,7 +2118,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MA05071/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 44561.96,
@@ -2161,7 +2161,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MA06145/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 389868.25,
@@ -2204,7 +2204,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MA06152/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 5197587.15,
@@ -2262,7 +2262,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H0MA06098/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 371507.37,
@@ -2327,7 +2327,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00923805/",
     "checked": "2026-11-30"
    },
-   "funding_checked": "2026-11-30",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "H6MA06178": {
@@ -2341,7 +2341,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MA06178/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 358164.02,
@@ -2392,7 +2392,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MA06202/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 657042.79,
@@ -2457,20 +2457,20 @@
    "fec_url": "https://www.fec.gov/data/candidate/H8MA03072/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
-    "receipts": 5383420.65,
-    "disbursements": 4302769.83,
-    "cash_on_hand": 1081990.54,
-    "individual_unitemized": 260761.03,
-    "individual_itemized": 4603737.27,
-    "pac": 179600,
-    "party": 300,
+    "receipts": 5709601.23,
+    "disbursements": 4428160.37,
+    "cash_on_hand": 1282780.58,
+    "individual_unitemized": 276092.14,
+    "individual_itemized": 4737079.15,
+    "pac": 252350,
+    "party": 1350,
     "self_funding": 260317.97999999998,
-    "other": 78704.37,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 182411.96,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H8MA03072/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -2662,7 +2662,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00654509/",
     "checked": "2026-11-23"
    },
-   "funding_checked": "2026-11-23",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "H6MA06186": {
@@ -2676,7 +2676,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MA06186/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 383828.31,
@@ -2734,7 +2734,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MA06160/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 1079060.07,
@@ -2869,20 +2869,20 @@
    "fec_url": "https://www.fec.gov/data/candidate/H8MA07032/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
-    "receipts": 1319248.35,
-    "disbursements": 1350993.94,
-    "cash_on_hand": 86475.82,
-    "individual_unitemized": 355172,
-    "individual_itemized": 733854.28,
-    "pac": 93254.96,
+    "receipts": 1588946.84,
+    "disbursements": 1461402.02,
+    "cash_on_hand": 245766.23,
+    "individual_unitemized": 576722.44,
+    "individual_itemized": 766002.33,
+    "pac": 109254.96,
     "party": 0,
     "self_funding": 0,
     "other": 136967.11,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H8MA07032/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -3074,7 +3074,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00667741/",
     "checked": "2026-11-23"
    },
-   "funding_checked": "2026-11-23",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "H2MA09072": {
@@ -3088,7 +3088,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H2MA09072/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 1060202.73,
@@ -3307,7 +3307,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MA08307/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 1503557.38,
@@ -3393,24 +3393,38 @@
    "fec_url": "https://www.fec.gov/data/candidate/H0MA10082/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
-    "receipts": 553689.68,
-    "disbursements": 758937.14,
-    "cash_on_hand": 460620.04,
-    "individual_unitemized": 54699.67,
-    "individual_itemized": 253240.01,
-    "pac": 245750,
+    "receipts": 589375.68,
+    "disbursements": 803005.89,
+    "cash_on_hand": 452237.29,
+    "individual_unitemized": 57670.67,
+    "individual_itemized": 262855.01,
+    "pac": 268850,
     "party": 0,
     "self_funding": 0,
     "other": 0,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H0MA10082/?cycle=2026&election_full=false"
    },
    "organizations": {
     "items": [
+     {
+      "committee_id": "C00114702",
+      "name": "OCEAN SPRAY CRANBERRIES, INC.  POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 2,
+      "industry": "issue"
+     },
+     {
+      "committee_id": "C00110338",
+      "name": "AMERICAN CRYSTAL SUGAR",
+      "total": 10000,
+      "count": 2,
+      "industry": "agriculture"
+     },
      {
       "committee_id": "C00007922",
       "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
@@ -3440,6 +3454,13 @@
       "industry": "leadership"
      },
      {
+      "committee_id": "C00303024",
+      "name": "LOCKHEED MARTIN EPAC",
+      "total": 7000,
+      "count": 4,
+      "industry": "defense"
+     },
+     {
       "committee_id": "C00001636",
       "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS TRANSPORTAT",
       "total": 6000,
@@ -3452,6 +3473,20 @@
       "total": 6000,
       "count": 3,
       "industry": "labor"
+     },
+     {
+      "committee_id": "C00003590",
+      "name": "UNITED STEEL WORKERS POLITICAL ACTION FUND",
+      "total": 5000,
+      "count": 1,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00126763",
+      "name": "NATIONAL ASSOCIATION OF CONVENIENCE STORESNACS PAC",
+      "total": 5000,
+      "count": 1,
+      "industry": "other"
      },
      {
       "committee_id": "C00002469",
@@ -3489,6 +3524,20 @@
       "industry": "real_estate"
      },
      {
+      "committee_id": "C00144766",
+      "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "total": 5000,
+      "count": 2,
+      "industry": "retail"
+     },
+     {
+      "committee_id": "C00024521",
+      "name": "AAJ PAC",
+      "total": 5000,
+      "count": 2,
+      "industry": "other"
+     },
+     {
       "committee_id": "C00027359",
       "name": "IRONWORKERS PAL MULTI CANDIDATE COMMITTEE",
       "total": 5000,
@@ -3517,11 +3566,11 @@
       "industry": "leadership"
      },
      {
-      "committee_id": "C00303024",
-      "name": "LOCKHEED MARTIN EPAC",
-      "total": 3500,
-      "count": 2,
-      "industry": "defense"
+      "committee_id": "C00040998",
+      "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "total": 3000,
+      "count": 1,
+      "industry": "transportation"
      },
      {
       "committee_id": "C00024869",
@@ -3531,64 +3580,15 @@
       "industry": "energy"
      },
      {
-      "committee_id": "C00144766",
-      "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
-      "total": 2500,
-      "count": 1,
-      "industry": "retail"
-     },
-     {
-      "committee_id": "C00034157",
-      "name": "AFLAC INCORPORATED PAC",
+      "committee_id": "C00097865",
+      "name": "NATSO INC. NATSO PAC",
       "total": 2500,
       "count": 1,
       "industry": "other"
-     },
-     {
-      "committee_id": "C00024521",
-      "name": "AAJ PAC",
-      "total": 2500,
-      "count": 1,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00441733",
-      "name": "TAKEDA PHARMACEUTICALS AMERICA INC. POLITICAL ACTION COMMITTEE",
-      "total": 2500,
-      "count": 1,
-      "industry": "pharma"
-     },
-     {
-      "committee_id": "C00383950",
-      "name": "NATIONAL ELEVATOR CONSTRUCTORS PAC/ INTN'L  UNION OF ELEVATOR CONSTRUCTORS (NEC PAC)",
-      "total": 2500,
-      "count": 1,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00003632",
-      "name": "BRICKLAYERS & ALLIED CRAFTWORKERS PAC QUALIFIED AC",
-      "total": 2500,
-      "count": 1,
-      "industry": "labor"
-     },
-     {
-      "committee_id": "C00001198",
-      "name": "AMERICAN HOTEL AND LODGING ASSOCIATION POLITICAL ACTION COMMITTEE ('HOTELPAC')",
-      "total": 2500,
-      "count": 1,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00193631",
-      "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
-      "total": 2500,
-      "count": 1,
-      "industry": "finance"
      }
     ],
-    "count": 54,
-    "total": 169500,
+    "count": 68,
+    "total": 229500,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00479063&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -3598,7 +3598,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00479063/",
     "checked": "2026-11-30"
    },
-   "funding_checked": "2026-11-30",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "H6MA09206": {
@@ -3612,7 +3612,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MA09206/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 227582.54,
@@ -3655,7 +3655,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MA09214/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 44588.65,

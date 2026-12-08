@@ -3,8 +3,8 @@
  "year": 2026,
  "source": "Federal Election Commission: candidate filings, financial summaries, Schedule A receipts from committees, and Form 1 (campaign website)",
  "source_url": "https://www.fec.gov/data/candidates/?election_year=2026&state=MO&candidate_status=C",
- "list_built_on": "2026-12-06",
- "built_on": "2026-12-07",
+ "list_built_on": "2026-12-08",
+ "built_on": "2026-12-08",
  "senate_up": false,
  "candidates": {
   "H4MO01134": {
@@ -18,7 +18,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4MO01134/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 4024636.06,
@@ -237,7 +237,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H8MO01143/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 1515883.41,
@@ -255,6 +255,13 @@
    },
    "organizations": {
     "items": [
+     {
+      "committee_id": "C00004036",
+      "name": "SEIU COPE",
+      "total": 5000,
+      "count": 1,
+      "industry": "labor"
+     },
      {
       "committee_id": "C00396556",
       "name": "MUSLIM COMMUNITY ADVOCATES FOR RIGHTS & EMPOWERMENT",
@@ -286,13 +293,48 @@
      {
       "committee_id": "C00747691",
       "name": "JVP ACTION PAC",
-      "total": 441.26,
+      "total": 3591.21,
+      "count": 2,
+      "industry": "other"
+     },
+     {
+      "committee_id": "C00691790",
+      "name": "THE SIX PAC",
+      "total": 2500,
       "count": 1,
       "industry": "other"
+     },
+     {
+      "committee_id": "C00863712",
+      "name": "ROOTED & READY PAC",
+      "total": 2000,
+      "count": 1,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00791780",
+      "name": "SUMMER LEE FOR CONGRESS",
+      "total": 2000,
+      "count": 1,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00566067",
+      "name": "HIGHER HEIGHTS FOR AMERICA PAC",
+      "total": 1500,
+      "count": 1,
+      "industry": "issue"
+     },
+     {
+      "committee_id": "C00793380",
+      "name": "BRIGHTER FUTURE PAC",
+      "total": 1000,
+      "count": 1,
+      "industry": "issue"
      }
     ],
-    "count": 5,
-    "total": 20441.26,
+    "count": 11,
+    "total": 37591.21,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00922153&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -302,7 +344,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00922153/",
     "checked": "2026-11-30"
    },
-   "funding_checked": "2026-11-30",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "H6MO02327": {
@@ -316,7 +358,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO02327/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 5454,
@@ -359,7 +401,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO02335/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 120290.23,
@@ -402,7 +444,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4MO02090/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 16948,
@@ -445,7 +487,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO02350/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 168080.84,
@@ -488,7 +530,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO02368/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 366528.9,
@@ -531,7 +573,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H2MO02102/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 4189876.26,
@@ -750,7 +792,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO02343/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 2587301.28,
@@ -969,7 +1011,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO03390/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 20121.72,
@@ -1012,7 +1054,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO03416/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 10094.79,
@@ -1055,7 +1097,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H2MO03167/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 86553.55,
@@ -1113,20 +1155,20 @@
    "fec_url": "https://www.fec.gov/data/candidate/H8MO09146/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
-    "receipts": 1146488.94,
-    "disbursements": 771105.16,
-    "cash_on_hand": 525827.92,
-    "individual_unitemized": 85508.83,
-    "individual_itemized": 466947.98,
-    "pac": 518480,
+    "receipts": 1207347.16,
+    "disbursements": 790723.95,
+    "cash_on_hand": 567067.35,
+    "individual_unitemized": 87471.3,
+    "individual_itemized": 472393.73,
+    "pac": 571930,
     "party": 0,
     "self_funding": 0,
     "other": 75552.13,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H8MO09146/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -1318,7 +1360,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00870238/",
     "checked": "2026-11-30"
    },
-   "funding_checked": "2026-11-30",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "H4MO03221": {
@@ -1332,7 +1374,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4MO03221/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 1146488.94,
@@ -1551,7 +1593,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H2MO04207/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 1592030.96,
@@ -1770,7 +1812,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4MO04187/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 15506.32,
@@ -1813,7 +1855,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO05247/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 259102.6,
@@ -1864,7 +1906,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO05254/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 41656.63,
@@ -1907,7 +1949,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO04257/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 25150,
@@ -1950,7 +1992,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H2MO04199/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 457467.1,
@@ -2169,7 +2211,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO05312/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 1171086.59,
@@ -2262,7 +2304,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4MO05234/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 1766864.4,
@@ -2481,7 +2523,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO05270/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 324995.23,
@@ -2524,7 +2566,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO05304/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 8423.33,
@@ -2567,7 +2609,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4MO05366/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 234435,
@@ -2610,7 +2652,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO06252/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 24599.82,
@@ -2653,7 +2695,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO06278/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 53395.72,
@@ -2696,7 +2738,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO06302/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 7351,
@@ -2739,7 +2781,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO06344/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 50544.24,
@@ -2782,7 +2824,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO06328/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 170507.3,
@@ -2825,7 +2867,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO06260/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 174275.87,
@@ -2868,7 +2910,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO06310/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 1159605.38,
@@ -3087,7 +3129,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO06294/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 722158.1,
@@ -3194,7 +3236,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H2MO07143/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 1779902.19,
@@ -3413,7 +3455,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4MO07156/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 75584.85,
@@ -3471,7 +3513,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO07318/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 27943.36,
@@ -3514,7 +3556,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO08191/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 92577.82,
@@ -3572,7 +3614,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO08217/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 128719.69,
@@ -3615,7 +3657,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6MO08183/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 30869.86,
@@ -3673,7 +3715,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4MO08162/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-07",
+   "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
     "receipts": 6299171.08,
