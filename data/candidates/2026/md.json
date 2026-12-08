@@ -624,23 +624,31 @@
    "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
-    "receipts": 29269.45,
-    "disbursements": 24370.88,
-    "cash_on_hand": 4898.57,
-    "individual_unitemized": 4084.08,
-    "individual_itemized": 22585.37,
+    "receipts": 35580.47,
+    "disbursements": 35189.17,
+    "cash_on_hand": 391.3,
+    "individual_unitemized": 4321.55,
+    "individual_itemized": 26158.92,
     "pac": 1000,
     "party": 0,
-    "self_funding": 1600,
+    "self_funding": 4100,
     "other": 0,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H2MD06138/?cycle=2026&election_full=false"
    },
    "organizations": {
-    "items": [],
-    "count": 0,
-    "total": 0,
+    "items": [
+     {
+      "committee_id": "C00722025",
+      "name": "SEAL PAC USA",
+      "total": 1000,
+      "count": 1,
+      "industry": "other"
+     }
+    ],
+    "count": 1,
+    "total": 1000,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00940718&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -650,7 +658,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00940718/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "H4MD03156": {
@@ -980,17 +988,17 @@
    "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
-    "receipts": 886967.08,
-    "disbursements": 698789.04,
-    "cash_on_hand": 493566.36,
-    "individual_unitemized": 76134.21,
-    "individual_itemized": 339321,
-    "pac": 471250,
+    "receipts": 945467.31,
+    "disbursements": 756807.35,
+    "cash_on_hand": 494048.28,
+    "individual_unitemized": 83017.44,
+    "individual_itemized": 355438,
+    "pac": 506750,
     "party": 0,
     "self_funding": 0,
     "other": 261.87,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H2MD04232/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -1182,7 +1190,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00792283/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "H6MD04332": {
@@ -2601,7 +2609,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00900282/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "H6MD06303": {
@@ -2730,7 +2738,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00784249/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "H6MD08549": {

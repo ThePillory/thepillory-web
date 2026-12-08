@@ -607,7 +607,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00805721/",
     "checked": "2026-11-30"
    },
-   "funding_checked": "2026-11-30",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "S8GA00180": {
@@ -1651,17 +1651,17 @@
    "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
-    "receipts": 1362149.48,
-    "disbursements": 1113485.33,
-    "cash_on_hand": 431525.13,
-    "individual_unitemized": 25210.69,
-    "individual_itemized": 444876.97,
-    "pac": 878500.01,
+    "receipts": 1549601.42,
+    "disbursements": 1377441.27,
+    "cash_on_hand": 355021.13,
+    "individual_unitemized": 34757.63,
+    "individual_itemized": 548281.97,
+    "pac": 953000.01,
     "party": 0,
     "self_funding": 0,
     "other": 13561.81,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H2GA02031/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -1678,6 +1678,48 @@
       "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION PAC (NCBA-PAC)",
       "total": 10000,
       "count": 2,
+      "industry": "agriculture"
+     },
+     {
+      "committee_id": "C00214981",
+      "name": "TEXAS FARM BUREAU AGFUND",
+      "total": 10000,
+      "count": 2,
+      "industry": "agriculture"
+     },
+     {
+      "committee_id": "C00030718",
+      "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 4,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00023580",
+      "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF USA POL. FUND (LETTER CARRIER POLITICAL FUND)",
+      "total": 10000,
+      "count": 2,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00029504",
+      "name": "INTERNATIONAL UNION OF OPERATING ENGINEERS ENGINEERS POLITICAL EDUCATION COMMITTEE",
+      "total": 10000,
+      "count": 3,
+      "industry": "labor"
+     },
+     {
+      "committee_id": "C00001388",
+      "name": "DAIRY FARMERS OF AMERICA, INC. PAC; AKA DFA-PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "agriculture"
+     },
+     {
+      "committee_id": "C00110338",
+      "name": "AMERICAN CRYSTAL SUGAR COMPANY PAC",
+      "total": 10000,
+      "count": 3,
       "industry": "agriculture"
      },
      {
@@ -1798,52 +1840,10 @@
       "total": 10000,
       "count": 2,
       "industry": "labor"
-     },
-     {
-      "committee_id": "C00104802",
-      "name": "DELTA AIR LINES PAC",
-      "total": 10000,
-      "count": 4,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00007948",
-      "name": "WEYERHAEUSER PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00089136",
-      "name": "ALTRIA GROUP, INC. PAC",
-      "total": 10000,
-      "count": 3,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00202184",
-      "name": "WATERPAC - NATIONAL RURAL WATER ASSOCIATION POLITICAL COMMITTEE",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00469080",
-      "name": "NATIONAL ALLIANCE OF FOREST OWNERS PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "agriculture"
-     },
-     {
-      "committee_id": "C00503680",
-      "name": "CROP INSURANCE PROFESSIONALS ASSOCIATION PAC-CIPA PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "finance"
      }
     ],
-    "count": 187,
-    "total": 738750.01,
+    "count": 210,
+    "total": 860250.01,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00266940&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -1853,7 +1853,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00266940/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "H6GA01182": {
@@ -5781,17 +5781,17 @@
    "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
-    "receipts": 1265488.08,
-    "disbursements": 975580.08,
-    "cash_on_hand": 1464864.66,
-    "individual_unitemized": 34930,
-    "individual_itemized": 590892,
-    "pac": 637850,
+    "receipts": 1365356.23,
+    "disbursements": 1125681.71,
+    "cash_on_hand": 1414631.18,
+    "individual_unitemized": 35633.94,
+    "individual_itemized": 645952,
+    "pac": 681850,
     "party": 0,
     "self_funding": 0,
-    "other": 1816.08,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 1920.29,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H2GA12121/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -5983,7 +5983,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00504019/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "H6GA12049": {
@@ -6681,7 +6681,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00904276/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "H6GA13054": {
@@ -7037,7 +7037,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00369801/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "H6GA13153": {
@@ -7424,7 +7424,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00929992/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "H4GA07283": {
@@ -7510,7 +7510,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00932079/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "H0GA14030": {

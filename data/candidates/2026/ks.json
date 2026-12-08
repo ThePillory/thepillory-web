@@ -369,17 +369,17 @@
    "last_listed": "2026-12-08",
    "totals": {
     "cycle": 2026,
-    "receipts": 5350063.53,
-    "disbursements": 6245275.71,
-    "cash_on_hand": 809806.46,
-    "individual_unitemized": 219536.4,
-    "individual_itemized": 2294617.57,
-    "pac": 1895775,
+    "receipts": 5879599,
+    "disbursements": 7302312.84,
+    "cash_on_hand": 282304.8,
+    "individual_unitemized": 264131.88,
+    "individual_itemized": 2604756.8,
+    "pac": 2032775,
     "party": 62000,
     "self_funding": 0,
-    "other": 878134.56,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 915935.32,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/S0KS00315/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -397,6 +397,76 @@
       "total": 10000,
       "count": 1,
       "industry": "finance"
+     },
+     {
+      "committee_id": "C00497842",
+      "name": "STRATEGY PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00030718",
+      "name": "REALTORS POLITICAL ACTION COMMITTEE - RPAC",
+      "total": 10000,
+      "count": 3,
+      "industry": "real_estate"
+     },
+     {
+      "committee_id": "C00140061",
+      "name": "NATIONAL EMERGENCY MEDICINE POLITICAL ACTION COMMITTEE / AME",
+      "total": 10000,
+      "count": 3,
+      "industry": "health"
+     },
+     {
+      "committee_id": "C00376343",
+      "name": "NATIONAL CORN GROWERS ASSOCIATION PAC (CORNPAC)",
+      "total": 10000,
+      "count": 3,
+      "industry": "agriculture"
+     },
+     {
+      "committee_id": "C00566851",
+      "name": "JOBS OPPORTUNITY AND NEW IDEAS PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "leadership"
+     },
+     {
+      "committee_id": "C00490474",
+      "name": "INSURED RETIREMENT INSTITUTE POLITICAL ACTION COMMITTEE (IRI",
+      "total": 10000,
+      "count": 3,
+      "industry": "issue"
+     },
+     {
+      "committee_id": "C00479246",
+      "name": "BLACKROCK FUNDS SERVICES GROUP LLC POLITICAL ACTION COMMITTE",
+      "total": 10000,
+      "count": 3,
+      "industry": "finance"
+     },
+     {
+      "committee_id": "C00000422",
+      "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+      "total": 10000,
+      "count": 3,
+      "industry": "health"
+     },
+     {
+      "committee_id": "C00797670",
+      "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION CO",
+      "total": 10000,
+      "count": 2,
+      "industry": "legal"
+     },
+     {
+      "committee_id": "C00165159",
+      "name": "REPUBLICAN MAINSTREET PARTNERSHIP PAC",
+      "total": 10000,
+      "count": 2,
+      "industry": "other"
      },
      {
       "committee_id": "C00246736",
@@ -488,80 +558,10 @@
       "total": 10000,
       "count": 2,
       "industry": "labor"
-     },
-     {
-      "committee_id": "C00448696",
-      "name": "SENATE CONSERVATIVES FUND",
-      "total": 10000,
-      "count": 2,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00343459",
-      "name": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION PAC",
-      "total": 10000,
-      "count": 3,
-      "industry": "health"
-     },
-     {
-      "committee_id": "C00064766",
-      "name": "UNITED PARCEL SERVICE INC. PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "other"
-     },
-     {
-      "committee_id": "C00004812",
-      "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MOR",
-      "total": 10000,
-      "count": 2,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00227744",
-      "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
-      "total": 10000,
-      "count": 2,
-      "industry": "finance"
-     },
-     {
-      "committee_id": "C00340943",
-      "name": "DAVITA INC. POLITICAL ACTION COMMITTEE (DAPAC)",
-      "total": 10000,
-      "count": 4,
-      "industry": "issue"
-     },
-     {
-      "committee_id": "C00035006",
-      "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPO",
-      "total": 10000,
-      "count": 3,
-      "industry": "energy"
-     },
-     {
-      "committee_id": "C00351197",
-      "name": "AMERICAN SOCIETY OF INTERVENTIONAL PAIN PHYSICIAN PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "health"
-     },
-     {
-      "committee_id": "C00147173",
-      "name": "WINE AND SPIRITS WHOLESALERS OF AMERICA INC. POLITICAL ACTI",
-      "total": 10000,
-      "count": 2,
-      "industry": "agriculture"
-     },
-     {
-      "committee_id": "C00495887",
-      "name": "TOMORROW IS MEANINGFUL PAC",
-      "total": 10000,
-      "count": 2,
-      "industry": "leadership"
      }
     ],
-    "count": 352,
-    "total": 1493250,
+    "count": 406,
+    "total": 1772925,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00576173&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -571,7 +571,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00576173/",
     "checked": "2026-11-30"
    },
-   "funding_checked": "2026-11-30",
+   "funding_checked": "2026-12-08",
    "cycle": 2026
   },
   "S6KS00270": {
