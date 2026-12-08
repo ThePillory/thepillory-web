@@ -388,6 +388,21 @@
   },
   {
    "dockets": [
+    "25-1236"
+   ],
+   "name": "ABRAMS V. UNITED STATES",
+   "lower_court": "USCA-3",
+   "granted": "12/4/26",
+   "argument_date": "",
+   "docket_url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-1236.html",
+   "decided": false,
+   "qp_url": "https://www.supremecourt.gov/qp/25-01236qp.pdf",
+   "question_presented": [
+    "Whether a defendant's general motion for judgment of acquittal under Federal Rule of Criminal Procedure 29 preserves de novo appellate review of the sufficiency of the evidence, or whether the defendant must independently articulate each specific deficiency in the government's evidence to avoid plain-error review."
+   ]
+  },
+  {
+   "dockets": [
     "25-1311"
    ],
    "name": "APPLE INC. V. EPIC GAMES, INC.",
@@ -617,5 +632,5 @@
    ]
   }
  ],
- "built_on": "2026-12-06"
+ "built_on": "2026-12-08"
 }
