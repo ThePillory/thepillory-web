@@ -2,7 +2,7 @@
  "_readme": "Committees formed for each of California's November 3, 2026 statewide propositions, their money, and independent spending on each, from the Cal-Access export. Built by tools/build_measure_money.py; never edit by hand.",
  "source": "https://campaignfinance.cdn.sos.ca.gov/dbwebexport.zip",
  "election": "2026-11-03",
- "generated": "2026-12-01",
+ "generated": "2026-12-08",
  "numbers_from": "2026-06-25",
  "measures": {
   "1": {
@@ -1444,13 +1444,13 @@
       }
      ],
      "raised": 11989.52,
-     "spent": 7482.11,
+     "spent": 9482.11,
      "cash_end": 5055.01,
      "statements": 2,
      "through": "2026-10-17",
-     "filed": "2026-10-20",
+     "filed": "2026-11-18",
      "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1495405",
-     "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215429&amendid=0",
+     "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215429&amendid=1",
      "individuals": {
       "total": 8491.88,
       "count": 4
@@ -1841,14 +1841,14 @@
        "side": "oppose"
       }
      ],
-     "raised": 4797586.31,
-     "spent": 3409009.56,
+     "raised": 4798526.51,
+     "spent": 3410024.76,
      "cash_end": 1676718.65,
      "statements": 4,
      "through": "2026-10-17",
-     "filed": "2026-11-03",
+     "filed": "2026-12-04",
      "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1489007",
-     "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215625&amendid=2",
+     "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215625&amendid=3",
      "individuals": {
       "total": 3743250.0,
       "count": 23
@@ -2323,14 +2323,14 @@
        "side": "oppose"
       }
      ],
-     "raised": 118761465.29,
-     "spent": 114500637.19,
+     "raised": 118758547.36,
+     "spent": 114497719.26,
      "cash_end": 4757338.29,
      "statements": 3,
      "through": "2026-10-17",
-     "filed": "2026-11-02",
+     "filed": "2026-11-25",
      "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1492108",
-     "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=1",
+     "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=2",
      "individuals": {
       "total": 0.0,
       "count": 0
@@ -2341,7 +2341,7 @@
        "kind": "committee",
        "total": 118500000.0,
        "count": 10,
-       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=1"
+       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=2"
       },
       {
        "name": "CALIFORNIA MEDICAL ASSOCIATION",
@@ -4797,7 +4797,7 @@
       }
      ],
      "total": 100000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215625&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215625&amendid=3"
     },
     {
      "committee": "Yes On Prop 1 Californians for Homes, Jobs and Affordability 2026, Sponsored by Affordable Housing Organizations",
@@ -5283,7 +5283,7 @@
       }
      ],
      "total": 118500000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=1"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=2"
     },
     {
      "committee": "Yes On Prop 1 Californians for Homes, Jobs and Affordability 2026, Sponsored by Affordable Housing Organizations",
@@ -9115,7 +9115,7 @@
       }
      ],
      "total": 350000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215625&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215625&amendid=3"
     }
    ],
    "spent": []
@@ -9133,7 +9133,7 @@
       }
      ],
      "total": 130000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215625&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215625&amendid=3"
     },
     {
      "committee": "Yes on 4, Californians for Fair Elections, sponsored by Government Reform Advocates",
@@ -9187,7 +9187,7 @@
       }
      ],
      "total": 100000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215625&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215625&amendid=3"
     },
     {
      "committee": "Yes on 4, Californians for Fair Elections, sponsored by Government Reform Advocates",
@@ -9217,7 +9217,7 @@
       }
      ],
      "total": 4900.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215625&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215625&amendid=3"
     },
     {
      "committee": "No on 39 - Block Election Rigging sponsored by nurses, teachers, and nonprofit labor and community health clinic organizations",
@@ -9247,7 +9247,7 @@
       }
      ],
      "total": 2500.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215625&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215625&amendid=3"
     }
    ],
    "spent": []
@@ -9585,7 +9585,7 @@
       }
      ],
      "total": 100000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=1"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=2"
     }
    ],
    "spent": []
@@ -9603,7 +9603,7 @@
       }
      ],
      "total": 100000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=1"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=2"
     }
    ],
    "spent": []
@@ -9621,7 +9621,7 @@
       }
      ],
      "total": 21279.44,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=1"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=2"
     }
    ],
    "spent": []
