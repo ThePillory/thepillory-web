@@ -721,17 +721,17 @@
    "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
-    "receipts": 2630792.87,
-    "disbursements": 2513060.55,
-    "cash_on_hand": 117732.32,
-    "individual_unitemized": 544239.64,
-    "individual_itemized": 1820153.7,
-    "pac": 201150,
-    "party": 0,
+    "receipts": 3031789.37,
+    "disbursements": 2898522.22,
+    "cash_on_hand": 133267.15,
+    "individual_unitemized": 645329.39,
+    "individual_itemized": 2024299.43,
+    "pac": 272400,
+    "party": 5000,
     "self_funding": 0,
-    "other": 65249.53,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 84760.55,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H6AK01092/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -923,7 +923,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00935437/",
     "checked": "2026-12-04"
    },
-   "funding_checked": "2026-12-04",
+   "funding_checked": "2026-12-09",
    "cycle": 2026
   },
   "H2AK01158": {
@@ -1006,7 +1006,7 @@
    "totals": null,
    "organizations": null,
    "website": null,
-   "funding_checked": "2026-12-04",
+   "funding_checked": "2026-12-09",
    "cycle": 2026
   }
  }

@@ -827,7 +827,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00838938/",
     "checked": "2026-12-04"
    },
-   "funding_checked": "2026-12-04",
+   "funding_checked": "2026-12-09",
    "cycle": 2026
   },
   "H6OK01276": {
@@ -1872,17 +1872,17 @@
    "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
-    "receipts": 1055084.93,
-    "disbursements": 1102896.54,
-    "cash_on_hand": 570473.65,
-    "individual_unitemized": 4358.12,
-    "individual_itemized": 228254.64,
-    "pac": 809480.71,
+    "receipts": 1090134.63,
+    "disbursements": 1173859.79,
+    "cash_on_hand": 534560.1,
+    "individual_unitemized": 4402.05,
+    "individual_itemized": 237755.64,
+    "pac": 834980.71,
     "party": 0,
     "self_funding": 0,
-    "other": 12991.46,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 12996.23,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H4OK06056/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -2074,7 +2074,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00287912/",
     "checked": "2026-12-04"
    },
-   "funding_checked": "2026-12-04",
+   "funding_checked": "2026-12-09",
    "cycle": 2026
   },
   "H2OK04055": {
@@ -2880,9 +2880,17 @@
     "source_url": "https://www.fec.gov/data/candidate/H4OK02196/?cycle=2026&election_full=false"
    },
    "organizations": {
-    "items": [],
-    "count": 0,
-    "total": 0,
+    "items": [
+     {
+      "committee_id": "C00630012",
+      "name": "EVERY STATE BLUE",
+      "total": 1170,
+      "count": 1,
+      "industry": "other"
+     }
+    ],
+    "count": 1,
+    "total": 1170,
     "complete": true,
     "source_url": "https://www.fec.gov/data/receipts/?committee_id=C00846857&two_year_transaction_period=2026&line_number=F3-11C"
    },
@@ -2892,7 +2900,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00846857/",
     "checked": "2026-12-04"
    },
-   "funding_checked": "2026-12-04",
+   "funding_checked": "2026-12-09",
    "cycle": 2026
   }
  }

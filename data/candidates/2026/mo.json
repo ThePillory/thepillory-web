@@ -2307,17 +2307,17 @@
    "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
-    "receipts": 1766864.4,
-    "disbursements": 1773542.92,
-    "cash_on_hand": 882948.3,
-    "individual_unitemized": 230250.63,
-    "individual_itemized": 487041.19,
-    "pac": 1049557.77,
+    "receipts": 1967459.6,
+    "disbursements": 2066944.65,
+    "cash_on_hand": 790141.77,
+    "individual_unitemized": 256130.63,
+    "individual_itemized": 567256.39,
+    "pac": 1144057.77,
     "party": 0,
     "self_funding": 0,
     "other": 14.81,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H4MO05234/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -2509,7 +2509,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00395848/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-09",
    "cycle": 2026
   },
   "H6MO05270": {
@@ -2638,7 +2638,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00939900/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-09",
    "cycle": 2026
   },
   "H6MO06252": {
@@ -3499,7 +3499,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00859140/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-09",
    "cycle": 2026
   },
   "H6MO07318": {
@@ -3718,17 +3718,17 @@
    "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
-    "receipts": 6299171.08,
-    "disbursements": 3901238.09,
-    "cash_on_hand": 5415076.95,
-    "individual_unitemized": 292919.87,
-    "individual_itemized": 1557828.35,
-    "pac": 3342275,
-    "party": 0,
+    "receipts": 6608621.13,
+    "disbursements": 4138653.36,
+    "cash_on_hand": 5487111.73,
+    "individual_unitemized": 309780.62,
+    "individual_itemized": 1624457.65,
+    "pac": 3565275,
+    "party": 960,
     "self_funding": 0,
-    "other": 1106147.86,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 1108147.86,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H4MO08162/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -3920,7 +3920,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00541862/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-09",
    "cycle": 2026
   }
  }
