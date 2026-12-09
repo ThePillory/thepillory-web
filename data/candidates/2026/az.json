@@ -3,8 +3,8 @@
  "year": 2026,
  "source": "Federal Election Commission: candidate filings, financial summaries, Schedule A receipts from committees, and Form 1 (campaign website)",
  "source_url": "https://www.fec.gov/data/candidates/?election_year=2026&state=AZ&candidate_status=C",
- "list_built_on": "2026-12-08",
- "built_on": "2026-12-08",
+ "list_built_on": "2026-12-09",
+ "built_on": "2026-12-09",
  "senate_up": false,
  "candidates": {
   "H6AZ01488": {
@@ -18,7 +18,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ01488/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 9741.37,
@@ -61,7 +61,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ01454/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 713995.52,
@@ -104,7 +104,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ01272/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 15332.78,
@@ -147,7 +147,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ05190/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 3799654.13,
@@ -366,7 +366,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4AZ01228/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 2403529.5,
@@ -571,7 +571,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00898775/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-09",
    "cycle": 2026
   },
   "H6AZ01314": {
@@ -585,7 +585,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ01314/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 305007.53,
@@ -650,7 +650,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ01306/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 1465222.4,
@@ -701,7 +701,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ01389/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 110600.15,
@@ -744,20 +744,20 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4AZ01194/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
-    "receipts": 5636950.58,
-    "disbursements": 5540210.49,
-    "cash_on_hand": 206045.34,
-    "individual_unitemized": 812822.01,
-    "individual_itemized": 3315434.32,
-    "pac": 534970.4,
-    "party": 340.03,
+    "receipts": 6271109.13,
+    "disbursements": 6274429.26,
+    "cash_on_hand": 88481.77,
+    "individual_unitemized": 900515.78,
+    "individual_itemized": 3693657.87,
+    "pac": 665271.43,
+    "party": 5000,
     "self_funding": 466652.81,
-    "other": 506731.01,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 540011.24,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H4AZ01194/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -949,7 +949,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00836502/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-09",
    "cycle": 2026
   },
   "H6AZ01371": {
@@ -963,7 +963,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ01371/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 17876.94,
@@ -1006,7 +1006,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ01405/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 222185,
@@ -1064,7 +1064,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ01298/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 4463613.84,
@@ -1150,7 +1150,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ01447/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 1140106.68,
@@ -1193,7 +1193,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H2AZ01354/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 12793628.81,
@@ -1412,20 +1412,20 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4AZ02184/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
-    "receipts": 5805340.75,
-    "disbursements": 5364572.21,
-    "cash_on_hand": 506072,
-    "individual_unitemized": 2305210.74,
-    "individual_itemized": 3017531.49,
-    "pac": 338103.76,
+    "receipts": 6886422.37,
+    "disbursements": 6600565.23,
+    "cash_on_hand": 351160.6,
+    "individual_unitemized": 2672275.8,
+    "individual_itemized": 3359128.88,
+    "pac": 383603.76,
     "party": 5000,
     "self_funding": 0,
-    "other": 139494.76,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 466413.93,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H4AZ02184/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -1617,7 +1617,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00853473/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-09",
    "cycle": 2026
   },
   "H4AZ03109": {
@@ -1631,20 +1631,20 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4AZ03109/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
-    "receipts": 1697729.13,
-    "disbursements": 1297515.81,
-    "cash_on_hand": 410624.03,
-    "individual_unitemized": 226626.18,
-    "individual_itemized": 1090302.75,
-    "pac": 253033,
+    "receipts": 1844544.89,
+    "disbursements": 1574774.05,
+    "cash_on_hand": 280181.55,
+    "individual_unitemized": 269499.31,
+    "individual_itemized": 1119179,
+    "pac": 286533,
     "party": 0,
-    "self_funding": 65704.6,
-    "other": 62062.6,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "self_funding": 68626.67,
+    "other": 100706.91,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H4AZ03109/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -1836,7 +1836,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00836767/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-09",
    "cycle": 2026
   },
   "H6AZ04227": {
@@ -1850,7 +1850,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ04227/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 245483.72,
@@ -1893,20 +1893,20 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4AZ04115/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
-    "receipts": 744304.25,
-    "disbursements": 654748.25,
-    "cash_on_hand": 89556,
-    "individual_unitemized": 52734.66,
-    "individual_itemized": 673872.59,
-    "pac": 7500,
+    "receipts": 775568.5,
+    "disbursements": 727582.13,
+    "cash_on_hand": 47986.37,
+    "individual_unitemized": 59760.46,
+    "individual_itemized": 688611.04,
+    "pac": 17000,
     "party": 0,
     "self_funding": 10000,
     "other": 197,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H4AZ04115/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -1937,7 +1937,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00914598/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-09",
    "cycle": 2026
   },
   "H6AZ04250": {
@@ -1951,7 +1951,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ04250/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 259444.16,
@@ -2002,7 +2002,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H8AZ09040/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 2841912.24,
@@ -2221,7 +2221,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ05174/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 64879.47,
@@ -2272,7 +2272,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ05208/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 9538.65,
@@ -2315,7 +2315,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H2AZ06155/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 613369.13,
@@ -2380,7 +2380,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ05224/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 56700.82,
@@ -2423,7 +2423,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ05216/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 138372.31,
@@ -2474,7 +2474,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ05182/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 2329837.37,
@@ -2532,7 +2532,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ05265/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 1771670.69,
@@ -2751,7 +2751,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ05240/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 375628.14,
@@ -2802,7 +2802,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H2AZ02360/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 8027814.96,
@@ -3021,7 +3021,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ06115/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 19352.18,
@@ -3064,7 +3064,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ06107/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 21061.96,
@@ -3107,7 +3107,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ06123/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": null,
    "organizations": null,
    "website": null,
@@ -3125,7 +3125,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ06099/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 11242473.21,
@@ -3344,7 +3344,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ06214/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 10500,
@@ -3387,7 +3387,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4AZ07134/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 235103.4,
@@ -3431,7 +3431,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00856773/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-09",
    "cycle": 2026
   },
   "H6AZ07121": {
@@ -3445,7 +3445,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ07121/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 2559577.1,
@@ -3664,7 +3664,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4AZ08082/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 372825.77,
@@ -3693,7 +3693,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00848853/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-09",
    "cycle": 2026
   },
   "H4AZ08108": {
@@ -3707,20 +3707,20 @@
    "fec_url": "https://www.fec.gov/data/candidate/H4AZ08108/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
-    "receipts": 1434538.03,
-    "disbursements": 1284405.67,
-    "cash_on_hand": 186540.96,
-    "individual_unitemized": 282386.92,
-    "individual_itemized": 424022.77,
-    "pac": 349960,
+    "receipts": 1553137.18,
+    "disbursements": 1499580.16,
+    "cash_on_hand": 89965.62,
+    "individual_unitemized": 313049.28,
+    "individual_itemized": 465562.48,
+    "pac": 394460,
     "party": 0,
     "self_funding": 0,
-    "other": 378168.34,
-    "coverage_end": "2026-10-14",
-    "last_report": "PRE-GENERAL 2026",
+    "other": 380065.42,
+    "coverage_end": "2026-11-23",
+    "last_report": "POST-GENERAL 2026",
     "source_url": "https://www.fec.gov/data/candidate/H4AZ08108/?cycle=2026&election_full=false"
    },
    "organizations": {
@@ -3912,7 +3912,7 @@
     "source_url": "https://www.fec.gov/data/committee/C00853986/",
     "checked": "2026-12-03"
    },
-   "funding_checked": "2026-12-03",
+   "funding_checked": "2026-12-09",
    "cycle": 2026
   },
   "H6AZ08269": {
@@ -3926,7 +3926,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ08269/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 44564.51,
@@ -3969,7 +3969,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H0AZ01259/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 813541.57,
@@ -4146,7 +4146,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ09085/",
    "listed": true,
    "first_listed": "2026-10-10",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 461874.78,
@@ -4189,7 +4189,7 @@
    "fec_url": "https://www.fec.gov/data/candidate/H6AZ01413/",
    "listed": true,
    "first_listed": "2026-10-18",
-   "last_listed": "2026-12-08",
+   "last_listed": "2026-12-09",
    "totals": {
     "cycle": 2026,
     "receipts": 5423.17,
