@@ -144,7 +144,7 @@
    "granted": "1/26/26",
    "argument_date": "10/14/26",
    "docket_url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-459.html",
-   "decided": false,
+   "decided": true,
    "qp_url": "https://www.supremecourt.gov/qp/25-00459qp.pdf",
    "question_presented": [
     "The Video Privacy Protection Act (“VPPA”) contains a one-sentence liability clause. It prohibits a “video tape service provider” from “knowingly disclos[ing], to any person, personally identifiable information concerning any consumer of such provider.” 18 U.S.C. § 2710(b)(1). The statute defines “consumer” broadly to include a “subscriber of goods or services from a video tape service provider.” Id. § 2710(a)(1). It defines “personally identifiable information” to include information that “identifies a person as having requested or obtained specific video materials or services from a video tape service provider.” Id. § 2710(a)(3). And it defines “video tape service provider” to include those in the business of delivering audiovisual materials. Id. § 2710(a)(4). Paramount is a “video tape service provider.” Both courts below assumed as much. Michael Salazar subscribed to Paramount’s online newsletter, which he used to view videos. Paramount then disclosed Mr. Salazar’s Facebook ID and his video-watching history to Facebook. That information counts as “personally identifiable information.” Again, both courts below assumed as much. The question here is whether the phrase “goods or services from a video tape service provider,” as used in the VPPA’s definition of “consumer,” refers to all of a video tape service provider’s goods or services or only to its audiovisual goods or services."
@@ -230,7 +230,7 @@
    "decided": false,
    "qp_url": "https://www.supremecourt.gov/qp/25-00840qp.pdf",
    "question_presented": [
-    "The \"interest of parents in the care, custody, and control of their children □ is perhaps the oldest of the fundamental liberty interests recognized by this Court.\" Troxel v. Granville, 530 U.S. 57, 65 (2000). But that right is mere rhetoric if federal judges bar parents from court via a miserly interpretation of standing doctrine-a question, as three Justices recently recognized, that is of \"great and growing national importance.\" Lee v. Poudre Sch. Dist. R-1, 607 U.S. --, 2025 WL 2906469, *1 (2025) (Alita, J., statement) (citation omitted).",
+    "The \"interest of parents in the care, custody, and control of their children □ is perhaps the oldest of the fundamental liberty interests recognized by this Court.\" Troxel v. Granville, 530 U.S. 57, 65 (2000). But that right is mere rhetoric if federal judges bar parents from court via a miserly interpretation of standing doctrine-a question, as three Justices recently recognized, that is of \"great and growing national importance.\" Lee v. Poudre Sch. Dist. R-1, 607 U.S. --, 2025 WL 2906469, *1 (2025) (Alito, J., statement) (citation omitted).",
     "It is certainly important to Petitioners, who are parents of gender-confused children (including one child who previously ran away) and who do not wish to affirm that confusion. They challenged Washington laws designed to give runaway minors \"gender affirming treatment\" without parental notice or consent. But despite their being the challenged laws' target, and despite their alleging specific current harms and a substantial risk of specific future harms to their ability to parent, the Ninth Circuit held that Petitioners lacked Article III standing.",
     "The question presented is:",
     "Whether parents have standing to challenge a law or policy that deliberately displaces their decision-making role as to \"gender transitions\" of their children, and in so doing creates present and likely future impediments to their ability to parent their children as they deem best for them."
@@ -632,5 +632,5 @@
    ]
   }
  ],
- "built_on": "2026-12-08"
+ "built_on": "2026-12-10"
 }
