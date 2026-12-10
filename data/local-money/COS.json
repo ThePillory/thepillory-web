@@ -5,10 +5,10 @@
  "name": "City of Sunnyvale",
  "county": "06085",
  "since": "2025-01-01",
- "generated": "2026-11-25",
+ "generated": "2026-12-10",
  "source": "NetFile public campaign filings, City of Sunnyvale",
  "source_url": "https://public.netfile.com/pub2/?aid=COS",
- "transactions": 439,
+ "transactions": 443,
  "committees": {
   "COS-152214": {
    "local_id": "COS-152214",
@@ -158,9 +158,9 @@
    "name": "Linda Sell for Sunnyvale City Council District 1 2022",
    "contributions": 0.0,
    "nonmonetary": 0.0,
-   "payments": 1852.0,
+   "payments": 2760.99,
    "first": "2025-01-29",
-   "last": "2026-06-17",
+   "last": "2026-08-04",
    "individuals": {
     "total": 0.0,
     "count": 0
@@ -170,11 +170,18 @@
    "employers": [],
    "filings": [
     {
+     "id": "217937780",
+     "url": "https://netfile.com/Connect2/api/public/image/217937780",
+     "filed": "2026-11-27",
+     "from": "2026-07-01",
+     "through": "2026-11-27"
+    },
+    {
      "id": "217066019",
      "url": "https://netfile.com/Connect2/api/public/image/217066019",
-     "filed": "2026-07-26",
-     "from": "2026-01-01",
-     "through": "2026-06-30"
+     "filed": null,
+     "from": null,
+     "through": null
     },
     {
      "id": "215415503",
@@ -191,7 +198,7 @@
      "through": null
     }
    ],
-   "as_of": "2026-07-26"
+   "as_of": "2026-11-27"
   },
   "COS-152266": {
    "local_id": "COS-152266",

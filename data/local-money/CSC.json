@@ -5,7 +5,7 @@
  "name": "City of Santa Clara",
  "county": "06085",
  "since": "2025-01-01",
- "generated": "2026-11-25",
+ "generated": "2026-12-10",
  "source": "NetFile public campaign filings, City of Santa Clara",
  "source_url": "https://public.netfile.com/pub2/?aid=CSC",
  "transactions": 1177,
@@ -2181,6 +2181,17 @@
   {
    "spender": "Affordable Santa Clara Supporting Williams and Opposing Inciarte for City Council 2026, Sponsored by Forty Niners Football Company LLC",
    "spender_id": "CSC-113405",
+   "target": "Yvonne Inciarte",
+   "contest": "06085-5232",
+   "candidate": "Yvonne Inciarte",
+   "amount": 327.17,
+   "date": "2026-10-19",
+   "filing": "217680876",
+   "url": "https://netfile.com/Connect2/api/public/image/217680876"
+  },
+  {
+   "spender": "Affordable Santa Clara Supporting Williams and Opposing Inciarte for City Council 2026, Sponsored by Forty Niners Football Company LLC",
+   "spender_id": "CSC-113405",
    "target": "Kimberley Williams",
    "contest": "06085-5232",
    "candidate": "Kimberley Williams",
@@ -2199,17 +2210,6 @@
    "date": "2026-10-19",
    "filing": "217680846",
    "url": "https://netfile.com/Connect2/api/public/image/217680846"
-  },
-  {
-   "spender": "Affordable Santa Clara Supporting Williams and Opposing Inciarte for City Council 2026, Sponsored by Forty Niners Football Company LLC",
-   "spender_id": "CSC-113405",
-   "target": "Yvonne Inciarte",
-   "contest": "06085-5232",
-   "candidate": "Yvonne Inciarte",
-   "amount": 327.17,
-   "date": "2026-10-19",
-   "filing": "217680876",
-   "url": "https://netfile.com/Connect2/api/public/image/217680876"
   },
   {
    "spender": "Santa Clara Police Association Police Association Political Action Commitee",
@@ -2280,39 +2280,6 @@
   {
    "spender": "Santa Clara Police Association Police Association Political Action Commitee",
    "spender_id": "CAMPAIGN_CSC-1114",
-   "target": "David Kertes",
-   "contest": "06085-5230",
-   "candidate": "David Kertes",
-   "amount": 1332.0,
-   "date": "2026-10-19",
-   "filing": "217869134",
-   "url": "https://netfile.com/Connect2/api/public/image/217869134"
-  },
-  {
-   "spender": "Santa Clara Police Association Police Association Political Action Commitee",
-   "spender_id": "CAMPAIGN_CSC-1114",
-   "target": "David Kertes",
-   "contest": "06085-5230",
-   "candidate": "David Kertes",
-   "amount": 1041.25,
-   "date": "2026-10-19",
-   "filing": "217869134",
-   "url": "https://netfile.com/Connect2/api/public/image/217869134"
-  },
-  {
-   "spender": "Santa Clara Police Association Police Association Political Action Commitee",
-   "spender_id": "CAMPAIGN_CSC-1114",
-   "target": "David Kertes",
-   "contest": "06085-5230",
-   "candidate": "David Kertes",
-   "amount": 4250.0,
-   "date": "2026-10-19",
-   "filing": "217869134",
-   "url": "https://netfile.com/Connect2/api/public/image/217869134"
-  },
-  {
-   "spender": "Santa Clara Police Association Police Association Political Action Commitee",
-   "spender_id": "CAMPAIGN_CSC-1114",
    "target": "Kyle Madej",
    "contest": "06085-5233",
    "candidate": "Kyle Madej",
@@ -2342,6 +2309,39 @@
    "date": "2026-10-19",
    "filing": "217869108",
    "url": "https://netfile.com/Connect2/api/public/image/217869108"
+  },
+  {
+   "spender": "Santa Clara Police Association Police Association Political Action Commitee",
+   "spender_id": "CAMPAIGN_CSC-1114",
+   "target": "David Kertes",
+   "contest": "06085-5230",
+   "candidate": "David Kertes",
+   "amount": 1332.0,
+   "date": "2026-10-19",
+   "filing": "217869134",
+   "url": "https://netfile.com/Connect2/api/public/image/217869134"
+  },
+  {
+   "spender": "Santa Clara Police Association Police Association Political Action Commitee",
+   "spender_id": "CAMPAIGN_CSC-1114",
+   "target": "David Kertes",
+   "contest": "06085-5230",
+   "candidate": "David Kertes",
+   "amount": 1041.25,
+   "date": "2026-10-19",
+   "filing": "217869134",
+   "url": "https://netfile.com/Connect2/api/public/image/217869134"
+  },
+  {
+   "spender": "Santa Clara Police Association Police Association Political Action Commitee",
+   "spender_id": "CAMPAIGN_CSC-1114",
+   "target": "David Kertes",
+   "contest": "06085-5230",
+   "candidate": "David Kertes",
+   "amount": 4250.0,
+   "date": "2026-10-19",
+   "filing": "217869134",
+   "url": "https://netfile.com/Connect2/api/public/image/217869134"
   },
   {
    "spender": "Affordable Santa Clara Supporting Williams and Opposing Inciarte for City Council 2026, Sponsored by Forty Niners Football Company LLC",

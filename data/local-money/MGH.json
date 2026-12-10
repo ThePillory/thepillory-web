@@ -5,10 +5,10 @@
  "name": "City of Morgan Hill",
  "county": "06085",
  "since": "2025-01-01",
- "generated": "2026-11-25",
+ "generated": "2026-12-10",
  "source": "NetFile public campaign filings, City of Morgan Hill",
  "source_url": "https://public.netfile.com/pub2/?aid=MGH",
- "transactions": 564,
+ "transactions": 568,
  "committees": {
   "MGH-112632": {
    "local_id": "MGH-112632",
@@ -577,24 +577,31 @@
   "MGH-112665": {
    "local_id": "MGH-112665",
    "fppc_id": null,
-   "name": "Deborah Africa",
+   "name": "Deborah Africa for Mayor 2026",
    "contributions": 6750.0,
-   "nonmonetary": 1965.9,
-   "payments": 685.94,
+   "nonmonetary": 2125.89,
+   "payments": 910.94,
    "first": "2026-09-05",
    "last": "2026-10-30",
    "individuals": {
-    "total": 8715.9,
-    "count": 33
+    "total": 8875.89,
+    "count": 35
    },
    "organizations": [],
    "organizations_count": 0,
    "employers": [],
    "filings": [
     {
+     "id": "217953485",
+     "url": "https://netfile.com/Connect2/api/public/image/217953485",
+     "filed": "2026-12-03",
+     "from": "2026-08-06",
+     "through": "2026-09-19"
+    },
+    {
      "id": "217868094",
      "url": "https://netfile.com/Connect2/api/public/image/217868094",
-     "filed": "2026-11-01",
+     "filed": null,
      "from": null,
      "through": null
     },
@@ -611,16 +618,9 @@
      "filed": null,
      "from": null,
      "through": null
-    },
-    {
-     "id": "217531641",
-     "url": "https://netfile.com/Connect2/api/public/image/217531641",
-     "filed": null,
-     "from": null,
-     "through": null
     }
    ],
-   "as_of": "2026-11-01"
+   "as_of": "2026-12-03"
   },
   "MGH-112670": {
    "local_id": "MGH-112670",
