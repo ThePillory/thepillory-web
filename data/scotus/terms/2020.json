@@ -3375,7 +3375,82 @@
    "summary": "To qualify as an “automatic telephone dialing system” under the Telephone Consumer Protection Act of 1991, a device must have the capacity either to store, or to produce, a telephone number using a random or sequential number generator.",
    "author_code": "SS",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r23_1bn2.pdf",
-   "pending_read": true,
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Barrett",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     }
+    ]
+   },
+   "provisions": [],
    "qp_url": "https://www.supremecourt.gov/qp/19-00511qp.pdf",
    "question_presented": [
     "Congress enacted the Telephone Consumer Protection Act of 1991 (\"TCP A\") to prohibit calls made to a cell phone without consent using an \"automatic telephone dialing system\" (\"ATDS\"). That prohibition exempts calls made \"to collect a debt owed to or guaranteed by the United States\" or \"made for emergency purposes.\" 47 U.S. §227 (b)(l )(A)(iii). Here, Petitioner was sued for violating this prohibition and defended on the ground, inter alia, that the prohibition unconstitutionally discriminated on the basis of content and that the text messages at issue here did not involve an ATDS. The Ninth Circuit agreed that the TCPA was unconstitutional, but denied Petitioner any relief by taking the extra ordinary step of rewriting the TCPA to prohibit more speech by eliminating the government-debt-collection exception. To make matters worse, the Ninth Circuit adopted a counter-textual and expansive definition of an ATDS that encompasses any device that can store and automatically dial telephone numbers - even if that device cannot store or produce them “using a random or sequential number generator,\" as the statutory definition requires, id. §227(b)(1)(A). That holding- which conflicts with the Third and D.C. Circuits - sweeps into the TCPA's prohibition almost any call or text made from any modern smartphone.",
@@ -3391,7 +3466,11 @@
    "summary": "The Sixth Circuit erred in revisiting on federal habeas review the decision of a Tennessee court supported by ample evidence that did not exceed the possibility of fairminded disagreement.",
    "author_code": "PC",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r22_jgkn.pdf",
-   "pending_read": true,
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": [],
+   "provisions": [],
    "qp_url": null,
    "question_presented": [],
    "qp_checked": true
@@ -3404,7 +3483,97 @@
    "summary": "The connection between plaintiffs’ product-liability claims arising from car accidents occurring in each plaintiff’s State of residence and Ford’s activities in those States is sufficient to support specific jurisdiction in the respective State courts even though the automobiles involved in the accidents were manufactured and sold elsewhere.",
    "author_code": "EK",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r21_p86a.pdf",
-   "pending_read": true,
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Barrett",
+      "roles": [
+       "took no part"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-14",
+     "quote": null
+    },
+    {
+     "id": "art-1-sec-8-cl-3",
+     "quote": null
+    },
+    {
+     "id": "art-4-sec-1",
+     "quote": null
+    }
+   ],
    "qp_url": "https://www.supremecourt.gov/qp/19-00368qp.pdf",
    "question_presented": [
     "The Due Process Clause permits a state court to exercise specific personal jurisdiction over a non-resident defendant only when the plaintiff’s claims “arise out of or relate to\" the defendant's forum activities. Burger King Corp. v. Rudzewicz, 471 U.S. 462, 472 (1985) (internal quotation marks omitted).",
@@ -3421,7 +3590,95 @@
    "summary": "Application of physical force to the body of a person with intent to restrain is a seizure even if the person does not submit and is not subdued.",
    "author_code": "R",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r20_o759.pdf",
-   "pending_read": true,
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Barrett",
+      "roles": [
+       "took no part"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-2",
+     "quote": null
+    },
+    {
+     "id": "amend-4",
+     "quote": null
+    },
+    {
+     "id": "amend-14",
+     "quote": null
+    }
+   ],
    "qp_url": "https://www.supremecourt.gov/qp/19-00292qp.pdf",
    "question_presented": [
     "Police officers shot Petitioner, but she drove away and temporarily eluded capture. In this excessive force suit, the district court granted summary judgment for the officers on the ground that no Fourth Amendment \"seizure\" occurred. The Tenth Circuit affirmed, reasoning that an officer's application of physical force is not a seizure if the person upon whom the force is applied is able to evade apprehension.",
@@ -3440,7 +3697,94 @@
    "summary": "A request for nominal damages satisfies the redressability element necessary for Article III standing where a plaintiff’s claim is based on a completed violation of a legal right.",
    "author_code": "T",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r19_8mjp.pdf",
-   "pending_read": true,
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "concurrence",
+       "majority"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     },
+     {
+      "justice": "Barrett",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-1",
+     "quote": null
+    },
+    {
+     "id": "art-3",
+     "quote": null
+    }
+   ],
    "qp_url": "https://www.supremecourt.gov/qp/19-00968qp.pdf",
    "question_presented": [
     "While a student at Georgia Gwinnett College, Petitioner Chike Uzuegbunam began distributing religious literature on campus. College officials stopped him because he was outside the 0.0015% of campus where \"free speech expression\" was allowed. When Chike reserved a free speech space and again tried to evangelize, officials stopped him because someone complained which, under College policy, converted Chike's speech to \"disorderly conduct\" (i .e., \"disturb[ing] the peace and/or comfort of person(s)\"). Facing discipline if he continued, Chike sued. Another student, Petitioner Joseph Bradford, self-censored after hearing how officials mistreated Chike.",
@@ -3458,7 +3802,82 @@
    "summary": "The deliberative process privilege protects from disclosure under FOIA in-house draft biological opinions that are both predecisional and deliberative, even if the drafts reflect the agencies’ last views about a proposal.",
    "author_code": "AB",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r18_7l48.pdf",
-   "pending_read": true,
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Barrett",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [],
    "qp_url": "https://www.supremecourt.gov/qp/19-00547qp.pdf",
    "question_presented": [
     "Whether Exemption 5 of the Freedom of Information Act, 5 U.S.C. 552(b)(5) (2012), by incorporating the deliberative process privilege, protects against compelled disclosure a federal agency's draft documents that were prepared as part of a formal interagency consultation process under Section 7 of the Endangered Species Act of 1973, 16 U.S.C. 1536, and that concerned a proposed agency action that was later modified in the consultation process."
@@ -3473,7 +3892,87 @@
    "summary": "A nonpermanent resident seeking to cancel a lawful removal order fails to carry his burden of showing that he has not been convicted of a disqualifying offense when the statutory conviction on his record is ambiguous regarding whether a disqualifying offense formed the basis of his conviction.",
    "author_code": "NG",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r17_l537.pdf",
-   "pending_read": true,
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Barrett",
+      "roles": [
+       "took no part"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-6",
+     "quote": null
+    }
+   ],
    "qp_url": "https://www.supremecourt.gov/qp/19-00438qp.pdf",
    "question_presented": [
     "A noncitizen may not apply for relief from deportation, including asylum and cancellation of removal, if he has been convicted of a disqualifying offense listed in the Immigration and Nationality Act. The categorical approach (including its \"modified\" variant) governs the analysis of potentially disqualifying convictions. Under that approach, a conviction for a state offense does not carry immigration consequences unless it \"necessarily\" establishes all elements of the potentially corresponding federal offense. Moncrieffe v. Holder, 569 U.S. 184, 190-91 (2013).",
@@ -3493,7 +3992,38 @@
    "summary": "The District Court’s order dismissing King’s Federal Tort Claims Act claims was a judgment on the merits that can trigger the Act’s judgment bar to block his Bivens claims.  See 28 U. S. C. §2676; Bivens v. Six Unknown Fed. Narcotics Agents, 403 U. S. 388.",
    "author_code": "T",
    "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r16_1971.pdf",
-   "pending_read": true,
+   "parser": 4,
+   "exact_text": false,
+   "lineup_text": null,
+   "lineup": {
+    "unanimous": true,
+    "justices": [
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "concurrence"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-4",
+     "quote": null
+    }
+   ],
    "qp_url": "https://www.supremecourt.gov/qp/19-00546qp.pdf",
    "question_presented": [
     "The Federal Tort Claims Act (FTCA), 28 U.S.C. 1346(b), 2671 et seq., waives the sovereign immunity of the United States and creates a cause of action for damages for certain torts committed by federal employees \"under circumstances where the United States, if a private person, would be liable to the claimant in accordance with the law of the place where the act or omission occurred.\" 28 U.S.C. 1346(b)(1). The FTCA also imposes a judgment bar, which provides that \"[t]he judgment in an action under section 1346(b) of this title shall constitute a complete bar to any action by the claimant, by reason of the same subject matter, against the employee of the government whose act or omission gave rise to the claim.\" 28 U.S.C. 2676.",
@@ -3502,5 +4032,5 @@
    "qp_checked": true
   }
  ],
- "built_on": "2026-12-12"
+ "built_on": "2026-12-13"
 }

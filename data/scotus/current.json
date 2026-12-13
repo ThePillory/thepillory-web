@@ -137,21 +137,6 @@
   },
   {
    "dockets": [
-    "25-459"
-   ],
-   "name": "SALAZAR V. PARAMOUNT GLOBAL",
-   "lower_court": "USCA-6",
-   "granted": "1/26/26",
-   "argument_date": "10/14/26",
-   "docket_url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-459.html",
-   "decided": true,
-   "qp_url": "https://www.supremecourt.gov/qp/25-00459qp.pdf",
-   "question_presented": [
-    "The Video Privacy Protection Act (“VPPA”) contains a one-sentence liability clause. It prohibits a “video tape service provider” from “knowingly disclos[ing], to any person, personally identifiable information concerning any consumer of such provider.” 18 U.S.C. § 2710(b)(1). The statute defines “consumer” broadly to include a “subscriber of goods or services from a video tape service provider.” Id. § 2710(a)(1). It defines “personally identifiable information” to include information that “identifies a person as having requested or obtained specific video materials or services from a video tape service provider.” Id. § 2710(a)(3). And it defines “video tape service provider” to include those in the business of delivering audiovisual materials. Id. § 2710(a)(4). Paramount is a “video tape service provider.” Both courts below assumed as much. Michael Salazar subscribed to Paramount’s online newsletter, which he used to view videos. Paramount then disclosed Mr. Salazar’s Facebook ID and his video-watching history to Facebook. That information counts as “personally identifiable information.” Again, both courts below assumed as much. The question here is whether the phrase “goods or services from a video tape service provider,” as used in the VPPA’s definition of “consumer,” refers to all of a video tape service provider’s goods or services or only to its audiovisual goods or services."
-   ]
-  },
-  {
-   "dockets": [
     "25-498"
    ],
    "name": "ANDERSON V. INTEL CORP. INVESTMENT POLICY COMM.",
@@ -374,7 +359,7 @@
    "dockets": [
     "25-1223"
    ],
-   "name": "MONTOYA PALACIOS V. LIGGINS",
+   "name": "MONTOYA PALACIOS V. GUADIAN",
    "lower_court": "USCA-4",
    "granted": "6/29/26",
    "argument_date": "1/11/27",
@@ -601,6 +586,25 @@
   },
   {
    "dockets": [
+    "26-304",
+    "26-348"
+   ],
+   "name": "UNITED STATES V. JACKSON / UNITED STATES V. OFFICE OF THE NY ATT’Y GEN.",
+   "lower_court": "1USCA-9; 2USCA-2",
+   "granted": "12/11/26",
+   "argument_date": "",
+   "docket_url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-304.html",
+   "decided": false,
+   "qp_url": "https://www.supremecourt.gov/qp/26-00304qp.pdf",
+   "question_presented": [
+    "The Federal Vacancies Reform Act of 1998 (FVRA), 5 U.S.C. 3345 et seq., permits an acting officer to perform the functions and duties of an office requiring presidential appointment and Senate confirmation if the appointed officer \"dies, resigns, or is otherwise unable to perform the functions and duties of the office.\" 5 U.S.C. 3345 (a). Although the President can make an alternative choice, the default rule is that \"the first assistant to the office of such officer shall perform the functions and duties of the office temporarily in an acting capacity.\" 5 U.S.C. 3345(a)(1). Subject to certain exceptions, the FVRA is \"the exclusive means for temporarily authorizing an acting official to perform the functions and duties\" of a covered office. 5 U.S.C. 3347(a).",
+    "The questions presented are:",
+    "1. Whether a person who becomes the first assistant after a vacancy arises is ineligible to be the acting officer under Section 3345(a)(1).",
+    "2. Whether Section 3347(a) prohibits a person who is not an acting officer under Section 3345(a) from being delegated all of the duties of a vacant office that may be delegated to others and that are not exclusive to the vacant office."
+   ]
+  },
+  {
+   "dockets": [
     "26-426"
    ],
    "name": "DEPARTMENT OF HOMELAND SECURITY V. D. V. D.",
@@ -632,5 +636,5 @@
    ]
   }
  ],
- "built_on": "2026-12-12"
+ "built_on": "2026-12-13"
 }
