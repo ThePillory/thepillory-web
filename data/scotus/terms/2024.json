@@ -367,10 +367,10 @@
    "name": "Mahmoud v. Taylor",
    "summary": "Parents challenging the Montgomery County Board of Education’s introduction of certain “LGBTQ+-inclusive” storybooks, along with the Board’s decision to withhold parental opt outs from that instruction, are entitled to a preliminary injunction.",
    "author_code": "A",
-   "pdf": "https://www.supremecourt.gov/opinions/24pdf/24-297_4f14.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/24pdf/606us2r63_n648.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "ALITO, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, GORSUCH, KAVANAUGH, and BARRETT, JJ., joined. THOMAS, J., filed a concurring opinion. SOTOMAYOR, J., filed a dissenting opinion, in which KAGAN and JACKSON, JJ., joined.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -449,11 +449,11 @@
    "provisions": [
     {
      "id": "amend-1",
-     "quote": "Given the substantial burdens that Wisconsin’s compulsory-attendance law placed on the religious practices of the Amish, we held that it “carrie[d] with it precisely the kind of objective danger to the free exercise of religion that the First Amendment was designed to prevent.” Id., at 218."
+     "quote": null
     },
     {
      "id": "amend-14",
-     "quote": "That restriction applies equally to the States by way of the Fourteenth Amendment."
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-00297qp.pdf",
@@ -472,10 +472,10 @@
    "name": "Free Speech Coalition, Inc. v. Paxton",
    "summary": "Texas law H. B. 1181—which requires certain commercial websites publishing sexually explicit content that is obscene to minors to verify that visitors are 18 or older— only incidentally burdens the protected speech of adults and survives intermediate scrutiny under the First Amendment’s Free Speech Clause.",
    "author_code": "T",
-   "pdf": "https://www.supremecourt.gov/opinions/24pdf/23-1122_3e04.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/24pdf/606us2r62_986b.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "THOMAS, J., delivered the opinion of the Court, in which ROBERTS, C. J., ALITO, GORSUCH, KAVANAUGH, and BARRETT, JJ., joined. KAGAN, J., filed a dissenting opinion, in which SOTOMAYOR and JACKSON, JJ., joined.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -551,15 +551,15 @@
    "provisions": [
     {
      "id": "amend-1",
-     "quote": "But, it also burdens adult visitors of these websites, who all agree have a First Amendment right to access at least some of the content that the websites publish."
+     "quote": null
     },
     {
      "id": "amend-8",
-     "quote": "For example, in the Eighth Amendment context we have explained that, because “capital punishment is constitutional, . . . ‘there must be a constitutional means of carrying it out.’ ” Glossip v."
+     "quote": null
     },
     {
      "id": "amend-14",
-     "quote": "A The First Amendment, which applies to the States through the Fourteenth Amendment, prohibits laws “abridging the freedom of speech.” As “a general matter,” this provision “means that government has no power to restrict expression because of its message, its ideas, its subject matter, or its content.” Ashcroft v."
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/23-01122qp.pdf",
@@ -576,10 +576,10 @@
    "name": "Hewitt v. United States",
    "summary": "Because a sentence “has . . . been imposed” for purposes of §403(b) of the First Step Act only if the sentence is extant (i.e., has not been vacated), the Act’s more lenient penalties apply to defendants whose previous 18  U. S. C. §924(c) sentences have been vacated and who need to be resentenced following the Act’s enactment; the judgment of the Fifth Circuit is reversed and the case is remanded.",
    "author_code": "KJ",
-   "pdf": "https://www.supremecourt.gov/opinions/24pdf/23-1002_1p24.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/24pdf/606us1r61_2dp3.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "JACKSON, J., delivered the opinion of the Court with respect to Parts I, II, and III, in which ROBERTS, C. J., and SOTOMAYOR, KAGAN, and GORSUCH, JJ., joined, and an opinion with respect to Parts IV and V, in which SOTOMAYOR and KAGAN, JJ., joined. ALITO, J., filed a dissenting opinion, in which THOMAS, KAVANAUGH, and BARRETT, JJ., joined.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -593,13 +593,6 @@
       ]
      },
      {
-      "justice": "Roberts",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
       "justice": "Sotomayor",
       "roles": [
        "majority"
@@ -608,13 +601,6 @@
      },
      {
       "justice": "Kagan",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Gorsuch",
       "roles": [
        "majority"
       ],
@@ -652,7 +638,12 @@
      }
     ]
    },
-   "provisions": [],
+   "provisions": [
+    {
+     "id": "amend-5",
+     "quote": null
+    }
+   ],
    "qp_url": "https://www.supremecourt.gov/qp/23-01002qp.pdf",
    "question_presented": [
     "The First Step Act (FSA) significantly reduced the mandatory minimum sentences for several federal drug and firearm offenses. First Step Act of 2018, Pub. L. No. 115391, §§ 401, 403, 132 Stat. 5194, 5220-5222. Sections 401 and 403 apply to offenses committed after the FSA's enactment on December 21, 2018, and to \"any offense that was committed before the date of enactment * * * if a sentence for the offense has not been imposed as of such date of enactment.\" FSA§§ 401(c), 403(b).",
@@ -669,10 +660,10 @@
    "name": "Medina v. Planned Parenthood South Atlantic",
    "summary": "Medicaid’s any-qualified-provider provision—42 U. S. C. §1396a(a)(23)(A)—does not clearly and unambiguously confer individual rights on Medicaid beneficiaries enforceable under 42  U. S. C. §1983.",
    "author_code": "NG",
-   "pdf": "https://www.supremecourt.gov/opinions/24pdf/23-1275_e2pg.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/24pdf/606us1r60_h3ci.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "GORSUCH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, KAVANAUGH, and BARRETT, JJ., joined. THOMAS, J., filed a concurring opinion. JACKSON, J., filed a dissenting opinion, in which SOTOMAYOR and KAGAN, JJ., joined.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -751,15 +742,19 @@
    "provisions": [
     {
      "id": "amend-1",
-     "quote": "903 (capitalization omitted); the phrase “free choice” calls to the dissent’s mind a phrase from the First Amendment (“free exercise” of religion); that Amendment declares rights; so §1396a(a)(23)(A) likely must as well."
+     "quote": null
+    },
+    {
+     "id": "amend-14",
+     "quote": null
     },
     {
      "id": "art-1-sec-8-cl-3",
-     "quote": "When Congress passes a law, say, regulating commerce between the States or outlawing piracy, it can point for authority to the Commerce Clause, U."
+     "quote": null
     },
     {
      "id": "art-1-sec-8-cl-1",
-     "quote": "The Constitution has no “Spending Clause,” strictly speaking."
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/23-01275qp.pdf",
@@ -778,10 +773,10 @@
    "name": "Gutierrez v. Saenz",
    "summary": "Petitioner Ruben Gutierrez has standing to bring his 42 U. S. C. §1983 claim challenging Texas’s postconviction DNA testing procedures under the Due Process Clause.",
    "author_code": "SS",
-   "pdf": "https://www.supremecourt.gov/opinions/24pdf/23-7809_3e04.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/24pdf/606us1r59_g31h.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "SOTOMAYOR, J., delivered the opinion of the Court, in which ROBERTS, C. J., and KAGAN, KAVANAUGH, and JACKSON, JJ., joined, and in which BARRETT, J., joined as to all but Part II.B.2. BARRETT, J., filed an opinion concurring in part and concurring in the judgment. THOMAS, J., filed a dissenting opinion. ALITO, J., filed a dissenting opinion, in which THOMAS and GORSUCH, JJ., joined.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -861,12 +856,20 @@
    },
    "provisions": [
     {
-     "id": "amend-14",
-     "quote": "Specifically, the prosecutor asserted that a favorable court —————— 1 One of the dissents contends that this Court “ha[d] no business intervening in this case in the first place” because “Gutierrez’s suit rests on the premise that the Fourteenth Amendment’s Due Process Clause gives him a ‘liberty interest’ in Texas’s voluntarily created procedures.” Post, at 1–2 (opinion of THOMAS, J.)."
+     "id": "amend-1",
+     "quote": null
     },
     {
-     "id": "art-3",
-     "quote": "Before this Court, the local prosecutor argued that Reed lacked Article III standing."
+     "id": "amend-5",
+     "quote": null
+    },
+    {
+     "id": "amend-8",
+     "quote": null
+    },
+    {
+     "id": "amend-14",
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/23-07809qp.pdf",
@@ -885,10 +888,10 @@
    "name": "Riley v. Bondi",
    "summary": "Order from the Board of Immigration Appeals denying deferral of removal in “withholding only” proceeding is not a “final order of removal” under 8 U. S. C. §1252(b)(1); the 30-day filing deadline to challenge a final order of removal under §1252(b)(1) is a claims-processing rule, not a jurisdictional requirement.",
    "author_code": "A",
-   "pdf": "https://www.supremecourt.gov/opinions/24pdf/23-1270_new_3dq3.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/24pdf/606us1r58_5h25.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "ALITO, J., delivered the opinion of the Court, in which ROBERTS, C. J., THOMAS, KAVANAUGH, and BARRETT, JJ., joined in full, and in which SOTOMAYOR, KAGAN, GORSUCH, and JACKSON, JJ., joined only as to Part II–B. THOMAS, J., filed a concurring opinion. SOTOMAYOR, J., filed an opinion dissenting in part, in which KAGAN and JACKSON, JJ., joined in full, and in which GORSUCH, J., joined except as to Part IV.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -966,7 +969,12 @@
      }
     ]
    },
-   "provisions": [],
+   "provisions": [
+    {
+     "id": "amend-5",
+     "quote": null
+    }
+   ],
    "qp_url": "https://www.supremecourt.gov/qp/23-01270qp.pdf",
    "question_presented": [
     "Petitioner Pierre Riley, ineligible for cancellation of removal or discretionary relief from removal, sought deferral in withholding-only proceedings, pursuant to the Convention Against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment. After the Board of Immigration Appeals issued a decision reversing an immigration judge's grant of relief, Riley promptly petitioned for review by the U.S. Court of Appeals for the Fourth Circuit. Although both parties urged the court to decide the merits of the case, the Fourth Circuit dismissed Riley's petition for lack of jurisdiction pursuant to 8 U.S.C. 1252(b)(1), which states \"[t]he petition for review must be filed not later than 30 days after the date of the final order of removal.\"",
@@ -981,10 +989,10 @@
    "name": "FDA v. R. J. Reynolds Vapor Co.",
    "summary": "Retailers who would sell a new tobacco product if not for the FDA’s denial order may seek judicial review of that order under 21 U. S. C. §387l(a)(1).",
    "author_code": "AB",
-   "pdf": "https://www.supremecourt.gov/opinions/24pdf/23-1187_olp1.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/24pdf/606us1r57_n6io.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "BARRETT, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, KAGAN, GORSUCH, and KAVANAUGH, JJ., joined. JACKSON, J., filed a dissenting opinion, in which SOTOMAYOR, J., joined.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -1060,7 +1068,7 @@
    "provisions": [
     {
      "id": "art-3",
-     "quote": "Outside of limited circumstances, Article III allows this Court to exercise only “appellate jurisdiction,” not “original jurisdiction.” Marbury v."
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/23-01187qp.pdf",
@@ -1265,10 +1273,10 @@
    "name": "Diamond Alternative Energy, LLC v. EPA",
    "summary": "The fuel producers have Article III standing to challenge EPA’s approval under the Clean Air Act of California regulations requiring automakers to manufacture more electric vehicles and fewer gasoline-powered vehicles.",
    "author_code": "BK",
-   "pdf": "https://www.supremecourt.gov/opinions/24pdf/24-7_8m58.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/24pdf/606us1r54_j4ek.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "KAVANAUGH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, KAGAN, GORSUCH, and BARRETT, JJ., joined. SOTOMAYOR, J., and JACKSON, J., filed dissenting opinions.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -1346,7 +1354,7 @@
    "provisions": [
     {
      "id": "art-3",
-     "quote": "To establish Article III standing for their D."
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-00007qp.pdf",
@@ -1366,10 +1374,10 @@
    "name": "Stanley v. City of Sanford",
    "summary": "To prevail under 42 U. S. C. §12112(a), a plaintiff must plead and prove that she held or desired a job, and could perform its essential functions with or without reasonable accommodation, at the time of an employer’s alleged act of disability-based discrimination; the judgment of the Eleventh Circuit is affirmed.",
    "author_code": "NG",
-   "pdf": "https://www.supremecourt.gov/opinions/24pdf/23-997_6579.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/24pdf/606us1r53_5i36.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "GORSUCH, J., delivered the opinion of the Court with respect to Parts I and II, in which ROBERTS, C. J., and THOMAS, ALITO, KAGAN, KAVANAUGH, and BARRETT, JJ., joined, and an opinion with respect to Part III, in which ALITO, SOTOMAYOR, and KAGAN, JJ., joined. THOMAS, J., filed an opinion concurring in part and concurring in the judgment, in which BARRETT, J., joined. SOTOMAYOR, J., filed an opinion concurring in part and dissenting in part. JACKSON, J., filed a dissenting opinion, in which SOTOMAYOR, J., joined as to Parts III and IV, except for n. 12.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -1453,7 +1461,7 @@
    "provisions": [
     {
      "id": "art-3",
-     "quote": "Nor does the dissent explain how, consistent with Article III, an individual can challenge a policy that she is “subject to” but that does not injure (or “impact”) her."
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/23-00997qp.pdf",
@@ -1469,10 +1477,10 @@
    "name": "Fuld v. Palestine Liberation Organization",
    "summary": "The Promoting Security and Justice for Victims of Terrorism Act’s personal jurisdiction provision does not violate the Fifth Amendment’s Due Process Clause because the statute reasonably ties the assertion of jurisdiction over the PLO and PA to conduct involving the United States and implicating sensitive foreign policy matters within the prerogative of the political branches.",
    "author_code": "R",
-   "pdf": "https://www.supremecourt.gov/opinions/24pdf/24-20_f2bh.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/24pdf/606us1r52_3eah.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "ROBERTS, C. J., delivered the opinion of the Court, in which ALITO, SOTOMAYOR, KAGAN, KAVANAUGH, BARRETT, and JACKSON, JJ., joined. THOMAS, J., filed an opinion concurring in the judgment, which GORSUCH, J., joined as to Part II.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -1540,12 +1548,16 @@
    },
    "provisions": [
     {
+     "id": "amend-2",
+     "quote": null
+    },
+    {
      "id": "amend-5",
-     "quote": "The question presented is whether this personal jurisdiction provision violates the Due Process Clause of the Fifth Amendment."
+     "quote": null
     },
     {
      "id": "amend-14",
-     "quote": "The dissent also disagreed that “the Due Process Clause of the Fifth Amendment imposes the same limits on the jurisdiction of the federal courts that the Due Process Clause of the Fourteenth Amendment imposes on the jurisdiction of the state courts.” Id., at 205."
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-00020qp.pdf",
@@ -1566,10 +1578,10 @@
    "name": "NRC v. Texas",
    "summary": "Entities who were not parties to a Nuclear Regulatory Commission’s licensing proceeding are not entitled to obtain judicial review of the NRC’s licensing decision under the Hobbs Act.",
    "author_code": "BK",
-   "pdf": "https://www.supremecourt.gov/opinions/24pdf/23-1300_b97c.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/24pdf/605us2r51_4f57.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "KAVANAUGH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and SOTOMAYOR, KAGAN, BARRETT, and JACKSON, JJ., joined. GORSUCH, J., filed a dissenting opinion, in which THOMAS and ALITO, JJ., joined.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -2045,10 +2057,10 @@
    "name": "Rivers v. Guerrero",
    "summary": "Once a district court enters its judgment with respect to a first-filed habeas petition, see 28 U. S. C. §2254, a second-in-time filing qualifies as a “second or successive application” under the Antiterrorism and Effective Death Penalty Act of 1996 properly subject to the requirements of §2244(b).",
    "author_code": "KJ",
-   "pdf": "https://www.supremecourt.gov/opinions/24pdf/23-1345_g3bh.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/24pdf/605us2r46_kjfm.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "JACKSON, J., delivered the opinion for a unanimous Court.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -2080,10 +2092,10 @@
    "name": "Commissioner v. Zuch",
    "summary": "The United States Tax Court lacks jurisdiction under 26 U. S. C. §6330 to resolve disputes between a taxpayer and the Internal Revenue Service when the IRS is no longer pursuing a levy.",
    "author_code": "AB",
-   "pdf": "https://www.supremecourt.gov/opinions/24pdf/24-416_l5gm.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/24pdf/605us2r45_3f14.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "BARRETT, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, SOTOMAYOR, KAGAN, KAVANAUGH, and JACKSON, JJ., joined. GORSUCH, J., filed a dissenting opinion.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -2159,7 +2171,11 @@
    "provisions": [
     {
      "id": "art-3",
-     "quote": "And because the Tax Court applies principles of Article III jurisdiction to itself, this conclusion would have separately warranted dismissal."
+     "quote": null
+    },
+    {
+     "id": "art-2",
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/24-00416qp.pdf",
@@ -4810,5 +4826,5 @@
    "qp_checked": true
   }
  ],
- "built_on": "2026-12-14"
+ "built_on": "2026-12-15"
 }
