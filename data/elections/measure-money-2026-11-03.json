@@ -2,7 +2,7 @@
  "_readme": "Committees formed for each of California's November 3, 2026 statewide propositions, their money, and independent spending on each, from the Cal-Access export. Built by tools/build_measure_money.py; never edit by hand.",
  "source": "https://campaignfinance.cdn.sos.ca.gov/dbwebexport.zip",
  "election": "2026-11-03",
- "generated": "2026-12-08",
+ "generated": "2026-12-15",
  "numbers_from": "2026-06-25",
  "measures": {
   "1": {
@@ -2328,9 +2328,9 @@
      "cash_end": 4757338.29,
      "statements": 3,
      "through": "2026-10-17",
-     "filed": "2026-11-25",
+     "filed": "2026-12-14",
      "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1492108",
-     "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=2",
+     "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=3",
      "individuals": {
       "total": 0.0,
       "count": 0
@@ -2341,7 +2341,7 @@
        "kind": "committee",
        "total": 118500000.0,
        "count": 10,
-       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=2"
+       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=3"
       },
       {
        "name": "CALIFORNIA MEDICAL ASSOCIATION",
@@ -3563,14 +3563,14 @@
        "side": "oppose"
       }
      ],
-     "raised": 38592000.35,
-     "spent": 38241269.75,
+     "raised": 38592918.4,
+     "spent": 38267807.53,
      "cash_end": 535999.26,
      "statements": 5,
      "through": "2026-10-17",
-     "filed": "2026-10-22",
+     "filed": "2026-12-07",
      "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1484266",
-     "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0",
+     "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1",
      "individuals": {
       "total": 2000.0,
       "count": 2
@@ -3595,7 +3595,7 @@
        "kind": "organization",
        "total": 1500000.0,
        "count": 2,
-       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3179588&amendid=0"
+       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3179588&amendid=1"
       },
       {
        "name": "Wellspace Health",
@@ -3623,7 +3623,7 @@
        "kind": "organization",
        "total": 1000000.0,
        "count": 5,
-       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3179588&amendid=0"
+       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3179588&amendid=1"
       },
       {
        "name": "Neighborhood Healthcare",
@@ -3644,7 +3644,7 @@
        "kind": "organization",
        "total": 766668.16,
        "count": 2,
-       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3179588&amendid=0"
+       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3179588&amendid=1"
       }
      ],
      "organizations_count": 143,
@@ -5283,7 +5283,7 @@
       }
      ],
      "total": 118500000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=3"
     },
     {
      "committee": "Yes On Prop 1 Californians for Homes, Jobs and Affordability 2026, Sponsored by Affordable Housing Organizations",
@@ -5581,7 +5581,7 @@
       }
      ],
      "total": 5467867.69,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5599,7 +5599,7 @@
       }
      ],
      "total": 1550000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5617,7 +5617,7 @@
       }
      ],
      "total": 1500000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5635,7 +5635,7 @@
       }
      ],
      "total": 1500000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5653,7 +5653,7 @@
       }
      ],
      "total": 1500000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5671,7 +5671,7 @@
       }
      ],
      "total": 1000000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5689,7 +5689,7 @@
       }
      ],
      "total": 1000000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5707,7 +5707,7 @@
       }
      ],
      "total": 920550.12,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5725,7 +5725,7 @@
       }
      ],
      "total": 776870.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5743,7 +5743,7 @@
       }
      ],
      "total": 766668.16,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5761,7 +5761,7 @@
       }
      ],
      "total": 750000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5779,7 +5779,7 @@
       }
      ],
      "total": 750000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     },
     {
      "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
@@ -5809,7 +5809,7 @@
       }
      ],
      "total": 684963.84,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5827,7 +5827,7 @@
       }
      ],
      "total": 613801.63,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5845,7 +5845,7 @@
       }
      ],
      "total": 592159.67,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5863,7 +5863,7 @@
       }
      ],
      "total": 566774.61,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5881,7 +5881,7 @@
       }
      ],
      "total": 522272.56,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5899,7 +5899,7 @@
       }
      ],
      "total": 501681.38,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5917,7 +5917,7 @@
       }
      ],
      "total": 500000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5935,7 +5935,7 @@
       }
      ],
      "total": 500000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5953,7 +5953,7 @@
       }
      ],
      "total": 500000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5971,7 +5971,7 @@
       }
      ],
      "total": 500000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -5989,7 +5989,7 @@
       }
      ],
      "total": 473579.17,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6007,7 +6007,7 @@
       }
      ],
      "total": 429430.5,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6025,7 +6025,7 @@
       }
      ],
      "total": 409999.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     },
     {
      "committee": "No on 39 - Block Election Rigging sponsored by nurses, teachers, and nonprofit labor and community health clinic organizations",
@@ -6055,7 +6055,7 @@
       }
      ],
      "total": 386460.54,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6073,7 +6073,7 @@
       }
      ],
      "total": 365323.73,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6091,7 +6091,7 @@
       }
      ],
      "total": 360139.67,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6109,7 +6109,7 @@
       }
      ],
      "total": 354180.72,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6127,7 +6127,7 @@
       }
      ],
      "total": 350000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6145,7 +6145,7 @@
       }
      ],
      "total": 347550.94,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6163,7 +6163,7 @@
       }
      ],
      "total": 343544.01,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6181,7 +6181,7 @@
       }
      ],
      "total": 325064.97,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6199,7 +6199,7 @@
       }
      ],
      "total": 322452.92,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6217,7 +6217,7 @@
       }
      ],
      "total": 313886.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6235,7 +6235,7 @@
       }
      ],
      "total": 309131.34,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6253,7 +6253,7 @@
       }
      ],
      "total": 303238.31,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6271,7 +6271,7 @@
       }
      ],
      "total": 300000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6289,7 +6289,7 @@
       }
      ],
      "total": 300000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6307,7 +6307,7 @@
       }
      ],
      "total": 286451.91,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6325,7 +6325,7 @@
       }
      ],
      "total": 275249.58,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6343,7 +6343,7 @@
       }
      ],
      "total": 250000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6361,25 +6361,7 @@
       }
      ],
      "total": 250000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
-    }
-   ],
-   "spent": []
-  },
-  "NORTH COUNTY HEALTH PROJECT DBA TRUECARE": {
-   "name": "North County Health Project, Inc. dba TrueCare",
-   "gave": [
-    {
-     "committee": "No On Prop 44 - Stop the Attack on Patients and Community Health Clinics, sponsored by California Primary Care Association Advocates",
-     "filer_id": "1484266",
-     "props": [
-      {
-       "number": "44",
-       "side": "oppose"
-      }
-     ],
-     "total": 250000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6397,7 +6379,25 @@
       }
      ],
      "total": 250000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
+    }
+   ],
+   "spent": []
+  },
+  "NORTH COUNTY HEALTH PROJECT DBA TRUECARE": {
+   "name": "North County Health Project, Inc. dba TrueCare",
+   "gave": [
+    {
+     "committee": "No On Prop 44 - Stop the Attack on Patients and Community Health Clinics, sponsored by California Primary Care Association Advocates",
+     "filer_id": "1484266",
+     "props": [
+      {
+       "number": "44",
+       "side": "oppose"
+      }
+     ],
+     "total": 250000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6415,7 +6415,7 @@
       }
      ],
      "total": 242970.58,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6433,7 +6433,7 @@
       }
      ],
      "total": 241432.86,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6451,7 +6451,7 @@
       }
      ],
      "total": 238592.11,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6469,7 +6469,7 @@
       }
      ],
      "total": 221382.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6487,7 +6487,7 @@
       }
      ],
      "total": 203670.6,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6505,7 +6505,7 @@
       }
      ],
      "total": 200663.27,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6523,7 +6523,7 @@
       }
      ],
      "total": 194543.68,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6541,7 +6541,7 @@
       }
      ],
      "total": 192031.08,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6559,7 +6559,7 @@
       }
      ],
      "total": 183718.56,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6577,7 +6577,7 @@
       }
      ],
      "total": 177735.4,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6595,7 +6595,7 @@
       }
      ],
      "total": 175000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6613,7 +6613,7 @@
       }
      ],
      "total": 174879.12,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6631,7 +6631,7 @@
       }
      ],
      "total": 174323.32,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6649,7 +6649,7 @@
       }
      ],
      "total": 169685.22,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6667,7 +6667,7 @@
       }
      ],
      "total": 168993.8,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6685,7 +6685,7 @@
       }
      ],
      "total": 168213.67,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6703,7 +6703,7 @@
       }
      ],
      "total": 166392.03,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6721,7 +6721,7 @@
       }
      ],
      "total": 144522.76,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6739,7 +6739,7 @@
       }
      ],
      "total": 143936.25,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6757,7 +6757,7 @@
       }
      ],
      "total": 133593.48,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6775,7 +6775,7 @@
       }
      ],
      "total": 127993.23,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6793,7 +6793,7 @@
       }
      ],
      "total": 122351.57,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6811,7 +6811,7 @@
       }
      ],
      "total": 116307.41,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6829,7 +6829,7 @@
       }
      ],
      "total": 106895.06,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6847,7 +6847,7 @@
       }
      ],
      "total": 106642.56,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6865,7 +6865,7 @@
       }
      ],
      "total": 101385.26,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6883,7 +6883,7 @@
       }
      ],
      "total": 100872.11,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6901,7 +6901,7 @@
       }
      ],
      "total": 100000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6919,7 +6919,7 @@
       }
      ],
      "total": 100000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6937,7 +6937,7 @@
       }
      ],
      "total": 94576.45,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6955,7 +6955,7 @@
       }
      ],
      "total": 92484.05,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6973,7 +6973,7 @@
       }
      ],
      "total": 91524.44,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -6991,7 +6991,7 @@
       }
      ],
      "total": 89215.87,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7009,7 +7009,7 @@
       }
      ],
      "total": 84431.83,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7027,7 +7027,7 @@
       }
      ],
      "total": 79381.06,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7045,7 +7045,7 @@
       }
      ],
      "total": 75000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7063,7 +7063,7 @@
       }
      ],
      "total": 72465.2,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7081,7 +7081,7 @@
       }
      ],
      "total": 67844.64,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7099,7 +7099,7 @@
       }
      ],
      "total": 66795.18,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7117,7 +7117,7 @@
       }
      ],
      "total": 66500.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7135,7 +7135,7 @@
       }
      ],
      "total": 65346.2,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7153,7 +7153,7 @@
       }
      ],
      "total": 65023.58,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7171,7 +7171,7 @@
       }
      ],
      "total": 64874.93,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7189,7 +7189,7 @@
       }
      ],
      "total": 57673.39,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7207,7 +7207,7 @@
       }
      ],
      "total": 57673.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7225,25 +7225,7 @@
       }
      ],
      "total": 56943.14,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
-    }
-   ],
-   "spent": []
-  },
-  "MOUNTAIN VALLEY HEALTH CENTERS": {
-   "name": "Mountain Valley Health Centers",
-   "gave": [
-    {
-     "committee": "No On Prop 44 - Stop the Attack on Patients and Community Health Clinics, sponsored by California Primary Care Association Advocates",
-     "filer_id": "1484266",
-     "props": [
-      {
-       "number": "44",
-       "side": "oppose"
-      }
-     ],
-     "total": 56603.79,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7261,7 +7243,7 @@
       }
      ],
      "total": 51000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7279,7 +7261,7 @@
       }
      ],
      "total": 50000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7297,7 +7279,7 @@
       }
      ],
      "total": 50000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7315,7 +7297,7 @@
       }
      ],
      "total": 50000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7333,7 +7315,7 @@
       }
      ],
      "total": 50000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7351,7 +7333,7 @@
       }
      ],
      "total": 50000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7369,7 +7351,7 @@
       }
      ],
      "total": 48337.75,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7387,7 +7369,7 @@
       }
      ],
      "total": 44656.88,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7405,7 +7387,7 @@
       }
      ],
      "total": 43199.01,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7423,7 +7405,7 @@
       }
      ],
      "total": 39057.69,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7441,7 +7423,43 @@
       }
      ],
      "total": 38835.61,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
+    }
+   ],
+   "spent": []
+  },
+  "MOUNTAIN VALLEY HEALTH CENTERS": {
+   "name": "Mountain Valley Health Centers",
+   "gave": [
+    {
+     "committee": "No On Prop 44 - Stop the Attack on Patients and Community Health Clinics, sponsored by California Primary Care Association Advocates",
+     "filer_id": "1484266",
+     "props": [
+      {
+       "number": "44",
+       "side": "oppose"
+      }
+     ],
+     "total": 37735.86,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
+    }
+   ],
+   "spent": []
+  },
+  "MOUNTAIN VALLEYS HEALTH CENTERS": {
+   "name": "Mountain Valleys Health Centers",
+   "gave": [
+    {
+     "committee": "No On Prop 44 - Stop the Attack on Patients and Community Health Clinics, sponsored by California Primary Care Association Advocates",
+     "filer_id": "1484266",
+     "props": [
+      {
+       "number": "44",
+       "side": "oppose"
+      }
+     ],
+     "total": 37735.86,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7459,7 +7477,7 @@
       }
      ],
      "total": 37234.35,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7477,7 +7495,7 @@
       }
      ],
      "total": 35249.39,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7495,7 +7513,7 @@
       }
      ],
      "total": 35033.25,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7513,13 +7531,13 @@
       }
      ],
      "total": 30598.78,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
   },
-  "LA MAESTRA COMMUNITY HEALTH CENTERS CITY HEIGHTS": {
-   "name": "La Maestra Community Health Centers - City Heights",
+  "COMMUNITY HEALTH IMAGING CENTERS": {
+   "name": "Community Health Imaging Centers",
    "gave": [
     {
      "committee": "No On Prop 44 - Stop the Attack on Patients and Community Health Clinics, sponsored by California Primary Care Association Advocates",
@@ -7531,7 +7549,7 @@
       }
      ],
      "total": 30000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7549,7 +7567,7 @@
       }
      ],
      "total": 27550.51,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7567,7 +7585,7 @@
       }
      ],
      "total": 27361.31,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7585,7 +7603,7 @@
       }
      ],
      "total": 25879.07,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7603,7 +7621,7 @@
       }
      ],
      "total": 22691.12,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7621,7 +7639,7 @@
       }
      ],
      "total": 22527.16,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7639,7 +7657,7 @@
       }
      ],
      "total": 22306.09,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7657,7 +7675,7 @@
       }
      ],
      "total": 20000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7675,7 +7693,7 @@
       }
      ],
      "total": 20000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7693,25 +7711,7 @@
       }
      ],
      "total": 20000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
-    }
-   ],
-   "spent": []
-  },
-  "MOUNTAIN VALLEYS HEALTH CENTERS": {
-   "name": "Mountain Valleys Health Centers",
-   "gave": [
-    {
-     "committee": "No On Prop 44 - Stop the Attack on Patients and Community Health Clinics, sponsored by California Primary Care Association Advocates",
-     "filer_id": "1484266",
-     "props": [
-      {
-       "number": "44",
-       "side": "oppose"
-      }
-     ],
-     "total": 18867.93,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7729,7 +7729,7 @@
       }
      ],
      "total": 15989.54,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7747,7 +7747,7 @@
       }
      ],
      "total": 15678.54,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7765,7 +7765,7 @@
       }
      ],
      "total": 15000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7783,7 +7783,7 @@
       }
      ],
      "total": 15000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7801,7 +7801,7 @@
       }
      ],
      "total": 12512.68,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7819,7 +7819,7 @@
       }
      ],
      "total": 11050.94,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7837,7 +7837,7 @@
       }
      ],
      "total": 10000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7855,7 +7855,7 @@
       }
      ],
      "total": 10000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7873,7 +7873,7 @@
       }
      ],
      "total": 10000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7891,7 +7891,7 @@
       }
      ],
      "total": 9999.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7909,7 +7909,7 @@
       }
      ],
      "total": 9453.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7927,7 +7927,7 @@
       }
      ],
      "total": 7874.12,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7945,7 +7945,7 @@
       }
      ],
      "total": 7500.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7963,7 +7963,7 @@
       }
      ],
      "total": 5000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7981,7 +7981,7 @@
       }
      ],
      "total": 5000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -7999,7 +7999,7 @@
       }
      ],
      "total": 5000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -8017,7 +8017,7 @@
       }
      ],
      "total": 4940.68,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -8035,7 +8035,7 @@
       }
      ],
      "total": 3681.32,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -8053,7 +8053,7 @@
       }
      ],
      "total": 3063.87,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -8071,7 +8071,7 @@
       }
      ],
      "total": 2198.36,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -8089,7 +8089,7 @@
       }
      ],
      "total": 1693.94,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -8107,7 +8107,7 @@
       }
      ],
      "total": 1000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -8125,7 +8125,7 @@
       }
      ],
      "total": 950.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -8143,7 +8143,7 @@
       }
      ],
      "total": 528.43,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -8161,7 +8161,7 @@
       }
      ],
      "total": 500.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215691&amendid=1"
     }
    ],
    "spent": []
@@ -9585,7 +9585,7 @@
       }
      ],
      "total": 100000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=3"
     }
    ],
    "spent": []
@@ -9603,7 +9603,7 @@
       }
      ],
      "total": 100000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=3"
     }
    ],
    "spent": []
@@ -9621,7 +9621,7 @@
       }
      ],
      "total": 21279.44,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215979&amendid=3"
     }
    ],
    "spent": []
