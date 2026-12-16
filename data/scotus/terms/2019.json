@@ -3,6 +3,753 @@
  "source_url": "https://www.supremecourt.gov/opinions/slipopinion/19",
  "cases": [
   {
+   "r": "37",
+   "date": "2020-06-01",
+   "docket": "18-1048",
+   "name": "GE Energy Power Conversion France SAS v. Outokumpu Stainless USA, LLC",
+   "summary": "The Convention on the Recognition and Enforcement of Foreign Arbitral Awards does not conflict with domestic equitable estoppel doctrines that permit the enforcement of arbitration agreements by nonsignatories to those agreements.",
+   "author_code": "T",
+   "pdf": "https://www.supremecourt.gov/opinions/19pdf/18-1048_8ok0.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "THOMAS, J., delivered the opinion for a unanimous Court. SOTOMAYOR, J., filed a concurring opinion.",
+   "lineup": {
+    "unanimous": true,
+    "justices": [
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "concurrence"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "art-2",
+     "quote": "Only one article of the Convention addresses arbitration agreements—Article II."
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/18-01048qp.pdf",
+   "question_presented": [
+    "Whether the Convention on the Recognition and Enforcement of Foreign Arbitral Awards (the \"New York Convention\") permits a non-signatory to an arbitration agreement to compel arbitration based on the doctrine of equitable estoppel."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "36",
+   "date": "2020-05-18",
+   "docket": "17-1268",
+   "name": "Opati v. Republic of Sudan",
+   "summary": "Plaintiffs in a suit against a foreign state for personal injury or death caused by acts of terrorism under 28 U. S. C. §1605A(c) may seek punitive damages for preenactment conduct.",
+   "author_code": "NG",
+   "pdf": "https://www.supremecourt.gov/opinions/19pdf/17-1268_c07d.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "GORSUCH, J., delivered the opinion of the Court, in which all other Members joined, except KAVANAUGH, J., who took no part in the consideration or decision of the case.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "took no part"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     }
+    ],
+    "all_others": {
+     "author": "Gorsuch",
+     "partial": false,
+     "except": [
+      "Kavanaugh"
+     ]
+    }
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/17-01268qp.pdf",
+   "question_presented": [
+    "The questions presented are:",
+    "1. Whether a party which knowingly and intentionally twice defaults, acts to delay and not in good faith, and affirmatively elects not to contest a nonjurisdictional legal issue before judgment may nevertheless demonstrate \"extraordinary\" and \"exceptional\" circumstances warranting appellate review of the forfeited nonjurisdictional legal issue post-judgment.",
+    "2. Whether, consistent with this Court's decision in Republic of Austria v. Altmann, 541 U.S. 677 (2004), the Foreign Sovereign Immunities Act applies retroactively; thereby permitting recovery of punitive damages under 28 U.S.C. § l605A(c) against foreign states for terrorist activities occurring prior to the passage of the current version of the statute.",
+    "GRANTED LIMITED TO QUESTION 2 PRESENTED BY THE PETITION.",
+    "JUSTICE KAVANAUGH TOOK NO PART."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "35",
+   "date": "2020-05-14",
+   "docket": "18-1086",
+   "name": "Lucky Brand Dungarees, Inc. v. Marcel Fashions Group, Inc.",
+   "summary": "Because the trademark action at issue challenged different conduct—and raised different claims—from an earlier action between the parties, Marcel cannot preclude Lucky Brand from raising new defenses, including a defense that Lucky Brand failed to press fully in the earlier suit.",
+   "author_code": "SS",
+   "pdf": "https://www.supremecourt.gov/opinions/19pdf/18-1086_new_5ifl.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "SOTOMAYOR, J., delivered the opinion for a unanimous Court.",
+   "lineup": {
+    "unanimous": true,
+    "justices": [
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/18-01086qp.pdf",
+   "question_presented": [
+    "In serial litigation between two parties, time­tested principles of claim preclusion and issue preclusion govern when parties may­and may not­ litigate issues that were, or could have been, litigated in a prior case. This Court has held that, in a subsequent case between the same parties involving different claims from those litigated in the earlier case, the defendant is free to raise defenses that were not litigated in the earlier case, even though they could have been. The Federal Circuit, Eleventh Circuit, and Ninth Circuit have all held the same in recent years. Their reasoning is straightforward: Claim preclusion does not bar such defenses, because the claims in the second case arise from different transactions and occurrences from the first case, and issue preclusion does not bar them either, because they were never actually litigated. The Second Circuit, however, has now held the opposite. Under the Second Circuit's \"defense preclusion\" rule, defendants are barred from raising such defenses even if the plaintiff’s claims are distinct from those asserted in the prior case and the defenses were never actually litigated.",
+    "The question presented is:",
+    "Whether, when a plaintiff asserts new claims, federal preclusion principles can bar a defendant from raising defenses that were not actually litigated and resolved in any prior case between the parties."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "34",
+   "date": "2020-05-07",
+   "docket": "18-1059",
+   "name": "Kelly v. United States",
+   "summary": "Because the scheme to reduce the number of George Washington Bridge toll lanes dedicated to Fort Lee, New Jersey, morning commuters as political retribution against Fort Lee’s mayor did not aim to obtain money or property from the federal Port Authority, Baroni and Kelly could not have violated the federal-program fraud or wire fraud laws.",
+   "author_code": "EK",
+   "pdf": "https://www.supremecourt.gov/opinions/19pdf/18-1059_e2p3.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "KAGAN, J., delivered the opinion for a unanimous Court.",
+   "lineup": {
+    "unanimous": true,
+    "justices": [
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/18-01059qp.pdf",
+   "question_presented": [
+    "Does a public official \"defraud\" the government of its property by advancing a \"public policy reason\" for an official decision that is not her subjective \"real reason\" for making the decision?"
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "33",
+   "date": "2020-05-07",
+   "docket": "19-67",
+   "name": "United States v. Sineneng-Smith",
+   "summary": "The Ninth Circuit panel’s drastic departure from the principle of party presentation constituted an abuse of discretion where the court reached out to decide a question never raised by respondent, namely, whether 8 U. S. C. §1324(a)(1)(A)(iv) is unconstitutionally overbroad.",
+   "author_code": "G",
+   "pdf": "https://www.supremecourt.gov/opinions/19pdf/19-67_n6io.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "GINSBURG, J., delivered the opinion for a unanimous Court. THOMAS, J., filed a concurring opinion.",
+   "lineup": {
+    "unanimous": true,
+    "justices": [
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "concurrence"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-1",
+     "quote": "In the District Court, Sineneng-Smith urged unsuccessfully, inter alia, that the above-cited provisions, properly construed, did not cover her conduct, and if they did, they violated the Petition and Free Speech Clauses of the First Amendment as applied."
+    },
+    {
+     "id": "amend-5",
+     "quote": "Whether the statute of conviction is void for vagueness or likely void for vagueness, either under the First Amendment or the Fifth Amendment, and if so, whether any permissible limiting construction would cure the constitutional vagueness problem?"
+    },
+    {
+     "id": "art-3",
+     "quote": "___ (2018) (ordering briefing on Article III standing); Wittman v."
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/19-00067qp.pdf",
+   "question_presented": [
+    "Whether the federal criminal prohibition against encouraging or inducing illegal immigration for commercial advantage or private financial gain, in violation of 8 U.S.C. 1324(a)(l)(A)(iv) and (B)(i), is facially unconstitutional."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "31",
+   "date": "2020-04-27",
+   "docket": "18-1023",
+   "name": "Maine Community Health Options v. United States",
+   "summary": "The Patient Protection and Affordable Care Act’s now expired “Risk Corridors” statute—which set a formula for calculating payments to healthcare insurers for unexpectedly unprofitable plans during the first three years of online insurance marketplaces—created a Government obligation to pay insurers the full amount of their computed losses; and petitioners properly relied on the Tucker Act to sue for damages in the Court of Federal Claims.",
+   "author_code": "SS",
+   "pdf": "https://www.supremecourt.gov/opinions/19pdf/18-1023_m64o.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "SOTOMAYOR, J., delivered the opinion of the Court, in which ROBERTS, C. J., and GINSBURG, BREYER, KAGAN, and KAVANAUGH, JJ., joined, and in which THOMAS and GORSUCH, JJ., joined as to all but Part III–C. ALITO, J., filed a dissenting opinion.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority in part"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority in part"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-5",
+     "quote": "81 (2016) (dismissing Land of Lincoln’s statutory, contract, and Takings Clause claims), 131 Fed."
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/18-01023qp.pdf",
+   "question_presented": [
+    "1. Given the \"cardinal rule\" disfavoring implied repeals-which applies with \"especial force\" to appropriations acts and requires that repeal not be found unless the later enactment is \"irreconcilable\" with the former-can an appropriations rider whose text bars the agency's use of certain funds to pay a statutory obligation, but does not repeal or amend the statutory obligation, and is thus not inconsistent with it, nonetheless be held to impliedly repeal the obligation by elevating the perceived \"intent\" of the rider (drawn from unilluminating legislative history) above its text, and the text of the underlying statute?",
+    "2. Where the federal government has an unambiguous statutory payment obligation, under a program involving reciprocal commitments by the government and a private company participating in the program, does the presumption against retroactivity apply to the interpretation of an appropriations rider that is claimed to have impliedly repealed the government's obligation?"
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "30",
+   "date": "2020-04-27",
+   "docket": "18-1150",
+   "name": "Georgia v. Public Resource.Org, Inc.",
+   "summary": "Under the government edicts doctrine, the annotations beneath the statutory provisions in the Official Code of Georgia Annotated are ineligible for copyright protection.",
+   "author_code": "R",
+   "pdf": "https://www.supremecourt.gov/opinions/19pdf/18-1150_new_d18e.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "ROBERTS, C. J., delivered the opinion of the Court, in which SOTOMAYOR, KAGAN, GORSUCH, and KAVANAUGH, JJ., joined. THOMAS, J., filed a dissenting opinion, in which ALITO, J., joined, and in which BREYER, J., joined as to all but Part II–A and footnote 6. GINSBURG, J., filed a dissenting opinion, in which BREYER, J., joined.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "dissent",
+       "dissent (in part)"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-1",
+     "quote": "But that defense, designed to accommodate First Amendment concerns, is notoriously fact sensitive and often cannot be resolved without a trial."
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/18-01150qp.pdf",
+   "question_presented": [
+    "This Court has held, as a matter of \"public policy,\" that judicial opinions are not copyrightable. Banks v. Manchester, 128 U.S. 244, 253-254 (1888). Lower courts have extended that holding to state statutes. See, e.g., John G. Danielson, Inc. v. Winchester-Conant Props., Inc., 322 F.3d 26, 38 (1st Cir. 2003). But the rule that \"government edicts” cannot be copyrighted has \"proven difficult to apply when the material in question does not fall neatly into the categories of statutes or judicial opinions.\" Ibid.",
+    "The question presented is:",
+    "Whether the government edicts doctrine extends to-and thus renders uncopyrightable-works that lack the force of law, such as the annotations in the Official Code of Georgia Annotated."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "29",
+   "date": "2020-04-23",
+   "docket": "18-725",
+   "name": "Barton v. Barr",
+   "summary": "In determining eligibility for cancellation of removal of a lawful permanent resident who commits a serious crime, an offense listed in 8 U. S. C. §1182(a)(2) committed during the initial seven years of residence need not be one of the offenses of removal.",
+   "author_code": "BK",
+   "pdf": "https://www.supremecourt.gov/opinions/19pdf/18-725_f2bh.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "KAVANAUGH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, and GORSUCH, JJ., joined. SOTOMAYOR, J., filed a dissenting opinion, in which GINSBURG, BREYER, and KAGAN, JJ., joined.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/18-00725qp.pdf",
+   "question_presented": [
+    "Whether a lawfully admitted permanent resident who is not seeking admission to the United States can be \"render[ed] ... inadmissible\" for the purposes of the stop-time rule, 8 U.S.C. § 1229b(d)(l)."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "28",
+   "date": "2020-04-23",
+   "docket": "18-1233",
+   "name": "Romag Fasteners, Inc. v. Fossil Group, Inc.",
+   "summary": "A plaintiff in a trademark infringement suit is not required to show that a defendant willfully infringed the plaintiff’s trademark as a precondition to an award of profits.",
+   "author_code": "NG",
+   "pdf": "https://www.supremecourt.gov/opinions/19pdf/18-1233_5he6.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "GORSUCH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, GINSBURG, BREYER, ALITO, KAGAN, and KAVANAUGH, JJ., joined. ALITO, J., filed a concurring opinion, in which BREYER and KAGAN, JJ., joined. SOTOMAYOR, J., filed an opinion concurring in the judgment.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "concurrence",
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "concurrence",
+       "majority"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "concurrence",
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/18-01233qp.pdf",
+   "question_presented": [
+    "Whether, under section 35 of the Lanham Act, 15 U.S.C. § 1117(a), willful infringement is a prerequisite for an award of an infringer's profits for a violation of section 43(a), id. § 1125(a)."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "27",
+   "date": "2020-04-23",
+   "docket": "18-260",
+   "name": "County of Maui v. Hawaii Wildlife Fund",
+   "summary": "The Clean Water Act, which forbids “any addition” of any pollutant from “any point source” to “navigable waters” without the appropriate Environmental Protection Agency permit, 33 U. S. C. §§1311(a), 1362(12)(A), requires a permit when there is a direct discharge from a point source into navigable waters or when there is the functional equivalent of a direct discharge.",
+   "author_code": "B",
+   "pdf": "https://www.supremecourt.gov/opinions/19pdf/18-260_jifl.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "BREYER, J., delivered the opinion of the Court, in which ROBERTS, C. J., and GINSBURG, SOTOMAYOR, KAGAN, and KAVANAUGH, JJ., joined. KAVANAUGH, J., filed a concurring opinion. THOMAS, J., filed a dissenting opinion, in which GORSUCH, J., joined. ALITO, J., filed a dissenting opinion.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "concurrence",
+       "majority"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/18-00260qp.pdf",
+   "question_presented": [
+    "In the Clean Water Act (CWA), Congress differentiated between point source and nonpoint source pollution in controlling pollution of navigable waters. The CWA regulates point source pollution through permits, while nonpoint source pollution is controlled through federal oversight of state management programs and other non-CWA programs.",
+    "This Court and several courts of appeals have read the CWA's line dividing point source and nonpoint source pollution to turn on whether pollutants are delivered to navigable waters by a point source.",
+    "Parting with those cases, the Ninth Circuit concluded that point source pollution also includes pollutants that reach navigable waters by nonpoint sources so long as the pollutants can be \"traced\" in more than \"de minimis\" amounts to a point source. This holding expands CWA permitting to millions of sources previously regulated as nonpoint source pollution.",
+    "The questions presented are:",
+    "1. Whether the CWA requires a permit when pollutants originate from a point source but are conveyed to navigable waters by a nonpoint source, such as groundwater.",
+    "2. Whether the County of Maui had fair notice that a CWA permit was required for its underground injection control wells that operated without such a permit for nearly 40 years.",
+    "GRANTED LIMITED TO QUESTION 1 PRESENTED BY THE PETITION."
+   ],
+   "qp_checked": true
+  },
+  {
    "r": "26",
    "date": "2020-04-20",
    "docket": "18-5924",
@@ -10,7 +757,110 @@
    "summary": "The Louisiana Court of Appeal’s holding that nonunanimous jury verdicts are constitutional is reversed.",
    "author_code": "NG",
    "pdf": "https://www.supremecourt.gov/opinions/19pdf/18-5924_n6io.pdf",
-   "pending_read": true
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "GORSUCH, J., announced the judgment of the Court, and delivered the opinion of the Court with respect to Parts I, II–A, III, and IV–B–1, in which GINSBURG, BREYER, SOTOMAYOR, and KAVANAUGH, JJ., joined, an opinion with respect to Parts II–B, IV–B–2, and V, in which GINSBURG, BREYER, and SOTOMAYOR, JJ., joined, and an opinion with respect to Part IV–A, in which GINSBURG and BREYER, JJ., joined. SOTOMAYOR, J., filed an opinion concurring as to all but Part IV–A. KAVANAUGH, J., filed an opinion concurring in part. THOMAS, J., filed an opinion concurring in the judgment. ALITO, J., filed a dissenting opinion, in which ROBERTS, C. J., joined, and in which KAGAN, J., joined as to all but Part III–D.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "concurring in part",
+       "majority"
+      ],
+      "wrote": [
+       "concurring in part"
+      ]
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "dissent (in part)"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-4",
+     "quote": "Suppose we face a question of first impression under the Fourth Amendment: whether a State must obtain a warrant before reading a citizen’s email in the hands of an Internet provider and using that email as evidence in a criminal trial."
+    },
+    {
+     "id": "amend-6",
+     "quote": null
+    },
+    {
+     "id": "amend-14",
+     "quote": "Senate passed a resolution calling for an investigation into whether Louisiana was systemically excluding African-Americans from juries.2 Seeking to avoid unwanted national attention, and aware that this Court would strike down any policy of overt discrimination against African-American jurors as a violation of the Fourteenth Amendment,3 the delegates sought to undermine African-American participation on juries in another way."
+    },
+    {
+     "id": "art-3",
+     "quote": null
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/18-05924qp.pdf",
+   "question_presented": [
+    "Whether the Fourteenth Amendment fully incorporates the Sixth Amendment guarantee of a unanimous verdict?",
+    "THE MOTION OF PETITIONER FOR APPOINTMENT OF COUNSEL IS GRANTED, AND G. BEN COHEN, ESQ., OF NEW ORLEANS, LOUISIANA, IS APPOINTED TO SERVE AS COUNSEL FOR PETITIONER IN THIS CASE."
+   ],
+   "qp_checked": true
   },
   {
    "r": "25",
@@ -294,6 +1144,309 @@
     "A subsidiary question is whether Title VII bans retaliation in federal employment.",
     "GRANTED LIMITED TO THE FOLLOWING QUESTION: WHETHER THE FEDERALSECTOR PROVISION OF THE AGE DISCRIMINATION IN EMPLOYMENT ACT OF 1967, WHICH PROVIDES THAT PERSONNEL ACTIONS AFFECTING AGENCY EMPLOYEES AGED 40 YEARS OR OLDER SHALL BE MADE FREE FROM ANY “DISCRIMINATION BASED ON AGE,” 29 U.S.C. §633a(a), REQUIRES A PLAINTIFF TO PROVE THAT AGE WAS A BUT-FOR CAUSE OF THE CHALLENGED PERSONNEL ACTION.",
     "ORDER OF JANUARY 17, 2020: THE PARTIES ARE DIRECTED TO FILE SUPPLEMENTAL LETTER BRIEFS ADDRESSING THE FOLLOWING QUESTION: WHAT PROSPECTIVE ADMINISTRATIVE OR JUDICIAL RELIEF MAY A FEDERAL EMPLOYEE OBTAIN UNDER LAWS OTHER THAN THE ADEA, INCLUDING UNDER THE CIVIL SERVICE LAWS OR THE CONSTITUTION, AGAINST AGE-RELATED POLICIES, PRACTICES, ACTIONS, OR STATEMENTS THAT WERE NOT THE BUT-FOR CAUSE OF AN ADVERSE EMPLOYMENT ACTION AGAINST THE COMPLAINING EMPLOYEE?"
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "21",
+   "date": "2020-04-06",
+   "docket": "18-556",
+   "name": "Kansas v. Glover",
+   "summary": "When a police officer lacks information negating an inference that a person driving is the vehicle’s owner, an investigative traffic stop made after running the vehicle’s license plate and learning that the registered owner’s driver’s license has been revoked is reasonable under the Fourth Amendment.",
+   "author_code": "T",
+   "pdf": "https://www.supremecourt.gov/opinions/19pdf/18-556_e1pf.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "THOMAS, J., delivered the opinion of the Court, in which ROBERTS, C. J., and GINSBURG, BREYER, ALITO, KAGAN, GORSUCH, and KAVANAUGH, JJ., joined. KAGAN, J., filed a concurring opinion, in which GINSBURG, J., joined. SOTOMAYOR, J., filed a dissenting opinion.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "concurrence",
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "concurrence",
+       "majority"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-4",
+     "quote": "This case presents the question whether a police officer violates the Fourth Amendment by initiating an investigative traffic stop after running a vehicle’s license plate and learning that the registered owner has a revoked driver’s license."
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/18-00556qp.pdf",
+   "question_presented": [
+    "A Kansas officer ran a registration check on a pickup truck and learned that the registered owner's license had been revoked. Suspecting that the owner was unlawfully driving, the officer stopped the truck, confirmed that the owner was driving, and issued the owner a citation for being a habitual violator of Kansas traffic laws. The Kansas Supreme Court, breaking with 12 state supreme courts and 4 federal circuits, held the stop violated the Fourth Amendment.",
+    "The question presented is whether, for purposes of an investigative stop under the Fourth Amendment, it is reasonable for an officer to suspect that the registered owner of a vehicle is the one driving the vehicle absent any information to the contrary."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "20",
+   "date": "2020-03-30",
+   "docket": "18-565",
+   "name": "CITGO Asphalt Refining Co. v. Frescati Shipping Co.",
+   "summary": "The plain language of the safe-berth clause in the parties’ subcharter agreement—requiring petitioners to designate a safe berth for a vessel to load and discharge cargo—establishes a warranty of safety.",
+   "author_code": "SS",
+   "pdf": "https://www.supremecourt.gov/opinions/19pdf/18-565_3d93.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "SOTOMAYOR, J., delivered the opinion of the Court, in which ROBERTS, C. J., and GINSBURG, BREYER, KAGAN, GORSUCH, and KAVANAUGH, JJ., joined. THOMAS, J., filed a dissenting opinion, in which ALITO, J., joined.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/18-00565qp.pdf",
+   "question_presented": [
+    "Whether under federal maritime law a safe berth clause in a voyage charter contract is a guarantee of a ship's safety, as the Third Circuit below and the Second Circuit have held, or a duty of due diligence, as the Fifth Circuit has held."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "19",
+   "date": "2020-03-23",
+   "docket": "19-5421",
+   "name": "Davis v. United States",
+   "summary": "There is no legal basis for the Fifth Circuit’s practice of declining to review certain unpreserved factual arguments for plain error.",
+   "author_code": "PC",
+   "pdf": "https://www.supremecourt.gov/opinions/19pdf/19-5421_o7jq.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "PER CURIAM. In July 2016, police officers in Dallas, Texas, received a tip about a suspicious car parked outside of a house in the Dallas area. The officers approached the car and encountered Charles Davis in the driver’s seat. They ordered him out of the car after smelling marijuana. As Davis exited the car, the officers spotted a black semiautomatic handgun in the door compartment. They then searched Davis and found methamphetamine pills. Davis had previously been convicted of two state felonies. In this case, a federal grand jury in the Northern District of Texas indicted Davis for being a felon in possession of a firearm, 18 U. S. C. §§922(g)(1), 924(a)(2), and for possessing drugs with the intent to distribute them, 21 U. S. C. §§841(a)(1), (b)(1)(C). Davis pleaded guilty to both counts. The presentence report prepared by the probation office noted that Davis was also facing pending drug and gun charges in Texas courts stemming from a separate 2015 state arrest. The District Court sentenced Davis to four years and nine months in prison and ordered that his sentence run consecutively to any sentences that the state courts might impose for his 2015 state offenses. Davis did not",
+   "lineup": [],
+   "provisions": [],
+   "qp_url": null,
+   "question_presented": [],
+   "qp_checked": true
+  },
+  {
+   "r": "18",
+   "date": "2020-03-23",
+   "docket": "18-1171",
+   "name": "Comcast Corp. v. National Assn. of African-American Owned Media",
+   "summary": "A plaintiff who sues for racial discrimination in contracting under 42 U. S. C. §1981 bears the burden of showing that race was a but-for cause of the plaintiff’s injury, and that burden remains constant over the life of the lawsuit.",
+   "author_code": "NG",
+   "pdf": "https://www.supremecourt.gov/opinions/19pdf/18-1171_4425.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "GORSUCH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, BREYER, ALITO, SOTOMAYOR, KAGAN, and KAVANAUGH, JJ., joined, and in which GINSBURG, J., joined except for the footnote. GINSBURG, J., filed an opinion concurring in part and concurring in the judgment.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "concurrence in the judgment",
+       "majority"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/18-01171qp.pdf",
+   "question_presented": [
+    "Entertainment Studios Networks (\"ESN\") owns several television networks that it sought to have carried on Comcast's cable system. Comcast and ESN met multiple times to discuss a potential deal, but Comcast ultimately declined to carry ESN's networks. ESN's response was to sue Comcast, claiming that Comcast's decision was based on an outlandish racist conspiracy between Comcast, the NAACP, and other civilrights groups and leaders to disadvantage wholly African American-owned networks in violation of 42U.S.C. § 1981.",
+    "The district court dismissed ESN's complaint three times, but the Ninth Circuit reversed. The court first ruled that Section 1981 does not require but-for causation, thereby exacerbating a conflict with the decisions of five other courts of appeals. It then held that ESN's claim was plausible despite the alternative explanations for Comcast's conduct on the face of the complaint, and the complaint's failure to allege facts showing that the other companies with which Comcast contracted were similarly situated to ESN.",
+    "The questions presented are:",
+    "1. Does a claim of race discrimination under 42 U.S.C. § 1981 fail in the absence of but-for causation?",
+    "2. Can a plaintiff state a plausible claim for relief if the complaint does not allege facts tending to exclude obvious alternative explanations for the challenged conduct and does not allege facts to support all elements of the claim?",
+    "GRANTED LIMITED TO QUESTION 1 PRESENTED BY THE PETITION."
    ],
    "qp_checked": true
   },
@@ -1386,5 +2539,5 @@
    "qp_checked": true
   }
  ],
- "built_on": "2026-12-04"
+ "built_on": "2026-12-16"
 }
