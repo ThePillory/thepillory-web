@@ -5,10 +5,10 @@
  "name": "City of Saratoga",
  "county": "06085",
  "since": "2025-01-01",
- "generated": "2026-12-10",
+ "generated": "2026-12-16",
  "source": "NetFile public campaign filings, City of Saratoga",
  "source_url": "https://public.netfile.com/pub2/?aid=STG",
- "transactions": 449,
+ "transactions": 451,
  "committees": {
   "STG-112552": {
    "local_id": "STG-112552",
@@ -435,25 +435,32 @@
    "local_id": "STG-112594",
    "fppc_id": "1496009",
    "name": "Hendricks for Saratoga Council 2026",
-   "contributions": 11700.0,
+   "contributions": 11900.0,
    "nonmonetary": 0.0,
-   "payments": 8999.49,
+   "payments": 12047.49,
    "first": "2026-08-21",
-   "last": "2026-10-17",
+   "last": "2026-10-30",
    "individuals": {
-    "total": 11700.0,
-    "count": 7
+    "total": 11900.0,
+    "count": 8
    },
    "organizations": [],
    "organizations_count": 0,
    "employers": [],
    "filings": [
     {
+     "id": "217974195",
+     "url": "https://netfile.com/Connect2/api/public/image/217974195",
+     "filed": "2026-12-11",
+     "from": "2026-10-13",
+     "through": "2026-12-11"
+    },
+    {
      "id": "217658325",
      "url": "https://netfile.com/Connect2/api/public/image/217658325",
-     "filed": "2026-10-18",
-     "from": "2026-09-20",
-     "through": "2026-10-17"
+     "filed": null,
+     "from": null,
+     "through": null
     },
     {
      "id": "217559101",
@@ -484,7 +491,7 @@
      "through": null
     }
    ],
-   "as_of": "2026-10-18"
+   "as_of": "2026-12-11"
   }
  },
  "candidates": {

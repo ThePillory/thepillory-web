@@ -5,10 +5,10 @@
  "name": "Santa Clara County",
  "county": "06085",
  "since": "2025-01-01",
- "generated": "2026-12-10",
+ "generated": "2026-12-16",
  "source": "NetFile public campaign filings, Santa Clara County",
  "source_url": "https://public.netfile.com/pub2/?aid=SCC",
- "transactions": 63211,
+ "transactions": 63279,
  "committees": {
   "CAMPAIGN_SCC-714": {
    "local_id": "CAMPAIGN_SCC-714",
@@ -16,7 +16,7 @@
    "name": "Santa Clara County Employees Management Association (CEMA) Political Action Committee",
    "contributions": 0.0,
    "nonmonetary": 0.0,
-   "payments": 227138.18,
+   "payments": 226138.18,
    "first": "2025-01-01",
    "last": "2026-06-30",
    "individuals": {
@@ -55,14 +55,14 @@
    "local_id": "SCC-113629",
    "fppc_id": "1384928",
    "name": "Santa Clara Charter Advocates for Great Public Schools, sponsored by California Charter Schools Association Advocates",
-   "contributions": 21620.0,
+   "contributions": 21910.0,
    "nonmonetary": 5426.83,
    "payments": 20375.9,
    "first": "2025-01-01",
    "last": "2026-10-17",
    "individuals": {
-    "total": 21120.0,
-    "count": 45
+    "total": 21410.0,
+    "count": 42
    },
    "organizations": [
     {
@@ -182,21 +182,16 @@
    "local_id": "SCC-114232",
    "fppc_id": "1464753",
    "name": "Yan Zhao for Santa Clara County Assessor 2026",
-   "contributions": 315863.76,
+   "contributions": 317613.76,
    "nonmonetary": 270.0,
-   "payments": 523122.2,
+   "payments": 585341.33,
    "first": "2025-01-02",
    "last": "2026-03-16",
    "individuals": {
-    "total": 292463.76,
-    "count": 584
+    "total": 295213.76,
+    "count": 589
    },
    "organizations": [
-    {
-     "name": "Dave Cortese for Senate",
-     "total": 2000.0,
-     "count": 2
-    },
     {
      "name": "A Little Idea Education Group LLC",
      "total": 1000.0,
@@ -241,6 +236,11 @@
      "name": "Topper Associates LLC",
      "total": 1000.0,
      "count": 1
+    },
+    {
+     "name": "Sunnet Systems Inc",
+     "total": 1000.0,
+     "count": 2
     }
    ],
    "organizations_count": 30,
@@ -346,13 +346,6 @@
     {
      "id": "214878275",
      "url": "https://netfile.com/Connect2/api/public/image/214878275",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "214878051",
-     "url": "https://netfile.com/Connect2/api/public/image/214878051",
      "filed": null,
      "from": null,
      "through": null
@@ -532,20 +525,20 @@
    "local_id": "CAMPAIGN_SCC-9349",
    "fppc_id": "1314982",
    "name": "Democratic 21st Century Club",
-   "contributions": 37414.69,
+   "contributions": 34012.08,
    "nonmonetary": 0.0,
    "payments": 281489.23,
    "first": "2025-01-02",
    "last": "2026-06-30",
    "individuals": {
-    "total": 15405.99,
-    "count": 159
+    "total": 14051.05,
+    "count": 147
    },
    "organizations": [
     {
      "name": "Excel Trust Deed Investment",
-     "total": 22008.7,
-     "count": 11
+     "total": 19961.03,
+     "count": 10
     }
    ],
    "organizations_count": 1,
@@ -579,20 +572,20 @@
    "local_id": "CAMPAIGN_SCC-746",
    "fppc_id": "744711",
    "name": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
-   "contributions": 1431186.72,
-   "nonmonetary": 5726.09,
-   "payments": 1406022.9,
+   "contributions": 1529009.4,
+   "nonmonetary": 7426.09,
+   "payments": 1401664.1,
    "first": "2025-01-02",
    "last": "2026-10-29",
    "individuals": {
-    "total": 76832.41,
-    "count": 393
+    "total": 77086.07,
+    "count": 421
    },
    "organizations": [
     {
      "name": "Service Employees International Union Local 521 Independent Expenditure Committee sponsored by SEIU",
-     "total": 395000.0,
-     "count": 5
+     "total": 495000.0,
+     "count": 6
     },
     {
      "name": "International Brotherhood of Electrical Workers (IBEW) 332 Education Fund",
@@ -601,13 +594,8 @@
     },
     {
      "name": "International Federation of Professional and Technical Engineers (IFPTE) Local 21 TJ Anthony PAC Fund",
-     "total": 75178.69,
-     "count": 13
-    },
-    {
-     "name": "Service Employees International Union Local No.1021 Candidate PAC",
-     "total": 60000.0,
-     "count": 3
+     "total": 75195.09,
+     "count": 14
     },
     {
      "name": "AFSCME Local 101 PAC",
@@ -620,6 +608,11 @@
      "count": 5
     },
     {
+     "name": "Service Employees International Union Local No.1021 Candidate PAC",
+     "total": 40000.0,
+     "count": 2
+    },
+    {
      "name": "Santa Clara & San Benito Counties Building & Construction Trades Council PAC",
      "total": 35600.0,
      "count": 6
@@ -630,27 +623,27 @@
      "count": 2
     },
     {
+     "name": "Service Employees International Union (SEIU) Local 521 Candidate PAC",
+     "total": 30000.0,
+     "count": 3
+    },
+    {
      "name": "American Federation of State, County and Municipal Employees, AFSCME Local 101 PAC",
      "total": 27500.0,
      "count": 2
-    },
-    {
-     "name": "Silicon Valley MEPS PAC, Sponsored by Mechanical, Electrical and Plumbing Organizations",
-     "total": 25500.0,
-     "count": 3
     }
    ],
    "organizations_count": 93,
    "employers": [
     {
      "employer": ".",
-     "total": 16998.17,
+     "total": 17550.83,
      "donors": 27
     },
     {
      "employer": "City of San Jose",
-     "total": 2200.0,
-     "donors": 5
+     "total": 2700.0,
+     "donors": 6
     },
     {
      "employer": "State Of California",
@@ -660,15 +653,15 @@
    ],
    "filings": [
     {
-     "id": "217854527",
-     "url": "https://netfile.com/Connect2/api/public/image/217854527",
-     "filed": "2026-10-29",
-     "from": null,
-     "through": null
+     "id": "217974211",
+     "url": "https://netfile.com/Connect2/api/public/image/217974211",
+     "filed": "2026-12-11",
+     "from": "2026-09-20",
+     "through": "2026-10-17"
     },
     {
-     "id": "217711512",
-     "url": "https://netfile.com/Connect2/api/public/image/217711512",
+     "id": "217854527",
+     "url": "https://netfile.com/Connect2/api/public/image/217854527",
      "filed": null,
      "from": null,
      "through": null
@@ -877,7 +870,7 @@
      "through": null
     }
    ],
-   "as_of": "2026-10-29"
+   "as_of": "2026-12-11"
   },
   "SCC-114261": {
    "local_id": "SCC-114261",
@@ -885,7 +878,7 @@
    "name": "Josh Salcman for Palo Alto School Board 2024",
    "contributions": 800.0,
    "nonmonetary": 0.0,
-   "payments": 463.0,
+   "payments": 523.0,
    "first": "2025-01-02",
    "last": "2026-05-04",
    "individuals": {
@@ -926,7 +919,7 @@
    "name": "Simitian for County Central Committee 2024",
    "contributions": 0.0,
    "nonmonetary": 0.0,
-   "payments": 49045.91,
+   "payments": 44577.38,
    "first": "2025-01-02",
    "last": "2026-11-09",
    "individuals": {
@@ -1001,7 +994,7 @@
    "name": "2020 Supervisor Lee Office Holder Committee",
    "contributions": 18000.0,
    "nonmonetary": 0.0,
-   "payments": 28055.17,
+   "payments": 27655.17,
    "first": "2025-01-02",
    "last": "2026-06-16",
    "individuals": {
@@ -1086,14 +1079,14 @@
    "local_id": "CAMPAIGN_SCC-488",
    "fppc_id": "743393",
    "name": "San Jose Firefighters, IAFF Local 230 Political Action Committee",
-   "contributions": 106449.6,
+   "contributions": 101305.86,
    "nonmonetary": 3942.49,
    "payments": 38356.91,
    "first": "2025-01-03",
    "last": "2026-10-23",
    "individuals": {
-    "total": 106449.6,
-    "count": 10720
+    "total": 101305.86,
+    "count": 10202
    },
    "organizations": [
     {
@@ -1106,7 +1099,7 @@
    "employers": [
     {
      "employer": "CITY OF SAN JOSE",
-     "total": 106449.6,
+     "total": 101305.86,
      "donors": 667
     }
    ],
@@ -1167,20 +1160,20 @@
    "local_id": "SCC-114021",
    "fppc_id": "1449073",
    "name": "Voice of Community Residents and Parents",
-   "contributions": 8400.0,
+   "contributions": 4400.0,
    "nonmonetary": 0.0,
    "payments": 1359.0,
    "first": "2025-01-03",
    "last": "2026-10-18",
    "individuals": {
-    "total": 4400.0,
-    "count": 4
+    "total": 2400.0,
+    "count": 3
    },
    "organizations": [
     {
      "name": "TDS United Industries LLC",
-     "total": 4000.0,
-     "count": 2
+     "total": 2000.0,
+     "count": 1
     }
    ],
    "organizations_count": 1,
@@ -1331,7 +1324,7 @@
    "fppc_id": "871251",
    "name": "Deputy Sheriffs Association of Santa Clara County PAC",
    "contributions": 100000.0,
-   "nonmonetary": 19136.23,
+   "nonmonetary": 19477.23,
    "payments": 105142.11,
    "first": "2025-01-03",
    "last": "2026-10-17",
@@ -1342,8 +1335,8 @@
    "organizations": [
     {
      "name": "Deputy Sheriffs' Association of Santa Clara County",
-     "total": 119136.23,
-     "count": 25
+     "total": 119477.23,
+     "count": 26
     }
    ],
    "organizations_count": 1,
@@ -1393,7 +1386,7 @@
    "name": "Speiser for Board of Education 2024",
    "contributions": 0.0,
    "nonmonetary": 0.0,
-   "payments": 984.0,
+   "payments": 584.0,
    "first": "2025-01-04",
    "last": "2026-06-30",
    "individuals": {
@@ -1432,9 +1425,9 @@
    "local_id": "CAMPAIGN_SCC-5193",
    "fppc_id": "1303083",
    "name": "Otto Lee for 2008",
-   "contributions": 32500.0,
+   "contributions": 30500.0,
    "nonmonetary": 0.0,
-   "payments": 13432.53,
+   "payments": 43588.53,
    "first": "2025-01-05",
    "last": "2026-05-21",
    "individuals": {
@@ -1442,11 +1435,6 @@
     "count": 23
    },
    "organizations": [
-    {
-     "name": "Brilliant Jade, Inc.",
-     "total": 4000.0,
-     "count": 4
-    },
     {
      "name": "ARC Inc",
      "total": 2000.0,
@@ -1459,6 +1447,11 @@
     },
     {
      "name": "Eaton Pacific Inc",
+     "total": 2000.0,
+     "count": 2
+    },
+    {
+     "name": "Brilliant Jade, Inc.",
      "total": 2000.0,
      "count": 2
     },
@@ -1683,21 +1676,16 @@
    "local_id": "SCC-113910",
    "fppc_id": "1435190",
    "name": "Jeff Rosen for District Attorney 2026",
-   "contributions": 482310.23,
+   "contributions": 459003.4,
    "nonmonetary": 2342.49,
-   "payments": 451601.98,
+   "payments": 466191.24,
    "first": "2025-01-06",
    "last": "2026-09-10",
    "individuals": {
-    "total": 434655.02,
-    "count": 923
+    "total": 411598.19,
+    "count": 874
    },
    "organizations": [
-    {
-     "name": "Advancing Democracy and Mobilization PAC",
-     "total": 4000.0,
-     "count": 4
-    },
     {
      "name": "Robert Rivas for Assembly 2026",
      "total": 2000.0,
@@ -1724,6 +1712,11 @@
      "count": 2
     },
     {
+     "name": "Dave Cortese for Senate 2028",
+     "total": 2000.0,
+     "count": 2
+    },
+    {
      "name": "RPRA Restaurants 1301, LLC",
      "total": 2000.0,
      "count": 2
@@ -1739,17 +1732,17 @@
      "count": 2
     },
     {
-     "name": "Innovation for Good Federal PAC",
-     "total": 1995.0,
+     "name": "Advancing Democracy and Mobilization PAC",
+     "total": 2000.0,
      "count": 2
     }
    ],
-   "organizations_count": 52,
+   "organizations_count": 53,
    "employers": [
     {
      "employer": "Santa Clara County",
-     "total": 26967.5,
-     "donors": 42
+     "total": 24907.5,
+     "donors": 44
     },
     {
      "employer": "Google, LLC",
@@ -1757,24 +1750,24 @@
      "donors": 8
     },
     {
-     "employer": "Cotchett, Pitre & McCarthy, LLP",
-     "total": 3950.0,
-     "donors": 10
-    },
-    {
      "employer": "Santa Clara County District Attorney's Office",
-     "total": 3631.0,
-     "donors": 8
+     "total": 3616.0,
+     "donors": 7
     },
     {
      "employer": "Kaiser Permanente",
-     "total": 2920.53,
-     "donors": 4
+     "total": 2663.03,
+     "donors": 3
+    },
+    {
+     "employer": "Cotchett, Pitre & McCarthy, LLP",
+     "total": 2650.0,
+     "donors": 6
     },
     {
      "employer": "Stanford University",
-     "total": 1556.0,
-     "donors": 5
+     "total": 1456.0,
+     "donors": 4
     },
     {
      "employer": "Hothi Freightlines",
@@ -1961,13 +1954,6 @@
     {
      "id": "216714399",
      "url": "https://netfile.com/Connect2/api/public/image/216714399",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "216708942",
-     "url": "https://netfile.com/Connect2/api/public/image/216708942",
      "filed": null,
      "from": null,
      "through": null
@@ -2200,7 +2186,7 @@
    "local_id": "CAMPAIGN_SCC-10022",
    "fppc_id": "1318985",
    "name": "IBEW 332 Issues Account (Sponsored by International Brotherhood of Electrical Workers Local 332)",
-   "contributions": 146958.92,
+   "contributions": 157556.33,
    "nonmonetary": 0.0,
    "payments": 74409.0,
    "first": "2025-01-07",
@@ -2212,8 +2198,8 @@
    "organizations": [
     {
      "name": "IBEW Local 332",
-     "total": 146958.92,
-     "count": 20
+     "total": 157556.33,
+     "count": 22
     }
    ],
    "organizations_count": 1,
@@ -2275,9 +2261,9 @@
    "local_id": "SCC-114239",
    "fppc_id": "1467714",
    "name": "Tomara Hall for Santa Clara County Board of Education 2024",
-   "contributions": 30393.0,
+   "contributions": 18616.99,
    "nonmonetary": 0.0,
-   "payments": 27228.07,
+   "payments": 15527.06,
    "first": "2025-01-07",
    "last": "2025-05-15",
    "individuals": {
@@ -2287,8 +2273,8 @@
    "organizations": [
     {
      "name": "UDEA PAC (Union District Educators Association)",
-     "total": 23552.02,
-     "count": 2
+     "total": 11776.01,
+     "count": 1
     }
    ],
    "organizations_count": 1,
@@ -2315,14 +2301,14 @@
    "local_id": "CAMPAIGN_SCC-742",
    "fppc_id": "951348",
    "name": "Santa Clara County League of Conservation Voters",
-   "contributions": 23800.0,
+   "contributions": 23550.0,
    "nonmonetary": 3053.14,
-   "payments": 18629.64,
+   "payments": 18029.64,
    "first": "2025-01-08",
    "last": "2026-10-17",
    "individuals": {
-    "total": 26103.14,
-    "count": 70
+    "total": 25853.14,
+    "count": 71
    },
    "organizations": [
     {
@@ -2430,7 +2416,7 @@
    "name": "Andres Quintero for Alum Rock School Board 2026",
    "contributions": 3958.6,
    "nonmonetary": 0.0,
-   "payments": 3046.81,
+   "payments": 3646.81,
    "first": "2025-01-08",
    "last": "2026-10-17",
    "individuals": {
@@ -2463,9 +2449,9 @@
    "employers": [],
    "filings": [
     {
-     "id": "217715533",
-     "url": "https://netfile.com/Connect2/api/public/image/217715533",
-     "filed": "2026-10-22",
+     "id": "217977392",
+     "url": "https://netfile.com/Connect2/api/public/image/217977392",
+     "filed": "2026-12-12",
      "from": "2026-09-20",
      "through": "2026-10-17"
     },
@@ -2505,7 +2491,7 @@
      "through": null
     }
    ],
-   "as_of": "2026-10-22"
+   "as_of": "2026-12-12"
   },
   "SCC-113493": {
    "local_id": "SCC-113493",
@@ -2547,7 +2533,7 @@
    "name": "Citizens for East Side Schools",
    "contributions": 0.0,
    "nonmonetary": 0.0,
-   "payments": 7497.37,
+   "payments": 7724.32,
    "first": "2025-01-09",
    "last": "2026-06-04",
    "individuals": {
@@ -2586,14 +2572,14 @@
    "local_id": "SCC-114287",
    "fppc_id": "1470288",
    "name": "Lisa Henry for Moutain View Whisman School Board 2024",
-   "contributions": 340.0,
+   "contributions": 380.0,
    "nonmonetary": 0.0,
    "payments": 0.0,
    "first": "2025-01-09",
    "last": "2026-06-09",
    "individuals": {
-    "total": 340.0,
-    "count": 17
+    "total": 380.0,
+    "count": 19
    },
    "organizations": [],
    "organizations_count": 0,
@@ -2627,9 +2613,9 @@
    "local_id": "SCC-113300",
    "fppc_id": "1390715",
    "name": "Silicon Valley MEPS PAC, Sponsored by Mechanical, Electrical and Plumbing Organizations",
-   "contributions": 94000.0,
+   "contributions": 84000.0,
    "nonmonetary": 0.0,
-   "payments": 28503.16,
+   "payments": 28445.34,
    "first": "2025-01-10",
    "last": "2026-10-30",
    "individuals": {
@@ -2649,8 +2635,8 @@
     },
     {
      "name": "Sheet Metal Workers Local Union 104 Political Committee",
-     "total": 14000.0,
-     "count": 7
+     "total": 10000.0,
+     "count": 5
     },
     {
      "name": "Sprinkler Fitters & Apprentices Local 483 Legislative Political Action Committee",
@@ -2658,19 +2644,14 @@
      "count": 5
     },
     {
-     "name": "Plumbers, Steamfitters & Refrigeration Fitters Local 393 Political Action Fund - Resticted Use Account",
-     "total": 8000.0,
-     "count": 4
-    },
-    {
      "name": "Sprinkler Fitters & Apprentices Local 483 Legislative Political Action Committee - Restricted Use Account",
      "total": 6000.0,
      "count": 3
     },
     {
-     "name": "Sheet Metal Workers Local Union 104 Political Committee - Restricted Use Account",
-     "total": 4000.0,
-     "count": 1
+     "name": "Plumbers, Steamfitters & Refrigeration Fitters Local 393 Political Action Fund - Resticted Use Account",
+     "total": 6000.0,
+     "count": 3
     },
     {
      "name": "IBEW 332 Education Fund (sponsored by International Brotherhood of Electrical Workers Local 332) - Restricted Use Account",
@@ -2688,7 +2669,7 @@
      "count": 1
     }
    ],
-   "organizations_count": 10,
+   "organizations_count": 9,
    "employers": [],
    "filings": [
     {
@@ -2756,9 +2737,9 @@
    "name": "Silicon Valley MEPS Issues PAC, Sponsored by Mechanical, Electrical, Plumbing and Sprinkler Fitting Organizations",
    "contributions": 0.0,
    "nonmonetary": 0.0,
-   "payments": 13320.83,
+   "payments": 13421.57,
    "first": "2025-01-10",
-   "last": "2026-05-20",
+   "last": "2026-06-26",
    "individuals": {
     "total": 0.0,
     "count": 0
@@ -2822,42 +2803,42 @@
    "local_id": "SCC-114151",
    "fppc_id": "1368115",
    "name": "West Valley-Mission Federation of Teachers, AFT Local 6554 PAC",
-   "contributions": 23209.64,
+   "contributions": 25329.64,
    "nonmonetary": 0.0,
    "payments": 17258.93,
    "first": "2025-01-13",
    "last": "2026-11-03",
    "individuals": {
-    "total": 23209.64,
-    "count": 232
+    "total": 25329.64,
+    "count": 254
    },
    "organizations": [],
    "organizations_count": 0,
    "employers": [
     {
      "employer": "West Valley Mission CCD",
-     "total": 13984.64,
+     "total": 14724.64,
      "donors": 54
     },
     {
      "employer": "WVMCCD",
-     "total": 4750.0,
-     "donors": 45
+     "total": 5610.0,
+     "donors": 48
     },
     {
      "employer": "West Valley Mission Community College District",
-     "total": 3410.0,
+     "total": 3545.0,
      "donors": 16
     },
     {
      "employer": "West Valley-Mission CCD",
-     "total": 605.0,
+     "total": 760.0,
      "donors": 4
     },
     {
      "employer": "Mission College",
-     "total": 460.0,
-     "donors": 4
+     "total": 585.0,
+     "donors": 5
     }
    ],
    "filings": [
@@ -3066,7 +3047,7 @@
    "name": "Yes on A for San Jose Unified Schools",
    "contributions": 47466.16,
    "nonmonetary": 0.0,
-   "payments": 51640.2,
+   "payments": 49866.22,
    "first": "2025-01-14",
    "last": "2025-06-15",
    "individuals": {
@@ -3119,6 +3100,13 @@
      "filed": "2025-07-11",
      "from": "2025-04-20",
      "through": "2025-06-30"
+    },
+    {
+     "id": "214209618",
+     "url": "https://netfile.com/Connect2/api/public/image/214209618",
+     "filed": null,
+     "from": null,
+     "through": null
     },
     {
      "id": "214190504",
@@ -3204,14 +3192,14 @@
    "local_id": "CAMPAIGN_SCC-495",
    "fppc_id": "941786",
    "name": "Santa Clara County Government Attorneys Assoc  PAC",
-   "contributions": 566152.12,
+   "contributions": 552934.38,
    "nonmonetary": 20183.04,
    "payments": 581621.42,
    "first": "2025-01-14",
    "last": "2026-06-15",
    "individuals": {
-    "total": 66152.12,
-    "count": 2945
+    "total": 52934.38,
+    "count": 2599
    },
    "organizations": [
     {
@@ -3224,8 +3212,8 @@
    "employers": [
     {
      "employer": "Santa Clara County",
-     "total": 65349.73,
-     "donors": 410
+     "total": 52869.8,
+     "donors": 378
     }
    ],
    "filings": [
@@ -3333,9 +3321,9 @@
    "local_id": "CAMPAIGN_SCC-465",
    "fppc_id": "1249672",
    "name": "East Side Teachers Association Political Action Committee",
-   "contributions": 209738.0,
+   "contributions": 215838.0,
    "nonmonetary": 0.0,
-   "payments": 246351.24,
+   "payments": 235556.1,
    "first": "2025-01-15",
    "last": "2026-10-26",
    "individuals": {
@@ -3350,8 +3338,8 @@
     },
     {
      "name": "CTA -ABC",
-     "total": 66100.0,
-     "count": 2
+     "total": 72200.0,
+     "count": 3
     }
    ],
    "organizations_count": 2,
@@ -3448,14 +3436,14 @@
    "local_id": "SCC-114182",
    "fppc_id": "1459982",
    "name": "Margaret Abe-Koga for Santa Clara County Supervisor 2024",
-   "contributions": 57450.0,
+   "contributions": 58200.0,
    "nonmonetary": 0.0,
-   "payments": 24383.49,
+   "payments": 25233.99,
    "first": "2025-01-15",
    "last": "2026-06-23",
    "individuals": {
-    "total": 50950.0,
-    "count": 94
+    "total": 51700.0,
+    "count": 98
    },
    "organizations": [
     {
@@ -3623,7 +3611,7 @@
    "nonmonetary": 0.0,
    "payments": 200.0,
    "first": "2025-01-15",
-   "last": "2025-01-30",
+   "last": "2025-01-23",
    "individuals": {
     "total": 0.0,
     "count": 0
@@ -3646,14 +3634,14 @@
    "local_id": "SCC-114175",
    "fppc_id": "1456808",
    "name": "Otto Lee for Supervisor 2024",
-   "contributions": 4000.0,
+   "contributions": 2000.0,
    "nonmonetary": 0.0,
-   "payments": 27267.45,
+   "payments": 25446.84,
    "first": "2025-01-15",
-   "last": "2026-06-29",
+   "last": "2026-05-26",
    "individuals": {
-    "total": 4000.0,
-    "count": 4
+    "total": 2000.0,
+    "count": 2
    },
    "organizations": [],
    "organizations_count": 0,
@@ -3689,7 +3677,7 @@
    "name": "Lutes for Santa Clara County Board of Trustees, District 3, 2024",
    "contributions": 0.0,
    "nonmonetary": 0.0,
-   "payments": 5093.89,
+   "payments": 5865.02,
    "first": "2025-01-15",
    "last": "2025-06-30",
    "individuals": {
@@ -3747,21 +3735,21 @@
    "local_id": "CAMPAIGN_SCC-910",
    "fppc_id": "970770",
    "name": "Santa Clara County Correctional Peace Officers' Association PAC",
-   "contributions": 216552.0,
+   "contributions": 218028.0,
    "nonmonetary": 0.0,
-   "payments": 80595.08,
+   "payments": 65667.08,
    "first": "2025-01-17",
    "last": "2026-10-13",
    "individuals": {
-    "total": 216552.0,
-    "count": 18046
+    "total": 218028.0,
+    "count": 18169
    },
    "organizations": [],
    "organizations_count": 0,
    "employers": [
     {
      "employer": "Santa Clara County",
-     "total": 216552.0,
+     "total": 218028.0,
      "donors": 737
     }
    ],
@@ -3870,14 +3858,14 @@
    "local_id": "SCC-113613",
    "fppc_id": "1415319",
    "name": "Otto Lee for Supervisor 2020",
-   "contributions": 65750.0,
+   "contributions": 63600.0,
    "nonmonetary": 0.0,
    "payments": 21859.69,
    "first": "2025-01-20",
    "last": "2026-02-15",
    "individuals": {
-    "total": 53500.0,
-    "count": 83
+    "total": 51350.0,
+    "count": 75
    },
    "organizations": [
     {
@@ -3957,14 +3945,14 @@
    "local_id": "SCC-114397",
    "fppc_id": "1478952",
    "name": "Neysa Fligor for Assessor 2030",
-   "contributions": 81025.98,
+   "contributions": 84973.98,
    "nonmonetary": 0.0,
-   "payments": 85495.36,
+   "payments": 85525.51,
    "first": "2025-01-21",
    "last": "2025-09-20",
    "individuals": {
-    "total": 81025.98,
-    "count": 140
+    "total": 84973.98,
+    "count": 149
    },
    "organizations": [],
    "organizations_count": 0,
@@ -4004,7 +3992,7 @@
    "name": "Courtney Monk for School Board 2022",
    "contributions": 0.0,
    "nonmonetary": 0.0,
-   "payments": 4816.49,
+   "payments": 4800.49,
    "first": "2025-01-22",
    "last": "2026-10-09",
    "individuals": {
@@ -4070,11 +4058,11 @@
    "local_id": "CAMPAIGN_SCC-716",
    "fppc_id": "950169",
    "name": "Democratic Activists for Women Now (DAWN)",
-   "contributions": 14210.0,
+   "contributions": 13210.0,
    "nonmonetary": 5000.0,
-   "payments": 22284.65,
+   "payments": 21940.4,
    "first": "2025-01-22",
-   "last": "2026-06-29",
+   "last": "2026-06-23",
    "individuals": {
     "total": 6000.0,
     "count": 2
@@ -4094,11 +4082,6 @@
      "name": "Gail Pellerin for Assembly 2026",
      "total": 1035.0,
      "count": 3
-    },
-    {
-     "name": "PG&E Corporation",
-     "total": 1000.0,
-     "count": 1
     },
     {
      "name": "Sally Lieber for Board of Equalization 2026",
@@ -4129,9 +4112,14 @@
      "name": "Josh Becker for Senate 2024",
      "total": 500.0,
      "count": 1
+    },
+    {
+     "name": "South Bay AFL-CIO Labor Council COPE",
+     "total": 500.0,
+     "count": 1
     }
    ],
-   "organizations_count": 11,
+   "organizations_count": 10,
    "employers": [],
    "filings": [
     {
@@ -4394,7 +4382,7 @@
    "name": "Morgan Hill Federation of Teachers Committee on Political Federation",
    "contributions": 3042.0,
    "nonmonetary": 0.0,
-   "payments": 4976.77,
+   "payments": 2835.1,
    "first": "2025-01-27",
    "last": "2026-09-16",
    "individuals": {
@@ -4487,7 +4475,7 @@
    "name": "Clay Hale for SJECCD Board of Trustees 2024",
    "contributions": 0.0,
    "nonmonetary": 0.0,
-   "payments": 1366.1,
+   "payments": 1259.1,
    "first": "2025-01-28",
    "last": "2026-06-28",
    "individuals": {
@@ -4562,24 +4550,320 @@
    ],
    "as_of": "2026-02-02"
   },
+  "CAMPAIGN_SCC-1243": {
+   "local_id": "CAMPAIGN_SCC-1243",
+   "fppc_id": "1258683",
+   "name": "Evergreen Teachers Association Political Action Committee",
+   "contributions": 8822.0,
+   "nonmonetary": 3737.89,
+   "payments": 0.0,
+   "first": "2025-01-30",
+   "last": "2026-09-20",
+   "individuals": {
+    "total": 0.0,
+    "count": 0
+   },
+   "organizations": [
+    {
+     "name": "Evergreen Teachers Association Political Action Committee",
+     "total": 8123.89,
+     "count": 15
+    },
+    {
+     "name": "Evergreen Teachers Association",
+     "total": 4436.0,
+     "count": 10
+    }
+   ],
+   "organizations_count": 2,
+   "employers": [],
+   "filings": [
+    {
+     "id": "217687131",
+     "url": "https://netfile.com/Connect2/api/public/image/217687131",
+     "filed": "2026-10-21",
+     "from": "2026-09-20",
+     "through": "2026-10-17"
+    },
+    {
+     "id": "217495706",
+     "url": "https://netfile.com/Connect2/api/public/image/217495706",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217495637",
+     "url": "https://netfile.com/Connect2/api/public/image/217495637",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217441259",
+     "url": "https://netfile.com/Connect2/api/public/image/217441259",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217244305",
+     "url": "https://netfile.com/Connect2/api/public/image/217244305",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "215519225",
+     "url": "https://netfile.com/Connect2/api/public/image/215519225",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "214608722",
+     "url": "https://netfile.com/Connect2/api/public/image/214608722",
+     "filed": null,
+     "from": null,
+     "through": null
+    }
+   ],
+   "as_of": "2026-10-21"
+  },
+  "CAMPAIGN_SCC-472": {
+   "local_id": "CAMPAIGN_SCC-472",
+   "fppc_id": "821697",
+   "name": "AFSCME Local 101 PAC",
+   "contributions": 93270.0,
+   "nonmonetary": 0.0,
+   "payments": 78750.0,
+   "first": "2025-01-31",
+   "last": "2026-10-23",
+   "individuals": {
+    "total": 0.0,
+    "count": 0
+   },
+   "organizations": [
+    {
+     "name": "Local 101 AFSCME Dues Trust",
+     "total": 93270.0,
+     "count": 1
+    }
+   ],
+   "organizations_count": 1,
+   "employers": [],
+   "filings": [
+    {
+     "id": "217734520",
+     "url": "https://netfile.com/Connect2/api/public/image/217734520",
+     "filed": "2026-10-23",
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217612929",
+     "url": "https://netfile.com/Connect2/api/public/image/217612929",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217454763",
+     "url": "https://netfile.com/Connect2/api/public/image/217454763",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217308947",
+     "url": "https://netfile.com/Connect2/api/public/image/217308947",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217021197",
+     "url": "https://netfile.com/Connect2/api/public/image/217021197",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "216838634",
+     "url": "https://netfile.com/Connect2/api/public/image/216838634",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "215321100",
+     "url": "https://netfile.com/Connect2/api/public/image/215321100",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "215320998",
+     "url": "https://netfile.com/Connect2/api/public/image/215320998",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "215118837",
+     "url": "https://netfile.com/Connect2/api/public/image/215118837",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "214299450",
+     "url": "https://netfile.com/Connect2/api/public/image/214299450",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "213047167",
+     "url": "https://netfile.com/Connect2/api/public/image/213047167",
+     "filed": null,
+     "from": null,
+     "through": null
+    }
+   ],
+   "as_of": "2026-10-23"
+  },
+  "CAMPAIGN_SCC-736": {
+   "local_id": "CAMPAIGN_SCC-736",
+   "fppc_id": "980777",
+   "name": "Santa Clara & San Benito Counties Building and Construction Trades Council - Issues Account",
+   "contributions": 113700.0,
+   "nonmonetary": 626.0,
+   "payments": 65769.76,
+   "first": "2025-01-31",
+   "last": "2026-10-26",
+   "individuals": {
+    "total": 23600.0,
+    "count": 8
+   },
+   "organizations": [
+    {
+     "name": "IBEW 332 Issues Account",
+     "total": 40000.0,
+     "count": 2
+    },
+    {
+     "name": "Liuna Local 270",
+     "total": 13000.0,
+     "count": 2
+    },
+    {
+     "name": "Plasterers' and Cement Masons' Local 300",
+     "total": 8500.0,
+     "count": 2
+    },
+    {
+     "name": "International Association of Heat and Frost Insulators and Allied Workers Local 16, AFL-CIO",
+     "total": 8500.0,
+     "count": 2
+    },
+    {
+     "name": "District Council No. 16",
+     "total": 5000.0,
+     "count": 1
+    },
+    {
+     "name": "PG&E Corporation Major Donor Account",
+     "total": 5000.0,
+     "count": 1
+    },
+    {
+     "name": "International Union of Elevator Constructors Local Union 8",
+     "total": 3500.0,
+     "count": 1
+    },
+    {
+     "name": "Teamsters Local Union No. 853",
+     "total": 2950.0,
+     "count": 2
+    },
+    {
+     "name": "Unite Here Union Local 19",
+     "total": 2000.0,
+     "count": 2
+    },
+    {
+     "name": "Roofers Union Local No. 95",
+     "total": 900.0,
+     "count": 1
+    }
+   ],
+   "organizations_count": 12,
+   "employers": [],
+   "filings": [
+    {
+     "id": "217822529",
+     "url": "https://netfile.com/Connect2/api/public/image/217822529",
+     "filed": "2026-10-26",
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217715910",
+     "url": "https://netfile.com/Connect2/api/public/image/217715910",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217685281",
+     "url": "https://netfile.com/Connect2/api/public/image/217685281",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217389150",
+     "url": "https://netfile.com/Connect2/api/public/image/217389150",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "215454826",
+     "url": "https://netfile.com/Connect2/api/public/image/215454826",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "214595390",
+     "url": "https://netfile.com/Connect2/api/public/image/214595390",
+     "filed": null,
+     "from": null,
+     "through": null
+    }
+   ],
+   "as_of": "2026-10-26"
+  },
   "CAMPAIGN_SCC-486": {
    "local_id": "CAMPAIGN_SCC-486",
    "fppc_id": "931135",
    "name": "Registered Nurses Professional Association  Political Action Committee",
-   "contributions": 141898.0,
+   "contributions": 138286.0,
    "nonmonetary": 1918.5,
-   "payments": 41755.77,
+   "payments": 40031.77,
    "first": "2025-01-31",
    "last": "2026-09-30",
    "individuals": {
-    "total": 1911.0,
-    "count": 29
+    "total": 1779.0,
+    "count": 27
    },
    "organizations": [
     {
      "name": "Registered Nurses Professional Association",
-     "total": 139987.0,
-     "count": 29
+     "total": 136507.0,
+     "count": 28
     },
     {
      "name": "Registered Nurses Professional Association General Fund",
@@ -4591,8 +4875,8 @@
    "employers": [
     {
      "employer": "Santa Clara County",
-     "total": 1911.0,
-     "donors": 27
+     "total": 1779.0,
+     "donors": 25
     }
    ],
    "filings": [
@@ -4717,215 +5001,6 @@
    ],
    "as_of": "2026-07-31"
   },
-  "CAMPAIGN_SCC-736": {
-   "local_id": "CAMPAIGN_SCC-736",
-   "fppc_id": "980777",
-   "name": "Santa Clara & San Benito Counties Building and Construction Trades Council - Issues Account",
-   "contributions": 93700.0,
-   "nonmonetary": 626.0,
-   "payments": 65769.76,
-   "first": "2025-01-31",
-   "last": "2026-10-26",
-   "individuals": {
-    "total": 23600.0,
-    "count": 8
-   },
-   "organizations": [
-    {
-     "name": "IBEW 332 Issues Account",
-     "total": 20000.0,
-     "count": 1
-    },
-    {
-     "name": "Liuna Local 270",
-     "total": 13000.0,
-     "count": 2
-    },
-    {
-     "name": "Plasterers' and Cement Masons' Local 300",
-     "total": 8500.0,
-     "count": 2
-    },
-    {
-     "name": "International Association of Heat and Frost Insulators and Allied Workers Local 16, AFL-CIO",
-     "total": 8500.0,
-     "count": 2
-    },
-    {
-     "name": "District Council No. 16",
-     "total": 5000.0,
-     "count": 1
-    },
-    {
-     "name": "PG&E Corporation Major Donor Account",
-     "total": 5000.0,
-     "count": 1
-    },
-    {
-     "name": "International Union of Elevator Constructors Local Union 8",
-     "total": 3500.0,
-     "count": 1
-    },
-    {
-     "name": "Teamsters Local Union No. 853",
-     "total": 2950.0,
-     "count": 2
-    },
-    {
-     "name": "Unite Here Union Local 19",
-     "total": 2000.0,
-     "count": 2
-    },
-    {
-     "name": "Roofers Union Local No. 95",
-     "total": 900.0,
-     "count": 1
-    }
-   ],
-   "organizations_count": 12,
-   "employers": [],
-   "filings": [
-    {
-     "id": "217822529",
-     "url": "https://netfile.com/Connect2/api/public/image/217822529",
-     "filed": "2026-10-26",
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217715910",
-     "url": "https://netfile.com/Connect2/api/public/image/217715910",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217685281",
-     "url": "https://netfile.com/Connect2/api/public/image/217685281",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217389150",
-     "url": "https://netfile.com/Connect2/api/public/image/217389150",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "215454826",
-     "url": "https://netfile.com/Connect2/api/public/image/215454826",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "214595390",
-     "url": "https://netfile.com/Connect2/api/public/image/214595390",
-     "filed": null,
-     "from": null,
-     "through": null
-    }
-   ],
-   "as_of": "2026-10-26"
-  },
-  "CAMPAIGN_SCC-472": {
-   "local_id": "CAMPAIGN_SCC-472",
-   "fppc_id": "821697",
-   "name": "AFSCME Local 101 PAC",
-   "contributions": 93270.0,
-   "nonmonetary": 0.0,
-   "payments": 63750.0,
-   "first": "2025-01-31",
-   "last": "2026-10-23",
-   "individuals": {
-    "total": 0.0,
-    "count": 0
-   },
-   "organizations": [
-    {
-     "name": "Local 101 AFSCME Dues Trust",
-     "total": 93270.0,
-     "count": 1
-    }
-   ],
-   "organizations_count": 1,
-   "employers": [],
-   "filings": [
-    {
-     "id": "217734520",
-     "url": "https://netfile.com/Connect2/api/public/image/217734520",
-     "filed": "2026-10-23",
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217612929",
-     "url": "https://netfile.com/Connect2/api/public/image/217612929",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217454763",
-     "url": "https://netfile.com/Connect2/api/public/image/217454763",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217308947",
-     "url": "https://netfile.com/Connect2/api/public/image/217308947",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217021197",
-     "url": "https://netfile.com/Connect2/api/public/image/217021197",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "216838634",
-     "url": "https://netfile.com/Connect2/api/public/image/216838634",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "215321100",
-     "url": "https://netfile.com/Connect2/api/public/image/215321100",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "215320998",
-     "url": "https://netfile.com/Connect2/api/public/image/215320998",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "215118837",
-     "url": "https://netfile.com/Connect2/api/public/image/215118837",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "213047167",
-     "url": "https://netfile.com/Connect2/api/public/image/213047167",
-     "filed": null,
-     "from": null,
-     "through": null
-    }
-   ],
-   "as_of": "2026-10-23"
-  },
   "SCC-114278": {
    "local_id": "SCC-114278",
    "fppc_id": "1469474",
@@ -5039,14 +5114,14 @@
    "local_id": "SCC-114255",
    "fppc_id": "1469527",
    "name": "Jeremy Barousse for Evergreen School Board 2024",
-   "contributions": 3047.84,
+   "contributions": 607.94,
    "nonmonetary": 0.0,
    "payments": 0.0,
    "first": "2025-02-03",
-   "last": "2025-04-14",
+   "last": "2025-02-21",
    "individuals": {
-    "total": 2439.9,
-    "count": 2
+    "total": 0.0,
+    "count": 0
    },
    "organizations": [
     {
@@ -5067,33 +5142,6 @@
     }
    ],
    "as_of": "2025-04-15"
-  },
-  "SCC-114284": {
-   "local_id": "SCC-114284",
-   "fppc_id": "1470486",
-   "name": "Committee to Elect Diane Lamkin, WVMCCD Board of Trustees, Area 5, 2024",
-   "contributions": 0.0,
-   "nonmonetary": 0.0,
-   "payments": 1300.0,
-   "first": "2025-02-04",
-   "last": "2025-02-11",
-   "individuals": {
-    "total": 0.0,
-    "count": 0
-   },
-   "organizations": [],
-   "organizations_count": 0,
-   "employers": [],
-   "filings": [
-    {
-     "id": "214506746",
-     "url": "https://netfile.com/Connect2/api/public/image/214506746",
-     "filed": "2025-07-14",
-     "from": "2025-01-01",
-     "through": "2025-06-30"
-    }
-   ],
-   "as_of": "2025-07-14"
   },
   "SCC-112478": {
    "local_id": "SCC-112478",
@@ -5142,18 +5190,45 @@
    ],
    "as_of": "2026-07-23"
   },
+  "SCC-114284": {
+   "local_id": "SCC-114284",
+   "fppc_id": "1470486",
+   "name": "Committee to Elect Diane Lamkin, WVMCCD Board of Trustees, Area 5, 2024",
+   "contributions": 0.0,
+   "nonmonetary": 0.0,
+   "payments": 1300.0,
+   "first": "2025-02-04",
+   "last": "2025-02-11",
+   "individuals": {
+    "total": 0.0,
+    "count": 0
+   },
+   "organizations": [],
+   "organizations_count": 0,
+   "employers": [],
+   "filings": [
+    {
+     "id": "214506746",
+     "url": "https://netfile.com/Connect2/api/public/image/214506746",
+     "filed": "2025-07-14",
+     "from": "2025-01-01",
+     "through": "2025-06-30"
+    }
+   ],
+   "as_of": "2025-07-14"
+  },
   "SCC-114227": {
    "local_id": "SCC-114227",
    "fppc_id": "1464630",
    "name": "Silicon Valley Young Democrats",
-   "contributions": 22575.3,
+   "contributions": 22075.3,
    "nonmonetary": 5333.0,
-   "payments": 19805.12,
+   "payments": 19705.12,
    "first": "2025-02-05",
    "last": "2026-06-30",
    "individuals": {
-    "total": 11755.0,
-    "count": 46
+    "total": 11255.0,
+    "count": 45
    },
    "organizations": [
     {
@@ -5293,54 +5368,6 @@
     }
    ],
    "as_of": "2025-02-08"
-  },
-  "SCC-113678": {
-   "local_id": "SCC-113678",
-   "fppc_id": "1422587",
-   "name": "2018 Supervisor Ellenberg Officeholder Account",
-   "contributions": 4125.0,
-   "nonmonetary": 0.0,
-   "payments": 11774.5,
-   "first": "2025-02-10",
-   "last": "2026-06-30",
-   "individuals": {
-    "total": 4125.0,
-    "count": 12
-   },
-   "organizations": [],
-   "organizations_count": 0,
-   "employers": [],
-   "filings": [
-    {
-     "id": "217074588",
-     "url": "https://netfile.com/Connect2/api/public/image/217074588",
-     "filed": "2026-07-27",
-     "from": "2026-05-17",
-     "through": "2026-06-30"
-    },
-    {
-     "id": "216678678",
-     "url": "https://netfile.com/Connect2/api/public/image/216678678",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "215448259",
-     "url": "https://netfile.com/Connect2/api/public/image/215448259",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "214588003",
-     "url": "https://netfile.com/Connect2/api/public/image/214588003",
-     "filed": null,
-     "from": null,
-     "through": null
-    }
-   ],
-   "as_of": "2026-07-27"
   },
   "CAMPAIGN_SCC-737": {
    "local_id": "CAMPAIGN_SCC-737",
@@ -5511,11 +5538,59 @@
    ],
    "as_of": "2026-10-22"
   },
+  "SCC-113678": {
+   "local_id": "SCC-113678",
+   "fppc_id": "1422587",
+   "name": "2018 Supervisor Ellenberg Officeholder Account",
+   "contributions": 4000.0,
+   "nonmonetary": 0.0,
+   "payments": 10774.5,
+   "first": "2025-02-10",
+   "last": "2026-06-30",
+   "individuals": {
+    "total": 4000.0,
+    "count": 11
+   },
+   "organizations": [],
+   "organizations_count": 0,
+   "employers": [],
+   "filings": [
+    {
+     "id": "217074588",
+     "url": "https://netfile.com/Connect2/api/public/image/217074588",
+     "filed": "2026-07-27",
+     "from": "2026-05-17",
+     "through": "2026-06-30"
+    },
+    {
+     "id": "216678678",
+     "url": "https://netfile.com/Connect2/api/public/image/216678678",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "215448259",
+     "url": "https://netfile.com/Connect2/api/public/image/215448259",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "214588003",
+     "url": "https://netfile.com/Connect2/api/public/image/214588003",
+     "filed": null,
+     "from": null,
+     "through": null
+    }
+   ],
+   "as_of": "2026-07-27"
+  },
   "CAMPAIGN_SCC-743": {
    "local_id": "CAMPAIGN_SCC-743",
    "fppc_id": "743998",
    "name": "Santa Clara County Probation Peace Officers' Union AFSCME Local 1587 PAC",
-   "contributions": 14875.0,
+   "contributions": 17875.0,
    "nonmonetary": 2490.25,
    "payments": 15823.06,
    "first": "2025-02-14",
@@ -5527,8 +5602,8 @@
    "organizations": [
     {
      "name": "Santa Clara County Probation Peace Officers Union Local 1587 AFSCME AFL-CIO",
-     "total": 17365.25,
-     "count": 10
+     "total": 20365.25,
+     "count": 11
     }
    ],
    "organizations_count": 1,
@@ -6228,16 +6303,21 @@
    "local_id": "SCC-114417",
    "fppc_id": "1479168",
    "name": "Susan Ellenberg for Supervisor 2026",
-   "contributions": 102766.0,
+   "contributions": 101466.0,
    "nonmonetary": 0.0,
-   "payments": 90263.87,
+   "payments": 89823.52,
    "first": "2025-03-18",
    "last": "2026-06-30",
    "individuals": {
-    "total": 85917.0,
-    "count": 282
+    "total": 83617.0,
+    "count": 280
    },
    "organizations": [
+    {
+     "name": "Sheet Metal Workers Local Union 104 PAC",
+     "total": 2000.0,
+     "count": 2
+    },
     {
      "name": "Otto Lee for Supervisor 2024",
      "total": 1000.0,
@@ -6260,11 +6340,6 @@
     },
     {
      "name": "Santa Clara Firefighters Local 1165 PAC",
-     "total": 1000.0,
-     "count": 1
-    },
-    {
-     "name": "Sheet Metal Workers Local Union 104 PAC",
      "total": 1000.0,
      "count": 1
     },
@@ -6481,40 +6556,6 @@
    ],
    "as_of": "2026-08-04"
   },
-  "SCC-113190": {
-   "local_id": "SCC-113190",
-   "fppc_id": "1387397",
-   "name": "Richard Nguyen for School Board 2022",
-   "contributions": 0.0,
-   "nonmonetary": 0.0,
-   "payments": 584.0,
-   "first": "2025-04-04",
-   "last": "2026-04-04",
-   "individuals": {
-    "total": 0.0,
-    "count": 0
-   },
-   "organizations": [],
-   "organizations_count": 0,
-   "employers": [],
-   "filings": [
-    {
-     "id": "217177480",
-     "url": "https://netfile.com/Connect2/api/public/image/217177480",
-     "filed": "2026-08-06",
-     "from": "2026-01-01",
-     "through": "2026-06-30"
-    },
-    {
-     "id": "214598422",
-     "url": "https://netfile.com/Connect2/api/public/image/214598422",
-     "filed": null,
-     "from": null,
-     "through": null
-    }
-   ],
-   "as_of": "2026-08-06"
-  },
   "CAMPAIGN_SCC-1414": {
    "local_id": "CAMPAIGN_SCC-1414",
    "fppc_id": "1254337",
@@ -6641,6 +6682,40 @@
    ],
    "as_of": "2026-10-22"
   },
+  "SCC-113190": {
+   "local_id": "SCC-113190",
+   "fppc_id": "1387397",
+   "name": "Richard Nguyen for School Board 2022",
+   "contributions": 0.0,
+   "nonmonetary": 0.0,
+   "payments": 584.0,
+   "first": "2025-04-04",
+   "last": "2026-04-04",
+   "individuals": {
+    "total": 0.0,
+    "count": 0
+   },
+   "organizations": [],
+   "organizations_count": 0,
+   "employers": [],
+   "filings": [
+    {
+     "id": "217177480",
+     "url": "https://netfile.com/Connect2/api/public/image/217177480",
+     "filed": "2026-08-06",
+     "from": "2026-01-01",
+     "through": "2026-06-30"
+    },
+    {
+     "id": "214598422",
+     "url": "https://netfile.com/Connect2/api/public/image/214598422",
+     "filed": null,
+     "from": null,
+     "through": null
+    }
+   ],
+   "as_of": "2026-08-06"
+  },
   "SCC-113866": {
    "local_id": "SCC-113866",
    "fppc_id": "1430139",
@@ -6688,8 +6763,8 @@
    "name": "Valley Physicians Group, Yes on A (nonprofit 501(c) (5))",
    "contributions": 689.94,
    "nonmonetary": 0.0,
-   "payments": 269000.0,
-   "first": "2025-04-14",
+   "payments": 258750.0,
+   "first": "2025-04-15",
    "last": "2026-10-22",
    "individuals": {
     "total": 689.94,
@@ -6866,6 +6941,47 @@
    ],
    "as_of": "2026-08-31"
   },
+  "SCC-114248": {
+   "local_id": "SCC-114248",
+   "fppc_id": "1468445",
+   "name": "Shiloh Ballard for Santa Clara Valley Water District 2024",
+   "contributions": 0.0,
+   "nonmonetary": 0.0,
+   "payments": 2492.24,
+   "first": "2025-05-05",
+   "last": "2026-05-28",
+   "individuals": {
+    "total": 0.0,
+    "count": 0
+   },
+   "organizations": [],
+   "organizations_count": 0,
+   "employers": [],
+   "filings": [
+    {
+     "id": "217042295",
+     "url": "https://netfile.com/Connect2/api/public/image/217042295",
+     "filed": "2026-07-21",
+     "from": "2026-01-01",
+     "through": "2026-06-30"
+    },
+    {
+     "id": "215494634",
+     "url": "https://netfile.com/Connect2/api/public/image/215494634",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "214545357",
+     "url": "https://netfile.com/Connect2/api/public/image/214545357",
+     "filed": null,
+     "from": null,
+     "through": null
+    }
+   ],
+   "as_of": "2026-07-21"
+  },
   "SCC-113126": {
    "local_id": "SCC-113126",
    "fppc_id": "1382151",
@@ -6899,47 +7015,6 @@
     }
    ],
    "as_of": "2026-01-26"
-  },
-  "SCC-114248": {
-   "local_id": "SCC-114248",
-   "fppc_id": "1468445",
-   "name": "Shiloh Ballard for Santa Clara Valley Water District 2024",
-   "contributions": 0.0,
-   "nonmonetary": 0.0,
-   "payments": 1893.86,
-   "first": "2025-05-15",
-   "last": "2026-05-28",
-   "individuals": {
-    "total": 0.0,
-    "count": 0
-   },
-   "organizations": [],
-   "organizations_count": 0,
-   "employers": [],
-   "filings": [
-    {
-     "id": "217042295",
-     "url": "https://netfile.com/Connect2/api/public/image/217042295",
-     "filed": "2026-07-21",
-     "from": "2026-01-01",
-     "through": "2026-06-30"
-    },
-    {
-     "id": "215494634",
-     "url": "https://netfile.com/Connect2/api/public/image/215494634",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "214545357",
-     "url": "https://netfile.com/Connect2/api/public/image/214545357",
-     "filed": null,
-     "from": null,
-     "through": null
-    }
-   ],
-   "as_of": "2026-07-21"
   },
   "SCC-113878": {
    "local_id": "SCC-113878",
@@ -7070,86 +7145,6 @@
    ],
    "as_of": "2026-07-07"
   },
-  "CAMPAIGN_SCC-1243": {
-   "local_id": "CAMPAIGN_SCC-1243",
-   "fppc_id": "1258683",
-   "name": "Evergreen Teachers Association Political Action Committee",
-   "contributions": 7510.0,
-   "nonmonetary": 3737.89,
-   "payments": 0.0,
-   "first": "2025-06-03",
-   "last": "2026-09-20",
-   "individuals": {
-    "total": 0.0,
-    "count": 0
-   },
-   "organizations": [
-    {
-     "name": "Evergreen Teachers Association Political Action Committee",
-     "total": 8123.89,
-     "count": 15
-    },
-    {
-     "name": "Evergreen Teachers Association",
-     "total": 3124.0,
-     "count": 7
-    }
-   ],
-   "organizations_count": 2,
-   "employers": [],
-   "filings": [
-    {
-     "id": "217687131",
-     "url": "https://netfile.com/Connect2/api/public/image/217687131",
-     "filed": "2026-10-21",
-     "from": "2026-09-20",
-     "through": "2026-10-17"
-    },
-    {
-     "id": "217495706",
-     "url": "https://netfile.com/Connect2/api/public/image/217495706",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217495637",
-     "url": "https://netfile.com/Connect2/api/public/image/217495637",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217441259",
-     "url": "https://netfile.com/Connect2/api/public/image/217441259",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217244305",
-     "url": "https://netfile.com/Connect2/api/public/image/217244305",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "215519225",
-     "url": "https://netfile.com/Connect2/api/public/image/215519225",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "214608722",
-     "url": "https://netfile.com/Connect2/api/public/image/214608722",
-     "filed": null,
-     "from": null,
-     "through": null
-    }
-   ],
-   "as_of": "2026-10-21"
-  },
   "SCC-114391": {
    "local_id": "SCC-114391",
    "fppc_id": "1474150",
@@ -7264,7 +7259,7 @@
    "name": "Peninsula Open Space Trust Action Fund",
    "contributions": 1059836.28,
    "nonmonetary": 2367.91,
-   "payments": 1043388.7,
+   "payments": 1047018.06,
    "first": "2025-06-24",
    "last": "2026-06-30",
    "individuals": {
@@ -7356,7 +7351,7 @@
    "name": "Committee Supporting the Recall of Trustee Conley",
    "contributions": 1000.0,
    "nonmonetary": 0.0,
-   "payments": 2000.0,
+   "payments": 1000.0,
    "first": "2025-06-25",
    "last": "2026-01-02",
    "individuals": {
@@ -7681,16 +7676,21 @@
    "local_id": "SCC-114424",
    "fppc_id": "Pending",
    "name": "Betty Duong for Supervisor 2024 Officeholder Account",
-   "contributions": 39375.0,
+   "contributions": 40475.0,
    "nonmonetary": 0.0,
-   "payments": 32548.46,
+   "payments": 33384.16,
    "first": "2025-06-30",
    "last": "2026-06-30",
    "individuals": {
-    "total": 30625.0,
-    "count": 55
+    "total": 30725.0,
+    "count": 57
    },
    "organizations": [
+    {
+     "name": "Teamsters Local 350",
+     "total": 2000.0,
+     "count": 2
+    },
     {
      "name": "Santa Clara & San Benito Counties Building & Construction Trades Council",
      "total": 2000.0,
@@ -7713,11 +7713,6 @@
     },
     {
      "name": "Semiconductor Reliability Services Inc.",
-     "total": 1000.0,
-     "count": 1
-    },
-    {
-     "name": "Teamsters Local 350",
      "total": 1000.0,
      "count": 1
     },
@@ -7973,14 +7968,14 @@
    "local_id": "SCC-114429",
    "fppc_id": "Pending",
    "name": "Neysa Fligor for Assessor 2025",
-   "contributions": 345403.18,
-   "nonmonetary": 611.27,
-   "payments": 453932.87,
+   "contributions": 328459.55,
+   "nonmonetary": 2038.09,
+   "payments": 427480.74,
    "first": "2025-06-30",
    "last": "2026-05-20",
    "individuals": {
-    "total": 317129.86,
-    "count": 687
+    "total": 304113.05,
+    "count": 678
    },
    "organizations": [
     {
@@ -7990,11 +7985,6 @@
     },
     {
      "name": "Democratic Activists for Women Now (DAWN)",
-     "total": 2000.0,
-     "count": 2
-    },
-    {
-     "name": "Malia Cohen for Controller 2026",
      "total": 2000.0,
      "count": 2
     },
@@ -8032,9 +8022,14 @@
      "name": "IBEW 332 Education Fund (Sponsored by International Brotherhood of Electrical Workers Local 332) Small Contributor Committee",
      "total": 1000.0,
      "count": 1
+    },
+    {
+     "name": "Service Employees International Union Local 521 Candidate PAC Small Contributor Committee",
+     "total": 1000.0,
+     "count": 1
     }
    ],
-   "organizations_count": 27,
+   "organizations_count": 26,
    "employers": [
     {
      "employer": "Santa Clara County",
@@ -8047,19 +8042,14 @@
      "donors": 4
     },
     {
-     "employer": "HP, Inc.",
-     "total": 3371.0,
-     "donors": 8
-    },
-    {
      "employer": "Imwalle Properties, Inc.",
      "total": 2998.0,
      "donors": 3
     },
     {
-     "employer": "Stanford University",
-     "total": 1700.0,
-     "donors": 3
+     "employer": "HP, Inc.",
+     "total": 2522.0,
+     "donors": 8
     },
     {
      "employer": "City of San Jose",
@@ -8137,8 +8127,15 @@
      "through": null
     },
     {
-     "id": "214991445",
-     "url": "https://netfile.com/Connect2/api/public/image/214991445",
+     "id": "215009297",
+     "url": "https://netfile.com/Connect2/api/public/image/215009297",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "214986636",
+     "url": "https://netfile.com/Connect2/api/public/image/214986636",
      "filed": null,
      "from": null,
      "through": null
@@ -8333,6 +8330,13 @@
      "through": null
     },
     {
+     "id": "214885419",
+     "url": "https://netfile.com/Connect2/api/public/image/214885419",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
      "id": "214883408",
      "url": "https://netfile.com/Connect2/api/public/image/214883408",
      "filed": null,
@@ -8349,13 +8353,6 @@
     {
      "id": "214877760",
      "url": "https://netfile.com/Connect2/api/public/image/214877760",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "214875574",
-     "url": "https://netfile.com/Connect2/api/public/image/214875574",
      "filed": null,
      "from": null,
      "through": null
@@ -8581,14 +8578,14 @@
    "local_id": "SCC-114431",
    "fppc_id": "1482432",
    "name": "Kumar for Assessor 2025",
-   "contributions": 80779.0,
+   "contributions": 82179.0,
    "nonmonetary": 0.0,
-   "payments": 103860.0,
+   "payments": 76689.24,
    "first": "2025-07-08",
    "last": "2026-03-27",
    "individuals": {
-    "total": 80779.0,
-    "count": 106
+    "total": 82179.0,
+    "count": 107
    },
    "organizations": [],
    "organizations_count": 0,
@@ -8638,6 +8635,13 @@
     {
      "id": "215010176",
      "url": "https://netfile.com/Connect2/api/public/image/215010176",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "214983207",
+     "url": "https://netfile.com/Connect2/api/public/image/214983207",
      "filed": null,
      "from": null,
      "through": null
@@ -8747,21 +8751,21 @@
    "local_id": "SCC-114463",
    "fppc_id": "1321515",
    "name": "Santa Clara County Correctional Peace Officers' Association Political Issues Committee, Yes on A",
-   "contributions": 102958.25,
+   "contributions": 113246.25,
    "nonmonetary": 0.0,
-   "payments": 99089.76,
+   "payments": 95702.74,
    "first": "2025-07-15",
    "last": "2026-06-26",
    "individuals": {
-    "total": 102958.25,
-    "count": 9768
+    "total": 113246.25,
+    "count": 10639
    },
    "organizations": [],
    "organizations_count": 0,
    "employers": [
     {
      "employer": "Santa Clara County",
-     "total": 102958.25,
+     "total": 113246.25,
      "donors": 715
     }
    ],
@@ -8794,14 +8798,14 @@
    "local_id": "SCC-114430",
    "fppc_id": "1482283",
    "name": "Daniel Chung for District Attorney 2026",
-   "contributions": 232572.31,
+   "contributions": 234322.31,
    "nonmonetary": 68432.3,
-   "payments": 186967.63,
+   "payments": 185545.72,
    "first": "2025-07-18",
    "last": "2026-08-20",
    "individuals": {
-    "total": 297004.61,
-    "count": 268
+    "total": 298754.61,
+    "count": 271
    },
    "organizations": [
     {
@@ -8833,14 +8837,14 @@
    "organizations_count": 5,
    "employers": [
     {
+     "employer": "Spencer Fane LLP",
+     "total": 800.0,
+     "donors": 3
+    },
+    {
      "employer": "Spencer Fane",
      "total": 800.0,
      "donors": 4
-    },
-    {
-     "employer": "Spencer Fane LLP",
-     "total": 700.0,
-     "donors": 3
     }
    ],
    "filings": [
@@ -8965,7 +8969,7 @@
    "name": "Buu Thai for Trustee 2022",
    "contributions": 0.0,
    "nonmonetary": 0.0,
-   "payments": 2589.19,
+   "payments": 2339.19,
    "first": "2025-07-20",
    "last": "2025-10-12",
    "individuals": {
@@ -9019,7 +9023,7 @@
    "name": "Orchard Teachers Assoc P.A.C.",
    "contributions": 0.0,
    "nonmonetary": 0.0,
-   "payments": 2118.56,
+   "payments": 2133.56,
    "first": "2025-07-30",
    "last": "2026-09-21",
    "individuals": {
@@ -9141,18 +9145,45 @@
    ],
    "as_of": "2026-10-18"
   },
+  "SCC-114187": {
+   "local_id": "SCC-114187",
+   "fppc_id": "1460525",
+   "name": "Dominguez for SJECCD Trustee 2023",
+   "contributions": 0.0,
+   "nonmonetary": 0.0,
+   "payments": 60.0,
+   "first": "2025-07-31",
+   "last": "2025-12-31",
+   "individuals": {
+    "total": 0.0,
+    "count": 0
+   },
+   "organizations": [],
+   "organizations_count": 0,
+   "employers": [],
+   "filings": [
+    {
+     "id": "215530307",
+     "url": "https://netfile.com/Connect2/api/public/image/215530307",
+     "filed": "2026-02-02",
+     "from": "2025-07-01",
+     "through": "2025-12-31"
+    }
+   ],
+   "as_of": "2026-02-02"
+  },
   "SCC-114574": {
    "local_id": "SCC-114574",
    "fppc_id": "1490160",
    "name": "Gabriel Gutierrez for Gavilan College Trustee 2026",
-   "contributions": 7199.0,
+   "contributions": 6949.0,
    "nonmonetary": 0.0,
    "payments": 8170.85,
    "first": "2025-08-05",
    "last": "2026-11-01",
    "individuals": {
-    "total": 6199.0,
-    "count": 33
+    "total": 5949.0,
+    "count": 32
    },
    "organizations": [
     {
@@ -9226,14 +9257,14 @@
    "local_id": "SCC-114442",
    "fppc_id": "1484022",
    "name": "Neighbors for Bryan Do for County Assessor 2025",
-   "contributions": 33880.0,
+   "contributions": 34879.0,
    "nonmonetary": 0.0,
    "payments": 27833.74,
    "first": "2025-08-07",
-   "last": "2025-10-30",
+   "last": "2025-11-04",
    "individuals": {
-    "total": 33880.0,
-    "count": 56
+    "total": 34879.0,
+    "count": 57
    },
    "organizations": [],
    "organizations_count": 0,
@@ -9315,14 +9346,14 @@
    "local_id": "SCC-114432",
    "fppc_id": "1482711",
    "name": "Save Our Local Hospitals Yes on A",
-   "contributions": 2962183.0,
-   "nonmonetary": 76132.17,
-   "payments": 2972570.72,
+   "contributions": 2966433.0,
+   "nonmonetary": 73851.71,
+   "payments": 2957435.41,
    "first": "2025-08-07",
    "last": "2026-10-27",
    "individuals": {
-    "total": 408083.0,
-    "count": 161
+    "total": 402333.0,
+    "count": 159
    },
    "organizations": [
     {
@@ -9366,17 +9397,17 @@
      "count": 1
     },
     {
-     "name": "Hudson Pacific Properties, LP",
-     "total": 60000.0,
-     "count": 2
+     "name": "South Bay AFL-CIO Labor Council Issues Account Sponsored by South Bay AFL-CIO Labor Council",
+     "total": 57675.2,
+     "count": 55
     },
     {
-     "name": "South Bay AFL-CIO Labor Council Issues Account Sponsored by South Bay AFL-CIO Labor Council",
-     "total": 57484.97,
-     "count": 53
+     "name": "Abode Services",
+     "total": 50000.0,
+     "count": 1
     }
    ],
-   "organizations_count": 37,
+   "organizations_count": 38,
    "employers": [
     {
      "employer": "Santa Clara Valley Medical Center",
@@ -9389,14 +9420,14 @@
      "donors": 17
     },
     {
-     "employer": "Community Solutions",
-     "total": 2600.0,
-     "donors": 4
-    },
-    {
      "employer": "Santa Clara Valley Healthcare",
      "total": 2246.0,
      "donors": 7
+    },
+    {
+     "employer": "Community Solutions",
+     "total": 2100.0,
+     "donors": 3
     },
     {
      "employer": "Santa Clara County",
@@ -9514,8 +9545,8 @@
      "through": null
     },
     {
-     "id": "214878004",
-     "url": "https://netfile.com/Connect2/api/public/image/214878004",
+     "id": "214883218",
+     "url": "https://netfile.com/Connect2/api/public/image/214883218",
      "filed": null,
      "from": null,
      "through": null
@@ -9593,13 +9624,6 @@
     {
      "id": "214801894",
      "url": "https://netfile.com/Connect2/api/public/image/214801894",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "214796405",
-     "url": "https://netfile.com/Connect2/api/public/image/214796405",
      "filed": null,
      "from": null,
      "through": null
@@ -9725,7 +9749,7 @@
    "name": "Marc Cooper for Franklin McKinley School  Board 2026",
    "contributions": 15696.1,
    "nonmonetary": 0.0,
-   "payments": 18651.77,
+   "payments": 17371.24,
    "first": "2025-08-07",
    "last": "2026-10-13",
    "individuals": {
@@ -9757,6 +9781,13 @@
      "through": null
     },
     {
+     "id": "217093359",
+     "url": "https://netfile.com/Connect2/api/public/image/217093359",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
      "id": "215542640",
      "url": "https://netfile.com/Connect2/api/public/image/215542640",
      "filed": null,
@@ -9770,9 +9801,9 @@
    "local_id": "CAMPAIGN_SCC-747",
    "fppc_id": "1243364",
    "name": "South Bay AFL-CIO Labor Council Issues Account Sponsored By South Bay AFL-CIO Labor Council",
-   "contributions": 201200.0,
+   "contributions": 271200.0,
    "nonmonetary": 29575.14,
-   "payments": 205170.74,
+   "payments": 206592.72,
    "first": "2025-08-11",
    "last": "2026-06-30",
    "individuals": {
@@ -9782,8 +9813,13 @@
    "organizations": [
     {
      "name": "Service Employees International Union Local 521 Issues PAC",
-     "total": 50000.0,
-     "count": 1
+     "total": 100000.0,
+     "count": 2
+    },
+    {
+     "name": "Service Employees International Union Local 521 Independent Expenditure Committee",
+     "total": 40000.0,
+     "count": 2
     },
     {
      "name": "Standing Committee on Political Education of the California Labor Federation AFL-CIO",
@@ -9804,11 +9840,6 @@
      "name": "Silicon Valley Rising Action",
      "total": 23082.13,
      "count": 6
-    },
-    {
-     "name": "Service Employees International Union Local 521 Independent Expenditure Committee",
-     "total": 20000.0,
-     "count": 1
     },
     {
      "name": "Santa Clara County Probation Peace Officers Union Local 1587 General Fund",
@@ -9993,14 +10024,14 @@
    "local_id": "SCC-114438",
    "fppc_id": "1483498",
    "name": "Mer Curry Nunez for ESUHSD Trustee 2026",
-   "contributions": 93491.0,
+   "contributions": 97566.0,
    "nonmonetary": 39270.0,
-   "payments": 72287.12,
+   "payments": 75741.54,
    "first": "2025-08-19",
    "last": "2026-10-27",
    "individuals": {
-    "total": 72526.0,
-    "count": 312
+    "total": 76601.0,
+    "count": 335
    },
    "organizations": [
     {
@@ -10057,19 +10088,19 @@
      "donors": 4
     },
     {
-     "employer": "City of San Jose",
-     "total": 2150.0,
-     "donors": 6
+     "employer": "San Jose State University",
+     "total": 2500.0,
+     "donors": 3
     },
     {
      "employer": "County of Santa Clara",
-     "total": 2000.0,
+     "total": 2250.0,
      "donors": 7
     },
     {
-     "employer": "San Jose State University",
-     "total": 1900.0,
-     "donors": 3
+     "employer": "City of San Jose",
+     "total": 2150.0,
+     "donors": 6
     },
     {
      "employer": "California Community Colleges",
@@ -10198,17 +10229,58 @@
    ],
    "as_of": "2026-10-28"
   },
+  "SCC-114443": {
+   "local_id": "SCC-114443",
+   "fppc_id": "Pending",
+   "name": "Registered Nurses Professional Association",
+   "contributions": 0.0,
+   "nonmonetary": 0.0,
+   "payments": 0.0,
+   "first": "2025-08-29",
+   "last": "2025-10-02",
+   "individuals": {
+    "total": 0.0,
+    "count": 0
+   },
+   "organizations": [],
+   "organizations_count": 0,
+   "employers": [],
+   "filings": [
+    {
+     "id": "215471932",
+     "url": "https://netfile.com/Connect2/api/public/image/215471932",
+     "filed": "2026-01-29",
+     "from": "2025-01-01",
+     "through": "2025-12-31"
+    },
+    {
+     "id": "214800496",
+     "url": "https://netfile.com/Connect2/api/public/image/214800496",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "214722434",
+     "url": "https://netfile.com/Connect2/api/public/image/214722434",
+     "filed": null,
+     "from": null,
+     "through": null
+    }
+   ],
+   "as_of": "2026-01-29"
+  },
   "SCC-113382": {
    "local_id": "SCC-113382",
    "fppc_id": "1402368",
    "name": "Lorena Chavez for ESUHSD School Board 2026",
-   "contributions": 103264.0,
+   "contributions": 102114.0,
    "nonmonetary": 560.0,
-   "payments": 79494.43,
-   "first": "2025-08-28",
+   "payments": 79837.43,
+   "first": "2025-08-30",
    "last": "2026-10-26",
    "individuals": {
-    "total": 67825.0,
+    "total": 66675.0,
     "count": 148
    },
    "organizations": [
@@ -10267,12 +10339,12 @@
     },
     {
      "employer": "Teach For America",
-     "total": 600.0,
+     "total": 850.0,
      "donors": 3
     },
     {
      "employer": "City of San Jose",
-     "total": 450.0,
+     "total": 550.0,
      "donors": 4
     }
    ],
@@ -10378,81 +10450,13 @@
    ],
    "as_of": "2026-10-28"
   },
-  "SCC-114443": {
-   "local_id": "SCC-114443",
-   "fppc_id": "Pending",
-   "name": "Registered Nurses Professional Association",
-   "contributions": 0.0,
-   "nonmonetary": 0.0,
-   "payments": 0.0,
-   "first": "2025-08-29",
-   "last": "2025-10-02",
-   "individuals": {
-    "total": 0.0,
-    "count": 0
-   },
-   "organizations": [],
-   "organizations_count": 0,
-   "employers": [],
-   "filings": [
-    {
-     "id": "215471932",
-     "url": "https://netfile.com/Connect2/api/public/image/215471932",
-     "filed": "2026-01-29",
-     "from": "2025-01-01",
-     "through": "2025-12-31"
-    },
-    {
-     "id": "214800496",
-     "url": "https://netfile.com/Connect2/api/public/image/214800496",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "214722434",
-     "url": "https://netfile.com/Connect2/api/public/image/214722434",
-     "filed": null,
-     "from": null,
-     "through": null
-    }
-   ],
-   "as_of": "2026-01-29"
-  },
-  "SCC-114187": {
-   "local_id": "SCC-114187",
-   "fppc_id": "1460525",
-   "name": "Dominguez for SJECCD Trustee 2023",
-   "contributions": 0.0,
-   "nonmonetary": 0.0,
-   "payments": 50.0,
-   "first": "2025-08-29",
-   "last": "2025-12-31",
-   "individuals": {
-    "total": 0.0,
-    "count": 0
-   },
-   "organizations": [],
-   "organizations_count": 0,
-   "employers": [],
-   "filings": [
-    {
-     "id": "215530307",
-     "url": "https://netfile.com/Connect2/api/public/image/215530307",
-     "filed": "2026-02-02",
-     "from": "2025-07-01",
-     "through": "2025-12-31"
-    }
-   ],
-   "as_of": "2026-02-02"
-  },
   "SCC-114441": {
    "local_id": "SCC-114441",
    "fppc_id": "1483296",
    "name": "Yes on A, Santa Clara County Public Health and Safety Coalition sponsored by public health, safety, and labor organization",
    "contributions": 625000.0,
    "nonmonetary": 10000.0,
-   "payments": 657884.63,
+   "payments": 639884.63,
    "first": "2025-09-04",
    "last": "2026-06-30",
    "individuals": {
@@ -10617,22 +10621,16 @@
    "fppc_id": "1470714",
    "name": "Committee to Elect Danny Choi to FUHSD Trustee Area 5",
    "contributions": 0.0,
-   "nonmonetary": 425.0,
+   "nonmonetary": 125.0,
    "payments": 0.0,
    "first": "2025-09-14",
-   "last": "2025-12-08",
+   "last": "2025-09-14",
    "individuals": {
     "total": 125.0,
     "count": 1
    },
-   "organizations": [
-    {
-     "name": "Silicon Valley Leadership Group",
-     "total": 300.0,
-     "count": 2
-    }
-   ],
-   "organizations_count": 1,
+   "organizations": [],
+   "organizations_count": 0,
    "employers": [],
    "filings": [
     {
@@ -10818,21 +10816,14 @@
    "employers": [],
    "filings": [
     {
-     "id": "215431369",
-     "url": "https://netfile.com/Connect2/api/public/image/215431369",
-     "filed": "2026-01-26",
-     "from": "2025-01-01",
-     "through": "2025-12-31"
-    },
-    {
      "id": "214812916",
      "url": "https://netfile.com/Connect2/api/public/image/214812916",
-     "filed": null,
+     "filed": "2025-10-07",
      "from": null,
      "through": null
     }
    ],
-   "as_of": "2026-01-26"
+   "as_of": "2025-10-07"
   },
   "SCC-113607": {
    "local_id": "SCC-113607",
@@ -10861,13 +10852,68 @@
    ],
    "as_of": "2026-01-29"
   },
+  "SCC-113601": {
+   "local_id": "SCC-113601",
+   "fppc_id": "1409516",
+   "name": "Silicon Valley Biz PAC",
+   "contributions": 0.0,
+   "nonmonetary": 0.0,
+   "payments": 45963.4,
+   "first": "2025-09-30",
+   "last": "2026-10-13",
+   "individuals": {
+    "total": 0.0,
+    "count": 0
+   },
+   "organizations": [],
+   "organizations_count": 0,
+   "employers": [],
+   "filings": [
+    {
+     "id": "217640557",
+     "url": "https://netfile.com/Connect2/api/public/image/217640557",
+     "filed": "2026-10-14",
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217640543",
+     "url": "https://netfile.com/Connect2/api/public/image/217640543",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217242631",
+     "url": "https://netfile.com/Connect2/api/public/image/217242631",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "216799077",
+     "url": "https://netfile.com/Connect2/api/public/image/216799077",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "214912434",
+     "url": "https://netfile.com/Connect2/api/public/image/214912434",
+     "filed": null,
+     "from": null,
+     "through": null
+    }
+   ],
+   "as_of": "2026-10-14"
+  },
   "SCC-114447": {
    "local_id": "SCC-114447",
    "fppc_id": "1483907",
    "name": "Connect Bay Area Transit",
    "contributions": 8535846.69,
    "nonmonetary": 291812.93,
-   "payments": 6948819.28,
+   "payments": 6951319.28,
    "first": "2025-09-30",
    "last": "2026-11-02",
    "individuals": {
@@ -10936,15 +10982,15 @@
    ],
    "filings": [
     {
-     "id": "217960890",
-     "url": "https://netfile.com/Connect2/api/public/image/217960890",
-     "filed": "2026-12-07",
+     "id": "217976555",
+     "url": "https://netfile.com/Connect2/api/public/image/217976555",
+     "filed": "2026-12-11",
      "from": "2026-09-20",
      "through": "2026-10-17"
     },
     {
-     "id": "217960877",
-     "url": "https://netfile.com/Connect2/api/public/image/217960877",
+     "id": "217976542",
+     "url": "https://netfile.com/Connect2/api/public/image/217976542",
      "filed": null,
      "from": null,
      "through": null
@@ -11272,68 +11318,7 @@
      "through": null
     }
    ],
-   "as_of": "2026-12-07"
-  },
-  "SCC-113601": {
-   "local_id": "SCC-113601",
-   "fppc_id": "1409516",
-   "name": "Silicon Valley Biz PAC",
-   "contributions": 150000.0,
-   "nonmonetary": 0.0,
-   "payments": 45963.4,
-   "first": "2025-09-30",
-   "last": "2026-10-13",
-   "individuals": {
-    "total": 0.0,
-    "count": 0
-   },
-   "organizations": [
-    {
-     "name": "California Real Estate PAC (CREPAC)",
-     "total": 150000.0,
-     "count": 2
-    }
-   ],
-   "organizations_count": 1,
-   "employers": [],
-   "filings": [
-    {
-     "id": "217640557",
-     "url": "https://netfile.com/Connect2/api/public/image/217640557",
-     "filed": "2026-10-14",
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217640543",
-     "url": "https://netfile.com/Connect2/api/public/image/217640543",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217242631",
-     "url": "https://netfile.com/Connect2/api/public/image/217242631",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "216799077",
-     "url": "https://netfile.com/Connect2/api/public/image/216799077",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "214912434",
-     "url": "https://netfile.com/Connect2/api/public/image/214912434",
-     "filed": null,
-     "from": null,
-     "through": null
-    }
-   ],
-   "as_of": "2026-10-14"
+   "as_of": "2026-12-11"
   },
   "SCC-114446": {
    "local_id": "SCC-114446",
@@ -11396,118 +11381,22 @@
    ],
    "as_of": "2025-11-03"
   },
-  "SCC-114448": {
-   "local_id": "SCC-114448",
-   "fppc_id": "1484308",
-   "name": "2024 Supervisor Abe-Koga Officeholder Committee",
-   "contributions": 42367.0,
-   "nonmonetary": 0.0,
-   "payments": 9567.82,
-   "first": "2025-10-02",
-   "last": "2026-06-30",
-   "individuals": {
-    "total": 21200.0,
-    "count": 53
-   },
-   "organizations": [
-    {
-     "name": "Margaret Abe-Koga for Santa Clara County Supervisor 2024",
-     "total": 12167.0,
-     "count": 14
-    },
-    {
-     "name": "California Apartment Association",
-     "total": 1000.0,
-     "count": 1
-    },
-    {
-     "name": "Santa Clara & San Benito Counties Building & Construction Trades Council PAC",
-     "total": 1000.0,
-     "count": 1
-    },
-    {
-     "name": "Sheet Metal Workers Local Union 104 Political Committee",
-     "total": 1000.0,
-     "count": 1
-    },
-    {
-     "name": "CEMA PAC",
-     "total": 1000.0,
-     "count": 1
-    },
-    {
-     "name": "IBEW 332 Education Fund",
-     "total": 1000.0,
-     "count": 1
-    },
-    {
-     "name": "Valley Physicians Group",
-     "total": 1000.0,
-     "count": 1
-    },
-    {
-     "name": "Yeelee Capital Inc.",
-     "total": 1000.0,
-     "count": 1
-    },
-    {
-     "name": "Registered Nurses Professional Association (RNPA) PAC",
-     "total": 1000.0,
-     "count": 1
-    },
-    {
-     "name": "Silicon Valley Investment LLC",
-     "total": 500.0,
-     "count": 1
-    }
-   ],
-   "organizations_count": 11,
-   "employers": [
-    {
-     "employer": "Prometheus Real Estate",
-     "total": 3000.0,
-     "donors": 3
-    }
-   ],
-   "filings": [
-    {
-     "id": "217022912",
-     "url": "https://netfile.com/Connect2/api/public/image/217022912",
-     "filed": "2026-07-18",
-     "from": "2026-01-01",
-     "through": "2026-06-30"
-    },
-    {
-     "id": "215369803",
-     "url": "https://netfile.com/Connect2/api/public/image/215369803",
-     "filed": null,
-     "from": null,
-     "through": null
-    }
-   ],
-   "as_of": "2026-07-18"
-  },
   "SCC-114427": {
    "local_id": "SCC-114427",
    "fppc_id": "1481484",
    "name": "Sylvia Arenas for Supervisor 2026",
-   "contributions": 148146.0,
+   "contributions": 145396.0,
    "nonmonetary": 0.0,
    "payments": 91610.42,
    "first": "2025-10-03",
    "last": "2026-06-30",
    "individuals": {
-    "total": 99946.0,
-    "count": 190
+    "total": 98196.0,
+    "count": 189
    },
    "organizations": [
     {
-     "name": "Sabercat Village Square LLC",
-     "total": 2000.0,
-     "count": 2
-    },
-    {
-     "name": "Kensei Judo Corp.",
+     "name": "Urban Town LLC",
      "total": 2000.0,
      "count": 2
     },
@@ -11550,6 +11439,11 @@
      "name": "Registered Nurses Professional RNPA",
      "total": 1000.0,
      "count": 1
+    },
+    {
+     "name": "United Endeavors, LLC",
+     "total": 1000.0,
+     "count": 1
     }
    ],
    "organizations_count": 53,
@@ -11566,8 +11460,8 @@
     },
     {
      "employer": "County of Santa Clara",
-     "total": 1400.0,
-     "donors": 3
+     "total": 1900.0,
+     "donors": 4
     },
     {
      "employer": "City of San Jose",
@@ -11858,6 +11752,97 @@
    ],
    "as_of": "2025-10-21"
   },
+  "SCC-114448": {
+   "local_id": "SCC-114448",
+   "fppc_id": "1484308",
+   "name": "2024 Supervisor Abe-Koga Officeholder Committee",
+   "contributions": 38508.0,
+   "nonmonetary": 0.0,
+   "payments": 9567.82,
+   "first": "2025-10-12",
+   "last": "2026-06-30",
+   "individuals": {
+    "total": 21350.0,
+    "count": 54
+   },
+   "organizations": [
+    {
+     "name": "Margaret Abe-Koga for Santa Clara County Supervisor 2024",
+     "total": 5158.0,
+     "count": 7
+    },
+    {
+     "name": "California Apartment Association",
+     "total": 1000.0,
+     "count": 1
+    },
+    {
+     "name": "Santa Clara & San Benito Counties Building & Construction Trades Council PAC",
+     "total": 1000.0,
+     "count": 1
+    },
+    {
+     "name": "Sheet Metal Workers Local Union 104 Political Committee",
+     "total": 1000.0,
+     "count": 1
+    },
+    {
+     "name": "CEMA PAC",
+     "total": 1000.0,
+     "count": 1
+    },
+    {
+     "name": "IBEW 332 Education Fund",
+     "total": 1000.0,
+     "count": 1
+    },
+    {
+     "name": "Valley Physicians Group",
+     "total": 1000.0,
+     "count": 1
+    },
+    {
+     "name": "Yeelee Capital Inc.",
+     "total": 1000.0,
+     "count": 1
+    },
+    {
+     "name": "Registered Nurses Professional Association (RNPA) PAC",
+     "total": 1000.0,
+     "count": 1
+    },
+    {
+     "name": "Mountain View Professional Firefighters Local 1965",
+     "total": 1000.0,
+     "count": 1
+    }
+   ],
+   "organizations_count": 14,
+   "employers": [
+    {
+     "employer": "Prometheus Real Estate",
+     "total": 3000.0,
+     "donors": 3
+    }
+   ],
+   "filings": [
+    {
+     "id": "217022912",
+     "url": "https://netfile.com/Connect2/api/public/image/217022912",
+     "filed": "2026-07-18",
+     "from": "2026-01-01",
+     "through": "2026-06-30"
+    },
+    {
+     "id": "215369803",
+     "url": "https://netfile.com/Connect2/api/public/image/215369803",
+     "filed": null,
+     "from": null,
+     "through": null
+    }
+   ],
+   "as_of": "2026-07-18"
+  },
   "SCC-114458": {
    "local_id": "SCC-114458",
    "fppc_id": "1484275",
@@ -11884,6 +11869,33 @@
     }
    ],
    "as_of": "2025-10-15"
+  },
+  "SCC-114462": {
+   "local_id": "SCC-114462",
+   "fppc_id": "Pending",
+   "name": "Law Foundation of Silicon Valley",
+   "contributions": 0.0,
+   "nonmonetary": 0.0,
+   "payments": 0.0,
+   "first": "2025-10-21",
+   "last": "2025-10-21",
+   "individuals": {
+    "total": 0.0,
+    "count": 0
+   },
+   "organizations": [],
+   "organizations_count": 0,
+   "employers": [],
+   "filings": [
+    {
+     "id": "214884962",
+     "url": "https://netfile.com/Connect2/api/public/image/214884962",
+     "filed": "2025-10-22",
+     "from": null,
+     "through": null
+    }
+   ],
+   "as_of": "2025-10-22"
   },
   "SCC-114465": {
    "local_id": "SCC-114465",
@@ -12011,14 +12023,14 @@
    "local_id": "SCC-113772",
    "fppc_id": "1426302",
    "name": "Ali Sapirman for Trustee 2028",
-   "contributions": 550.42,
+   "contributions": 550.21,
    "nonmonetary": 0.0,
    "payments": 0.0,
    "first": "2025-11-07",
    "last": "2025-11-20",
    "individuals": {
-    "total": 550.42,
-    "count": 6
+    "total": 550.21,
+    "count": 5
    },
    "organizations": [],
    "organizations_count": 0,
@@ -12038,14 +12050,14 @@
    "local_id": "SCC-114470",
    "fppc_id": "1484610",
    "name": "Pete Dailey for Santa Clara Valley Water District 2026",
-   "contributions": 13238.15,
+   "contributions": 13588.15,
    "nonmonetary": 6020.4,
-   "payments": 54713.28,
+   "payments": 54820.08,
    "first": "2025-11-20",
    "last": "2026-10-15",
    "individuals": {
-    "total": 10408.55,
-    "count": 24
+    "total": 10758.55,
+    "count": 26
    },
    "organizations": [
     {
@@ -12263,14 +12275,14 @@
    "local_id": "SCC-114032",
    "fppc_id": "1449892",
    "name": "Rosa Kim for School Board 2022",
-   "contributions": 9650.0,
+   "contributions": 9400.0,
    "nonmonetary": 0.0,
-   "payments": 14702.09,
+   "payments": 14522.18,
    "first": "2025-12-31",
    "last": "2026-10-27",
    "individuals": {
-    "total": 8150.0,
-    "count": 36
+    "total": 7900.0,
+    "count": 35
    },
    "organizations": [
     {
@@ -12425,14 +12437,14 @@
    "local_id": "SCC-113194",
    "fppc_id": "1388559",
    "name": "Randi Kinman for Trustee 2024",
-   "contributions": 1500.0,
+   "contributions": 1000.0,
    "nonmonetary": 0.0,
    "payments": 359.76,
    "first": "2026-01-07",
-   "last": "2026-04-28",
+   "last": "2026-02-25",
    "individuals": {
-    "total": 1500.0,
-    "count": 4
+    "total": 1000.0,
+    "count": 2
    },
    "organizations": [],
    "organizations_count": 0,
@@ -12486,14 +12498,14 @@
    "local_id": "SCC-114476",
    "fppc_id": "1485928",
    "name": "Anthony Montes for ESUHSD Board 2026",
-   "contributions": 28794.49,
+   "contributions": 28944.49,
    "nonmonetary": 15822.7,
    "payments": 6727.2,
    "first": "2026-01-17",
    "last": "2026-09-28",
    "individuals": {
-    "total": 13867.19,
-    "count": 56
+    "total": 14017.19,
+    "count": 57
    },
    "organizations": [
     {
@@ -12771,7 +12783,7 @@
    "name": "Munson For County Supervisor 2026",
    "contributions": 8440.0,
    "nonmonetary": 0.0,
-   "payments": 8362.83,
+   "payments": 6560.34,
    "first": "2026-02-15",
    "last": "2026-06-08",
    "individuals": {
@@ -13033,13 +13045,13 @@
    "local_id": "SCC-113693",
    "fppc_id": "1489971",
    "name": "Melillo for SJUSD Trustee 2026",
-   "contributions": 10327.18,
+   "contributions": 9393.13,
    "nonmonetary": 0.0,
-   "payments": 18982.78,
+   "payments": 17427.14,
    "first": "2026-03-24",
    "last": "2026-10-28",
    "individuals": {
-    "total": 9177.18,
+    "total": 8243.13,
     "count": 49
    },
    "organizations": [
@@ -13063,7 +13075,7 @@
    "employers": [
     {
      "employer": "Apple",
-     "total": 1235.95,
+     "total": 1339.7,
      "donors": 7
     }
    ],
@@ -13103,14 +13115,14 @@
    "local_id": "SCC-114488",
    "fppc_id": "1491531",
    "name": "Paul Pham for ESUHSD Trustee Area 1",
-   "contributions": 6159.4,
+   "contributions": 5675.88,
    "nonmonetary": 0.0,
    "payments": 51990.18,
    "first": "2026-03-24",
    "last": "2026-10-15",
    "individuals": {
-    "total": 6159.4,
-    "count": 21
+    "total": 5675.88,
+    "count": 20
    },
    "organizations": [],
    "organizations_count": 0,
@@ -13144,14 +13156,14 @@
    "local_id": "SCC-114501",
    "fppc_id": "Pending",
    "name": "Tomara Hall for SJUSD School Board 2026",
-   "contributions": 16210.22,
+   "contributions": 16106.28,
    "nonmonetary": 0.0,
    "payments": 14077.96,
    "first": "2026-03-30",
    "last": "2026-10-17",
    "individuals": {
-    "total": 14495.22,
-    "count": 84
+    "total": 14391.28,
+    "count": 83
    },
    "organizations": [
     {
@@ -13207,13 +13219,13 @@
    "local_id": "SCC-114496",
    "fppc_id": "1489465",
    "name": "John Craig for PAUSD Board 2026",
-   "contributions": 20653.44,
+   "contributions": 19148.01,
    "nonmonetary": 133.34,
-   "payments": 24402.44,
+   "payments": 22397.1,
    "first": "2026-04-01",
    "last": "2026-10-19",
    "individuals": {
-    "total": 20153.44,
+    "total": 18648.01,
     "count": 105
    },
    "organizations": [
@@ -13237,12 +13249,12 @@
     },
     {
      "employer": "Google",
-     "total": 909.65,
-     "donors": 5
+     "total": 1009.65,
+     "donors": 6
     },
     {
      "employer": "Meta",
-     "total": 611.5,
+     "total": 717.25,
      "donors": 3
     }
    ],
@@ -13289,14 +13301,14 @@
    "local_id": "SCC-114497",
    "fppc_id": "1489468",
    "name": "Avery Wang for PAUSD Board 2026",
-   "contributions": 30190.09,
+   "contributions": 29978.91,
    "nonmonetary": 133.33,
-   "payments": 26617.86,
+   "payments": 23850.73,
    "first": "2026-04-01",
    "last": "2026-10-21",
    "individuals": {
-    "total": 29823.42,
-    "count": 118
+    "total": 29612.24,
+    "count": 117
    },
    "organizations": [
     {
@@ -13309,7 +13321,7 @@
    "employers": [
     {
      "employer": "Google",
-     "total": 1232.33,
+     "total": 1121.15,
      "donors": 7
     },
     {
@@ -13404,7 +13416,7 @@
    "name": "Alexander Gvatua for Foothill De Anza Trustee Area 2 2026",
    "contributions": 13810.0,
    "nonmonetary": 0.0,
-   "payments": 5425.19,
+   "payments": 5773.19,
    "first": "2026-04-04",
    "last": "2026-09-15",
    "individuals": {
@@ -13463,20 +13475,20 @@
    "local_id": "SCC-114490",
    "fppc_id": "1489050",
    "name": "Ortiz for MHUSD Trustee Area 4-2026",
-   "contributions": 6275.0,
-   "nonmonetary": 300.3,
+   "contributions": 7325.0,
+   "nonmonetary": 600.6,
    "payments": 4943.18,
    "first": "2026-04-09",
    "last": "2026-10-15",
    "individuals": {
-    "total": 4825.0,
-    "count": 25
+    "total": 4925.0,
+    "count": 26
    },
    "organizations": [
     {
      "name": "HORNER FOR MHUSD TRUSTEE AREA 2 - 2026",
-     "total": 1250.3,
-     "count": 2
+     "total": 2500.6,
+     "count": 4
     },
     {
      "name": "Sylvia Arenas for Supervisor 2040",
@@ -13517,7 +13529,7 @@
    "name": "Tony Lam for ESUHSD Trustee Area #4 2026",
    "contributions": 100875.92,
    "nonmonetary": 52869.58,
-   "payments": 94019.51,
+   "payments": 87019.51,
    "first": "2026-04-10",
    "last": "2026-10-29",
    "individuals": {
@@ -13624,51 +13636,6 @@
    ],
    "as_of": "2026-10-29"
   },
-  "SCC-114128": {
-   "local_id": "SCC-114128",
-   "fppc_id": "1452186",
-   "name": "Maimona Afzal Berta for SCC Board of Education 2026",
-   "contributions": 6500.0,
-   "nonmonetary": 0.0,
-   "payments": 1099.0,
-   "first": "2026-04-15",
-   "last": "2026-09-09",
-   "individuals": {
-    "total": 0.0,
-    "count": 0
-   },
-   "organizations": [
-    {
-     "name": "San Jose Teachers' Association Political Action Committee",
-     "total": 5500.0,
-     "count": 1
-    },
-    {
-     "name": "Leadership for Educational Equity California General Purpose Committee",
-     "total": 1000.0,
-     "count": 1
-    }
-   ],
-   "organizations_count": 2,
-   "employers": [],
-   "filings": [
-    {
-     "id": "217464444",
-     "url": "https://netfile.com/Connect2/api/public/image/217464444",
-     "filed": "2026-09-21",
-     "from": "2026-07-01",
-     "through": "2026-09-19"
-    },
-    {
-     "id": "217137759",
-     "url": "https://netfile.com/Connect2/api/public/image/217137759",
-     "filed": null,
-     "from": null,
-     "through": null
-    }
-   ],
-   "as_of": "2026-09-21"
-  },
   "SCC-114499": {
    "local_id": "SCC-114499",
    "fppc_id": "1489581",
@@ -13773,6 +13740,46 @@
     }
    ],
    "as_of": "2026-07-28"
+  },
+  "SCC-114128": {
+   "local_id": "SCC-114128",
+   "fppc_id": "1452186",
+   "name": "Maimona Afzal Berta for SCC Board of Education 2026",
+   "contributions": 5500.0,
+   "nonmonetary": 0.0,
+   "payments": 1099.0,
+   "first": "2026-04-15",
+   "last": "2026-09-09",
+   "individuals": {
+    "total": 0.0,
+    "count": 0
+   },
+   "organizations": [
+    {
+     "name": "San Jose Teachers' Association Political Action Committee",
+     "total": 5500.0,
+     "count": 1
+    }
+   ],
+   "organizations_count": 1,
+   "employers": [],
+   "filings": [
+    {
+     "id": "217464444",
+     "url": "https://netfile.com/Connect2/api/public/image/217464444",
+     "filed": "2026-09-21",
+     "from": "2026-07-01",
+     "through": "2026-09-19"
+    },
+    {
+     "id": "217137759",
+     "url": "https://netfile.com/Connect2/api/public/image/217137759",
+     "filed": null,
+     "from": null,
+     "through": null
+    }
+   ],
+   "as_of": "2026-09-21"
   },
   "SCC-113792": {
    "local_id": "SCC-113792",
@@ -13919,17 +13926,23 @@
    "local_id": "SCC-114511",
    "fppc_id": "1490671",
    "name": "Friends of Linda Henigin for School Board 2026",
-   "contributions": 45825.0,
+   "contributions": 46425.0,
    "nonmonetary": 741.77,
    "payments": 39822.01,
    "first": "2026-04-30",
    "last": "2026-10-28",
    "individuals": {
-    "total": 46566.77,
-    "count": 183
+    "total": 46666.77,
+    "count": 184
    },
-   "organizations": [],
-   "organizations_count": 0,
+   "organizations": [
+    {
+     "name": "Plumbers Local 393 Political Action Fund Small Contributor Committee",
+     "total": 500.0,
+     "count": 1
+    }
+   ],
+   "organizations_count": 1,
    "employers": [
     {
      "employer": "Stanford University",
@@ -14081,14 +14094,14 @@
    "local_id": "SCC-114517",
    "fppc_id": "1287571",
    "name": "California Taxpayer Protection Committee",
-   "contributions": 61800.0,
+   "contributions": 56800.0,
    "nonmonetary": 0.0,
    "payments": 6913.2,
    "first": "2026-05-05",
    "last": "2026-06-24",
    "individuals": {
-    "total": 11300.0,
-    "count": 6
+    "total": 6300.0,
+    "count": 4
    },
    "organizations": [
     {
@@ -14140,7 +14153,7 @@
    "local_id": "SCC-114495",
    "fppc_id": "1489483",
    "name": "Northrup Gadus for MHUSD Trustee Area 3 - 2026",
-   "contributions": 8800.0,
+   "contributions": 9750.0,
    "nonmonetary": 300.3,
    "payments": 5674.85,
    "first": "2026-05-15",
@@ -14152,8 +14165,8 @@
    "organizations": [
     {
      "name": "HORNER FOR MHUSD TRUSTEE AREA 2 - 2026",
-     "total": 1250.3,
-     "count": 2
+     "total": 2200.3,
+     "count": 3
     },
     {
      "name": "Morgan Hill Federation of Teachers Committee on Political Education",
@@ -14204,14 +14217,14 @@
    "local_id": "SCC-114489",
    "fppc_id": "1489515",
    "name": "Sam Krow-Lucal for Campbell Union School Board 2026",
-   "contributions": 6200.0,
+   "contributions": 6450.0,
    "nonmonetary": 0.0,
    "payments": 10474.29,
    "first": "2026-05-15",
    "last": "2026-10-17",
    "individuals": {
-    "total": 6200.0,
-    "count": 7
+    "total": 6450.0,
+    "count": 8
    },
    "organizations": [],
    "organizations_count": 0,
@@ -14320,14 +14333,14 @@
    "local_id": "SCC-114505",
    "fppc_id": "1490231",
    "name": "Bridget Watson for Sunnyvale School Board Trustee Area 1 2026",
-   "contributions": 0.0,
+   "contributions": 800.0,
    "nonmonetary": 2000.0,
    "payments": 554.12,
    "first": "2026-05-25",
-   "last": "2026-06-21",
+   "last": "2026-06-29",
    "individuals": {
-    "total": 2000.0,
-    "count": 1
+    "total": 2800.0,
+    "count": 4
    },
    "organizations": [],
    "organizations_count": 0,
@@ -14347,14 +14360,14 @@
    "local_id": "SCC-114502",
    "fppc_id": "1491441",
    "name": "Ilanit Eliaz for FUHSD Trustee Area 4 2026",
-   "contributions": 15056.27,
+   "contributions": 14956.27,
    "nonmonetary": 0.0,
-   "payments": 6598.68,
+   "payments": 18093.89,
    "first": "2026-06-04",
-   "last": "2026-10-15",
+   "last": "2026-11-28",
    "individuals": {
-    "total": 14856.27,
-    "count": 63
+    "total": 14756.27,
+    "count": 62
    },
    "organizations": [
     {
@@ -14367,11 +14380,32 @@
    "employers": [],
    "filings": [
     {
-     "id": "217678445",
-     "url": "https://netfile.com/Connect2/api/public/image/217678445",
-     "filed": "2026-10-20",
-     "from": "2026-09-20",
-     "through": "2026-10-17"
+     "id": "217973107",
+     "url": "https://netfile.com/Connect2/api/public/image/217973107",
+     "filed": "2026-12-11",
+     "from": "2026-10-18",
+     "through": "2026-12-11"
+    },
+    {
+     "id": "217972722",
+     "url": "https://netfile.com/Connect2/api/public/image/217972722",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217972708",
+     "url": "https://netfile.com/Connect2/api/public/image/217972708",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217972694",
+     "url": "https://netfile.com/Connect2/api/public/image/217972694",
+     "filed": null,
+     "from": null,
+     "through": null
     },
     {
      "id": "217587572",
@@ -14386,29 +14420,15 @@
      "filed": null,
      "from": null,
      "through": null
-    },
-    {
-     "id": "217495651",
-     "url": "https://netfile.com/Connect2/api/public/image/217495651",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217081936",
-     "url": "https://netfile.com/Connect2/api/public/image/217081936",
-     "filed": null,
-     "from": null,
-     "through": null
     }
    ],
-   "as_of": "2026-10-20"
+   "as_of": "2026-12-11"
   },
   "SCC-114523": {
    "local_id": "SCC-114523",
    "fppc_id": "1491989",
    "name": "Yan Zhao for County Board of Education 2026",
-   "contributions": 53000.0,
+   "contributions": 56000.0,
    "nonmonetary": 0.0,
    "payments": 0.0,
    "first": "2026-06-15",
@@ -14420,8 +14440,8 @@
    "organizations": [
     {
      "name": "Yan Zhao For Council 2022",
-     "total": 53000.0,
-     "count": 2
+     "total": 56000.0,
+     "count": 3
     }
    ],
    "organizations_count": 1,
@@ -14450,7 +14470,7 @@
    "name": "David Poll for Los Altos School Board 2026",
    "contributions": 3359.71,
    "nonmonetary": 912.0,
-   "payments": 10879.07,
+   "payments": 9849.07,
    "first": "2026-06-18",
    "last": "2026-10-16",
    "individuals": {
@@ -14509,14 +14529,14 @@
    "local_id": "SCC-114539",
    "fppc_id": "Pending",
    "name": "Committee for Affordable Bay Area Transit Sponsored by Contra Costa Taxpayers Association",
-   "contributions": 17575.42,
+   "contributions": 18700.42,
    "nonmonetary": 598.72,
-   "payments": 23168.42,
+   "payments": 17148.42,
    "first": "2026-06-19",
    "last": "2026-11-16",
    "individuals": {
-    "total": 11772.73,
-    "count": 50
+    "total": 12897.73,
+    "count": 52
    },
    "organizations": [
     {
@@ -14677,14 +14697,14 @@
    "local_id": "SCC-114519",
    "fppc_id": "1490770",
    "name": "Wilson for Foothill-DeAnza Trustee, Trustee Area #4, 2026",
-   "contributions": 27781.0,
+   "contributions": 28066.49,
    "nonmonetary": 0.0,
-   "payments": 19773.69,
+   "payments": 28402.47,
    "first": "2026-06-24",
-   "last": "2026-10-17",
+   "last": "2026-12-10",
    "individuals": {
-    "total": 21781.0,
-    "count": 48
+    "total": 22066.49,
+    "count": 50
    },
    "organizations": [
     {
@@ -14702,11 +14722,18 @@
    "employers": [],
    "filings": [
     {
+     "id": "217979218",
+     "url": "https://netfile.com/Connect2/api/public/image/217979218",
+     "filed": "2026-12-14",
+     "from": "2026-10-18",
+     "through": "2026-12-14"
+    },
+    {
      "id": "217688594",
      "url": "https://netfile.com/Connect2/api/public/image/217688594",
-     "filed": "2026-10-21",
-     "from": "2026-09-20",
-     "through": "2026-10-17"
+     "filed": null,
+     "from": null,
+     "through": null
     },
     {
      "id": "217587641",
@@ -14772,7 +14799,54 @@
      "through": null
     }
    ],
-   "as_of": "2026-10-21"
+   "as_of": "2026-12-14"
+  },
+  "SCC-113999": {
+   "local_id": "SCC-113999",
+   "fppc_id": "1448260",
+   "name": "Thida Cornes for MVLA Board 2026",
+   "contributions": 5500.0,
+   "nonmonetary": 457.1,
+   "payments": 5520.96,
+   "first": "2026-06-29",
+   "last": "2026-10-16",
+   "individuals": {
+    "total": 5457.1,
+    "count": 31
+   },
+   "organizations": [
+    {
+     "name": "Plumbers Local 393 Political Action Fund",
+     "total": 500.0,
+     "count": 1
+    }
+   ],
+   "organizations_count": 1,
+   "employers": [],
+   "filings": [
+    {
+     "id": "217841643",
+     "url": "https://netfile.com/Connect2/api/public/image/217841643",
+     "filed": "2026-10-28",
+     "from": "2026-07-01",
+     "through": "2026-09-19"
+    },
+    {
+     "id": "217689299",
+     "url": "https://netfile.com/Connect2/api/public/image/217689299",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217024516",
+     "url": "https://netfile.com/Connect2/api/public/image/217024516",
+     "filed": null,
+     "from": null,
+     "through": null
+    }
+   ],
+   "as_of": "2026-10-28"
   },
   "SCC-113520": {
    "local_id": "SCC-113520",
@@ -14839,14 +14913,14 @@
    "local_id": "SCC-114670",
    "fppc_id": "Pending",
    "name": "Victor4OGSD 2026",
-   "contributions": 1200.0,
+   "contributions": 1300.0,
    "nonmonetary": 8588.17,
    "payments": 4916.42,
    "first": "2026-07-01",
    "last": "2026-10-14",
    "individuals": {
-    "total": 1200.0,
-    "count": 10
+    "total": 1300.0,
+    "count": 11
    },
    "organizations": [
     {
@@ -14886,14 +14960,14 @@
    "local_id": "SCC-114526",
    "fppc_id": "1492114",
    "name": "Naomi Nakano-Matsumoto for Fremont Union High School District 2026",
-   "contributions": 23898.0,
+   "contributions": 22899.0,
    "nonmonetary": 0.0,
-   "payments": 15608.32,
+   "payments": 9457.5,
    "first": "2026-07-02",
    "last": "2026-10-24",
    "individuals": {
-    "total": 22398.0,
-    "count": 82
+    "total": 21399.0,
+    "count": 81
    },
    "organizations": [
     {
@@ -14987,46 +15061,6 @@
     }
    ],
    "as_of": "2026-10-20"
-  },
-  "SCC-113999": {
-   "local_id": "SCC-113999",
-   "fppc_id": "1448260",
-   "name": "Thida Cornes for MVLA Board 2026",
-   "contributions": 5500.0,
-   "nonmonetary": 457.1,
-   "payments": 5412.96,
-   "first": "2026-07-08",
-   "last": "2026-10-16",
-   "individuals": {
-    "total": 5457.1,
-    "count": 31
-   },
-   "organizations": [
-    {
-     "name": "Plumbers Local 393 Political Action Fund",
-     "total": 500.0,
-     "count": 1
-    }
-   ],
-   "organizations_count": 1,
-   "employers": [],
-   "filings": [
-    {
-     "id": "217841643",
-     "url": "https://netfile.com/Connect2/api/public/image/217841643",
-     "filed": "2026-10-28",
-     "from": "2026-07-01",
-     "through": "2026-09-19"
-    },
-    {
-     "id": "217689299",
-     "url": "https://netfile.com/Connect2/api/public/image/217689299",
-     "filed": null,
-     "from": null,
-     "through": null
-    }
-   ],
-   "as_of": "2026-10-28"
   },
   "SCC-114723": {
    "local_id": "SCC-114723",
@@ -15126,14 +15160,14 @@
    "local_id": "SCC-114540",
    "fppc_id": "1493385",
    "name": "Jaria Jaug for Berryessa School Board 2026",
-   "contributions": 21229.93,
+   "contributions": 20589.93,
    "nonmonetary": 0.0,
-   "payments": 8577.29,
+   "payments": 8570.33,
    "first": "2026-07-14",
    "last": "2026-10-17",
    "individuals": {
-    "total": 10579.93,
-    "count": 42
+    "total": 9939.93,
+    "count": 40
    },
    "organizations": [
     {
@@ -15273,14 +15307,14 @@
    "local_id": "SCC-114521",
    "fppc_id": "1491610",
    "name": "Susan Fish for West Valley-Mission Community College District 2026",
-   "contributions": 3250.0,
+   "contributions": 4250.0,
    "nonmonetary": 0.0,
    "payments": 21039.0,
    "first": "2026-07-17",
    "last": "2026-10-09",
    "individuals": {
-    "total": 2250.0,
-    "count": 4
+    "total": 3250.0,
+    "count": 5
    },
    "organizations": [
     {
@@ -15327,14 +15361,14 @@
    "local_id": "SCC-114493",
    "fppc_id": null,
    "name": "Committee to Elect Jimmy Forbis",
-   "contributions": 3066.67,
+   "contributions": 2966.67,
    "nonmonetary": 0.0,
    "payments": 3731.49,
    "first": "2026-07-19",
    "last": "2026-10-11",
    "individuals": {
-    "total": 3066.67,
-    "count": 15
+    "total": 2966.67,
+    "count": 14
    },
    "organizations": [],
    "organizations_count": 0,
@@ -15368,14 +15402,14 @@
    "local_id": "SCC-114573",
    "fppc_id": "1493259",
    "name": "Vartika Chandra For School Board 2026",
-   "contributions": 2450.0,
+   "contributions": 2600.0,
    "nonmonetary": 1.5,
    "payments": 3392.37,
    "first": "2026-07-20",
    "last": "2026-10-17",
    "individuals": {
-    "total": 2451.5,
-    "count": 25
+    "total": 2601.5,
+    "count": 26
    },
    "organizations": [],
    "organizations_count": 0,
@@ -15470,14 +15504,14 @@
    "local_id": "SCC-114595",
    "fppc_id": null,
    "name": "Johnny Reyna for Evergreen School Board 2026",
-   "contributions": 5650.0,
+   "contributions": 5550.0,
    "nonmonetary": 0.0,
-   "payments": 2686.58,
+   "payments": 3429.69,
    "first": "2026-07-23",
    "last": "2026-10-16",
    "individuals": {
-    "total": 5650.0,
-    "count": 35
+    "total": 5550.0,
+    "count": 34
    },
    "organizations": [],
    "organizations_count": 0,
@@ -15622,6 +15656,13 @@
      "through": null
     },
     {
+     "id": "217565710",
+     "url": "https://netfile.com/Connect2/api/public/image/217565710",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
      "id": "217565697",
      "url": "https://netfile.com/Connect2/api/public/image/217565697",
      "filed": null,
@@ -15631,20 +15672,6 @@
     {
      "id": "217534863",
      "url": "https://netfile.com/Connect2/api/public/image/217534863",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217493431",
-     "url": "https://netfile.com/Connect2/api/public/image/217493431",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217493378",
-     "url": "https://netfile.com/Connect2/api/public/image/217493378",
      "filed": null,
      "from": null,
      "through": null
@@ -15804,7 +15831,7 @@
   },
   "SCC-114708": {
    "local_id": "SCC-114708",
-   "fppc_id": "Pending",
+   "fppc_id": "1494484",
    "name": "Mary Pollett for Evergreen School Board 2026",
    "contributions": 7218.38,
    "nonmonetary": 1844.06,
@@ -15874,7 +15901,7 @@
    "fppc_id": "1494041",
    "name": "Amezcua for MHUSD Trustee Area 1 - 2026",
    "contributions": 6300.0,
-   "nonmonetary": 600.6,
+   "nonmonetary": 0.0,
    "payments": 5408.04,
    "first": "2026-07-29",
    "last": "2026-10-16",
@@ -15884,17 +15911,12 @@
    },
    "organizations": [
     {
-     "name": "HORNER FOR MHUSD TRUSTEE AREA 2 - 2026",
-     "total": 600.6,
-     "count": 2
-    },
-    {
      "name": "Sylvia Arenas for Supervisor 2030",
      "total": 500.0,
      "count": 1
     }
    ],
-   "organizations_count": 2,
+   "organizations_count": 1,
    "employers": [],
    "filings": [
     {
@@ -15967,54 +15989,6 @@
     }
    ],
    "as_of": "2026-10-28"
-  },
-  "SCC-114725": {
-   "local_id": "SCC-114725",
-   "fppc_id": "1495201",
-   "name": "BRANDON STROY FOR LASD",
-   "contributions": 3092.75,
-   "nonmonetary": 0.0,
-   "payments": 4886.37,
-   "first": "2026-07-31",
-   "last": "2026-10-26",
-   "individuals": {
-    "total": 3092.75,
-    "count": 14
-   },
-   "organizations": [],
-   "organizations_count": 0,
-   "employers": [],
-   "filings": [
-    {
-     "id": "217827549",
-     "url": "https://netfile.com/Connect2/api/public/image/217827549",
-     "filed": "2026-10-27",
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217820544",
-     "url": "https://netfile.com/Connect2/api/public/image/217820544",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217684677",
-     "url": "https://netfile.com/Connect2/api/public/image/217684677",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217492497",
-     "url": "https://netfile.com/Connect2/api/public/image/217492497",
-     "filed": null,
-     "from": null,
-     "through": null
-    }
-   ],
-   "as_of": "2026-10-27"
   },
   "SCC-114134": {
    "local_id": "SCC-114134",
@@ -16148,13 +16122,61 @@
    ],
    "as_of": "2026-11-01"
   },
+  "SCC-114725": {
+   "local_id": "SCC-114725",
+   "fppc_id": "1495201",
+   "name": "BRANDON STROY FOR LASD",
+   "contributions": 3092.75,
+   "nonmonetary": 0.0,
+   "payments": 4886.37,
+   "first": "2026-07-31",
+   "last": "2026-10-26",
+   "individuals": {
+    "total": 3092.75,
+    "count": 14
+   },
+   "organizations": [],
+   "organizations_count": 0,
+   "employers": [],
+   "filings": [
+    {
+     "id": "217827549",
+     "url": "https://netfile.com/Connect2/api/public/image/217827549",
+     "filed": "2026-10-27",
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217820544",
+     "url": "https://netfile.com/Connect2/api/public/image/217820544",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217684677",
+     "url": "https://netfile.com/Connect2/api/public/image/217684677",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217492497",
+     "url": "https://netfile.com/Connect2/api/public/image/217492497",
+     "filed": null,
+     "from": null,
+     "through": null
+    }
+   ],
+   "as_of": "2026-10-27"
+  },
   "SCC-114545": {
    "local_id": "SCC-114545",
    "fppc_id": "1493705",
    "name": "Carson Dance for SJUSD Trustee 2026",
    "contributions": 6695.62,
    "nonmonetary": 162.75,
-   "payments": 7908.78,
+   "payments": 7818.8,
    "first": "2026-07-31",
    "last": "2026-11-17",
    "individuals": {
@@ -16259,61 +16281,25 @@
    ],
    "as_of": "2026-10-28"
   },
-  "SCC-113583": {
-   "local_id": "SCC-113583",
-   "fppc_id": "1411550",
-   "name": "Sirkay for LASD 2026",
-   "contributions": 3411.67,
-   "nonmonetary": 0.0,
-   "payments": 4459.88,
-   "first": "2026-08-04",
-   "last": "2026-10-21",
-   "individuals": {
-    "total": 3411.67,
-    "count": 18
-   },
-   "organizations": [],
-   "organizations_count": 0,
-   "employers": [],
-   "filings": [
-    {
-     "id": "217821082",
-     "url": "https://netfile.com/Connect2/api/public/image/217821082",
-     "filed": "2026-10-26",
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217723806",
-     "url": "https://netfile.com/Connect2/api/public/image/217723806",
-     "filed": null,
-     "from": null,
-     "through": null
-    },
-    {
-     "id": "217494551",
-     "url": "https://netfile.com/Connect2/api/public/image/217494551",
-     "filed": null,
-     "from": null,
-     "through": null
-    }
-   ],
-   "as_of": "2026-10-26"
-  },
   "SCC-114764": {
    "local_id": "SCC-114764",
    "fppc_id": "1495080",
    "name": "BALINTON FOR WATER BOARD 2026",
-   "contributions": 23949.32,
+   "contributions": 32535.9,
    "nonmonetary": 0.0,
-   "payments": 6585.41,
+   "payments": 6647.49,
    "first": "2026-08-04",
    "last": "2026-10-23",
    "individuals": {
-    "total": 20449.32,
-    "count": 88
+    "total": 22985.9,
+    "count": 92
    },
    "organizations": [
+    {
+     "name": "American Federation of State County Municipal Employees Local 101 PAC",
+     "total": 5900.0,
+     "count": 1
+    },
     {
      "name": "IBEW 332 Education Fund",
      "total": 2500.0,
@@ -16323,9 +16309,14 @@
      "name": "Plumbers, Steamfitters & Refrigeration Fitters Local 393",
      "total": 1000.0,
      "count": 1
+    },
+    {
+     "name": "2024 Supervisor Abe-Koga Officeholder Committee",
+     "total": 150.0,
+     "count": 1
     }
    ],
-   "organizations_count": 2,
+   "organizations_count": 4,
    "employers": [
     {
      "employer": "Santa Clara Valley Water District",
@@ -16429,13 +16420,54 @@
    ],
    "as_of": "2026-10-22"
   },
+  "SCC-113583": {
+   "local_id": "SCC-113583",
+   "fppc_id": "1411550",
+   "name": "Sirkay for LASD 2026",
+   "contributions": 3411.67,
+   "nonmonetary": 0.0,
+   "payments": 4459.88,
+   "first": "2026-08-04",
+   "last": "2026-10-21",
+   "individuals": {
+    "total": 3411.67,
+    "count": 18
+   },
+   "organizations": [],
+   "organizations_count": 0,
+   "employers": [],
+   "filings": [
+    {
+     "id": "217821082",
+     "url": "https://netfile.com/Connect2/api/public/image/217821082",
+     "filed": "2026-10-26",
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217723806",
+     "url": "https://netfile.com/Connect2/api/public/image/217723806",
+     "filed": null,
+     "from": null,
+     "through": null
+    },
+    {
+     "id": "217494551",
+     "url": "https://netfile.com/Connect2/api/public/image/217494551",
+     "filed": null,
+     "from": null,
+     "through": null
+    }
+   ],
+   "as_of": "2026-10-26"
+  },
   "SCC-114498": {
    "local_id": "SCC-114498",
    "fppc_id": "1495221",
    "name": "GABRIELA WINTER CAMPAIGN FOR MORGAN HILL SCHOOL BOARD, AREA 2, 2026",
    "contributions": 11200.0,
    "nonmonetary": 0.0,
-   "payments": 10856.27,
+   "payments": 10876.31,
    "first": "2026-08-04",
    "last": "2026-10-16",
    "individuals": {
@@ -16499,14 +16531,14 @@
    "local_id": "SCC-114655",
    "fppc_id": "Pending",
    "name": "Jose Magana for SJUSD Area 2 Trustee 2026",
-   "contributions": 35087.0,
+   "contributions": 34187.0,
    "nonmonetary": 0.0,
    "payments": 34721.62,
    "first": "2026-08-07",
    "last": "2026-10-27",
    "individuals": {
-    "total": 28837.0,
-    "count": 144
+    "total": 27937.0,
+    "count": 138
    },
    "organizations": [
     {
@@ -16533,11 +16565,6 @@
    "organizations_count": 4,
    "employers": [
     {
-     "employer": "City of San Jose",
-     "total": 850.0,
-     "donors": 3
-    },
-    {
      "employer": "San Jose Unified",
      "total": 750.0,
      "donors": 3
@@ -16545,6 +16572,11 @@
     {
      "employer": "San Jose Unified School District",
      "total": 650.0,
+     "donors": 3
+    },
+    {
+     "employer": "City of San Jose",
+     "total": 600.0,
      "donors": 3
     }
    ],
@@ -16621,7 +16653,7 @@
    "name": "Anne Kepner for West Valley-Mission Community College District 2026",
    "contributions": 9550.0,
    "nonmonetary": 57.5,
-   "payments": 13117.87,
+   "payments": 15273.01,
    "first": "2026-08-17",
    "last": "2026-11-02",
    "individuals": {
@@ -16897,7 +16929,7 @@
    "name": "Kelly Yip-Chuan for Milpitas School Board 2026",
    "contributions": 5200.21,
    "nonmonetary": 200.0,
-   "payments": 828.37,
+   "payments": 438.37,
    "first": "2026-08-28",
    "last": "2026-10-04",
    "individuals": {
@@ -16935,14 +16967,14 @@
    "local_id": "SCC-114616",
    "fppc_id": "Pending",
    "name": "Yes on N - Neighbors for Strong Local High Schools",
-   "contributions": 140015.0,
+   "contributions": 137515.0,
    "nonmonetary": 0.0,
    "payments": 68446.56,
    "first": "2026-09-02",
    "last": "2026-11-02",
    "individuals": {
-    "total": 49200.0,
-    "count": 14
+    "total": 46700.0,
+    "count": 13
    },
    "organizations": [
     {
@@ -17477,7 +17509,7 @@
    "name": "NGUYEN FOR WATER DISTRICT BOARDMEMBER, DISTRICT 6 2026",
    "contributions": 36200.0,
    "nonmonetary": 0.0,
-   "payments": 20749.59,
+   "payments": 22159.37,
    "first": "2026-09-09",
    "last": "2026-10-27",
    "individuals": {
@@ -17568,21 +17600,16 @@
    "local_id": "SCC-114825",
    "fppc_id": "Pending",
    "name": "Yes on Measure M for Gilroy Schools",
-   "contributions": 61100.0,
+   "contributions": 48100.0,
    "nonmonetary": 0.0,
    "payments": 16653.86,
    "first": "2026-09-09",
    "last": "2026-11-12",
    "individuals": {
-    "total": 40600.0,
-    "count": 8
+    "total": 31100.0,
+    "count": 7
    },
    "organizations": [
-    {
-     "name": "Carroll Engineering INC",
-     "total": 7000.0,
-     "count": 2
-    },
     {
      "name": "General Lighting Service, INC.",
      "total": 5000.0,
@@ -17591,6 +17618,11 @@
     {
      "name": "Verde Designs Inc.",
      "total": 5000.0,
+     "count": 1
+    },
+    {
+     "name": "Carroll Engineering INC",
+     "total": 3500.0,
      "count": 1
     },
     {
@@ -17698,9 +17730,9 @@
    "name": "Liang Chao for FHDA TA 4 -2026",
    "contributions": 5150.0,
    "nonmonetary": 0.0,
-   "payments": 3750.06,
+   "payments": 3457.46,
    "first": "2026-09-15",
-   "last": "2026-10-12",
+   "last": "2026-10-08",
    "individuals": {
     "total": 5150.0,
     "count": 9
@@ -17811,14 +17843,14 @@
    "local_id": "SCC-114818",
    "fppc_id": "1495820",
    "name": "Jason Lin for Fremont Union High School District Board 2026, TA3",
-   "contributions": 5795.2,
+   "contributions": 6895.2,
    "nonmonetary": 0.0,
    "payments": 0.0,
    "first": "2026-09-19",
    "last": "2026-10-24",
    "individuals": {
-    "total": 4795.2,
-    "count": 27
+    "total": 5895.2,
+    "count": 30
    },
    "organizations": [
     {
@@ -18473,6 +18505,10 @@
    "contest": "06085-3335",
    "candidate": "Art Cohen"
   },
+  "SCC-113999": {
+   "contest": "06085-3455",
+   "candidate": "Thida Cornes"
+  },
   "SCC-114526": {
    "contest": "06085-3436",
    "candidate": "Naomi Nakano-Matsumoto"
@@ -18480,10 +18516,6 @@
   "SCC-114542": {
    "contest": "06085-3641",
    "candidate": "Devon Conley"
-  },
-  "SCC-113999": {
-   "contest": "06085-3455",
-   "candidate": "Thida Cornes"
   },
   "SCC-114723": {
    "contest": "06085-3673",
@@ -18533,10 +18565,6 @@
    "contest": "06085-6007",
    "candidate": "Rebecca Eisenberg"
   },
-  "SCC-114725": {
-   "contest": "06085-3591",
-   "candidate": "Brandon Stroy"
-  },
   "SCC-114134": {
    "contest": "06085-3321",
    "candidate": "Chris Norwood"
@@ -18544,6 +18572,10 @@
   "SCC-114669": {
    "contest": "06085-3170",
    "candidate": "Raeena S. Lari"
+  },
+  "SCC-114725": {
+   "contest": "06085-3591",
+   "candidate": "Brandon Stroy"
   },
   "SCC-114545": {
    "contest": "06085-3352",
@@ -18722,6 +18754,17 @@
    "candidate": null,
    "amount": 41.29,
    "date": "2025-09-10",
+   "filing": "215141437",
+   "url": "https://netfile.com/Connect2/api/public/image/215141437"
+  },
+  {
+   "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
+   "spender_id": "CAMPAIGN_SCC-746",
+   "target": "Neysa Fligor",
+   "contest": null,
+   "candidate": null,
+   "amount": 61.42,
+   "date": "2025-09-11",
    "filing": "215141437",
    "url": "https://netfile.com/Connect2/api/public/image/215141437"
   },
@@ -18962,6 +19005,17 @@
    "target": "Neysa Fligor",
    "contest": null,
    "candidate": null,
+   "amount": 128.51,
+   "date": "2025-10-09",
+   "filing": "214829137",
+   "url": "https://netfile.com/Connect2/api/public/image/214829137"
+  },
+  {
+   "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
+   "spender_id": "CAMPAIGN_SCC-746",
+   "target": "Neysa Fligor",
+   "contest": null,
+   "candidate": null,
    "amount": 27.1,
    "date": "2025-10-11",
    "filing": "214829137",
@@ -19039,28 +19093,6 @@
    "target": "Neysa Fligor",
    "contest": null,
    "candidate": null,
-   "amount": 181.02,
-   "date": "2025-10-16",
-   "filing": "214898162",
-   "url": "https://netfile.com/Connect2/api/public/image/214898162"
-  },
-  {
-   "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
-   "spender_id": "CAMPAIGN_SCC-746",
-   "target": "Neysa Fligor",
-   "contest": null,
-   "candidate": null,
-   "amount": 181.02,
-   "date": "2025-10-16",
-   "filing": "214898162",
-   "url": "https://netfile.com/Connect2/api/public/image/214898162"
-  },
-  {
-   "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
-   "spender_id": "CAMPAIGN_SCC-746",
-   "target": "Neysa Fligor",
-   "contest": null,
-   "candidate": null,
    "amount": 71.39,
    "date": "2025-10-18",
    "filing": "214898162",
@@ -19074,6 +19106,28 @@
    "candidate": null,
    "amount": 95.67,
    "date": "2025-10-19",
+   "filing": "214898162",
+   "url": "https://netfile.com/Connect2/api/public/image/214898162"
+  },
+  {
+   "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
+   "spender_id": "CAMPAIGN_SCC-746",
+   "target": "Neysa Fligor",
+   "contest": null,
+   "candidate": null,
+   "amount": 46.4,
+   "date": "2025-10-21",
+   "filing": "214898162",
+   "url": "https://netfile.com/Connect2/api/public/image/214898162"
+  },
+  {
+   "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
+   "spender_id": "CAMPAIGN_SCC-746",
+   "target": "Neysa Fligor",
+   "contest": null,
+   "candidate": null,
+   "amount": 75.06,
+   "date": "2025-10-21",
    "filing": "214898162",
    "url": "https://netfile.com/Connect2/api/public/image/214898162"
   },
@@ -19232,17 +19286,6 @@
    "url": "https://netfile.com/Connect2/api/public/image/214914168"
   },
   {
-   "spender": "Silicon Valley Biz PAC",
-   "spender_id": "SCC-113601",
-   "target": null,
-   "contest": null,
-   "candidate": null,
-   "amount": 5775.0,
-   "date": "2025-11-03",
-   "filing": "214912434",
-   "url": "https://netfile.com/Connect2/api/public/image/214912434"
-  },
-  {
    "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
    "spender_id": "CAMPAIGN_SCC-746",
    "target": "Neysa Fligor",
@@ -19272,6 +19315,39 @@
    "candidate": null,
    "amount": 45.24,
    "date": "2025-11-03",
+   "filing": "214914168",
+   "url": "https://netfile.com/Connect2/api/public/image/214914168"
+  },
+  {
+   "spender": "Silicon Valley Biz PAC",
+   "spender_id": "SCC-113601",
+   "target": null,
+   "contest": null,
+   "candidate": null,
+   "amount": 5775.0,
+   "date": "2025-11-03",
+   "filing": "214912434",
+   "url": "https://netfile.com/Connect2/api/public/image/214912434"
+  },
+  {
+   "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
+   "spender_id": "CAMPAIGN_SCC-746",
+   "target": "Neysa Fligor",
+   "contest": null,
+   "candidate": null,
+   "amount": 32.27,
+   "date": "2025-11-04",
+   "filing": "214914168",
+   "url": "https://netfile.com/Connect2/api/public/image/214914168"
+  },
+  {
+   "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
+   "spender_id": "CAMPAIGN_SCC-746",
+   "target": "Neysa Fligor",
+   "contest": null,
+   "candidate": null,
+   "amount": 87.15,
+   "date": "2025-11-04",
    "filing": "214914168",
    "url": "https://netfile.com/Connect2/api/public/image/214914168"
   },
@@ -19333,17 +19409,6 @@
   {
    "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
    "spender_id": "CAMPAIGN_SCC-746",
-   "target": "Neysa Filgor",
-   "contest": null,
-   "candidate": null,
-   "amount": 9500.0,
-   "date": "2025-12-13",
-   "filing": "215114214",
-   "url": "https://netfile.com/Connect2/api/public/image/215114214"
-  },
-  {
-   "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
-   "spender_id": "CAMPAIGN_SCC-746",
    "target": "Neysa Fligor",
    "contest": null,
    "candidate": null,
@@ -19362,6 +19427,17 @@
    "date": "2025-12-13",
    "filing": "215120001",
    "url": "https://netfile.com/Connect2/api/public/image/215120001"
+  },
+  {
+   "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
+   "spender_id": "CAMPAIGN_SCC-746",
+   "target": "Neysa Filgor",
+   "contest": null,
+   "candidate": null,
+   "amount": 9500.0,
+   "date": "2025-12-13",
+   "filing": "215114214",
+   "url": "https://netfile.com/Connect2/api/public/image/215114214"
   },
   {
    "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
@@ -19406,39 +19482,6 @@
    "date": "2026-04-08",
    "filing": "216627494",
    "url": "https://netfile.com/Connect2/api/public/image/216627494"
-  },
-  {
-   "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
-   "spender_id": "CAMPAIGN_SCC-746",
-   "target": "Sylvia Arenas",
-   "contest": null,
-   "candidate": null,
-   "amount": 4.24,
-   "date": "2026-04-11",
-   "filing": "216651828",
-   "url": "https://netfile.com/Connect2/api/public/image/216651828"
-  },
-  {
-   "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
-   "spender_id": "CAMPAIGN_SCC-746",
-   "target": "Sylvia Arenas",
-   "contest": null,
-   "candidate": null,
-   "amount": 21.97,
-   "date": "2026-04-11",
-   "filing": "216651828",
-   "url": "https://netfile.com/Connect2/api/public/image/216651828"
-  },
-  {
-   "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
-   "spender_id": "CAMPAIGN_SCC-746",
-   "target": "Sylvia Arenas",
-   "contest": null,
-   "candidate": null,
-   "amount": 4.51,
-   "date": "2026-04-11",
-   "filing": "216651828",
-   "url": "https://netfile.com/Connect2/api/public/image/216651828"
   },
   {
    "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
@@ -19527,6 +19570,39 @@
    "date": "2026-04-11",
    "filing": "216627494",
    "url": "https://netfile.com/Connect2/api/public/image/216627494"
+  },
+  {
+   "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
+   "spender_id": "CAMPAIGN_SCC-746",
+   "target": "Sylvia Arenas",
+   "contest": null,
+   "candidate": null,
+   "amount": 4.24,
+   "date": "2026-04-11",
+   "filing": "216651828",
+   "url": "https://netfile.com/Connect2/api/public/image/216651828"
+  },
+  {
+   "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
+   "spender_id": "CAMPAIGN_SCC-746",
+   "target": "Sylvia Arenas",
+   "contest": null,
+   "candidate": null,
+   "amount": 21.97,
+   "date": "2026-04-11",
+   "filing": "216651828",
+   "url": "https://netfile.com/Connect2/api/public/image/216651828"
+  },
+  {
+   "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
+   "spender_id": "CAMPAIGN_SCC-746",
+   "target": "Sylvia Arenas",
+   "contest": null,
+   "candidate": null,
+   "amount": 4.51,
+   "date": "2026-04-11",
+   "filing": "216651828",
+   "url": "https://netfile.com/Connect2/api/public/image/216651828"
   },
   {
    "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
@@ -19666,17 +19742,6 @@
    "target": "Sylvia Arenas",
    "contest": null,
    "candidate": null,
-   "amount": 79.43,
-   "date": "2026-04-28",
-   "filing": "216733088",
-   "url": "https://netfile.com/Connect2/api/public/image/216733088"
-  },
-  {
-   "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
-   "spender_id": "CAMPAIGN_SCC-746",
-   "target": "Sylvia Arenas",
-   "contest": null,
-   "candidate": null,
    "amount": 47.81,
    "date": "2026-04-30",
    "filing": "216733088",
@@ -19714,28 +19779,6 @@
    "date": "2026-05-04",
    "filing": "216733088",
    "url": "https://netfile.com/Connect2/api/public/image/216733088"
-  },
-  {
-   "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
-   "spender_id": "CAMPAIGN_SCC-746",
-   "target": "Sylvia Arenas",
-   "contest": null,
-   "candidate": null,
-   "amount": 272.25,
-   "date": "2026-05-05",
-   "filing": "216776196",
-   "url": "https://netfile.com/Connect2/api/public/image/216776196"
-  },
-  {
-   "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
-   "spender_id": "CAMPAIGN_SCC-746",
-   "target": "Sylvia Arenas",
-   "contest": null,
-   "candidate": null,
-   "amount": 43.05,
-   "date": "2026-05-05",
-   "filing": "216776196",
-   "url": "https://netfile.com/Connect2/api/public/image/216776196"
   },
   {
    "spender": "South Bay AFL- CIO Labor Council Committee On Political Education Sponsored by South Bay AFL-CIO Labor Council",
@@ -20090,17 +20133,6 @@
    "url": "https://netfile.com/Connect2/api/public/image/217603233"
   },
   {
-   "spender": "Fighting for Working Families, Tim Grayson Ballot Measure Committee",
-   "spender_id": "SCC-114832",
-   "target": null,
-   "contest": null,
-   "candidate": null,
-   "amount": 9950.0,
-   "date": "2026-10-09",
-   "filing": "217616997",
-   "url": "https://netfile.com/Connect2/api/public/image/217616997"
-  },
-  {
    "spender": "Empower Oakland Committee",
    "spender_id": "SCC-114831",
    "target": null,
@@ -20121,6 +20153,28 @@
    "date": "2026-10-09",
    "filing": "217630972",
    "url": "https://netfile.com/Connect2/api/public/image/217630972"
+  },
+  {
+   "spender": "Fighting for Working Families, Tim Grayson Ballot Measure Committee",
+   "spender_id": "SCC-114832",
+   "target": null,
+   "contest": null,
+   "candidate": null,
+   "amount": 9950.0,
+   "date": "2026-10-09",
+   "filing": "217616997",
+   "url": "https://netfile.com/Connect2/api/public/image/217616997"
+  },
+  {
+   "spender": "Palo Alto Educators Association Political Action Committee - PAEA PAC",
+   "spender_id": "SCC-114822",
+   "target": null,
+   "contest": null,
+   "candidate": null,
+   "amount": 1800.0,
+   "date": "2026-10-13",
+   "filing": "217628354",
+   "url": "https://netfile.com/Connect2/api/public/image/217628354"
   },
   {
    "spender": "Silicon Valley Biz PAC",
@@ -20224,17 +20278,6 @@
   {
    "spender": "Garry's List Action",
    "spender_id": "SCC-114834",
-   "target": "John Craig",
-   "contest": "06085-3340",
-   "candidate": "John Craig",
-   "amount": 231.0,
-   "date": "2026-10-31",
-   "filing": "217869575",
-   "url": "https://netfile.com/Connect2/api/public/image/217869575"
-  },
-  {
-   "spender": "Garry's List Action",
-   "spender_id": "SCC-114834",
    "target": "Avery Wang",
    "contest": "06085-3340",
    "candidate": "Avery Wang",
@@ -20242,6 +20285,17 @@
    "date": "2026-10-31",
    "filing": "217869527",
    "url": "https://netfile.com/Connect2/api/public/image/217869527"
+  },
+  {
+   "spender": "Garry's List Action",
+   "spender_id": "SCC-114834",
+   "target": "John Craig",
+   "contest": "06085-3340",
+   "candidate": "John Craig",
+   "amount": 231.0,
+   "date": "2026-10-31",
+   "filing": "217869575",
+   "url": "https://netfile.com/Connect2/api/public/image/217869575"
   },
   {
    "spender": "Garry's List Action",
