@@ -2096,10 +2096,10 @@
    "name": "Borden v. United States",
    "summary": "The decision of the Sixth Circuit—holding that an offense with a mental state of recklessness may qualify as a “violent felony” under the Armed Career Criminal Act’s elements clause, 18 U. S. C. §924(e)(2)(B)(i)—is reversed, and the case is remanded.",
    "author_code": "EK",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-5410_8nj9.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us2r44_3eah.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "KAGAN, J., announced the judgment of the Court and delivered an opinion in which BREYER, SOTOMAYOR, and GORSUCH, JJ., joined. THOMAS, J., filed an opinion concurring in the judgment. KAVANAUGH, J., filed a dissenting opinion, in which ROBERTS, C. J., ALITO, and BARRETT, JJ., joined. the Opinion of K Court AGAN, J.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -2176,8 +2176,12 @@
    },
    "provisions": [
     {
+     "id": "amend-2",
+     "quote": null
+    },
+    {
      "id": "art-6-cl-2",
-     "quote": "Simply put, where enforcement of a law would conflict with the Constitution, a court has authority under the Supremacy Clause to enjoin enforcement, but a court cannot, consistent with separation of powers, enjoin enforcement of a statute where enforcement would be lawful."
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/19-05410qp.pdf",
@@ -2193,10 +2197,10 @@
    "name": "Sanchez v. Mayorkas",
    "summary": "An individual who entered the United States unlawfully is not eligible to become a lawful permanent resident under 8 U.S.C. §1255 even if the United States has granted the individual temporary protected status.",
    "author_code": "EK",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/20-315_q713.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us2r43_22p3.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "KAGAN, J., delivered the opinion for a unanimous Court.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -2225,10 +2229,10 @@
    "name": "Van Buren v. United States",
    "summary": "An individual “exceeds authorized access” under the Computer Fraud and Abuse Act of 1986, 18 U. S. C. §1030(a)(2), when he accesses a computer with authorization but then obtains information located in particular areas of the computer—such as files, folders, or databases—that are off-limits to him.",
    "author_code": "AB",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-783_k53l.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us2r42_n7ip.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "BARRETT, J., delivered the opinion of the Court, in which BREYER, SOTOMAYOR, KAGAN, GORSUCH, and KAVANAUGH, JJ., joined. THOMAS, J., filed a dissenting opinion, in which ROBERTS, C. J., and ALITO, J., joined.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -2315,10 +2319,10 @@
    "name": "Garland v. Ming Dai",
    "summary": "The Ninth Circuit’s rule in immigration disputes—that in the absence of an explicit adverse credibility determination by an immigration judge or the Board of Immigration Appeals, a reviewing court must treat a petitioning noncitizen’s testimony as credible and true—cannot be reconciled with the terms of the Immigration and Nationality Act.",
    "author_code": "NG",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-1155_new_197d.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us2r41_9o6b.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "GORSUCH, J., delivered the opinion for a unanimous Court.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -2336,11 +2340,11 @@
    "provisions": [
     {
      "id": "art-3",
-     "quote": "Article III courts do not traditionally hear direct appeals from Article II executive agencies."
+     "quote": null
     },
     {
      "id": "art-2",
-     "quote": "Article III courts do not traditionally hear direct appeals from Article II executive agencies."
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/19-01155qp.pdf",
@@ -2357,10 +2361,10 @@
    "name": "United States v. Cooley",
    "summary": "A tribal police officer has authority to detain temporarily and to search a non-Indian traveling on a public right-of-way running through a reservation for potential violations of state or federal law.",
    "author_code": "B",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-1414_8m58.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us2r40_j5fl.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "BREYER, J., delivered the opinion for a unanimous Court. ALITO, J., filed a concurring opinion.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -2468,10 +2472,10 @@
    "name": "Guam v. United States",
    "summary": "A settlement of environmental liabilities must resolve a specific liability under the Comprehensive Environmental Response, Compensation, and Liability Act of 1980 to give rise to a contribution action under that Act.",
    "author_code": "T",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/20-382_869d.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us2r37_1an2.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "THOMAS, J., delivered the opinion for a unanimous Court.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -2503,10 +2507,10 @@
    "name": "Edwards v. Vannoy",
    "summary": "The jury-unanimity rule announced in Ramos v. Louisiana, 590 U. S. ___, does not apply retroactively on federal collateral review.",
    "author_code": "BK",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-5807_new2_jhek.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r36_j4ek.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "KAVANAUGH, J., delivered the opinion of the Court, in which ROBERTS, C. J., THOMAS, ALITO, GORSUCH, and BARRETT, JJ., joined. THOMAS, J., filed a concurring opinion, in which GORSUCH, J., joined. GORSUCH, J., filed a concurring opinion, in which THOMAS, J., joined. KAGAN, J., filed a dissenting opinion, in which BREYER and SOTOMAYOR, JJ., joined.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -2587,12 +2591,20 @@
    },
    "provisions": [
     {
+     "id": "amend-4",
+     "quote": null
+    },
+    {
      "id": "amend-6",
-     "quote": "406, 421 (2007) (Confrontation Clause rule recognized in Crawford v."
+     "quote": null
     },
     {
      "id": "amend-14",
-     "quote": "But in his view, the Fourteenth Amendment did not incorporate that right against the States, meaning that a unanimous jury was not constitutionally required in state criminal trials."
+     "quote": null
+    },
+    {
+     "id": "art-6-cl-2",
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/19-05807qp.pdf",
@@ -2608,10 +2620,10 @@
    "name": "BP p.l.c. v. Mayor and City Council of Baltimore",
    "summary": "Where defendant energy companies premised 28 U. S. C. §1447(d) removal in part on the federal officer removal statute, §1442, the Fourth Circuit erred in holding that it lacked jurisdiction to consider all grounds for removal rejected by the District Court.",
    "author_code": "NG",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-1189_p86b.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r35_i425.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "GORSUCH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, BREYER, KAGAN, KAVANAUGH, and BARRETT, JJ., joined. SOTOMAYOR, J., filed a dissenting opinion. ALITO, J., took no part in the consideration or decision of the case.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -2699,10 +2711,10 @@
    "name": "CIC Servs., LLC v. IRS",
    "summary": "A suit to enjoin IRS Notice 2016–66 does not trigger the Anti-Injunction Act even though a violation of the Notice may result in a tax penalty.",
    "author_code": "EK",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-930_d1o3.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r34_mlho.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "KAGAN, J., delivered the opinion for a unanimous Court. SOTOMAYOR, J., and KAVANAUGH, J., filed concurring opinions.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -2749,10 +2761,10 @@
    "name": "Caniglia v. Strom",
    "summary": "Neither the holding nor logic of Cady v. Dombrowski, 413 U. S. 433, justifies the removal of Caniglia’s firearms from his home by police officers under a “community caretaking exception” to the Fourth Amendment’s warrant requirement.",
    "author_code": "T",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/20-157_8mjp.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r33_4i29.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "THOMAS, J., delivered the opinion for a unanimous Court. ROBERTS, C. J., filed a concurring opinion, in which BREYER, J., joined. ALITO, J., and KAVANAUGH, J., filed concurring opinions.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -2804,7 +2816,7 @@
    "provisions": [
     {
      "id": "amend-4",
-     "quote": "Decades ago, this Court held that a warrantless search of an impounded vehicle for an unsecured firearm did not violate the Fourth Amendment."
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/20-00157qp.pdf",
@@ -2820,10 +2832,10 @@
    "name": "Niz-Chavez v. Garland",
    "summary": "A notice to appear sufficient to trigger the Illegal Immigration Reform and Immigrant Responsibility Act of 1996’s stop-time rule is a single document containing all the information about an individual’s removal hearing specified in 8 U. S. C. §1229(a)(1).",
    "author_code": "NG",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-863_new_5426.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r32_21o3.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "GORSUCH, J., delivered the opinion of the Court, in which THOMAS, BREYER, SOTOMAYOR, KAGAN, and BARRETT, JJ., joined. KAVANAUGH, J., filed a dissenting opinion, in which ROBERTS, C. J., and ALITO, J., joined.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -2912,15 +2924,15 @@
    "name": "Alaska v. Wright",
    "summary": "The requirement under 28 U. S. C. §2254(a) that a habeas petitioner be “in custody pursuant to the judgment of a State court” is not met if the state judgment is simply a necessary predicate to a federal conviction.",
    "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/20-940_c0ne.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r31_g314.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "PER CURIAM. In 2009, an Alaska jury convicted Sean Wright of 13 counts of sexual abuse of a minor. See State v. Wright, 404 P. 3d 166, 170 (Alaska 2017). Wright finished serving his sentence in Alaska in 2016, and shortly thereafter he moved to Tennessee. Once there, he failed to register as a sex offender as required by federal law. See Sex Offender Registration and Notification Act, 120 Stat. 591, 593, 34 U. S. C. §§20911, 20913. Wright pleaded guilty to one count of failure to register, see 18 U. S. C. §2250(a), and ultimately received a sentence of time served along with five years of supervised release. See Judgment in United States v. Wright, No. 1:17–cr–00112, ECF Doc. No. 66 (ED Tenn.). During the course of those federal proceedings, Wright filed a petition for a writ of habeas corpus in the United States District Court for the District of Alaska pursuant to 28 U. S. C. §§2241 and 2254. He argued that the Alaska Supreme Court had unreasonably applied clearly established federal law when it denied his Sixth Amendment claims and affirmed his 2009 state conviction and sentence. The District Court denied the motion on the threshold ground that Wright was not “in custody pursuan",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": [],
    "provisions": [
     {
      "id": "amend-6",
-     "quote": "He argued that the Alaska Supreme Court had unreasonably applied clearly established federal law when it denied his Sixth Amendment claims and affirmed his 2009 state conviction and sentence."
+     "quote": null
     }
    ],
    "qp_url": null,
@@ -2934,10 +2946,10 @@
    "name": "Jones v. Mississippi",
    "summary": "A discretionary sentencing system is both constitutionally necessary and constitutionally sufficient to sentence a defendant who committed a homicide when he or she was under 18 to life without parole; a separate factual finding of permanent incorrigibility is not required.",
    "author_code": "BK",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/18-1259_8njq.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r30_4315.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "KAVANAUGH, J., delivered the opinion of the Court, in which ROBERTS, C. J., ALITO, GORSUCH, and BARRETT, JJ., joined. THOMAS, J., filed an opinion concurring in the judgment. SOTOMAYOR, J., filed a dissenting opinion, in which BREYER and KAGAN, JJ., joined.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -3015,15 +3027,15 @@
    "provisions": [
     {
      "id": "amend-6",
-     "quote": "And Montgomery did not purport to add to Miller’s requirements.3 Second, Jones contends that the Montgomery Court must nonetheless have assumed that a separate factual finding —————— 3 If permanent incorrigibility were a factual prerequisite to a life-without-parole sentence, this Court’s Sixth Amendment precedents might require that a jury, not a judge, make such a finding."
+     "quote": null
     },
     {
      "id": "amend-8",
-     "quote": "Jones later moved for post-conviction relief in state court, asserting among other things that his mandatory life-without-parole sentence violated the Cruel and Unusual Punishments Clause of the Eighth Amendment."
+     "quote": null
     },
     {
      "id": "amend-14",
-     "quote": "Ratified in 1791, the Eighth Amendment provides that “cruel and unusual punishments” shall not be “inflicted.” Ratified in 1868, the Fourteenth Amendment incorporates the Cruel and Unusual Punishments Clause against the States."
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/18-01259qp.pdf",
@@ -3039,10 +3051,10 @@
    "name": "Carr v. Saul",
    "summary": "Principles of issue-exhaustion do not require Social Security disability claimants to argue at the agency level that the administrative law judges hearing their disability claims were unconstitutionally appointed.",
    "author_code": "SS",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-1442_971e.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r29_b97c.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "SOTOMAYOR, J., delivered the opinion of the Court, in which ROBERTS, C. J., and ALITO, KAGAN, and KAVANAUGH, JJ., joined, in which THOMAS, GORSUCH, and BARRETT, JJ., joined as to Parts I, II–A, and II–B–2, and in which BREYER, J., joined as to Parts I, II–B–1, and II–B–2. THOMAS, J., filed an opinion concurring in part and concurring in the judgment, in which GORSUCH and BARRETT, JJ., joined. BREYER, J., filed an opinion concurring in part and concurring in the judgment.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -3124,7 +3136,7 @@
    "provisions": [
     {
      "id": "art-2-sec-2-cl-2",
-     "quote": "Specifically, petitioners argue that they are entitled to new hearings before different ALJs because the ALJs who originally heard their cases were not properly appointed under the Appointments Clause of the U."
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/19-01442qp.pdf",
@@ -3140,10 +3152,10 @@
    "name": "AMG Capital Management, LLC v. FTC",
    "summary": "Section 13(b) of the Federal Trade Commission Act does not authorize the Commission to seek, or a court to award, equitable monetary relief such as restitution or disgorgement.",
    "author_code": "B",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-508_l6gn.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r28_758b.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "BREYER, J., delivered the opinion for a unanimous Court.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -3173,15 +3185,15 @@
    "name": "Tandon v. Newsom",
    "summary": "California is enjoined from enforcing that State’s COVID–19 restrictions on private gatherings as applied to applicants’ at-home religious exercise pending disposition of the appeal in the United States Court of Appeals for the Ninth Circuit and disposition of the petition for a writ of certiorari, if any.",
    "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/20a151_4g15.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r27_o759.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "PER CURIAM. The application for injunctive relief presented to JUSTICE KAGAN and by her referred to the Court is granted pending disposition of the appeal in the United States Court of Appeals for the Ninth Circuit and disposition of the petition for a writ of certiorari, if such writ is timely sought. Should the petition for a writ of certiorari be denied, this order shall terminate automatically. In the event the petition for a writ of certiorari is granted, the order shall terminate upon the sending down of the judgment of this Court. * * * The Ninth Circuit’s failure to grant an injunction pending appeal was erroneous. This Court’s decisions have made the following points clear. First, government regulations are not neutral and generally applicable, and therefore trigger strict scrutiny under the Free Exercise Clause, whenever they treat any comparable secular activity more favorably than religious exercise. Roman Catholic Diocese of Brooklyn v. Cuomo, 592 U. S. ___, ___–___ (2020) (per curiam) (slip op., at 3–4). It is no answer that a State treats some comparable secular businesses or other activities as poorly as or even less favorably than the religious exercise at issue. Id., at ___–___ (KAVANAUGH, J., concurring) (slip op., at 2–3). Per Curiam Second, whether two activities are comparable for purposes of the Free Exercise Clause must be judged against the asserted government interest that justifies the regulation at issue. Id., at ___ (per curiam) (slip op., at 3) (describing secular activities treated more favorably than religious worship that either “have contributed to the spread of COVID–19” or “could” have presented similar risks). Comparability is concerned with the risks various activities pose, not the reasons why people gather. Id., at ___ (GORSUCH, J., concurring) (slip op., at 2). Third, the government has the burden to establish that the challenged law satisfies strict scrutiny. To do so in this context, it must do more than assert that certain risk factors “are always present in worship, or always absent from the other secular activities” the government may allow. South Bay United Pentecostal Church v. Newsom, 592 U. S. ___, ___ (2021) (statement of GORSUCH, J.) (slip op., at 2); id., at ___ (BARRETT, J., concurring) (slip op., at 1). Instead, narrow tailoring requires the government to show that measures less restrictive of the First Amendment activity could not address its interest in reducing the spread of COVID. Where the government permits other activities to proceed with precautions, it must show that the religious exercise at issue is more dangerous than those activities even when the same precautions are applied. Otherwise, precautions that suffice for other activities suffice for religious exercise too. Roman Catholic Diocese, 592 U. S., at ___–___ (slip op., at 4–5); South Bay, 592 U. S., at ___ (statement of GORSUCH, J.) (slip op., at 3). Fourth, even if the government withdraws or modifies a COVID restriction in the course of litigation, that does not necessarily moot the case. And so long as a case is not moot, litigants otherwise entitled to emergency injunctive relief remain entitled to such relief where the applicants “remain under a constant threat” that government officials will use their power to reinstate the challenged restrictions. Roman Per Curiam Catholic Diocese, 592 U. S., at ___ (slip op., at 6); see also High Plains Harvest Church v. Polis, 592 U. S. ___ (2020). These principles dictated the outcome in this case, as they did in Gateway City Church v. Newsom, 592 U. S. ___ (2021). First, California treats some comparable secular activities more favorably than at-home religious exercise, permitting hair salons, retail stores, personal care services, movie theaters, private suites at sporting events and concerts, and indoor restaurants to bring together more than three households at a time. App. to Emergency Application for Writ of Injunction 183–189. Second, the Ninth Circuit did not conclude that those activities pose a lesser risk of transmission than applicants’ proposed religious exercise at home. The Ninth Circuit erroneously rejected these comparators simply because this Court’s previous decisions involved public buildings as opposed to private buildings. Tandon v. Newsom, ___ F. 3d ___, ___, ___–___, 2021 WL 1185157, *3, *5–*6 (CA9 2021). Third, instead of requiring the State to explain why it could not safely permit at-home worshipers to gather in larger numbers while using precautions used in secular activities, the Ninth Circuit erroneously declared that such measures might not “translate readily” to the home. Id., at *8. The State cannot “assume the worst when people go to worship but assume the best when people go to work.” ROBERTS v. Neace, 958 F. 3d 409, 414 (CA6 2020) (per curiam). And fourth, although California officials changed the challenged policy shortly after this application was filed, the previous restrictions remain in place until April 15th, and officials with a track record of “moving the goalposts” retain authority to reinstate those heightened restrictions at any time. South Bay, 592 U. S., at ___ (statement of GORSUCH, J.) (slip op., at 6). Applicants are likely to succeed on the merits of their free exercise claim; they are irreparably harmed by the loss of free exercise rights “for even minimal periods of time”; and Per Curiam the State has not shown that “public health would be imperiled” by employing less restrictive measures. Roman Catholic Diocese, 592 U. S., at ___ (slip op., at 5). Accordingly, applicants are entitled to an injunction pending appeal. This is the fifth time the Court has summarily rejected the Ninth Circuit’s analysis of California’s COVID restrictions on religious exercise. See Harvest Rock Church v. Newsom, 592 U. S. ___ (2020); South Bay, 592 U. S. ___; Gish v. Newsom, 592 U. S. ___ (2021); Gateway City, 592 U. S. ___. It is unsurprising that such litigants are entitled to relief. California’s Blueprint System contains myriad exceptions and accommodations for comparable activities, thus requiring the application of strict scrutiny. And historically, strict scrutiny requires the State to further “interests of the highest order” by means “narrowly tailored in pursuit of those interests.” Church of Lukumi Babalu Aye, Inc. v. Hialeah, 508 U. S. 520, 546 (1993) (internal quotation marks omitted). That standard “is not watered down”; it “really means what it says.” Ibid. (quotation altered). THE CHIEF JUSTICE would deny the application.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": [],
    "provisions": [
     {
      "id": "amend-1",
-     "quote": "First, government regulations are not neutral and generally applicable, and therefore trigger strict scrutiny under the Free Exercise Clause, whenever they treat any comparable secular activity more favorably than religious exercise."
+     "quote": null
     }
    ]
   },
@@ -3192,10 +3204,10 @@
    "name": "Google LLC v. Oracle America, Inc.",
    "summary": "Google’s limited copying of the Java SE Application Programming Interface allowed programmers to put their accrued talents to work in a transformative program and constituted a fair use of that material under copyright law.",
    "author_code": "B",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/18-956_new_3fb4.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/593us1r26_f29g.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "BREYER, J., delivered the opinion of the Court, in which ROBERTS, C. J., and SOTOMAYOR, KAGAN, GORSUCH, and KAVANAUGH, JJ., joined. THOMAS, J., filed a dissenting opinion, in which ALITO, J., joined. BARRETT, J., took no part in the consideration or decision of the case.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -3271,7 +3283,7 @@
    "provisions": [
     {
      "id": "amend-7",
-     "quote": "Next, Google argues that the Federal Circuit’s approach violates the Seventh Amendment."
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/18-00956qp.pdf",
@@ -3293,10 +3305,10 @@
    "name": "Florida v. Georgia",
    "summary": "Florida fails to establish that Georgia’s overconsumption of interstate waters was either a substantial factor contributing to, or the sole cause of, Florida’s injuries.",
    "author_code": "AB",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/22o142_m648.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r25_086c.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "BARRETT, J., delivered the opinion for a unanimous Court.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -3320,10 +3332,10 @@
    "name": "FCC v. Prometheus Radio Project",
    "summary": "The Federal Communications Commission’s 2017 decision to repeal or modify three of its media ownership rules was not arbitrary or capricious for purposes of the Administrative Procedure Act.",
    "author_code": "BK",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-1231_i425.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r24_19m2.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "KAVANAUGH, J., delivered the opinion for a unanimous Court. THOMAS, J., filed a concurring opinion.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -3362,10 +3374,10 @@
    "name": "Facebook, Inc. v. Duguid",
    "summary": "To qualify as an “automatic telephone dialing system” under the Telephone Consumer Protection Act of 1991, a device must have the capacity either to store, or to produce, a telephone number using a random or sequential number generator.",
    "author_code": "SS",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-511_p86b.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r23_1bn2.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "SOTOMAYOR, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, BREYER, KAGAN, GORSUCH, KAVANAUGH, and BARRETT, JJ., joined. ALITO, J., filed an opinion concurring in the judgment.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -3453,10 +3465,10 @@
    "name": "Mays v. Hines",
    "summary": "The Sixth Circuit erred in revisiting on federal habeas review the decision of a Tennessee court supported by ample evidence that did not exceed the possibility of fairminded disagreement.",
    "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/20-507_h315.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r22_jgkn.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "PER CURIAM. A Tennessee jury found Anthony Hines guilty of murdering Katherine Jenkins at a motel. Witnesses saw Hines fleeing in the victim’s car and wearing a bloody shirt, and his family members heard him admit to stabbing someone at the motel. But almost 35 years later, the Sixth Circuit held that Hines was entitled to a new trial and sentence because his attorney should have tried harder to blame another man. In reaching its conclusion, the Sixth Circuit disregarded the overwhelming evidence of guilt that supported the contrary conclusion of a Tennessee court. This approach plainly violated Congress’ prohibition on disturbing state-court judgments on federal habeas review absent an error that lies “ ‘beyond any possibility for fairminded disagreement.’ ” Shinn v. Kayer, 592 U. S. ___, ___ (2020) (per curiam) (slip op., at 1); 28 U. S. C. §2254(d). We now reverse. I On March 1, 1985, Hines boarded a bus traveling from Raleigh, North Carolina, to Bowling Green, Kentucky. His girlfriend and her mother had given him the bus ticket and $20. Hines also carried with him a hunting knife concealed beneath his shirt. When the mother asked about the knife, Hines explained: “ ‘I never go",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": [],
    "provisions": [],
    "qp_url": null,
@@ -3470,10 +3482,10 @@
    "name": "Ford Motor Co. v. Montana Eighth Judicial Dist.",
    "summary": "The connection between plaintiffs’ product-liability claims arising from car accidents occurring in each plaintiff’s State of residence and Ford’s activities in those States is sufficient to support specific jurisdiction in the respective State courts even though the automobiles involved in the accidents were manufactured and sold elsewhere.",
    "author_code": "EK",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-368_febh.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r21_p86a.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "KAGAN, J., delivered the opinion of the Court, in which ROBERTS, C. J., and BREYER, SOTOMAYOR, and KAVANAUGH, JJ., joined. ALITO, J., filed an opinion concurring in the judgment. GORSUCH, J., filed an opinion concurring in the judgment, in which THOMAS, J., joined. BARRETT, J., took no part in the consideration or decision of the cases.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -3551,7 +3563,15 @@
    "provisions": [
     {
      "id": "amend-14",
-     "quote": "II A The Fourteenth Amendment’s Due Process Clause limits a state court’s power to exercise jurisdiction over a defendant."
+     "quote": null
+    },
+    {
+     "id": "art-1-sec-8-cl-3",
+     "quote": null
+    },
+    {
+     "id": "art-4-sec-1",
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/19-00368qp.pdf",
@@ -3569,10 +3589,10 @@
    "name": "Torres v. Madrid",
    "summary": "Application of physical force to the body of a person with intent to restrain is a seizure even if the person does not submit and is not subdued.",
    "author_code": "R",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-292_21p3.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r20_o759.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "ROBERTS, C. J., delivered the opinion of the Court, in which BREYER, SOTOMAYOR, KAGAN, and KAVANAUGH, JJ., joined. GORSUCH, J., filed a dissenting opinion, in which THOMAS and ALITO, JJ., joined. BARRETT, J., took no part in the consideration or decision of the case.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -3647,12 +3667,16 @@
    },
    "provisions": [
     {
+     "id": "amend-2",
+     "quote": null
+    },
+    {
      "id": "amend-4",
-     "quote": "The Fourth Amendment prohibits unreasonable “seizures” to safeguard “[t]he right of the people to be secure in their persons.” Under our cases, an officer seizes a person when he uses force to apprehend her."
+     "quote": null
     },
     {
      "id": "amend-14",
-     "quote": "Courts continued to hold that an arrest required only the application of force— not control or custody—through the framing of the Fourteenth Amendment, which incorporated the protections of the Fourth Amendment against the States."
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/19-00292qp.pdf",
@@ -3672,10 +3696,10 @@
    "name": "Uzuegbunam v. Preczewski",
    "summary": "A request for nominal damages satisfies the redressability element necessary for Article III standing where a plaintiff’s claim is based on a completed violation of a legal right.",
    "author_code": "T",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-968_8nj9.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r19_8mjp.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "THOMAS, J., delivered the opinion of the Court, in which BREYER, ALITO, SOTOMAYOR, KAGAN, GORSUCH, KAVANAUGH, and BARRETT, JJ., joined. KAVANAUGH, J., filed a concurring opinion. ROBERTS, C. J., filed a dissenting opinion.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -3754,11 +3778,11 @@
    "provisions": [
     {
      "id": "amend-1",
-     "quote": "Both students sued a number of college officials in charge of enforcing the college’s speech policies, arguing that those policies violated the First Amendment."
+     "quote": null
     },
     {
      "id": "art-3",
-     "quote": "II To satisfy the “ ‘irreducible constitutional minimum’ ” of Article III standing, a plaintiff must not only establish (1) an injury in fact (2) that is fairly traceable to the challenged conduct, but he must also seek (3) a remedy that is likely to redress that injury."
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/19-00968qp.pdf",
@@ -3777,10 +3801,10 @@
    "name": "United States Fish and Wildlife Serv. v. Sierra Club, Inc.",
    "summary": "The deliberative process privilege protects from disclosure under FOIA in-house draft biological opinions that are both predecisional and deliberative, even if the drafts reflect the agencies’ last views about a proposal.",
    "author_code": "AB",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-547_new_3e04.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r18_7l48.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "BARRETT, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, KAGAN, GORSUCH, and KAVANAUGH, JJ., joined. BREYER, J., filed a dissenting opinion, in which SOTOMAYOR, J., joined.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -3867,10 +3891,10 @@
    "name": "Pereida v. Wilkinson",
    "summary": "A nonpermanent resident seeking to cancel a lawful removal order fails to carry his burden of showing that he has not been convicted of a disqualifying offense when the statutory conviction on his record is ambiguous regarding whether a disqualifying offense formed the basis of his conviction.",
    "author_code": "NG",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-438_j4el.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r17_l537.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "GORSUCH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, and KAVANAUGH, JJ., joined. BREYER, J., filed a dissenting opinion, in which SOTOMAYOR and KAGAN, JJ., joined. BARRETT, J., took no part in the consideration or decision of the case.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": false,
     "justices": [
@@ -3946,7 +3970,7 @@
    "provisions": [
     {
      "id": "amend-6",
-     "quote": "And we have remarked that “the fact of a prior conviction” supplies an unusual and “arguable” exception to the Sixth Amendment rule in criminal cases that “any fact that increases the penalty for a crime” must be proved to a jury rather than a judge."
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/19-00438qp.pdf",
@@ -3967,10 +3991,10 @@
    "name": "Brownback v. King",
    "summary": "The District Court’s order dismissing King’s Federal Tort Claims Act claims was a judgment on the merits that can trigger the Act’s judgment bar to block his Bivens claims.  See 28 U. S. C. §2676; Bivens v. Six Unknown Fed. Narcotics Agents, 403 U. S. 388.",
    "author_code": "T",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-546_7mip.pdf",
+   "pdf": "https://www.supremecourt.gov/opinions/20pdf/592us2r16_1971.pdf",
    "parser": 4,
-   "exact_text": true,
-   "lineup_text": "THOMAS, J., delivered the opinion for a unanimous Court. SOTOMAYOR, J., filed a concurring opinion.",
+   "exact_text": false,
+   "lineup_text": null,
    "lineup": {
     "unanimous": true,
     "justices": [
@@ -3997,7 +4021,7 @@
    "provisions": [
     {
      "id": "amend-4",
-     "quote": "388 (1971), alleging four violations of his Fourth Amendment rights."
+     "quote": null
     }
    ],
    "qp_url": "https://www.supremecourt.gov/qp/19-00546qp.pdf",
@@ -4006,910 +4030,7 @@
     "The question presented is whether a final judgment in favor of the United States in an action brought under Section 1346(b)(1), on the ground that a private person would not be liable to the claimant under state tort law for the injuries alleged, bars a claim under Bivens v. Six Unknown Named Agents of Federal Bureau of Narcotics, 403 U.S. 388 (1971), that is brought by the same claimant, based on the same injuries, and against the same governmental employees whose acts gave rise to the claimant's FTCA claim."
    ],
    "qp_checked": true
-  },
-  {
-   "r": "15",
-   "date": "2021-02-03",
-   "docket": "18-1447",
-   "name": "Republic of Hungary v. Simon",
-   "summary": "Judgment vacated and case remanded to the District of Columbia Circuit for further proceedings consistent with Federal Republic of Germany v. Philipp, 592 U. S. ___ (2021).",
-   "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/18-1447_igkn.pdf",
-   "parser": 4,
-   "exact_text": true,
-   "lineup_text": "PER CURIAM. The judgment of the United States Court of Appeals for the D. C. Circuit is vacated, and the case is remanded for further proceedings consistent with the decision in Federal Republic of Germany v. Philipp, ante, p. ___. It is so ordered.",
-   "lineup": [],
-   "provisions": [],
-   "qp_url": "https://www.supremecourt.gov/qp/18-01447qp.pdf",
-   "question_presented": [
-    "1. May the district court abstain from exercising jurisdiction under the Foreign Sovereign Immunities Act for reasons of international comity, where former Hungarian nationals have sued the nation of Hungary to recover the value of property lost in Hungary during World War II, and where the plaintiffs made no attempt to exhaust local Hungarian remedies?",
-    "2. In a forum non conveniens analysis, (a) is the district court required to defer to plaintiffs' choice of a U.S. forum where the case's sole connection to the United States is that some named plaintiffs (representing a putative worldwide class) became naturalized citizens after the time relevant to the complaint; and (b) is the district court permitted to defer to a foreign sovereign defendant's comity interest in hosting claims in its own courts, where plaintiffs allege the sovereign defendant harmed its own nationals on its own soil and plaintiffs have not exhausted local remedies?"
-   ],
-   "qp_checked": true
-  },
-  {
-   "r": "14",
-   "date": "2021-02-03",
-   "docket": "19-199",
-   "name": "Salinas v. Railroad Retirement Bd.",
-   "summary": "The U. S. Railroad Retirement Board’s denial of a request to reopen a prior benefits determination under the Railroad Retirement Act of 1974 and the Railroad Unemployment Insurance Act is subject to judicial review.",
-   "author_code": "SS",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-199_o7jq.pdf",
-   "parser": 4,
-   "exact_text": true,
-   "lineup_text": "SOTOMAYOR, J., delivered the opinion of the Court, in which ROBERTS, C. J., BREYER, KAGAN, and KAVANAUGH, JJ., joined. THOMAS, J., filed a dissenting opinion, in which ALITO, GORSUCH, and BARRETT, JJ., joined.",
-   "lineup": {
-    "unanimous": false,
-    "justices": [
-     {
-      "justice": "Sotomayor",
-      "roles": [
-       "majority"
-      ],
-      "wrote": [
-       "majority"
-      ]
-     },
-     {
-      "justice": "Roberts",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Breyer",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Kagan",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Kavanaugh",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Thomas",
-      "roles": [
-       "dissent"
-      ],
-      "wrote": [
-       "dissent"
-      ]
-     },
-     {
-      "justice": "Alito",
-      "roles": [
-       "dissent"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Gorsuch",
-      "roles": [
-       "dissent"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Barrett",
-      "roles": [
-       "dissent"
-      ],
-      "wrote": []
-     }
-    ]
-   },
-   "provisions": [],
-   "qp_url": "https://www.supremecourt.gov/qp/19-00199qp.pdf",
-   "question_presented": [
-    "Whether, under section 5(f) of the Railroad Unemployment Insurance Act, 45 U.S.C. § 355(f), and section 8 of the Railroad Retirement Act, 45 U.S.C. § 231g, the Railroad Retirement Board's denial of a request to reopen a prior benefits determination is a \"final decision\" subject to judicial review."
-   ],
-   "qp_checked": true
-  },
-  {
-   "r": "13",
-   "date": "2021-02-03",
-   "docket": "19-351",
-   "name": "Federal Republic of Germany v. Philipp",
-   "summary": "The Foreign Sovereign Immunities Act’s expropriation exception, 28 U. S. C. §1605(a)(3), incorporates the domestic takings rule, which recognizes that a foreign sovereign’s taking of its own nationals’ property is not a violation of international law.",
-   "author_code": "R",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-351_o7jp.pdf",
-   "parser": 4,
-   "exact_text": true,
-   "lineup_text": "ROBERTS, C. J., delivered the opinion for a unanimous Court.",
-   "lineup": {
-    "unanimous": true,
-    "justices": [
-     {
-      "justice": "Roberts",
-      "roles": [
-       "majority"
-      ],
-      "wrote": [
-       "majority"
-      ]
-     }
-    ]
-   },
-   "provisions": [],
-   "qp_url": "https://www.supremecourt.gov/qp/19-00351qp.pdf",
-   "question_presented": [
-    "1. Whether the \"expropriation exception\" of the Foreign Sovereign Immunities Act, 28 U.S.C. § 1605(a)(3), which abrogates foreign sovereign immunity when \"rights in property taken in violation of international law are in issue,\" provides jurisdiction over claims that a foreign sovereign has violated international human-rights law when taking property from its own national within its own borders, even though such claims do not implicate the established international law governing states' responsibility for takings of property.",
-    "2. Whether the doctrine of international comity is unavailable in cases against foreign sovereigns, even in cases of considerable historical and political significance to the foreign sovereign, and even where the foreign nation has a domestic framework for addressing the claims."
-   ],
-   "qp_checked": true
-  },
-  {
-   "r": "12",
-   "date": "2021-01-25",
-   "docket": "19-963",
-   "name": "Henry Schein, Inc. v. Archer & White Sales, Inc.",
-   "summary": "Certiorari dismissed as improvidently granted.",
-   "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-963_2c8f.pdf",
-   "parser": 4,
-   "exact_text": true,
-   "lineup_text": "PER CURIAM. The writ of certiorari is dismissed as improvidently granted. It is so ordered.",
-   "lineup": [],
-   "provisions": [],
-   "qp_url": "https://www.supremecourt.gov/qp/19-00963qp.pdf",
-   "question_presented": [
-    "Whether a provision in an arbitration agreement that exempts certain claims from arbitration negates an otherwise clear and unmistakable delegation of questions of arbitrability to an arbitrator.",
-    "DISMISSED AS IMPROVIDENTLY GRANTED."
-   ],
-   "qp_checked": true
-  },
-  {
-   "r": "11",
-   "date": "2021-01-14",
-   "docket": "19-357",
-   "name": "Chicago v. Fulton",
-   "summary": "The mere retention of estate property after the filing of a bankruptcy petition does not violate 11 U. S. C. §362(a)(3), which operates as a “stay” of “any act” to “exercise control” over the property of the estate.",
-   "author_code": "A",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-357_6k47.pdf",
-   "parser": 4,
-   "exact_text": true,
-   "lineup_text": "ALITO, J., delivered the opinion of the Court, in which all other Members joined, except BARRETT, J., who took no part in the consideration or decision of the case. SOTOMAYOR, J., filed a concurring opinion.",
-   "lineup": {
-    "unanimous": false,
-    "justices": [
-     {
-      "justice": "Alito",
-      "roles": [
-       "majority"
-      ],
-      "wrote": [
-       "majority"
-      ]
-     },
-     {
-      "justice": "Barrett",
-      "roles": [
-       "took no part"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Sotomayor",
-      "roles": [
-       "concurrence"
-      ],
-      "wrote": [
-       "concurrence"
-      ]
-     },
-     {
-      "justice": "Breyer",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Gorsuch",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Kagan",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Kavanaugh",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Roberts",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Thomas",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     }
-    ],
-    "all_others": {
-     "author": "Alito",
-     "partial": false,
-     "except": [
-      "Barrett"
-     ]
-    }
-   },
-   "provisions": [],
-   "qp_url": "https://www.supremecourt.gov/qp/19-00357qp.pdf",
-   "question_presented": [
-    "Whether an entity that is passively retaining possession of property in which a bankruptcy estate has an interest has an affirmative obligation under the Bankruptcy Code's automatic stay, 11 U.S.C § 362, to return that property to the debtor or trustee immediately upon the filing of the bankruptcy petition.",
-    "PRESS RELEASE OF APRIL 3, 2020 IN KEEPING WITH PUBLIC HEALTH GUIDANCE IN RESPONSE TO COVID-19, THE COURT WILL POSTPONE THE ORAL ARGUMENTS CURRENTLY SCHEDULED FOR THE APRIL SESSION.",
-    "4/13/2020: ARGUMENT TO BE RESCHEDULED FOR THE OCTOBER TERM 2020"
-   ],
-   "qp_checked": true
-  },
-  {
-   "r": "10",
-   "date": "2020-12-18",
-   "docket": "20-366",
-   "name": "Trump v. New York",
-   "summary": "Because plaintiffs have not shown standing and because the claims presented are not ripe for adjudication, the District Court’s judgment is vacated, and the case is remanded with instructions to dismiss for lack of jurisdiction.",
-   "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/20-366_2d93.pdf",
-   "parser": 4,
-   "exact_text": true,
-   "lineup_text": "PER CURIAM. Every ten years, the Nation undertakes an “Enumeration” of its population “in such Manner” as Congress “shall by Law direct.” U. S. Const., Art. I, §2, cl. 3. This census plays a critical role in apportioning Members of the House of Representatives among the States, allocating federal funds to the States, providing information for intrastate redistricting, and supplying data for numerous initiatives conducted by governmental entities, businesses, and academic researchers. Department of Commerce v. New York, 588 U. S. ___, ___ (2019) (slip op., at 2). Congress has given both the Secretary of Commerce and the President functions to perform in the enumeration and apportionment process. The Secretary must “take a decennial census of population . . . in such form and content as he may determine,” 13 U. S. C. §141(a), and then must report to the President “[t]he tabulation of total population by States” under the census “as required for the apportionment,” §141(b). The President in turn must transmit to Per Curiam Congress a “statement showing the whole number of persons in each State, excluding Indians not taxed, as ascertained” under the census. 46 Stat. 26, 2 U. S. C. §2a(a). In that statement, the President must apply a mathematical formula called the “method of equal proportions” to the population counts in order to calculate the number of House seats for each State. Ibid.; see Department of Commerce v. Montana, 503 U. S. 442, 451–452 (1992). This past July, the President issued a memorandum to the Secretary respecting the apportionment following the 2020 census. The memorandum announced a policy of excluding “from the apportionment base aliens who are not in a lawful immigration status.” 85 Fed. Reg. 44680 (2020). To facilitate implementation “to the maximum extent feasible and consistent with the discretion delegated to the executive branch,” the President ordered the Secretary, in preparing his §141(b) report, “to provide information permitting the President, to the extent practicable, to exercise the President’s discretion to carry out the policy.” Ibid. The President directed the Secretary to include such information in addition to a tabulation of population according to the criteria promulgated by the Census Bureau for counting each State’s residents. Ibid.; see 83 Fed. Reg. 5525 (2018). This case arises from one of several challenges to the memorandum brought by various States, local governments, organizations, and individuals. A three-judge District Court held that the plaintiffs, appellees here, had standing to proceed in federal court because the memorandum was chilling aliens and their families from responding to the census, thereby degrading the quality of census data used to allocate federal funds and forcing some plaintiffs to divert resources to combat the chilling effect. ___ F. Supp. 3d ___, ___–___, 2020 WL 5422959, *13–*15 (SDNY, Sept. 10, 2020) (per curiam). According to the District Court, the memorandum violates §141(b) by ordering Per Curiam the Secretary to produce two sets of numbers—a valid tabulation derived from the census, and an invalid tabulation excluding aliens based on administrative records outside the census. Id., at ___, 2020 WL 5422959, *27. The District Court also ruled that the exclusion of aliens on the basis of legal status would contravene the requirement in §2a(a) that the President state the “whole number of persons in each State” for purposes of apportionment. Id., at ___, 2020 WL 5422959, *32. The District Court declared the memorandum unlawful and enjoined the Secretary from including the information needed to implement the memorandum in his §141(b) report to the President. Id., at ___, 2020 WL 5422959, *35. The Government appealed, and we postponed consideration of our jurisdiction. 592 U. S. ___ (2020). A foundational principle of Article III is that “an actual controversy must exist not only at the time the complaint is filed, but through all stages of the litigation.” Already, LLC v. Nike, Inc., 568 U. S. 85, 90–91 (2013) (internal quotation marks omitted). As the plaintiffs concede, any chilling effect from the memorandum dissipated upon the conclusion of the census response period. The plaintiffs now seek to substitute an alternative theory of a “legally cognizable injury” premised on the threatened impact of an unlawful apportionment on congressional representation and federal funding. Id., at 100. As the case comes to us, however, we conclude that it does not—at this time—present a dispute “appropriately resolved through the judicial process.” Susan B. Anthony List v. Driehaus, 573 U. S. 149, 157 (2014) (internal quotation marks omitted). Two related doctrines of justiciability—each originating in the case-or-controversy requirement of Article III— underlie this determination. See DaimlerChrysler Corp. v. Cuno, 547 U. S. 332, 352 (2006). First, a plaintiff must demonstrate standing, including “an injury that is concrete, Per Curiam particularized, and imminent rather than conjectural or hypothetical.” Carney v. Adams, ante, at 6 (internal quotation marks omitted). Second, the case must be “ripe”—not dependent on “contingent future events that may not occur as anticipated, or indeed may not occur at all.” Texas v. United States, 523 U. S. 296, 300 (1998) (internal quotation marks omitted). At present, this case is riddled with contingencies and speculation that impede judicial review. The President, to be sure, has made clear his desire to exclude aliens without lawful status from the apportionment base. But the President qualified his directive by providing that the Secretary should gather information “to the extent practicable” and that aliens should be excluded “to the extent feasible.” 85 Fed. Reg. 44680. Any prediction how the Executive Branch might eventually implement this general statement of policy is “no more than conjecture” at this time. Los Angeles v. Lyons, 461 U. S. 95, 108 (1983). To begin with, the policy may not prove feasible to implement in any manner whatsoever, let alone in a manner substantially likely to harm any of the plaintiffs here. Pre-apportionment litigation always “presents a moving target” because the Secretary may make (and the President may direct) changes to the census up until the President transmits his statement to the House. Franklin v. Massachusetts, 505 U. S. 788, 797–798 (1992). And as the Government recognizes, Tr. of Oral Arg. 39, any such changes must comply with the constitutional requirement of an “actual Enumeration” of the persons in each State, as opposed to a conjectural estimate. See Utah v. Evans, 536 U. S. 452, 475–476 (2002); see also 13 U. S. C. §195. Here the record is silent on which (and how many) aliens have administrative records that would allow the Secretary to avoid impermissible estimation, and whether the Census Bureau can even match the records in its possession to census data in a timely manner. See Reply Brief 4–5. Uncertainty likewise Per Curiam pervades which (and how many) aliens the President will exclude from the census if the Secretary manages to gather and match suitable administrative records. We simply do not know whether and to what extent the President might direct the Secretary to “reform the census” to implement his general policy with respect to apportionment. Franklin, 505 U. S., at 798. While the plaintiffs agree that the dispute will take a more concrete shape once the Secretary delivers his report under §141(b), Tr. of Oral Arg. 64, 75, they insist that the record already establishes a “substantial risk” of reduced representation and federal resources, Clapper v. Amnesty Int’l USA, 568 U. S. 398, 414, n. 5 (2013). That conclusion, however, involves a significant degree of guesswork. Unlike other pre-apportionment challenges, the Secretary has not altered census operations in a concrete manner that will predictably change the count. See, e.g., Department of Commerce v. New York, 588 U. S., at ___ (slip op., at 10); Department of Commerce v. United States House of Representatives, 525 U. S. 316, 331–332 (1999). The count here is complete; the present dispute involves the apportionment process, which remains at a preliminary stage. The Government’s eventual action will reflect both legal and practical constraints, making any prediction about future injury just that—a prediction. Everyone agrees by now that the Government cannot feasibly implement the memorandum by excluding the estimated 10.5 million aliens without lawful status. Tr. of Oral Arg. 20, 63–64. Yet the only evidence speaking to the predicted change in apportionment unrealistically assumes that the President will exclude the entire undocumented population. App. 344, Decl. of Christopher Warshaw ¶11. Nothing in the record addresses the consequences of a partial implementation of the memorandum, much less supports the dissent’s speculation that excluding aliens in ICE detention will impact interstate apportionment. Post, at 5– Per Curiam 6, 9 (opinion of BREYER, J.); see Reply Brief 6. The impact on funding is no more certain. According to the Government, federal funds are tied to data derived from the census, but not necessarily to the apportionment counts addressed by the memorandum. Brief for Appellants 19– 20. Under that view, changes to the Secretary’s §141(b) report or to the President’s §2a(a) statement will not inexorably have the direct effect on downstream access to funds or other resources predicted by the dissent. Post, at 6–7. How that question will be addressed by the Secretary and the President is yet another fundamental uncertainty impeding proper judicial consideration at this time. The remedy crafted by the District Court underscores the contingent nature of the plaintiffs’ injuries. Its injunction prohibits the Secretary from informing the President in his §141(b) report of the number of aliens without lawful status. In addition to implicating the President’s authority under the Opinions Clause, U. S. Const., Art. II, §2, cl. 1, the injunction reveals that the source of any injury to the plaintiffs is the action that the Secretary or President might take in the future to exclude unspecified individuals from the apportionment base—not the policy itself “in the abstract,” Summers v. Earth Island Institute, 555 U. S. 488, 494 (2009). Letting the Executive Branch’s decisionmaking process run its course not only brings “more manageable proportions” to the scope of the parties’ dispute, Lujan v. National Wildlife Federation, 497 U. S. 871, 891 (1990), but also “ensures that we act as judges, and do not engage in policymaking properly left to elected representatives,” Hollingsworth v. Perry, 570 U. S. 693, 700 (2013). And in the meantime the plaintiffs suffer no concrete harm from the challenged policy itself, which does not require them “to do anything or to refrain from doing anything.” Ohio Forestry Assn., Inc. v. Sierra Club, 523 U. S. 726, 733 (1998). At the end of the day, the standing and ripeness inquiries both lead to the conclusion that judicial resolution of this Per Curiam dispute is premature. Consistent with our determination that standing has not been shown and that the case is not ripe, we express no view on the merits of the constitutional and related statutory claims presented. We hold only that they are not suitable for adjudication at this time. The judgment of the District Court is vacated, and the case is remanded with instructions to dismiss for lack of jurisdiction. It is so ordered.",
-   "lineup": [],
-   "provisions": [
-    {
-     "id": "art-3",
-     "quote": "A foundational principle of Article III is that “an actual controversy must exist not only at the time the complaint is filed, but through all stages of the litigation.” Already, LLC v."
-    }
-   ],
-   "qp_url": "https://www.supremecourt.gov/qp/20-00366qp.pdf",
-   "question_presented": [
-    "Congress has provided that, for purposes of apportioning seats in the House of Representatives, the President shall prepare “a statement showing the whole number of persons in each State * * * as ascertained under the * * * decennial census of the population.” 2 U.S.C. 2a(a). It has further provided that the Secretary of Commerce shall take the decennial census “in such form and content as he may determine,” 13 U.S.C. 141(a), and shall tabulate the results in a report to the President, 13 U.S.C. 141(b). The President has issued a Memorandum instructing the Secretary to include within that report information enabling the President to implement a policy decision to exclude illegal aliens from the base population number for apportionment “to the maximum extent feasible and consistent with the discretion delegated to the executive branch.” 85 Fed. Reg. 44,679, 44,680 (July 23, 2020). At the behest of plaintiffs urging that the exclusion of illegal aliens would unconstitutionally alter the apportionment and chill some persons from participating in the census, a three-judge district court declared the Memorandum unlawful and enjoined the Secretary from including the information in his report. The questions presented are: 1. Whether the relief entered satisfies the requirements of Article III of the Constitution. 2. Whether the Memorandum is a permissible exercise of the President’s discretion under the provisions of law governing congressional apportionment. FURTHER CONSIDERATION OF THE QUESTION OF JURISDICTION IS POSTPONED TO THE HEARING OF THE CASE ON THE MERITS. THE CASE IS SET FOR ARGUMENT ON MONDAY, NOVEMBER 30, 2020. EXPEDITED BRIEFING.",
-    "JURISDICTION POSTPONED 10/16/2020"
-   ],
-   "qp_checked": true
-  },
-  {
-   "r": "9",
-   "date": "2020-12-14",
-   "docket": "19-1302",
-   "name": "Shinn v. Kayer",
-   "summary": "Under the deferential standard of the Antiterrorism and Effective Death Penalty Act of 1996, the Ninth Circuit exceeded its authority in rejecting the state court’s determination that Kayer failed to show prejudice in his ineffective-assistance-of-counsel claim.",
-   "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-1302_new_j4ek.pdf",
-   "parser": 4,
-   "exact_text": true,
-   "lineup_text": "PER CURIAM. The Antiterrorism and Effective Death Penalty Act of 1996 (AEDPA) restricts the power of federal courts to grant writs of habeas corpus based on claims that were “adjudicated on the merits” by a state court. 28 U. S. C. §2254(d). When a state court has applied clearly established federal law to reasonably determined facts in the process of adjudicating a claim on the merits, a federal habeas court may not disturb the state court’s decision unless its error lies “beyond any possibility for fairminded disagreement.” Harrington v. Richter, 562 U. S. 86, 103 (2011). In this case, the Court of Appeals erred in ordering issuance of a writ of habeas corpus despite ample room for reasonable disagreement about the prisoner’s ineffective-assistance-of-counsel claim. In so doing, the Court of Appeals clearly violated this Court’s AEDPA jurisprudence. We therefore grant the petition for certiorari and vacate the judgment below. I A Respondent George Kayer murdered Delbert Haas in 1994. Haas, Kayer, and Lisa Kester were on a trip to gamble in Laughlin, Nevada. While there, Kayer borrowed money from Haas and lost it gambling. Kayer then devised a plan to rob Haas, but Kester question",
-   "lineup": [],
-   "provisions": [
-    {
-     "id": "amend-6",
-     "quote": "II A Kayer asserts that his death sentence was imposed in violation of his Sixth Amendment right to effective assistance of counsel."
-    }
-   ],
-   "qp_url": null,
-   "question_presented": [],
-   "qp_checked": true
-  },
-  {
-   "r": "8",
-   "date": "2020-12-14",
-   "docket": "65, Orig.",
-   "name": "Texas v. New Mexico",
-   "summary": "Texas’s motion to review the Pecos River Master’s determination—that New Mexico was entitled to a delivery credit for evaporated water stored at Texas’s request under the Pecos River Compact—is denied.",
-   "author_code": "BK",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/22o65_dc8e.pdf",
-   "parser": 4,
-   "exact_text": true,
-   "lineup_text": "KAVANAUGH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, BREYER, SOTOMAYOR, KAGAN, and GORSUCH, JJ., joined. ALITO, J., filed an opinion concurring in the judgment in part and dissenting in part. BARRETT, J., took no part in the consideration or decision of the case.",
-   "lineup": {
-    "unanimous": false,
-    "justices": [
-     {
-      "justice": "Kavanaugh",
-      "roles": [
-       "majority"
-      ],
-      "wrote": [
-       "majority"
-      ]
-     },
-     {
-      "justice": "Roberts",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Thomas",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Breyer",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Sotomayor",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Kagan",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Gorsuch",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Alito",
-      "roles": [
-       "concurrence in the judgment"
-      ],
-      "wrote": [
-       "concurrence in the judgment"
-      ]
-     },
-     {
-      "justice": "Barrett",
-      "roles": [
-       "took no part"
-      ],
-      "wrote": []
-     }
-    ]
-   },
-   "provisions": [
-    {
-     "id": "art-3",
-     "quote": "Rather, Article III(a) of the Compact provides that “New Mexico shall not deplete by man’s activities the flow of the Pecos River at the New Mexico-Texas state line below an amount which will give to Texas a quantity of water equivalent to that available to Texas under the 1947 condition.” Id., at 161."
-    }
-   ]
-  },
-  {
-   "r": "7",
-   "date": "2020-12-10",
-   "docket": "18-540",
-   "name": "Rutledge v. Pharmaceutical Care Management Assn.",
-   "summary": "Arkansas’ Act 900—which effectively requires pharmacy benefit managers to reimburse Arkansas pharmacies for the cost of drugs covered by prescription-drug plans at a price equal to or higher than the pharmacy’s wholesale cost—is not pre-empted by the Employee Retirement Income Security Act of 1974.",
-   "author_code": "SS",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/18-540_m64o.pdf",
-   "parser": 4,
-   "exact_text": true,
-   "lineup_text": "SOTOMAYOR, J., delivered the opinion of the Court, in which all other Members joined, except BARRETT, J., who took no part in the consideration or decision of the case. THOMAS, J., filed a concurring opinion.",
-   "lineup": {
-    "unanimous": false,
-    "justices": [
-     {
-      "justice": "Sotomayor",
-      "roles": [
-       "majority"
-      ],
-      "wrote": [
-       "majority"
-      ]
-     },
-     {
-      "justice": "Barrett",
-      "roles": [
-       "took no part"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Thomas",
-      "roles": [
-       "concurrence"
-      ],
-      "wrote": [
-       "concurrence"
-      ]
-     },
-     {
-      "justice": "Alito",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Breyer",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Gorsuch",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Kagan",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Kavanaugh",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Roberts",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     }
-    ],
-    "all_others": {
-     "author": "Sotomayor",
-     "partial": false,
-     "except": [
-      "Barrett"
-     ]
-    }
-   },
-   "provisions": [],
-   "qp_url": "https://www.supremecourt.gov/qp/18-00540qp.pdf",
-   "question_presented": [
-    "Thirty-six States have enacted legislation to curb abusive prescription drug reimbursement practices by claims-processing middlemen-known as pharmacy benefit managers (PBMs)-who make money on the spread between the rates at which they reimburse pharmacies and the drug prices they charge health plans. In response, Respondent Pharmaceutical Care Management Association (PCMA), a PBM trade association, has launched a barrage of litigation across the country arguing that state regulations of PBMs generally, and state drug-reimbursement regulations specifically, are categorically preempted by the Employee Retirement Income Security Act of 1974 (ERISA). Disregarding this Court's ERISA precedent (and contrary to the First Circuit's conclusion that PBM regulations are categorically not preempted by ERISA), the Eighth Circuit embraced that argument.",
-    "The question presented here is:",
-    "Whether the Eighth Circuit erred in holding that Arkansas's statute regulating PBMs' drug-reimbursement rates, which is similar to laws enacted by a substantial majority of States, is preempted by ERISA, in contravention of this Court's precedent that ERISA does not preempt rate regulation. PRESS RELEASE OF APRIL 3, 2020 IN KEEPING WITH PUBLIC HEALTH GUIDANCE IN RESPONSE TO COVID-19, THE COURT WILL POSTPONE THE ORAL ARGUMENTS CURRENTLY SCHEDULED FOR THE APRIL SESSION.",
-    "4/13/2020: ARGUMENT TO BE RESCHEDULED FOR THE OCTOBER TERM 2020"
-   ],
-   "qp_checked": true
-  },
-  {
-   "r": "6",
-   "date": "2020-12-10",
-   "docket": "19-108",
-   "name": "United States v. Briggs",
-   "summary": "Respondents’ prosecutions for military rape were timely commenced under the Uniform Code of Military Justice’s statute of limitations.",
-   "author_code": "A",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-108_8njq.pdf",
-   "parser": 4,
-   "exact_text": true,
-   "lineup_text": "ALITO, J., delivered the opinion of the Court, in which all other Members joined, except BARRETT, J., who took no part in the consideration or decision of the cases. GORSUCH, J., filed a concurring opinion.",
-   "lineup": {
-    "unanimous": false,
-    "justices": [
-     {
-      "justice": "Alito",
-      "roles": [
-       "majority"
-      ],
-      "wrote": [
-       "majority"
-      ]
-     },
-     {
-      "justice": "Barrett",
-      "roles": [
-       "took no part"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Gorsuch",
-      "roles": [
-       "concurrence"
-      ],
-      "wrote": [
-       "concurrence"
-      ]
-     },
-     {
-      "justice": "Breyer",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Kagan",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Kavanaugh",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Roberts",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Sotomayor",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Thomas",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     }
-    ],
-    "all_others": {
-     "author": "Alito",
-     "partial": false,
-     "except": [
-      "Barrett"
-     ]
-    }
-   },
-   "provisions": [
-    {
-     "id": "amend-8",
-     "quote": "584, 592 (1977), that the Eighth Amendment forbids a death sentence for the rape of an adult woman, respondents argue that they could not, in fact, have been sentenced to death, and therefore the statute of limitations for their crimes (committed in 1998, 2000, and 2005) was the 5-year statute that generally governed non-capital offenses."
-    }
-   ],
-   "qp_url": "https://www.supremecourt.gov/qp/19-00108qp.pdf",
-   "question_presented": [
-    "Whether the Court of Appeals for the Armed Forces erred in concluding-contrary to its own longstanding precedent-that the Uniform Code of Military Justice allows prosecution of a rape that occurred between 1986 and 2006 only if it was discovered and charged within five years."
-   ],
-   "qp_checked": true
-  },
-  {
-   "r": "5",
-   "date": "2020-12-10",
-   "docket": "19-309",
-   "name": "Carney v. Adams",
-   "summary": "Because plaintiff Adams has not shown that he was “able and ready” to apply for a judicial vacancy in the  imminent future, Gratz v. Bollinger, 539 U. S. 244, 262, he has failed to demonstrate Article III standing to challenge the Delaware Constitution’s political balance requirement for appointments to the State’s major courts.",
-   "author_code": "B",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-309_4f15.pdf",
-   "parser": 4,
-   "exact_text": true,
-   "lineup_text": "BREYER, J., delivered the opinion of the Court, in which all other Members joined, except BARRETT, J., who took no part in the consideration or decision of the case. SOTOMAYOR, J., filed a concurring opinion.",
-   "lineup": {
-    "unanimous": false,
-    "justices": [
-     {
-      "justice": "Breyer",
-      "roles": [
-       "majority"
-      ],
-      "wrote": [
-       "majority"
-      ]
-     },
-     {
-      "justice": "Barrett",
-      "roles": [
-       "took no part"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Sotomayor",
-      "roles": [
-       "concurrence"
-      ],
-      "wrote": [
-       "concurrence"
-      ]
-     },
-     {
-      "justice": "Alito",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Gorsuch",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Kagan",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Kavanaugh",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Roberts",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Thomas",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     }
-    ],
-    "all_others": {
-     "author": "Breyer",
-     "partial": false,
-     "except": [
-      "Barrett"
-     ]
-    }
-   },
-   "provisions": [
-    {
-     "id": "amend-1",
-     "quote": "Adams, then a newly registered political independent, claimed that both of Delaware’s political balance requirements violated his First Amendment right to freedom of association by making him ineligible to become a judge unless he rejoined a major political party."
-    },
-    {
-     "id": "art-3",
-     "quote": "We granted his petition but asked that the parties first address the question whether Adams has demonstrated Article III standing to bring this lawsuit."
-    }
-   ],
-   "qp_url": "https://www.supremecourt.gov/qp/19-00309qp.pdf",
-   "question_presented": [
-    "1. Does the First Amendment invalidate a longstanding state constitutional provision that limits judges affiliated with any one political party to no more than a \"bare majority\" on the State's three highest courts, with the other seats reserved for judges affiliated with the \"other major political party''? 2. Did the Third Circuit err in holding that a provision of the Delaware Constitution requiring that no more than a \"bare majority\" of three of the state courts may be made up of judges affiliated with any one political party is not severable from a provision that judges who are not members of the majority party on those courts must be members of the other \"major political party,\" when the former requirement existed for more than fifty years without the latter, and the former requirement, without the latter, continues to govern appointments to two other courts?",
-    "IN ADDITION TO THE QUESTIONS PRESENTED BY THE PETITION, THE PARTIES ARE DIRECTED TO BRIEF AND ARGUE THE FOLLOWING QUESTION: WHETHER RESPONDENT HAS DEMONSTRATED ARTICLE III STANDING.",
-    "PRESS RELEASE OF MARCH 16, 2020 IN KEEPING WITH PUBLIC HEALTH PRECAUTIONS RECOMMENDED IN RESPONSE TO COVID-19, THE SUPREME COURT IS POSTPONING THE ORAL ARGUMENTS CURRENTLY SCHEDULED FOR THE MARCH SESSION.",
-    "4/13/2020: ARGUMENT TO BE RESCHEDULED FOR THE OCTOBER TERM 2020"
-   ],
-   "qp_checked": true
-  },
-  {
-   "r": "4",
-   "date": "2020-12-10",
-   "docket": "19-71",
-   "name": "Tanzin v. Tanvir",
-   "summary": "The Religious Freedom Restoration Act of 1993’s express remedies provision, see 42 U. S. C. §2000bb–1(c), permits litigants, when appropriate, to obtain money damages against federal officials in their individual capacities.",
-   "author_code": "T",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-71_qol1.pdf",
-   "parser": 4,
-   "exact_text": true,
-   "lineup_text": "THOMAS, J., delivered the opinion of the Court, in which all other Members joined, except BARRETT, J., who took no part in the consideration or decision of the case.",
-   "lineup": {
-    "unanimous": false,
-    "justices": [
-     {
-      "justice": "Thomas",
-      "roles": [
-       "majority"
-      ],
-      "wrote": [
-       "majority"
-      ]
-     },
-     {
-      "justice": "Barrett",
-      "roles": [
-       "took no part"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Alito",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Breyer",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Gorsuch",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Kagan",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Kavanaugh",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Roberts",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     },
-     {
-      "justice": "Sotomayor",
-      "roles": [
-       "majority"
-      ],
-      "wrote": []
-     }
-    ],
-    "all_others": {
-     "author": "Thomas",
-     "partial": false,
-     "except": [
-      "Barrett"
-     ]
-    }
-   },
-   "provisions": [
-    {
-     "id": "amend-1",
-     "quote": "I A RFRA secures Congress’ view of the right to free exercise under the First Amendment, and it provides a remedy to redress violations of that right."
-    },
-    {
-     "id": "amend-4",
-     "quote": "___ (2018) (per curiam) (reversing grant of qualified immunity in a case seeking damages under §1983 based on alleged violations of free exercise rights and Fourth Amendment rights); Murphy v."
-    }
-   ],
-   "qp_url": "https://www.supremecourt.gov/qp/19-00071qp.pdf",
-   "question_presented": [
-    "Whether the Religious Freedom Restoration Act of 1993, 42 U.S.C. 2000bb et seq., permits suits seeking money damages against individual federal employees.",
-    "PRESS RELEASE OF MARCH 16, 2020 IN KEEPING WITH PUBLIC HEALTH PRECAUTIONS RECOMMENDED IN RESPONSE TO COVID-19, THE SUPREME COURT IS POSTPONING THE ORAL ARGUMENTS CURRENTLY SCHEDULED FOR THE MARCH SESSION.",
-    "4/13/2020: ARGUMENT TO BE RESCHEDULED FOR THE OCTOBER TERM 2020"
-   ],
-   "qp_checked": true
-  },
-  {
-   "r": "3",
-   "date": "2020-11-25",
-   "docket": "20A87",
-   "name": "Roman Catholic Diocese of Brooklyn v. Cuomo",
-   "summary": "Respondent is enjoined from enforcing Executive Order 202.68’s 10- and 25-person occupancy limits on Applicant pending disposition of the appeal in the United States Court of Appeals for the Second Circuit and disposition of the petition for a writ of certiorari, if such writ is timely sought.",
-   "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/20a87_08m1.pdf",
-   "parser": 4,
-   "exact_text": true,
-   "lineup_text": "PER CURIAM. The application for injunctive relief presented to JUSTICE BREYER and by him referred to the Court is granted. Respondent is enjoined from enforcing Executive Order 202.68’s 10- and 25-person occupancy limits on applicant pending disposition of the appeal in the United States Court of Appeals for the Second Circuit and disposition of the petition for a writ of certiorari, if such writ is timely sought. Should the petition for a writ of certiorari be denied, this order shall terminate automatically. In the event the petition for a writ of certiorari is granted, the order shall terminate upon the sending down of the judgment of this Court. ****** This emergency application and another, Agudath Israel of America, et al. v. Cuomo, No. 20A90, present the same issue, and this opinion addresses both cases. Both applications seek relief from an Executive Order issued by the Governor of New York that imposes very severe restrictions on attendance at religious services in areas classified as “red” or “orange” zones. In red zones, no more than 10 persons may attend each religious service, and in orange zones, attendance is capped at 25. The two applications, one filed by the Roman Catholic Diocese of Brooklyn and the other by Agudath Israel of America and affiliated Per Curiam entities, contend that these restrictions violate the Free Exercise Clause of the First Amendment, and they ask us to enjoin enforcement of the restrictions while they pursue appellate review. Citing a variety of remarks made by the Governor, Agudath Israel argues that the Governor specifically targeted the Orthodox Jewish community and gerrymandered the boundaries of red and orange zones to ensure that heavily Orthodox areas were included. Both the Diocese and Agudath Israel maintain that the regulations treat houses of worship much more harshly than comparable secular facilities. And they tell us without contradiction that they have complied with all public health guidance, have implemented additional precautionary measures, and have operated at 25% or 33% capacity for months without a single outbreak. The applicants have clearly established their entitlement to relief pending appellate review. They have shown that their First Amendment claims are likely to prevail, that denying them relief would lead to irreparable injury, and that granting relief would not harm the public interest. See Winter v. Natural Resources Defense Council, Inc., 555 U. S. 7, 20 (2008). Because of the need to issue an order promptly, we provide only a brief summary of the reasons why immediate relief is essential. Likelihood of success on the merits. The applicants have made a strong showing that the challenged restrictions violate “the minimum requirement of neutrality” to religion. Church of Lukumi Babalu Aye, Inc. v. Hialeah, 508 U. S. 520, 533 (1993). As noted by the dissent in the court below, statements made in connection with the challenged rules can be viewed as targeting the “ ‘ultra-Orthodox [Jewish] community.’ ” ___ F. 3d ___, ___, 2020 WL 6750495, *5 (CA2, Nov. 9, 2020) (Park, J., dissenting). But even if we put those comments aside, the regulations cannot be viewed Per Curiam as neutral because they single out houses of worship for especially harsh treatment.1 In a red zone, while a synagogue or church may not admit more than 10 persons, businesses categorized as “essential” may admit as many people as they wish. And the list of “essential” businesses includes things such as acupuncture facilities, camp grounds, garages, as well as many whose services are not limited to those that can be regarded as essential, such as all plants manufacturing chemicals and microelectronics and all transportation facilities. See New York State, Empire State Development, Guidance for Determining Whether a Business Enterprise is Subject to a Workforce Reduction Under Recent Executive Orders, https://esd.ny.gov/guidance-executive-order-2026. The disparate treatment is even more striking in an orange zone. While attendance at houses of worship is limited to 25 persons, even non-essential businesses may decide for themselves how many persons to admit. These categorizations lead to troubling results. At the hearing in the District Court, a health department official testified about a large store in Brooklyn that could “literally have hundreds of people shopping there on any given day.” App. to Application in No. 20A87, Exh. D, p. 83. Yet a nearby church or synagogue would be prohibited from allowing more than 10 or 25 people inside for a worship service. And the Governor has stated that factories and schools have contributed to the spread of COVID–19, id., Exh. H, at 3; App. to Application in No. 20A90, pp. 98, 100, but they are treated less harshly than the Diocese’s churches and Agudath Israel’s synagogues, which have admirable safety records. Because the challenged restrictions are not “neutral” and —————— 1 Compare Trump v. Hawaii, 585 U. S. ___, ___ (2018) (slip op., at 29) (directive “neutral on its face”). Per Curiam of “general applicability,” they must satisfy “strict scrutiny,” and this means that they must be “narrowly tailored” to serve a “compelling” state interest. Church of Lukumi, 508 U. S., at 546. Stemming the spread of COVID–19 is unquestionably a compelling interest, but it is hard to see how the challenged regulations can be regarded as “narrowly tailored.” They are far more restrictive than any COVID–related regulations that have previously come before the Court,2 much tighter than those adopted by many other jurisdictions hard-hit by the pandemic, and far more severe than has been shown to be required to prevent the spread of the virus at the applicants’ services. The District Court noted that “there ha[d] not been any COVID–19 outbreak in any of the Diocese’s churches since they reopened,” and it praised the Diocese’s record in combatting the spread of the disease. ___ F. Supp. 3d ___, ___, 2020 WL 6120167, *2 (EDNY, Oct. 16, 2020). It found that the Diocese had been constantly “ahead of the curve, enforcing stricter safety protocols than the State required.” Ibid. Similarly, Agudath Israel notes that “[t]he Governor does not dispute that [it] ha[s] rigorously implemented and adhered to all health protocols and that there has been no outbreak of COVID–19 in [its] congregations.” Application in No. 20A90, at 36. Not only is there no evidence that the applicants have contributed to the spread of COVID–19 but there are many other less restrictive rules that could be adopted to minimize the risk to those attending religious services. Among other things, the maximum attendance at a religious service could be tied to the size of the church or synagogue. Almost all of the 26 Diocese churches immediately affected —————— 2 See Calvary Chapel Dayton Valley v. Sisolak, 591 U. S. ___ (2020) (directive limiting in-person worship services to 50 people); South Bay United Pentecostal Church v. Newsom, 590 U. S. ___ (2020) (Executive Order limiting in-person worship to 25% capacity or 100 people, whichever was lower). Per Curiam by the Executive Order can seat at least 500 people, about 14 can accommodate at least 700, and 2 can seat over 1,000. Similarly, Agudath Israel of Kew Garden Hills can seat up to 400. It is hard to believe that admitting more than 10 people to a 1,000–seat church or 400–seat synagogue would create a more serious health risk than the many other activities that the State allows. Irreparable harm. There can be no question that the challenged restrictions, if enforced, will cause irreparable harm. “The loss of First Amendment freedoms, for even minimal periods of time, unquestionably constitutes irreparable injury.” Elrod v. Burns, 427 U. S. 347, 373 (1976) (plurality opinion). If only 10 people are admitted to each service, the great majority of those who wish to attend Mass on Sunday or services in a synagogue on Shabbat will be barred. And while those who are shut out may in some instances be able to watch services on television, such remote viewing is not the same as personal attendance. Catholics who watch a Mass at home cannot receive communion, and there are important religious traditions in the Orthodox Jewish faith that require personal attendance. App. to Application in No. 20A90, at 26–27. Public interest. Finally, it has not been shown that granting the applications will harm the public. As noted, the State has not claimed that attendance at the applicants’ services has resulted in the spread of the disease. And the State has not shown that public health would be imperiled if less restrictive measures were imposed. Members of this Court are not public health experts, and we should respect the judgment of those with special expertise and responsibility in this area. But even in a pandemic, the Constitution cannot be put away and forgotten. The restrictions at issue here, by effectively barring many from attending religious services, strike at the very heart of the First Amendment’s guarantee of religious liberty. Before allowing this to occur, we have a duty to conduct a serious Per Curiam examination of the need for such a drastic measure. The dissenting opinions argue that we should withhold relief because the relevant circumstances have now changed. After the applicants asked this Court for relief, the Governor reclassified the areas in question from orange to yellow, and this change means that the applicants may hold services at 50% of their maximum occupancy. The dissents would deny relief at this time but allow the Diocese and Agudath Israel to renew their requests if this recent reclassification is reversed. There is no justification for that proposed course of action. It is clear that this matter is not moot. See Federal Election Comm’n v. Wisconsin Right to Life, Inc., 551 U. S. 449, 462 (2007); Friends of the Earth, Inc. v. Laidlaw Environmental Services (TOC), Inc., 528 U. S. 167, 189 (2000). And injunctive relief is still called for because the applicants remain under a constant threat that the area in question will be reclassified as red or orange. See, e.g., Susan B. Anthony List v. Driehaus, 573 U. S. 149, 158 (2014). The Governor regularly changes the classification of particular areas without prior notice.3 If that occurs again, the reclassification will almost certainly bar individuals in the affected area from attending services before judicial relief can be obtained. At most Catholic churches, Mass is celebrated daily, and “Orthodox Jews pray in [Agudath Israel’s] synagogues every day.” Application in No. 20A90, at 4. Moreover, if reclassification occurs late in a week, as has happened in the past, there may not be time for applicants to seek and obtain relief from this Court before another Sabbath passes. Thirteen days have gone by since the Diocese filed its application, and Agudath Israel’s application was filed over a week ago. While we could presumably act more —————— 3 Recent changes were made on the following dates: Monday, November 23; Thursday, November 19; Wednesday, November 18; Wednesday, November 11; Monday, November 9; Friday, November 6; Wednesday, October 28; Wednesday, October 21. Per Curiam swiftly in the future, there is no guarantee that we could provide relief before another weekend passes. The applicants have made the showing needed to obtain relief, and there is no reason why they should bear the risk of suffering further irreparable harm in the event of another reclassification. For these reasons, we hold that enforcement of the Governor’s severe restrictions on the applicants’ religious services must be enjoined. It is so ordered.",
-   "lineup": {
-    "unanimous": false,
-    "justices": [
-     {
-      "justice": "Breyer",
-      "roles": [
-       "dissent"
-      ],
-      "wrote": [
-       "dissent"
-      ]
-     }
-    ]
-   },
-   "provisions": [
-    {
-     "id": "amend-1",
-     "quote": "The two applications, one filed by the Roman Catholic Diocese of Brooklyn and the other by Agudath Israel of America and affiliated Per Curiam entities, contend that these restrictions violate the Free Exercise Clause of the First Amendment, and they ask us to enjoin enforcement of the restrictions while they pursue appellate review."
-    }
-   ]
-  },
-  {
-   "r": "2",
-   "date": "2020-11-02",
-   "docket": "19-1261",
-   "name": "Taylor v. Riojas",
-   "summary": "Because any reasonable correctional officer should have realized that inmate Taylor’s conditions of confinement offended the Eighth Amendment, the Fifth Circuit erred in granting the officers qualified immunity.",
-   "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-1261_g3bh.pdf",
-   "parser": 4,
-   "exact_text": true,
-   "lineup_text": "PER CURIAM. Petitioner Trent Taylor is an inmate in the custody of the Texas Department of Criminal Justice. Taylor alleges that, for six full days in September 2013, correctional officers confined him in a pair of shockingly unsanitary cells.1 The first cell was covered, nearly floor to ceiling, in “ ‘massive amounts’ of feces”: all over the floor, the ceiling, the window, the walls, and even “ ‘packed inside the water faucet.’ ” Taylor v. Stevens, 946 F. 3d 211, 218 (CA5 2019). Fearing that his food and water would be contaminated, Taylor did not eat or drink for nearly four days. Correctional officers then moved Taylor to a second, frigidly cold cell, which was equipped with only a clogged drain in the floor to dispose of bodily wastes. Taylor held his bladder for over 24 hours, but he eventually (and involuntarily) relieved himself, causing the drain to overflow and raw sewage to spill across the floor. Because the cell lacked a bunk, and because Taylor was confined without clothing, he was left to sleep naked in sewage. The Court of Appeals for the Fifth Circuit properly held that such conditions of confinement violate the Eighth Amendment’s prohibition on cruel and unusual punishment. But, based on its assessment that “[t]he law wasn’t clearly established” that “prisoners couldn’t be housed in —————— 1 The Fifth Circuit accepted Taylor’s “verified pleadings [as] competent evidence at summary judgment.” Taylor v. Stevens, 946 F. 3d 211, 221 (2019). As is appropriate at the summary-judgment stage, facts that are subject to genuine dispute are viewed in the light most favorable to Taylor’s claim. Per Curiam cells teeming with human waste” “for only six days,” the court concluded that the prison officials responsible for Taylor’s confinement did not have “ ‘fair warning’ that their specific acts were unconstitutional.” 946 F. 3d, at 222 (quoting Hope v. Pelzer, 536 U. S. 730, 741 (2002)). The Fifth Circuit erred in granting the officers qualified immunity on this basis. “Qualified immunity shields an officer from suit when she makes a decision that, even if constitutionally deficient, reasonably misapprehends the law governing the circumstances she confronted.” Brosseau v. Haugen, 543 U. S. 194, 198 (2004) (per curiam). But no reasonable correctional officer could have concluded that, under the extreme circumstances of this case, it was constitutionally permissible to house Taylor in such deplorably unsanitary conditions for such an extended period of time. See Hope, 536 U. S., at 741 (explaining that “ ‘a general constitutional rule already identified in the decisional law may apply with obvious clarity to the specific conduct in question’ ” (quoting United States v. Lanier, 520 U. S. 259, 271 (1997))); 536 U. S., at 745 (holding that “[t]he obvious cruelty inherent” in putting inmates in certain wantonly “degrading and dangerous” situations provides officers “with some notice that their alleged conduct violate[s]” the Eighth Amendment). The Fifth Circuit identified no evidence that the conditions of Taylor’s confinement were compelled by necessity or exigency. Nor does the summary-judgment record reveal any reason to suspect that the conditions of Taylor’s confinement could not have been mitigated, either in degree or duration. And although an officer-by-officer analysis will be necessary on remand, the record suggests that at least some officers involved in Taylor’s ordeal were deliberately indifferent to the conditions of his cells. See, e.g., 946 F. 3d, at 218 (one officer, upon placing Taylor in the first feces-covered cell, remarked to another that Taylor was “ ‘going to have a long weekend’ ”); ibid., and n. 9 (another officer, upon placing Taylor in the second cell, told Per Curiam Taylor he hoped Taylor would “ ‘f***ing freeze’ ”). Confronted with the particularly egregious facts of this case, any reasonable officer should have realized that Taylor’s conditions of confinement offended the Constitution.2 We therefore grant Taylor’s petition for a writ of certiorari, vacate the judgment of the Court of Appeals for the Fifth Circuit, and remand the case for further proceedings consistent with this opinion. It is so ordered. JUSTICE BARRETT took no part in the consideration or decision of this case. JUSTICE THOMAS dissents. —————— 2 In holding otherwise, the Fifth Circuit noted “ambiguity in the caselaw” regarding whether “a time period so short [as six days] violated the Constitution.” 946 F. 3d, at 222. But the case that troubled the Fifth Circuit is too dissimilar, in terms of both conditions and duration of confinement, to create any doubt about the obviousness of Taylor’s right. See Davis v. Scott, 157 F. 3d 1003, 1004 (CA5 1998) (no Eighth Amendment violation where inmate was detained for three days in dirty cell and provided cleaning supplies).",
-   "lineup": {
-    "unanimous": false,
-    "justices": [
-     {
-      "justice": "Barrett",
-      "roles": [
-       "took no part"
-      ],
-      "wrote": []
-     }
-    ]
-   },
-   "provisions": [
-    {
-     "id": "amend-8",
-     "quote": "The Court of Appeals for the Fifth Circuit properly held that such conditions of confinement violate the Eighth Amendment’s prohibition on cruel and unusual punishment."
-    }
-   ],
-   "qp_url": null,
-   "question_presented": [],
-   "qp_checked": true
-  },
-  {
-   "r": "1",
-   "date": "2020-11-02",
-   "docket": "19-1108",
-   "name": "Mckesson v. Doe",
-   "summary": "Under the unusual circumstances of this case, the Fifth Circuit should not have ventured into such an uncertain area of state tort law without first using state certification procedures to seek guidance from the Louisiana Supreme Court.",
-   "author_code": "PC",
-   "pdf": "https://www.supremecourt.gov/opinions/20pdf/19-1108_7lh8.pdf",
-   "parser": 4,
-   "exact_text": true,
-   "lineup_text": "PER CURIAM. Petitioner DeRay Mckesson organized a demonstration in Baton Rouge, Louisiana, to protest a shooting by a local police officer. The protesters, allegedly at Mckesson’s direction, occupied the highway in front of the police headquarters. As officers began making arrests to clear the highway, an unknown individual threw a “piece of concrete or a similar rock-like object,” striking respondent Officer Doe in the face. 945 F. 3d 818, 823 (CA5 2019). Officer Doe suffered devastating injuries in the line of duty, including loss of teeth and brain trauma. Though the culprit remains unidentified, Officer Doe sought to recover damages from Mckesson on the theory that he negligently staged the protest in a manner that caused the assault. The District Court dismissed the negligence claim as barred by the First Amendment. 272 F. Supp. 3d 841, 847–848 (MD La. 2017). A divided panel of the Court of Appeals for the Fifth Circuit reversed. As the Fifth Circuit recognized at the outset, Louisiana law generally imposes no “ ‘duty to protect others from the criminal activities of third persons.’ ” 945 F. 3d, at 827 (quoting Posecai v. Wal-Mart Stores, Inc., 1999–1222, p. 5 (La. 11/30/99),",
-   "lineup": [],
-   "provisions": [
-    {
-     "id": "amend-1",
-     "quote": "The District Court dismissed the negligence claim as barred by the First Amendment. 272 F."
-    }
-   ],
-   "qp_url": null,
-   "question_presented": [],
-   "qp_checked": true
   }
  ],
- "built_on": "2026-12-18"
+ "built_on": "2026-12-19"
 }
