@@ -2,7 +2,7 @@
  "_readme": "Committees formed for each of California's November 3, 2026 statewide propositions, their money, and independent spending on each, from the Cal-Access export. Built by tools/build_measure_money.py; never edit by hand.",
  "source": "https://campaignfinance.cdn.sos.ca.gov/dbwebexport.zip",
  "election": "2026-11-03",
- "generated": "2026-12-15",
+ "generated": "2026-12-21",
  "numbers_from": "2026-06-25",
  "measures": {
   "1": {
@@ -232,7 +232,7 @@
      "spender": "ACLU Foundation of San Diego & Imperial Counties",
      "person": false,
      "people": null,
-     "total": 1725.16,
+     "total": 1738.15,
      "filings": 1,
      "first": "2026-09-11",
      "last": "2026-10-30",
@@ -782,7 +782,7 @@
      "spender": "ACLU Foundation of San Diego & Imperial Counties",
      "person": false,
      "people": null,
-     "total": 1725.16,
+     "total": 1738.15,
      "filings": 1,
      "first": "2026-09-11",
      "last": "2026-10-30",
@@ -1050,7 +1050,7 @@
      "spender": "ACLU Foundation of San Diego & Imperial Counties",
      "person": false,
      "people": null,
-     "total": 1725.16,
+     "total": 1738.15,
      "filings": 1,
      "first": "2026-09-11",
      "last": "2026-10-30",
@@ -2847,7 +2847,7 @@
      "spender": "ACLU Foundation of San Diego & Imperial Counties",
      "person": false,
      "people": null,
-     "total": 1725.15,
+     "total": 1738.15,
      "filings": 1,
      "first": "2026-09-11",
      "last": "2026-10-30",
@@ -3165,7 +3165,7 @@
      "spender": "ACLU Foundation of San Diego & Imperial Counties",
      "person": false,
      "people": null,
-     "total": 1725.12,
+     "total": 1738.15,
      "filings": 1,
      "first": "2026-09-11",
      "last": "2026-10-30",
@@ -3510,7 +3510,7 @@
      "spender": "ACLU Foundation of San Diego & Imperial Counties",
      "person": false,
      "people": null,
-     "total": 1725.15,
+     "total": 1738.15,
      "filings": 1,
      "first": "2026-09-11",
      "last": "2026-10-30",
@@ -3788,13 +3788,13 @@
       }
      ],
      "raised": 34437873.89,
-     "spent": 34427632.35,
+     "spent": 34828503.89,
      "cash_end": 492414.89,
      "statements": 5,
      "through": "2026-10-17",
-     "filed": "2026-11-11",
+     "filed": "2026-12-17",
      "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1484853",
-     "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2",
+     "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3",
      "individuals": {
       "total": 157681.0,
       "count": 14
@@ -3805,73 +3805,73 @@
        "kind": "committee",
        "total": 10000000.0,
        "count": 2,
-       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3147443&amendid=1"
+       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3147443&amendid=2"
       },
       {
        "name": "CALIFORNIA BUILDING INDUSTRY ASSOCIATION ISSUES COMMITTEE SUPPORTING PROPOSITION 45",
        "kind": "committee",
-       "total": 6195000.0,
-       "count": 8,
-       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+       "total": 7200000.0,
+       "count": 12,
+       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
       },
       {
        "name": "CA BUSINESS PAC",
        "kind": "committee",
        "total": 3900000.0,
        "count": 7,
-       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
+      },
+      {
+       "name": "BRIDGE ISSUES PAC YES ON 45, FUNDED BY PG&E CORPORATION",
+       "kind": "committee",
+       "total": 2300000.0,
+       "count": 2,
+       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
       },
       {
        "name": "CALIFORNIA BUILDING INDUSTRY ASSOCIATION",
        "kind": "organization",
        "total": 2250000.0,
        "count": 1,
-       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3199310&amendid=1"
-      },
-      {
-       "name": "BRIDGE ISSUES PAC YES ON 45, FUNDED BY PG&E CORPORATION",
-       "kind": "committee",
-       "total": 1800000.0,
-       "count": 1,
-       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3199310&amendid=2"
       },
       {
        "name": "CALIFORNIA ASSOCIATION OF REALTORS",
        "kind": "organization",
        "total": 1500000.0,
        "count": 1,
-       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3199310&amendid=1"
+       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3199310&amendid=2"
       },
       {
-       "name": "CALIFORNIA BUILDING INDUSTRY ASSOCIATION ISSUES COMMITTEE",
-       "kind": "committee",
-       "total": 1005000.0,
-       "count": 4,
-       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3181107&amendid=2"
+       "name": "YUHAAVIATAM OF SAN MANUEL NATION (FKA SAN MANUEL BAND OF MISSION INDIANS)",
+       "kind": "organization",
+       "total": 750000.0,
+       "count": 2,
+       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
       },
       {
        "name": "MODERN INFRASTRUCTURE ALIIANCE ACTION FUND, SPONSORED BY PROLOGIS",
        "kind": "committee",
        "total": 500000.0,
        "count": 2,
-       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
       },
       {
        "name": "CALIFORNIA WATER SERVICE COMPANY",
        "kind": "organization",
        "total": 500000.0,
        "count": 3,
-       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
       },
       {
-       "name": "BUILDING RESILIENT INFRASTRUCTURE FOR A DECARBONZED GREEN ECONOMY ISSUES PAC, FUNDED BY PG&E CORPORATION",
-       "kind": "committee",
+       "name": "CALIFORNIA RESOURCES CORPORATION AND SUBSIDIARIES",
+       "kind": "organization",
        "total": 500000.0,
        "count": 1,
-       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3181107&amendid=2"
+       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3199310&amendid=2"
       }
      ],
-     "organizations_count": 52,
+     "organizations_count": 49,
      "side": "support"
     },
     {
@@ -4306,7 +4306,7 @@
      "spender": "ACLU Foundation of San Diego & Imperial Counties",
      "person": false,
      "people": null,
-     "total": 1683.36,
+     "total": 1696.38,
      "filings": 1,
      "first": "2026-09-24",
      "last": "2026-10-30",
@@ -5247,7 +5247,7 @@
       }
      ],
      "total": 10000000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     },
     {
      "committee": "YES ON 41 - CALIFORNIANS FOR TRANSPARENCY AND ACCOUNTABILITY, A COALITION OF SMALL BUSINESSES, TAXPAYERS, GOOD GOVERNMENT ADVOCATES, ACCOUNTANTS AND AUDITING EXPERTS",
@@ -5791,7 +5791,7 @@
       }
      ],
      "total": 500000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8178,8 +8178,8 @@
        "side": "support"
       }
      ],
-     "total": 6195000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "total": 7200000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     },
     {
      "committee": "Yes On Prop 1 Californians for Homes, Jobs and Affordability 2026, Sponsored by Affordable Housing Organizations",
@@ -8209,7 +8209,25 @@
       }
      ],
      "total": 3900000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
+    }
+   ],
+   "spent": []
+  },
+  "BRIDGE ISSUES PAC YES ON 45 FUNDED BY PG AND E": {
+   "name": "BRIDGE ISSUES PAC YES ON 45, FUNDED BY PG&E CORPORATION",
+   "gave": [
+    {
+     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
+     "filer_id": "1484853",
+     "props": [
+      {
+       "number": "45",
+       "side": "support"
+      }
+     ],
+     "total": 2300000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8227,25 +8245,7 @@
       }
      ],
      "total": 2250000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
-    }
-   ],
-   "spent": []
-  },
-  "BRIDGE ISSUES PAC YES ON 45 FUNDED BY PG AND E": {
-   "name": "BRIDGE ISSUES PAC YES ON 45, FUNDED BY PG&E CORPORATION",
-   "gave": [
-    {
-     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
-     "filer_id": "1484853",
-     "props": [
-      {
-       "number": "45",
-       "side": "support"
-      }
-     ],
-     "total": 1800000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8263,13 +8263,13 @@
       }
      ],
      "total": 1500000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
   },
-  "CALIFORNIA BUILDING INDUSTRY ASSOCIATION ISSUES COMMITTEE": {
-   "name": "CALIFORNIA BUILDING INDUSTRY ASSOCIATION ISSUES COMMITTEE",
+  "YUHAAVIATAM OF SAN MANUEL NATION FKA SAN MANUEL BAND OF MISSION INDIANS": {
+   "name": "YUHAAVIATAM OF SAN MANUEL NATION (FKA SAN MANUEL BAND OF MISSION INDIANS)",
    "gave": [
     {
      "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
@@ -8280,8 +8280,8 @@
        "side": "support"
       }
      ],
-     "total": 1005000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "total": 750000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8299,7 +8299,7 @@
       }
      ],
      "total": 500000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8317,25 +8317,7 @@
       }
      ],
      "total": 500000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
-    }
-   ],
-   "spent": []
-  },
-  "BUILDING RESILIENT INFRASTRUCTURE FOR A DECARBONZED GREEN ECONOMY ISSUES PAC FUNDED BY PG AND E": {
-   "name": "BUILDING RESILIENT INFRASTRUCTURE FOR A DECARBONZED GREEN ECONOMY ISSUES PAC, FUNDED BY PG&E CORPORATION",
-   "gave": [
-    {
-     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
-     "filer_id": "1484853",
-     "props": [
-      {
-       "number": "45",
-       "side": "support"
-      }
-     ],
-     "total": 500000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8353,25 +8335,7 @@
       }
      ],
      "total": 500000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
-    }
-   ],
-   "spent": []
-  },
-  "YUHAAVIATAM OF SAN MANUEL NATION FKA SAN MANUEL BAND OF MISSION INDIANS": {
-   "name": "YUHAAVIATAM OF SAN MANUEL NATION (FKA SAN MANUEL BAND OF MISSION INDIANS)",
-   "gave": [
-    {
-     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
-     "filer_id": "1484853",
-     "props": [
-      {
-       "number": "45",
-       "side": "support"
-      }
-     ],
-     "total": 500000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8389,25 +8353,7 @@
       }
      ],
      "total": 300000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
-    }
-   ],
-   "spent": []
-  },
-  "YUHAAVIATAM OF SAN MANUEL NATION": {
-   "name": "YUHAAVIATAM OF SAN MANUEL NATION",
-   "gave": [
-    {
-     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
-     "filer_id": "1484853",
-     "props": [
-      {
-       "number": "45",
-       "side": "support"
-      }
-     ],
-     "total": 250000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8425,7 +8371,7 @@
       }
      ],
      "total": 250000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8443,7 +8389,7 @@
       }
      ],
      "total": 200000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8461,43 +8407,7 @@
       }
      ],
      "total": 200000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
-    }
-   ],
-   "spent": []
-  },
-  "UNITED CONTRACTORS": {
-   "name": "UNITED CONTRACTORS",
-   "gave": [
-    {
-     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
-     "filer_id": "1484853",
-     "props": [
-      {
-       "number": "45",
-       "side": "support"
-      }
-     ],
-     "total": 100000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
-    }
-   ],
-   "spent": []
-  },
-  "IRVINE MANAGEMENT COMPANY D B A IRVINE COMPANY": {
-   "name": "IRVINE MANAGEMENT COMPANY, D.B.A. IRVINE COMPANY",
-   "gave": [
-    {
-     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
-     "filer_id": "1484853",
-     "props": [
-      {
-       "number": "45",
-       "side": "support"
-      }
-     ],
-     "total": 100000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8515,13 +8425,13 @@
       }
      ],
      "total": 100000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
   },
-  "ASSOCIATED GENERAL CONTRACTORS POLITICAL ACTION COMMITTEE": {
-   "name": "ASSOCIATED GENERAL CONTRACTORS POLITICAL ACTION COMMITTEE",
+  "IRVINE MANAGEMENT COMPANY D B A IRVINE COMPANY": {
+   "name": "IRVINE MANAGEMENT COMPANY, D.B.A. IRVINE COMPANY",
    "gave": [
     {
      "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
@@ -8532,14 +8442,14 @@
        "side": "support"
       }
      ],
-     "total": 50000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "total": 100000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
   },
-  "CALIFORNIA CONSTRUCTION AND INDUSTRIAL MATERIALS ASSOCIATION": {
-   "name": "CALIFORNIA CONSTRUCTION & INDUSTRIAL MATERIALS ASSOCIATION",
+  "UNITED CONTRACTORS": {
+   "name": "UNITED CONTRACTORS",
    "gave": [
     {
      "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
@@ -8550,80 +8460,8 @@
        "side": "support"
       }
      ],
-     "total": 50000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
-    }
-   ],
-   "spent": []
-  },
-  "HOLT OF CALIFORNA": {
-   "name": "HOLT OF CALIFORNA",
-   "gave": [
-    {
-     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
-     "filer_id": "1484853",
-     "props": [
-      {
-       "number": "45",
-       "side": "support"
-      }
-     ],
-     "total": 50000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
-    }
-   ],
-   "spent": []
-  },
-  "STEWART A RESNICK AND AFFILIATED ENTITIES": {
-   "name": "STEWART A. RESNICK AND AFFILIATED ENTITIES",
-   "gave": [
-    {
-     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
-     "filer_id": "1484853",
-     "props": [
-      {
-       "number": "45",
-       "side": "support"
-      }
-     ],
-     "total": 50000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
-    }
-   ],
-   "spent": []
-  },
-  "DUTRA GROUP": {
-   "name": "THE DUTRA GROUP",
-   "gave": [
-    {
-     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
-     "filer_id": "1484853",
-     "props": [
-      {
-       "number": "45",
-       "side": "support"
-      }
-     ],
-     "total": 50000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
-    }
-   ],
-   "spent": []
-  },
-  "QUINN GROUP": {
-   "name": "QUINN GROUP, INC.",
-   "gave": [
-    {
-     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
-     "filer_id": "1484853",
-     "props": [
-      {
-       "number": "45",
-       "side": "support"
-      }
-     ],
-     "total": 50000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "total": 100000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8641,7 +8479,7 @@
       }
      ],
      "total": 50000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8659,7 +8497,7 @@
       }
      ],
      "total": 50000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8677,7 +8515,25 @@
       }
      ],
      "total": 50000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
+    }
+   ],
+   "spent": []
+  },
+  "HOLT OF CALIFORNA": {
+   "name": "HOLT OF CALIFORNA",
+   "gave": [
+    {
+     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
+     "filer_id": "1484853",
+     "props": [
+      {
+       "number": "45",
+       "side": "support"
+      }
+     ],
+     "total": 50000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8695,7 +8551,97 @@
       }
      ],
      "total": 50000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
+    }
+   ],
+   "spent": []
+  },
+  "QUINN GROUP": {
+   "name": "QUINN GROUP, INC.",
+   "gave": [
+    {
+     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
+     "filer_id": "1484853",
+     "props": [
+      {
+       "number": "45",
+       "side": "support"
+      }
+     ],
+     "total": 50000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
+    }
+   ],
+   "spent": []
+  },
+  "CALIFORNIA CONSTRUCTION AND INDUSTRIAL MATERIALS ASSOCIATION": {
+   "name": "CALIFORNIA CONSTRUCTION & INDUSTRIAL MATERIALS ASSOCIATION",
+   "gave": [
+    {
+     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
+     "filer_id": "1484853",
+     "props": [
+      {
+       "number": "45",
+       "side": "support"
+      }
+     ],
+     "total": 50000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
+    }
+   ],
+   "spent": []
+  },
+  "STEWART A RESNICK AND AFFILIATED ENTITIES": {
+   "name": "STEWART A. RESNICK AND AFFILIATED ENTITIES",
+   "gave": [
+    {
+     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
+     "filer_id": "1484853",
+     "props": [
+      {
+       "number": "45",
+       "side": "support"
+      }
+     ],
+     "total": 50000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
+    }
+   ],
+   "spent": []
+  },
+  "DUTRA GROUP": {
+   "name": "THE DUTRA GROUP",
+   "gave": [
+    {
+     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
+     "filer_id": "1484853",
+     "props": [
+      {
+       "number": "45",
+       "side": "support"
+      }
+     ],
+     "total": 50000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
+    }
+   ],
+   "spent": []
+  },
+  "ASSOCIATED GENERAL CONTRACTORS POLITICAL ACTION COMMITTEE": {
+   "name": "ASSOCIATED GENERAL CONTRACTORS POLITICAL ACTION COMMITTEE",
+   "gave": [
+    {
+     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
+     "filer_id": "1484853",
+     "props": [
+      {
+       "number": "45",
+       "side": "support"
+      }
+     ],
+     "total": 50000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8713,7 +8659,7 @@
       }
      ],
      "total": 40000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     },
     {
      "committee": "Yes On Prop 1 Californians for Homes, Jobs and Affordability 2026, Sponsored by Affordable Housing Organizations",
@@ -8726,78 +8672,6 @@
      ],
      "total": 15000.0,
      "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216010&amendid=0"
-    }
-   ],
-   "spent": []
-  },
-  "CALIFORNIA ASSISTED LIVING ASSOCIATION": {
-   "name": "CALIFORNIA ASSISTED LIVING ASSOCIATION",
-   "gave": [
-    {
-     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
-     "filer_id": "1484853",
-     "props": [
-      {
-       "number": "45",
-       "side": "support"
-      }
-     ],
-     "total": 25000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
-    }
-   ],
-   "spent": []
-  },
-  "WIRELESS INFRASTRUCTURE ASSOCIATION": {
-   "name": "WIRELESS INFRASTRUCTURE ASSOCIATION",
-   "gave": [
-    {
-     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
-     "filer_id": "1484853",
-     "props": [
-      {
-       "number": "45",
-       "side": "support"
-      }
-     ],
-     "total": 25000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
-    }
-   ],
-   "spent": []
-  },
-  "VULCAN MATERIALS COMPANY": {
-   "name": "VULCAN MATERIALS COMPANY",
-   "gave": [
-    {
-     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
-     "filer_id": "1484853",
-     "props": [
-      {
-       "number": "45",
-       "side": "support"
-      }
-     ],
-     "total": 25000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
-    }
-   ],
-   "spent": []
-  },
-  "ENTERPRISE HOLDINGS ENTERPRISE MOBILITY POLITICAL ACTION COMMITTEE FEDPAC ID C00219642": {
-   "name": "ENTERPRISE HOLDINGS, INC. / ENTERPRISE MOBILITY POLITICAL ACTION COMMITTEE - FEDPAC ID# C00219642",
-   "gave": [
-    {
-     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
-     "filer_id": "1484853",
-     "props": [
-      {
-       "number": "45",
-       "side": "support"
-      }
-     ],
-     "total": 25000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
     }
    ],
    "spent": []
@@ -8815,7 +8689,7 @@
       }
      ],
      "total": 25000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8833,7 +8707,7 @@
       }
      ],
      "total": 25000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8851,13 +8725,13 @@
       }
      ],
      "total": 25000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
   },
-  "CALIFORNIA BUSINESS PROPERTIES ASSOCIATION ISSUES PAC": {
-   "name": "CALIFORNIA BUSINESS PROPERTIES ASSOCIATION ISSUES PAC",
+  "CALIFORNIA ASSISTED LIVING ASSOCIATION": {
+   "name": "CALIFORNIA ASSISTED LIVING ASSOCIATION",
    "gave": [
     {
      "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
@@ -8868,20 +8742,62 @@
        "side": "support"
       }
      ],
-     "total": 20000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
-    },
+     "total": 25000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
+    }
+   ],
+   "spent": []
+  },
+  "WIRELESS INFRASTRUCTURE ASSOCIATION": {
+   "name": "WIRELESS INFRASTRUCTURE ASSOCIATION",
+   "gave": [
     {
-     "committee": "CALIFORNIANS AGAINST TAX INCREASES, SPONSORED BY THE CALIFORNIA BUSINESS ROUNDTABLE - NO ON 40",
-     "filer_id": "1485228",
+     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
+     "filer_id": "1484853",
      "props": [
       {
-       "number": "40",
-       "side": "oppose"
+       "number": "45",
+       "side": "support"
       }
      ],
-     "total": 5000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3233143&amendid=0"
+     "total": 25000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
+    }
+   ],
+   "spent": []
+  },
+  "VULCAN MATERIALS COMPANY": {
+   "name": "VULCAN MATERIALS COMPANY",
+   "gave": [
+    {
+     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
+     "filer_id": "1484853",
+     "props": [
+      {
+       "number": "45",
+       "side": "support"
+      }
+     ],
+     "total": 25000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
+    }
+   ],
+   "spent": []
+  },
+  "ENTERPRISE HOLDINGS ENTERPRISE MOBILITY POLITICAL ACTION COMMITTEE FEDPAC ID C00219642": {
+   "name": "ENTERPRISE HOLDINGS, INC. / ENTERPRISE MOBILITY POLITICAL ACTION COMMITTEE - FEDPAC ID# C00219642",
+   "gave": [
+    {
+     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
+     "filer_id": "1484853",
+     "props": [
+      {
+       "number": "45",
+       "side": "support"
+      }
+     ],
+     "total": 25000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8899,13 +8815,13 @@
       }
      ],
      "total": 20000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
   },
-  "J G BOSWELL COMPANY": {
-   "name": "J G BOSWELL COMPANY",
+  "CALIFORNIA BUSINESS PROPERTIES ASSOCIATION ISSUES PAC": {
+   "name": "CALIFORNIA BUSINESS PROPERTIES ASSOCIATION ISSUES PAC",
    "gave": [
     {
      "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
@@ -8916,26 +8832,20 @@
        "side": "support"
       }
      ],
-     "total": 10000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
-    }
-   ],
-   "spent": []
-  },
-  "REED FAMILY COMPANIES": {
-   "name": "REED FAMILY COMPANIES",
-   "gave": [
+     "total": 20000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
+    },
     {
-     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
-     "filer_id": "1484853",
+     "committee": "CALIFORNIANS AGAINST TAX INCREASES, SPONSORED BY THE CALIFORNIA BUSINESS ROUNDTABLE - NO ON 40",
+     "filer_id": "1485228",
      "props": [
       {
-       "number": "45",
-       "side": "support"
+       "number": "40",
+       "side": "oppose"
       }
      ],
-     "total": 10000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "total": 5000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3233143&amendid=0"
     }
    ],
    "spent": []
@@ -8953,7 +8863,7 @@
       }
      ],
      "total": 10000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8971,7 +8881,7 @@
       }
      ],
      "total": 10000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -8989,7 +8899,7 @@
       }
      ],
      "total": 10000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -9007,7 +8917,43 @@
       }
      ],
      "total": 10000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
+    }
+   ],
+   "spent": []
+  },
+  "J G BOSWELL COMPANY": {
+   "name": "J G BOSWELL COMPANY",
+   "gave": [
+    {
+     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
+     "filer_id": "1484853",
+     "props": [
+      {
+       "number": "45",
+       "side": "support"
+      }
+     ],
+     "total": 10000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
+    }
+   ],
+   "spent": []
+  },
+  "REED FAMILY COMPANIES": {
+   "name": "REED FAMILY COMPANIES",
+   "gave": [
+    {
+     "committee": "YES ON 45 - BUILDING A MORE AFFORDABLE CALIFORNIA, A COALITION OF WATER, AFFORDABLE HOUSING, CLEAN ENERGY, SMALL BUSINESS, HEALTHCARE & COMMUNITY LEADERS",
+     "filer_id": "1484853",
+     "props": [
+      {
+       "number": "45",
+       "side": "support"
+      }
+     ],
+     "total": 10000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -9025,7 +8971,7 @@
       }
      ],
      "total": 5000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -9043,7 +8989,7 @@
       }
      ],
      "total": 5000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -9061,7 +9007,7 @@
       }
      ],
      "total": 2500.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -9079,7 +9025,7 @@
       }
      ],
      "total": 1000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -9097,7 +9043,7 @@
       }
      ],
      "total": 250.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=2"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3215922&amendid=3"
     }
    ],
    "spent": []
@@ -14713,6 +14659,54 @@
     }
    ]
   },
+  "ACLU FOUNDATION OF SAN DIEGO AND IMPERIAL COUNTIES": {
+   "name": "ACLU Foundation of San Diego & Imperial Counties",
+   "gave": [],
+   "spent": [
+    {
+     "number": "43",
+     "side": "oppose",
+     "total": 1738.15,
+     "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1344477"
+    },
+    {
+     "number": "3",
+     "side": "support",
+     "total": 1738.15,
+     "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1344477"
+    },
+    {
+     "number": "4",
+     "side": "support",
+     "total": 1738.15,
+     "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1344477"
+    },
+    {
+     "number": "41",
+     "side": "oppose",
+     "total": 1738.15,
+     "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1344477"
+    },
+    {
+     "number": "42",
+     "side": "oppose",
+     "total": 1738.15,
+     "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1344477"
+    },
+    {
+     "number": "45",
+     "side": "oppose",
+     "total": 1696.38,
+     "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1344477"
+    },
+    {
+     "number": "1",
+     "side": "support",
+     "total": 1738.15,
+     "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1344477"
+    }
+   ]
+  },
   "BAY RISING BALLOT ACTION COMMITTEE SPONSORED BY CENTER FOR EMPOWERED POLITICS": {
    "name": "Bay Rising Ballot Action Committee Sponsored by Center for Empowered Politics",
    "gave": [],
@@ -14734,54 +14728,6 @@
      "side": "oppose",
      "total": 1875.0,
      "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1454577"
-    }
-   ]
-  },
-  "ACLU FOUNDATION OF SAN DIEGO AND IMPERIAL COUNTIES": {
-   "name": "ACLU Foundation of San Diego & Imperial Counties",
-   "gave": [],
-   "spent": [
-    {
-     "number": "3",
-     "side": "support",
-     "total": 1725.16,
-     "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1344477"
-    },
-    {
-     "number": "4",
-     "side": "support",
-     "total": 1725.16,
-     "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1344477"
-    },
-    {
-     "number": "41",
-     "side": "oppose",
-     "total": 1725.15,
-     "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1344477"
-    },
-    {
-     "number": "42",
-     "side": "oppose",
-     "total": 1725.12,
-     "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1344477"
-    },
-    {
-     "number": "43",
-     "side": "oppose",
-     "total": 1725.15,
-     "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1344477"
-    },
-    {
-     "number": "45",
-     "side": "oppose",
-     "total": 1683.36,
-     "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1344477"
-    },
-    {
-     "number": "1",
-     "side": "support",
-     "total": 1725.16,
-     "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1344477"
     }
    ]
   },
