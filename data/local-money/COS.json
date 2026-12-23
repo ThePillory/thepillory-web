@@ -5,10 +5,10 @@
  "name": "City of Sunnyvale",
  "county": "06085",
  "since": "2025-01-01",
- "generated": "2026-12-16",
+ "generated": "2026-12-23",
  "source": "NetFile public campaign filings, City of Sunnyvale",
  "source_url": "https://public.netfile.com/pub2/?aid=COS",
- "transactions": 443,
+ "transactions": 451,
  "committees": {
   "COS-152214": {
    "local_id": "COS-152214",
@@ -202,7 +202,7 @@
   },
   "COS-152266": {
    "local_id": "COS-152266",
-   "fppc_id": "Pending",
+   "fppc_id": "1479457",
    "name": "Richard Mehlinger for City Council 2026",
    "contributions": 18556.1,
    "nonmonetary": 0.0,
@@ -450,7 +450,7 @@
   },
   "COS-152323": {
    "local_id": "COS-152323",
-   "fppc_id": "Pending",
+   "fppc_id": "1488293",
    "name": "Linda Sell for Sunnyvale City Council District 1 2026",
    "contributions": 11291.74,
    "nonmonetary": 34.96,
@@ -535,14 +535,14 @@
    "local_id": "COS-152463",
    "fppc_id": "1497017",
    "name": "Yes on Measures G, H & I",
-   "contributions": 5500.0,
+   "contributions": 6211.63,
    "nonmonetary": 211.0,
-   "payments": 2015.0,
+   "payments": 6175.9,
    "first": "2026-08-14",
-   "last": "2026-10-09",
+   "last": "2026-12-17",
    "individuals": {
-    "total": 3211.0,
-    "count": 3
+    "total": 3922.63,
+    "count": 6
    },
    "organizations": [
     {
@@ -555,11 +555,18 @@
    "employers": [],
    "filings": [
     {
+     "id": "218001184",
+     "url": "https://netfile.com/Connect2/api/public/image/218001184",
+     "filed": "2026-12-19",
+     "from": "2026-10-18",
+     "through": "2026-12-18"
+    },
+    {
      "id": "217714039",
      "url": "https://netfile.com/Connect2/api/public/image/217714039",
-     "filed": "2026-10-22",
-     "from": "2026-09-20",
-     "through": "2026-10-17"
+     "filed": null,
+     "from": null,
+     "through": null
     },
     {
      "id": "217616956",
@@ -576,7 +583,7 @@
      "through": null
     }
    ],
-   "as_of": "2026-10-22"
+   "as_of": "2026-12-19"
   }
  },
  "candidates": {
