@@ -2,7 +2,7 @@
  "_readme": "Committees formed for each of California's November 3, 2026 statewide propositions, their money, and independent spending on each, from the Cal-Access export. Built by tools/build_measure_money.py; never edit by hand.",
  "source": "https://campaignfinance.cdn.sos.ca.gov/dbwebexport.zip",
  "election": "2026-11-03",
- "generated": "2026-12-21",
+ "generated": "2026-12-28",
  "numbers_from": "2026-06-25",
  "measures": {
   "1": {
@@ -1574,17 +1574,17 @@
        "side": "support"
       }
      ],
-     "raised": 31542220.94,
-     "spent": 31959212.99,
-     "cash_end": 780173.33,
+     "raised": 31542834.83,
+     "spent": 31960615.5,
+     "cash_end": 779287.85,
      "statements": 6,
      "through": "2026-10-17",
-     "filed": "2026-10-22",
+     "filed": "2026-12-21",
      "source_url": "https://cal-access.sos.ca.gov/Campaign/Committees/Detail.aspx?id=1479607",
-     "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0",
+     "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1",
      "individuals": {
-      "total": 27850651.19,
-      "count": 722
+      "total": 27850859.9,
+      "count": 731
      },
      "organizations": [
       {
@@ -1606,7 +1606,7 @@
        "kind": "organization",
        "total": 130000.0,
        "count": 4,
-       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
       },
       {
        "name": "Word & Brown Insurance Inc.",
@@ -1627,7 +1627,7 @@
        "kind": "organization",
        "total": 100000.0,
        "count": 1,
-       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3199432&amendid=0"
+       "statement_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3199432&amendid=1"
       },
       {
        "name": "Jefferson Rising Fund",
@@ -11157,7 +11157,7 @@
       }
      ],
      "total": 300000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11175,7 +11175,7 @@
       }
      ],
      "total": 250000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11193,7 +11193,7 @@
       }
      ],
      "total": 130000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11211,7 +11211,7 @@
       }
      ],
      "total": 125000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11229,7 +11229,7 @@
       }
      ],
      "total": 100000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11247,7 +11247,7 @@
       }
      ],
      "total": 100000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11265,7 +11265,7 @@
       }
      ],
      "total": 50000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11283,7 +11283,7 @@
       }
      ],
      "total": 50000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11301,7 +11301,7 @@
       }
      ],
      "total": 35000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11319,7 +11319,7 @@
       }
      ],
      "total": 25000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11337,7 +11337,7 @@
       }
      ],
      "total": 25000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11355,7 +11355,7 @@
       }
      ],
      "total": 25000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11373,7 +11373,7 @@
       }
      ],
      "total": 25000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11391,7 +11391,7 @@
       }
      ],
      "total": 25000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11409,7 +11409,7 @@
       }
      ],
      "total": 25000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11427,7 +11427,7 @@
       }
      ],
      "total": 25000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11445,7 +11445,7 @@
       }
      ],
      "total": 25000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11463,7 +11463,7 @@
       }
      ],
      "total": 20000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11481,25 +11481,7 @@
       }
      ],
      "total": 20000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
-    }
-   ],
-   "spent": []
-  },
-  "MADRONE VENTURE AND AFFLIATED ENTITIES": {
-   "name": "Madrone Venture Inc and affliated Entities",
-   "gave": [
-    {
-     "committee": "Californians for Voter ID, Yes on 39",
-     "filer_id": "1479607",
-     "props": [
-      {
-       "number": "39",
-       "side": "support"
-      }
-     ],
-     "total": 20000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11517,7 +11499,25 @@
       }
      ],
      "total": 20000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
+    }
+   ],
+   "spent": []
+  },
+  "MADRONE VENTURE AND AFFLIATED ENTITIES": {
+   "name": "Madrone Venture Inc and affliated Entities",
+   "gave": [
+    {
+     "committee": "Californians for Voter ID, Yes on 39",
+     "filer_id": "1479607",
+     "props": [
+      {
+       "number": "39",
+       "side": "support"
+      }
+     ],
+     "total": 20000.0,
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11535,7 +11535,7 @@
       }
      ],
      "total": 17000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11553,7 +11553,7 @@
       }
      ],
      "total": 14000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11571,7 +11571,7 @@
       }
      ],
      "total": 10000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11589,7 +11589,7 @@
       }
      ],
      "total": 10000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11607,7 +11607,7 @@
       }
      ],
      "total": 8000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11625,7 +11625,7 @@
       }
      ],
      "total": 5000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11643,7 +11643,7 @@
       }
      ],
      "total": 5000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11661,7 +11661,7 @@
       }
      ],
      "total": 5000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11679,7 +11679,7 @@
       }
      ],
      "total": 5000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11697,7 +11697,7 @@
       }
      ],
      "total": 5000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11715,7 +11715,7 @@
       }
      ],
      "total": 3443.87,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11733,7 +11733,7 @@
       }
      ],
      "total": 1000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11751,7 +11751,7 @@
       }
      ],
      "total": 1000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11769,7 +11769,7 @@
       }
      ],
      "total": 1000.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11787,7 +11787,7 @@
       }
      ],
      "total": 500.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
@@ -11805,7 +11805,7 @@
       }
      ],
      "total": 400.0,
-     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=0"
+     "source_url": "https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3216069&amendid=1"
     }
    ],
    "spent": []
