@@ -3,6 +3,2162 @@
  "source_url": "https://www.supremecourt.gov/opinions/slipopinion/18",
  "cases": [
   {
+   "r": "64",
+   "date": "2019-06-24",
+   "docket": "18-266",
+   "name": "Dutra Group v. Batterton",
+   "summary": "A plaintiff may not recover punitive damages on a maritime claim of unseaworthiness.",
+   "author_code": "A",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/18-266_m6io.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "ALITO, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, KAGAN, GORSUCH, and KAVANAUGH, JJ., joined. GINSBURG, J., filed a dissenting opinion, in which BREYER and SOTOMAYOR, JJ., joined.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/18-00266qp.pdf",
+   "question_presented": [
+    "Whether punitive damages may be awarded to a Jones Act seaman in a personal injury suit alleging a breach of the general maritime duty to provide a seaworthy vessel."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "63",
+   "date": "2019-06-21",
+   "docket": "17-9572",
+   "name": "Flowers v. Mississippi",
+   "summary": "The trial court at Flowers’ sixth murder trial committed clear error in concluding that the State’s peremptory strike of a particular black prospective juror was not motivated in substantial part by discriminatory intent.",
+   "author_code": "BK",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-9572_k536.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "KAVANAUGH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and GINSBURG, BREYER, ALITO, SOTOMAYOR, and KAGAN, JJ., joined. ALITO, J., filed a concurring opinion. THOMAS, J., filed a dissenting opinion, in which GORSUCH, J., joined as to Parts I, II, and III.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "concurrence",
+       "majority"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "dissent (in part)"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-14",
+     "quote": "That blanket discretion to peremptorily strike prospective jurors for any reason can clash with the dictates of the Equal Protection Clause of the Fourteenth Amendment to the United States Constitution."
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/17-09572qp.pdf",
+   "question_presented": [
+    "Petitioner Curtis Flowers has been tried six times for the same off in Mississippi state court. Through the first four trials, prosecutor Doug Evans relentlessly removed as many qualified African American jurors as he could. He struck all ten African Americans who came up for consideration during the first two trials, and he used all twenty-six of his allotted strikes against African Americans at the third and fourth trials. (The fifth jury hung on guilt-orinnocence and strike information is not in the available record). Along the way, Evans was twice adjudicated to have violated Batson v. Kentucky - once by the trial judge during the second trial, and once by the Mississippi Supreme Court after the third trial.",
+    "At the sixth trial Evans accepted the first qualified African American, then struck the remaining five. When Flowers challenged those strikes on direct appeal, a divided Mississippi Supreme Court reviewed Evans' proffered explanations for the strikes deferentially and without taking into account his extensive record of discrimination in this case, and affirmed. Flowers then sought review here, asking: \"Whether a prosecutor's history of adjudicated purposeful race discrimination must be considered when assessing the credibility of his proffered explanations for peremptory strikes against minority prospective jurors?\" This Court responded by granting certiorari, vacating the Mississippi Supreme Court's judgment, and remanding \"for further consideration in light of Foster v. Chatman, 136 S. Ct. 1737 (2016).\" Flowers v. Mississippi, 136 S. Ct. 2157 (2016).",
+    "On remand, a divided Mississippi Supreme Court again affirmed. Over three dissents, the state court majority emphasized deference to the trial court, and insisted both that the \"[t] he prior adjudications of the violation of Batson do not undermine Evans' race neutral reasons,\" and that \"the historical evidence of past discrimination ... does not alter our analysis ...'' Flowers v. Mississippi, 240 So.3d 1082, 1124 (Miss. 2018). The state court majority then repeated, nearly word-for-word, its previous, history-blind evaluation of Evans' strikes.",
+    "Because a prosecutor's personal history of verified, adjudicated discrimination is highly probative of both his propensity to discriminate and his willingness to mask that discrimination with false explanations at Batson's third step, the barely altered question presented is:",
+    "Whether a prosecutor's history of adjudicated purposeful race discrimination may be dismissed as irrelevant when assessing the credibility of his proffered explanations for peremptory strikes against minority prospective jurors?",
+    "GRANTED LIMITED TO THE FOLLOWING QUESTION: WHETHER THE MISSISSIPPI SUPREME COURT ERRED IN HOW IT APPLIED BATSON v. KENTUCKY, 476 U.S. 79 (1986) IN THIS CASE."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "62",
+   "date": "2019-06-21",
+   "docket": "18-457",
+   "name": "North Carolina Dept. of Revenue v. Kimberley Rice Kaestner 1992 Family Trust",
+   "summary": "The presence of in-state beneficiaries alone does not empower a State to tax trust income that has not been distributed to the beneficiaries where the beneficiaries have no right to demand that income and are uncertain to receive it.",
+   "author_code": "SS",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/18-457_2034.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "SOTOMAYOR, J., delivered the opinion for a unanimous Court. ALITO, J., filed a concurring opinion, in which ROBERTS, C. J., and GORSUCH, J., joined.",
+   "lineup": {
+    "unanimous": true,
+    "justices": [
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "concurrence"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "concurrence"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "concurrence"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-14",
+     "quote": "As applied in these circumstances, the State’s tax violates the Due Process Clause of the Fourteenth Amendment."
+    },
+    {
+     "id": "art-1-sec-8-cl-3",
+     "quote": "A majority of the State Supreme Court reasoned that the Kaestner Trust and its beneficiaries “have legally —————— 4 The trial court also held that North Carolina’s tax violates the dormant Commerce Clause."
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/18-00457qp.pdf",
+   "question_presented": [
+    "More than $120 billion of our nation's income flows through trusts. That income is a vital source of tax revenue for the states. Eleven states, including North Carolina, tax trust income when a trust's beneficiaries are state residents.",
+    "For the last ninety years, however, this Court has been silent on whether these taxes comport with due process. The Court's last words on the subject come from the Pennoyer era of due-process analysis. Pennoyer v. Neff, 95 U.S. 714 (1878). As a result, lower courts and state taxing authorities have been searching in vain for modern guidance.",
+    "There is now a direct split spanning nine states. Four state courts have held that the Due Process Clause allows states to tax trusts based on trust beneficiaries' in-state residency. Five state courts, including two state supreme courts this year, have concluded that the Due Process Clause forbids these taxes.",
+    "The Due Process Clause should not have different meanings in different statesparticularly when billions of dollars of state-tax revenue hang in the balance. The question presented to this Court is:",
+    "Does the Due Process Clause prohibit states from taxing trusts based on trust beneficiaries' in-state residency?"
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "61",
+   "date": "2019-06-21",
+   "docket": "17-9560",
+   "name": "Rehaif v. United States",
+   "summary": "In a prosecution under 18 U. S. C. §922(g) and §924(a)(2), the Government must prove both that the defendant knew he possessed a firearm and that he knew he belonged to the relevant category of persons barred from possessing a firearm.",
+   "author_code": "B",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-9560_new_onkq.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "BREYER, J., delivered the opinion of the Court, in which ROBERTS, C. J., and GINSBURG, SOTOMAYOR, KAGAN, GORSUCH, and KAVANAUGH, JJ., joined. ALITO, J., filed a dissenting opinion, in which THOMAS, J., joined.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "art-1-sec-8-cl-3",
+     "quote": "Jurisdictional elements do not describe the “evil Congress seeks to prevent,” but instead simply ensure that the Federal Government has the constitutional authority to regulate the defendant’s conduct (normally, as here, through its Commerce Clause power)."
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/17-09560qp.pdf",
+   "question_presented": [
+    "Under federal law, persons of various statuses are prohibited from \"possess[ing] in or affecting commerce, any firearm or ammunition.\" 18 U.S.C.§ 922(g).One .such status is being an alien \"illegally or unlawfully in the United States.\" 18 U.S.C.§ 922(g) (5)(A).",
+    "The penalty for violating § 922(g) is found in 18 U.S.C.§ 924, which provides \"Whoever knowingly violates subsection ...(g) ...of section 922 shall be fined, ...imprisoned, ...or both. 18 U.S.C.§ 924(a)(2).",
+    "The question presented is:",
+    "Whether the \"knowingly\" provision of § 924(a)(2) applies to both the possession and status elements of a § 922(g) crime, as has been urged by then-Judge, now Justice Gorsuch, or whether it applies only to the possession element, as has been held by the courts."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "59",
+   "date": "2019-06-20",
+   "docket": "17-6086",
+   "name": "Gundy v. United States",
+   "summary": "The Second Circuit’s judgment that 34 U. S. C. §20913(d)—which requires the Attorney General to apply the Sex Offender Registration and Notification Act’s registration requirements as soon as feasible to offenders convicted before the statute’s enactment—is not an unconstitutional delegation of legislative authority is affirmed.",
+   "author_code": "EK",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-6086_2b8e.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "KAGAN, J., announced the judgment of the Court and delivered an opinion, in which GINSBURG, BREYER, and SOTOMAYOR, JJ., joined. ALITO, J., filed an opinion concurring in the judgment. GORSUCH, J., filed a dissenting opinion, in which ROBERTS, C. J., and THOMAS, J., joined. KAVANAUGH, J., took no part in the consideration or decision of the case.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "took no part"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/17-06086qp.pdf",
+   "question_presented": [
+    "(1) Whether convicted sex offenders are \"required to register” under the federal Sex Offender Notification and Registration Act (\"SORNA”) while in custody, regardless of how long they have until release. (2) Whether all offenders convicted of a qualifying sex offense prior to SORNA's enactment are \"required to register\" under SORNA no later than August 1, 2008. (3) Whether a defendant violates 18 U.S.C. § 2250(a), which requires interstate travel, where his only movement between states occurs while he is in the custody of the Federal Bureau of Prisons and serving a prison sentence. (4) Whether SORNA's delegation of authority to the Attorney General to issue regulations under 42 U.S.C. § 16913(d) violates the nondelegation doctrine.",
+    "GRANTED LIMITED TO QUESTION 4 PRESENTED BY THE PETITION."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "58",
+   "date": "2019-06-20",
+   "docket": "18-485",
+   "name": "McDonough v. Smith",
+   "summary": "The statute of limitations for McDonough’s 42 U. S. C. §1983 fabricated-evidence claim against his prosecutor began to run when the criminal proceedings against him terminated in his favor—that is, when he was acquitted at the end of his second trial.",
+   "author_code": "SS",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/18-485_g2bh.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "SOTOMAYOR, J., delivered the opinion of the Court, in which ROBERTS, C. J., and GINSBURG, BREYER, ALITO, and KAVANAUGH, JJ., joined. THOMAS, J., filed a dissenting opinion, in which KAGAN and GORSUCH, JJ., joined.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-4",
+     "quote": "Wallace held that the limitations period begins to run on a §1983 claim alleging an unlawful arrest under the Fourth Amendment as soon as the arrestee “becomes detained pursuant to legal process,” not when he is ultimately released. 549 U."
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/18-00485qp.pdf",
+   "question_presented": [
+    "Whether the statute of limitations for a Section 1983 claim based on fabrication of evidence in criminal proceedings begins to run when those proceedings terminate in the defendant's favor (as the majority of circuits has held) or whether it begins to run when the defendant becomes aware of the tainted evidence and its improper use (as the Second Circuit held below)."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "57",
+   "date": "2019-06-20",
+   "docket": "17-1717",
+   "name": "American Legion v. American Humanist Assn.",
+   "summary": "The Bladensburg Cross does not violate the Establishment Clause.",
+   "author_code": "A",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-1717_j426.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": null,
+   "lineup": [],
+   "provisions": [
+    {
+     "id": "amend-1",
+     "quote": "Eighty-nine years after the dedication of the Cross, respondents filed this lawsuit, claiming that they are offended by the sight of the memorial on public land and that its presence there and the expenditure of public funds to maintain it violate the Establishment Clause of the First Amendment."
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/17-01717qp.pdf",
+   "question_presented": [
+    "In the decision below, the Fourth Circuit held that a 93-year-old memorial to the fallen of World War I is an unconstitutional establishment of religion, merely because it is shaped like a cross. The Fourth Circuit reached this conclusion even though the memorial was designed to be a war memorial, has only ever been a war memorial, has only ever been regarded by the community as a war memorial, and is on public land only because of traffic safety concerns that arose 40 years after the memorial was built. The questions presented are:",
+    "1. Whether a 93-year-old memorial to the fallen of World War I is unconstitutional merely because it is shaped like a cross.",
+    "2. Whether the constitutionality of a passive display incorporating religious symbolism should be assessed under the tests articulated in Lemon v. Kurtzman, 403 U.S. 602 (1971), Van Orden v. Perry, 545 U.S. 677 (2005), Town of Greece v. Galloway, 134 S. Ct. 1811 (2014), or some other test.",
+    "3. Whether, if the test from Lemon v. Kurtzman, 403 U.S. 602 (1971), applies, the expenditure of funds for routine upkeep and maintenance of a cross-shaped war memorial, without more, amounts to an excessive entanglement with religion in violation of the First Amendment."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "56",
+   "date": "2019-06-20",
+   "docket": "17-1705",
+   "name": "PDR Network, LLC v. Carlton Harris Chiropractic, Inc.",
+   "summary": "The extent to which a 2006 FCC Order interpreting the term “unsolicited advertisement” binds lower courts may depend on the resolution of two preliminary questions that the Fourth Circuit should address in the first instance: (1) whether the Order is the equivalent of a legislative rule, which has the force and effect of law, or an interpretative rule, which does not; and (2) whether petitioners had a “prior” and “adequate” opportunity to seek judicial review of the Order.",
+   "author_code": "B",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-1705_8n59.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "BREYER, J., delivered the opinion of the Court, in which ROBERTS, C. J., and GINSBURG, SOTOMAYOR, and KAGAN, JJ., joined. THOMAS, J., filed an opinion concurring in the judgment, in which GORSUCH, J., joined. KAVANAUGH, J., filed an opinion concurring in the judgment, in which THOMAS, ALITO, and GORSUCH, JJ., joined.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/17-01705qp.pdf",
+   "question_presented": [
+    "This case presents a challenge to the jurisdiction of every court in the nation to interpret and apply the law. A critical question, and circuit split, persists concerning the interplay between the Hobbs Act, also known as the Administrative Orders Review Act, 28 U.S.C. § 2342, and this Court's seminal decision in Chevron USA, Inc. v. Nat. Res. Def Council, Inc., 467 U.S. 837 (1984). This Court's review is needed to clarify the jurisdiction of all courts to decide the proper level of deference afforded to interpretive agency guidance. If allowed to stand, the Fourth Circuit's jurisdiction-stripping ruling would elevate those agencies identified in the Hobbs Act above even the judiciary; empowering agency orders to trump the courts' fundamental \"province and duty\" to interpret the law.",
+    "In enacting the Telephone Consumer Protection Act of 1991 (\"TCPA\"), Congress permitted civil liability only for sending \"unsolicited advertisements\" by fax. 47 U.S.C. § 227(b) (l)(C). In 2006, the Federal Communications Commission (\"FCC\"), tasked with implementing the TCPA, promulgated a Final Rule with respect to those faxes that \"promote goods and services even at no cost.\"",
+    "Under Chevron, courts are empowered to independently assess whether a statutory term is \"unambiguous,\" and thus, ripe for judicial interpretation. If a term is deemed ambiguous, courts still retain their discretion to defer to agency guidance. But courts owe an agency's interpretation of the law no deference unless, after employing traditional tools of statutory construction, they find themselves unable to discern Congress's meaning.",
+    "Applying a traditional Chevron analysis, the District Court for the Southern District of West Virginia held the term \"advertisement\" in the TCPA was unambiguous; thus, it need not automatically defer to the FCC's guidance in deciding whether to grant Defendant/Petitioner's motion to dismiss. The District Court nevertheless \"harmonized\" the FCC's interpretive guidance with its own reading of the TCPA, and held the single fax at issue could not be read to \"promote\" anything other than information. In a split decision, the Fourth Circuit vacated and remanded, holding instead that the Hobbs Act \"precluded\" the District Court from engaging in a Chevron analysis, and that the District Court was required to automatically defer to the FCC's guidance on what qualifies as an \"advertisement\" under the TCPA.",
+    "Congress passed the Hobbs Act to provide a mechanism for judicial review of certain agency orders. To ensure the Hobbs Act did not impugn on the \"province and duty\" of the judiciary, the statute was intended to bar only facial challenges to the \"validity\" of an agency's order-not judicial review of the applicability of an agency order with respect to a particular set of facts and circumstances. As observed by the Sixth and Ninth Circuits in this precise context, a deepening circuit split exists as to whether courts must automatically defer to, and broadly apply, the FCC's definition of an \"advertisement\" in the absence of such ambiguity.",
+    "Ignoring cannons of statutory interpretation, the Fourth Circuit also held the FCC's guidance created a per se rule that faxes that promote goods and services \"even at no cost\" constitute \"advertisements\"-despite the lack of any commercial nexus to a firm’s business. This ruling created a circuit split with the Second, Sixth, Ninth and Eleventh Circuits, all of which require such a nexus, as well as a separate split with the Second Circuit, which held the FCC imposed only a rebuttable presumption that a fax promoting free goods and services qualifies as an “advertisement.\"",
+    "Thus, the questions presented are:",
+    "1. Does the Hobbs Act strip courts of jurisdiction to engage in a traditional Chevron",
+    "analysis and require automatic deference to an agency's order even if there has been no",
+    "challenge to the \"validity'' of such order?",
+    "2. Must faxes that \"promote goods and services even at no cost\" have a commercial nexus",
+    "to a firm’s business to qualify as an \"advertisement\" under the TCPA, or does a plain reading",
+    "of the FCC's 2006 order create a per se rule that such faxes are automatically",
+    "\"advertisements\"?",
+    "GRANTED LIMITED TO THE FOLLOWING QUESTION: WHETHER THE HOBBS ACT"
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "55",
+   "date": "2019-06-17",
+   "docket": "17-1702",
+   "name": "Manhattan Community Access Corp. v. Halleck",
+   "summary": "Petitioner, a private nonprofit corporation designated by New York City to operate the public access channels on the Manhattan cable system owned by Time Warner (now Charter), is not a state actor subject to the First Amendment.",
+   "author_code": "BK",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-1702_h315.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "KAVANAUGH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, and GORSUCH, JJ., joined. SOTOMAYOR, J., filed a dissenting opinion, in which GINSBURG, BREYER, and KAGAN, JJ., joined.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-1",
+     "quote": "The Free Speech Clause of the First Amendment constrains governmental actors and protects private actors."
+    },
+    {
+     "id": "amend-14",
+     "quote": "abridging the freedom of speech.” Ratified in 1868, the Fourteenth Amendment makes the First Amendment’s Free Speech Clause applicable against the States: “No State shall make or enforce any law which shall abridge the privileges or immunities of citizens of the United States; nor shall any State deprive any person of life, liberty, or property, without due process of law . . . .” §1."
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/17-01702qp.pdf",
+   "question_presented": [
+    "1. Whether the Second Circuit erred in rejecting this Court's state actor tests and instead creating a per se rule that private operators of public access channels are state actors subject to constitutional liability.",
+    "2. Whether the Second Circuit erred in holding- contrary to the Sixth and D.C. Circuitsthat private entities operating public access television stations are state actors for constitutional purposes where the state has no control over the private entity's board or operations."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "54",
+   "date": "2019-06-17",
+   "docket": "16-1275",
+   "name": "Virginia Uranium, Inc. v. Warren",
+   "summary": "The Fourth Circuit’s judgment that the Atomic Energy Act does not preempt Virginia’s prohibition on uranium mining in the Commonwealth is affirmed.",
+   "author_code": "NG",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/16-1275_7lho.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "GORSUCH, J., announced the judgment of the Court and delivered an opinion, in which THOMAS and KAVANAUGH, JJ., joined. GINSBURG, J., filed an opinion concurring in the judgment, in which SOTOMAYOR and KAGAN, JJ., joined. ROBERTS, C. J., filed a dissenting opinion, in which BREYER and ALITO, JJ., joined.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "art-6-cl-2",
+     "quote": "The company filed suit, alleging that, under the Constitution’s Supremacy Clause, the Atomic Energy Act (AEA) preempts state uranium mining laws like Virginia’s and ensconces the Nuclear Regulatory Commission (NRC) as the lone regulator in the field."
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/16-01275qp.pdf",
+   "question_presented": [
+    "This Court has held that the Atomic Energy Act (\"AEA\") \"occupie[s] the entire field of nuclear safety concerns,\" Pacific Gas & Elec. Co. v. State Energy Res. Conservation & Dev. Comm'n, 461 U.S. 190, 212 (1983), and it has \"defined the preempted field, in part, by reference to the motivation behind [a challenged] state law,\" English v. General Elec. Co., 496 U.S. 72, 84 (1990). In accordance with these precedents, the Tenth Circuit has held that \"a state cannot use its authority'' over activities indisputably subject to State regulation as a pretextual \"means of regulating radiological hazards\" arising from activities entrusted by the AEA to the Nuclear Regulatory Commission (\"NRC\"). Skull Valley Band of Goshute Indians v. Nielson, 376 F.3d 1247-48 (10th Cir. 2004). Accord, e.g., Entergy Nuclear Vermont Yankee, LLC v. Shumlin, 733 F.3d 393, 416 (2d Cir. 2013). In contrast, the divided panel below held that so long as a challenged state law \"does not [on its face] purport to regulate an activity within the [AEA]'s reach,\" courts may not \"conduct a pretext analysis\" to \"decipher whether the legislature was motivated\" by radiological safety concerns.\" App.14a, 15a, 18a.",
+    "The question presented is:",
+    "Does the AEA preempt a state law that on its face regulates an activity within its jurisdiction (here uranium mining), but has the purpose and effect of regulating the radiological safety hazards of activities entrusted to the NRC (here, the milling of uranium and the management of the resulting tailings)?"
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "53",
+   "date": "2019-06-17",
+   "docket": "17-646",
+   "name": "Gamble v. United States",
+   "summary": "The dual sovereignty doctrine—under which two offenses are not the “same offence” for double jeopardy purposes if prosecuted by separate sovereigns—is upheld.",
+   "author_code": "A",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-646_new2_1an2.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "ALITO, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, BREYER, SOTOMAYOR, KAGAN, and KAVANAUGH, JJ., joined. THOMAS, J., filed a concurring opinion. GINSBURG, J., and GORSUCH, J., filed dissenting opinions.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "concurrence",
+       "majority"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-2",
+     "quote": "570, 605–610 (2008), took treatises of a similar vintage to shed light on the public understanding in 1791 of the right codified by the Second Amendment."
+    },
+    {
+     "id": "amend-4",
+     "quote": "The analogy Gamble draws is to the evolution of our doctrine on the Fourth Amendment right against unreasonable searches and seizures.16 We have long enforced this right by barring courts from relying on evidence gathered in an illegal search."
+    },
+    {
+     "id": "amend-5",
+     "quote": "We consider in this case whether to overrule a longstanding interpretation of the Double Jeopardy Clause of the Fifth Amendment."
+    },
+    {
+     "id": "amend-6",
+     "quote": "The Declaration was alluding to “the so-called Murderers’ Act, passed by Parliament after the Boston Massacre,” Amar, Sixth Amendment First Principles, 84 Geo."
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/17-00646qp.pdf",
+   "question_presented": [
+    "Whether the Court should overrule the \"separate sovereigns\" exception to the Double Jeopardy Clause."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "52",
+   "date": "2019-06-17",
+   "docket": "18-281",
+   "name": "Virginia House of Delegates v. Bethune-Hill",
+   "summary": "The House of Delegates lacks standing to appeal the invalidation of Virginia’s redistricting plan.",
+   "author_code": "G",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/18-281_6j37.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "GINSBURG, J., delivered the opinion of the Court, in which THOMAS, SOTOMAYOR, KAGAN, and GORSUCH, JJ., joined. ALITO, J., filed a dissenting opinion, in which ROBERTS, C. J., and BREYER and KAVANAUGH, JJ., joined.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-14",
+     "quote": "Voters in 12 of the impacted House districts sued two Virginia state agencies and four election officials (collectively, State Defendants) charging that the redrawn districts were racially gerrymandered in violation of the Fourteenth Amendment’s Equal Protection Clause."
+    },
+    {
+     "id": "art-3",
+     "quote": "In the appeal from the remedial order, the House and the State Defendants largely repeat the arguments on standing earlier I To reach the merits of a case, an Article III court must have jurisdiction."
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/18-00281qp.pdf",
+   "question_presented": [
+    "1. Whether the district court conducted a proper \"holistic\" analysis of the majority-minority Virginia House of Delegates districts under the prior decision in this case, Bethune-Hill v. Va. State Bd. of Elections, 137 S. Ct. 788, 799 (2017), even though it ignored a host of evidence, including:",
+    "a. the overwhelming majority of district lines, which were carried over unchanged from the prior map;",
+    "b. the geographic location of population disparities, which imposed severe redistricting constraints and directly impacted which voters were moved into and out of the majorityminority districts; and",
+    "c. the degree of constraint the House's Voting Rights Act compliance goals imposed in implementation, which was minimal. 2. Whether the Bethune-Hill \"predominance\" test is satisfied merely by a lengthy description of ordinary Voting Rights Act compliance measures. 3. Whether the district court erred in relying on expert analysis it previously rejected as unreliable and irrelevant and expert analysis that lacked any objective or coherent methodology. 4. Whether the district court committed clear error in ignoring the entirety of the House's evidentiary presentation under the guise of credibility determinations unsupported by the record and predicated on expert testimony that should not have been credited or even admitted. 5. Whether Virginia's choice to draw 11 \"safe\" majority-minority districts of around or above 55% black voting-age population (\"BVAP\") was narrowly tailored in light of:",
+    "a. the discretion the Voting Rights Act afforded covered jurisdictions to \"choose to create a certain number of 'safe' districts, in which it is highly likely that minority voters will be able to elect the candidate of their choice,\" Georgia v. Ashcroft, 539 U.S. 461, 480 (2003), or",
+    "b. the requirement the Voting Rights Act, as amended, imposed on covered jurisdictions \"to prove the absence of racially polarized voting\" to justify BVAP reductions towards or below 50% BVAP, id. at 500 n.3 (Souter, J., dissenting). 6. Whether the district court erred in ignoring the district-specific evidence before the House in 2011 justifying safe districts at or above 55% BVAP. JURISDICTION POSTPONED. IN ADDITION TO THE QUESTIONS PRESENTED BY THE JURISDICTIONAL STATEMENT, THE PARTIES ARE DIRECTED TO FULLY BRIEF THE FOLLOWING QUESTION: WHETHER APPELLANTS HAVE STANDING TO BRING THIS APPEAL.",
+    "JURISDICTION POSTPONED 11/13/2018"
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "51",
+   "date": "2019-06-10",
+   "docket": "17-778",
+   "name": "Quarles v. United States",
+   "summary": "Michigan’s third-degree home-invasion statute substantially corresponds to or is narrower than generic burglary for purposes of qualifying for enhanced sentencing under the Armed Career Criminal Act.",
+   "author_code": "BK",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-778_7li8.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "KAVANAUGH, J., delivered the opinion for a unanimous Court. THOMAS, J., filed a concurring opinion.",
+   "lineup": {
+    "unanimous": true,
+    "justices": [
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "concurrence"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/17-00778qp.pdf",
+   "question_presented": [
+    "The Armed Career Criminal Act, 18 U.S.C. § 924(e), imposes a mandatory fifteen-year prison term upon any convicted felon who unlawfully possesses a firearm and who has three or more prior convictions for any \"violent felony or * * * serious drug offense.\" The definition of a \"violent felony\" includes a burglary conviction that is punishable by imprisonment for a term exceeding one year. See § 924(e)(2)(B)(ii). In Taylor v. United States, 495 U.S. 575 (1990), this Court held that § 924(e) uses the term \"burglary\" in its generic sense, to cover any crime \"having the basic elements of unlawful or unprivileged entry into, or remaining in, a building or structure, with intent to commit a crime.\" Id. at 598- 599.",
+    "The question presented is:",
+    "Whether (as two circuits hold) Taylor's definition of generic burglary requires proof that intent to commit a crime was present at the time of unlawful entry or first unlawful remaining, or whether (as the court below and three other circuits hold) it is enough that the defendant formed the intent to commit a crime at any time while \"remaining in\" the building or structure."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "50",
+   "date": "2019-06-10",
+   "docket": "17-1594",
+   "name": "Return Mail, Inc. v. Postal Service",
+   "summary": "The Federal Government is not a “person” capable of petitioning the Patent Trial and Appeal Board to institute patent review proceedings under the Leahy-Smith America Invents Act.",
+   "author_code": "SS",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-1594_1an2.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "SOTOMAYOR, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, GORSUCH, and KAVANAUGH, JJ., joined. BREYER, J., filed a dissenting opinion, in which GINSBURG and KAGAN, JJ., joined.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/17-01594qp.pdf",
+   "question_presented": [
+    "The government cannot be sued for patent infringement under the Patent Act, 35 U.S.C. §§ 1 et seq., because it can take \"a license to use the inventio[n]\" by \"exert[ing] the power of eminent domain.\" Crozier v. Fried. Krupp Aktiengesellschaft, 224 U.S. 290, 305 (1912). Thus, a patent owner's exclusive remedy for governmental use is to pursue a compensation action under 28 U.S.C. § 1498(a) at the U.S. Court of Federal Claims.",
+    "In 2011, Congress enacted the Leahy-Smith America Invents Act (AIA), which allows a \"person\" who has been sued for patent \"infringement\" to challenge the patent's validity through a covered business method (CBM) review before the Patent Trial and Appeal Board. Respondent, the U.S. Postal Service, petitioned for CBM review of Petitioner's patent after Petitioner filed suit under§ 1498(a). The Board instituted the review, concluding that it has authority to adjudicate proceedings initiated by the government, and later issued a final decision invaliding Petitioner's patent. The Federal Circuit affirmed, over a dissenting opinion. The questions presented are:",
+    "1. Whether the government is a \"person\" who may petition to institute review proceedings under the AIA.",
+    "2. Whether a§ 1498(a) action for the eminent domain taking of a patent license by the government is a suit for patent \"infringement\" under the AIA."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "49",
+   "date": "2019-06-10",
+   "docket": "18-389",
+   "name": "Parker Drilling Management Services, Ltd. v. Newton",
+   "summary": "Under the Outer Continental Shelf Lands Act, where federal law addresses the relevant issue, state law is not adopted as surrogate federal law on the Outer Continental Shelf.",
+   "author_code": "T",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/18-389_4g15.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "THOMAS, J., delivered the opinion for a unanimous Court.",
+   "lineup": {
+    "unanimous": true,
+    "justices": [
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/18-00389qp.pdf",
+   "question_presented": [
+    "In the Outer Continental Shelf Lands Act (\"OCSLA\"), Congress declared federal law to be the exclusive source of law on the Outer Continental Shelf (\"OCS\"). To fill the gaps in the coverage of federal law, Congress provided that the law of the adjacent state would be borrowed as federal law, to the extent that such state law is \"applicable\" and \"not inconsistent with\" existing federal law. Consistent with this Court's decisions, the Fifth Circuit has long held that state law is not borrowed as surrogate federal law under OCSLA unless there is a gap in federal law, as with a garden-variety contract claim. In the decision below, the Ninth Circuit expressly disagreed with the Fifth Circuit and held that state law should be borrowed as federal law governing the OCS whenever state law pertains to the subject matter of a lawsuit and is not preempted by inconsistent federal law, regardless of whether there is a gap in federal law. It thus held that California's wage-and-hour laws apply to claims filed by workers on drilling platforms on the OCS, even though the Fair Labor Standards Act already provides a comprehensive set of federal rights and remedies. The result is wholly unanticipated and potentially massive liability for OCS operators that fully complied with the FLSA.",
+    "The question presented is:",
+    "Whether, under OCSLA, state law is borrowed as the applicable federal law only when there is a gap in the coverage of federal law, as the Fifth Circuit has held, or whenever state law pertains to the subject matter of a lawsuit and · is not preempted by inconsistent federal law, as the Ninth Circuit has held."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "48",
+   "date": "2019-06-03",
+   "docket": "17-1484",
+   "name": "Azar v. Allina Health Services",
+   "summary": "Because the Department of Health and Human Services neglected its statutory notice-and-comment obligations when it revealed a new policy that dramatically—and retroactively—reduced Medicare payments to hospitals serving low-income patients, its policy must be vacated.",
+   "author_code": "NG",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-1484_4f57.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "GORSUCH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, GINSBURG, ALITO, SOTOMAYOR, and KAGAN, JJ., joined. BREYER, J., filed a dissenting opinion. KAVANAUGH, J., took no part in the consideration or decision of the case.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "took no part"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/17-01484qp.pdf",
+   "question_presented": [
+    "The Department of Health and Human Services (HHS) must utilize notice-and-comment rulemaking to promulgate rules, requirements, or statements of policy that \"establish[] or change[]\" a \"substantive legal standard\" governing payment for services under the Medicare Act, 42 U.S.C. 1395hh(a)(2). See 42 U.S.C. 1395hh(b)(l). The question presented is:",
+    "Whether Section 1395hh(a)(2) requires HHS to conduct notice-and-comment rulemaking before providing instructions to a Medicare Administrative Contractor that makes initial determinations of payments due under Medicare, when those instructions rest on a non-- legally-binding administrative interpretation of a relevant statutory provision."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "47",
+   "date": "2019-06-03",
+   "docket": "18-489",
+   "name": "Taggart v. Lorenzen",
+   "summary": "A creditor may be held in civil contempt for violating a bankruptcy court’s discharge order if there is no fair ground of doubt as to whether the order barred the creditor’s conduct.",
+   "author_code": "B",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/18-489_p8k0.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "BREYER, J., delivered the opinion for a unanimous Court.",
+   "lineup": {
+    "unanimous": true,
+    "justices": [
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/18-00489qp.pdf",
+   "question_presented": [
+    "This case presents a clear and intractable conflict regarding an important question of federal bankruptcy law.",
+    "According to the Ninth Circuit, a \"creditor's good faith belief that the [Bankruptcy Code's] discharge injunction does not apply * ** precludes a finding of contempt,\" even if the creditor acted \"unreasonbl[y ]\" in violating a debtor's rights. That holding directly conflicts with the decisions of three courts of appeals, two bankruptcy appellate panels, and dozens of lower courts. Contrary to the Ninth Circuit, these other courts hold that the Code authorizes relief for discharge violations, irrespective of a creditor's good faith: \"'the focus of the court's inquiry in civil contempt proceedings is not on the subjective beliefs or intent of the alleged contemnors in complying with the order, but whether in fact their conduct complied with the order at issue.\"'",
+    "This \"ineluctabl[e]\" conflict was recognized by the panel, and it has since been acknowledged by multiple judges and expert commentators. The question presented was the sole basis for the decision below, and the relevant facts are clean and undisputed. Its correct disposition is vital to the proper administration of the Code, and this case is the ideal vehicle for resolving the entrenched conflict.",
+    "The question presented is:",
+    "Whether, under the Bankruptcy Code, a creditor's good-faith belief that the discharge injunction does not apply precludes a finding of civil contempt."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "46",
+   "date": "2019-06-03",
+   "docket": "18-525",
+   "name": "Fort Bend County v. Davis",
+   "summary": "The charge-filing precondition to suit set out in Title VII of the Civil Rights Act of 1964 is not a jurisdictional requirement.",
+   "author_code": "G",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/18-525_m6hn.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "GINSBURG, J., delivered the opinion for a unanimous Court.",
+   "lineup": {
+    "unanimous": true,
+    "justices": [
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "art-3",
+     "quote": null
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/18-00525qp.pdf",
+   "question_presented": [
+    "Title VII of the Civil Rights Act of 1964, 42 U.S.C. § 2000e et seq., requires plaintiffs to exhaust claims of employment discrimination with the EEOC before filing suit in federal court. Id. § 2000e-5(b), (f)(1). The question presented is:",
+    "Whether Title VII's administrative exhaustion requirement is a jurisdictional prerequisite to suit, as three Circuits have held, or a waivable claim-processing rule, as eight Circuits have held."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "45",
+   "date": "2019-06-03",
+   "docket": "17-8995",
+   "name": "Mont v. United States",
+   "summary": "Pretrial detention later credited as time served for a new conviction tolls a supervised-release term under 18 U. S. C. §3624(e), even if the court must make the tolling calculation after learning whether the time will be credited.",
+   "author_code": "T",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-8995_new_097c.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "THOMAS, J., delivered the opinion of the Court, in which ROBERTS, C. J., and GINSBURG, ALITO, and KAVANAUGH, JJ., joined. SOTOMAYOR, J., filed a dissenting opinion, in which BREYER, KAGAN, and GORSUCH, JJ., joined.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/17-08995qp.pdf",
+   "question_presented": [
+    "Whether a statute directed to the administration of imprisoned individuals serves as authority to alter or suspend the running of a criminal sentence of supervised release, when such \"tolling'' is without judicial action, and requires the term \"imprisonment\" as used in the administrative statute, to include pretrial detention prior to an adjudication of guilt. Is a district court required to exercise its jurisdiction in order to suspend the running of a supervised release sentence as directed under 18 U.S.C. §3583(i) prior to expiration of the term of supervised release, when a supervised releasee is in pretrial detention, or does 18 U.S.C. §3624 (e) toll the running of supervised release while in pretrial detention?"
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "44",
+   "date": "2019-05-28",
+   "docket": "18-483",
+   "name": "Box v. Planned Parenthood of Indiana and Kentucky, Inc.",
+   "summary": "Indiana’s law relating to the disposition of fetal remains by abortion providers passes rational basis review; certiorari is denied on the question whether the State may bar the knowing provision of sex-, race-, or disability-selective abortions by abortion providers, as only the Seventh Circuit has addressed this kind of law.",
+   "author_code": "PC",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/18-483_3d9g.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "PER CURIAM. Indiana’s petition for certiorari argues that the Court of Appeals for the Seventh Circuit incorrectly invalidated two new provisions of Indiana law: the first relating to the disposition of fetal remains by abortion providers; and the second barring the knowing provision of sex-, race-, or disability-selective abortions by abortion providers. See Ind. Code §§16−34−2−1.1(a)(1)(K), 16−34−3−4(a), 16−34− 4−4, 16−34−4−5, 16−34−4−6, 16−34−4−7, 16−34− 4−8, 16−41−16−4(d), 16−41−16−5 (2018). We reverse the judgment of the Seventh Circuit with respect to the first question presented, and we deny the petition with respect to the second question presented. I The first challenged provision altered the manner in which abortion providers may dispose of fetal remains. Among other changes, it excluded fetal remains from the definition of infectious and pathological waste, §§16−41−16−4(d), 16−41−16−5, thereby preventing incineration of fetal remains along with surgical byproducts. It also authorized simultaneous cremation of fetal remains, §16−34−3−4(a), which Indiana does not generally allow for human remains, §23−14−31−39(a). The law did not affect a woman’s right under existing law “to determine the final disposition of the aborted fetus.” §16−34−3−2(a). INDIANA AND KENTUCKY, INC. Per Curiam Respondents have never argued that Indiana’s law creates an undue burden on a woman’s right to obtain an abortion. Cf. Planned Parenthood of Southeastern Pa. v. Casey, 505 U. S. 833, 874 (1992) (plurality opinion). Respondents have instead litigated this case on the assumption that the law does not implicate a fundamental right and is therefore subject only to ordinary rational basis review. See Planned Parenthood of Indiana and Kentucky, Inc. v. Commissioner of Indiana State Dept. of Health, 888 F. 3d 300, 307 (2018). To survive under that standard, a state law need only be “rationally related to legitimate government interests.” Washington v. Glucksberg, 521 U. S. 702, 728 (1997). The Seventh Circuit found Indiana’s disposition law invalid even under this deferential test. It first held that Indiana’s stated interest in “the ‘humane and dignified disposal of human remains’ ” was “not . . . legitimate.” 888 F. 3d, at 309. It went on to hold that even if Indiana’s stated interest were legitimate, “it [could not] identify a rational relationship” between that interest and “the law as written,” because the law preserves a woman’s right to dispose of fetal remains however she wishes and allows for simultaneous cremation. Ibid. We now reverse that determination. This Court has already acknowledged that a State has a “legitimate interest in proper disposal of fetal remains.” Akron v. Akron Center for Reproductive Health, Inc., 462 U. S. 416, 452, n. 45 (1983). The Seventh Circuit clearly erred in failing to recognize that interest as a permissible basis for Indiana’s disposition law. See Armour v. Indianapolis, 566 U. S. 673, 685 (2012) (on rational basis review, “the burden is on the one attacking the legislative arrangement to negative every conceivable basis which might support it”). The only remaining question, then, is whether Indiana’s law is rationally related to the State’s interest in proper disposal of fetal remains. We conclude that it is, even if it Per Curiam is not perfectly tailored to that end. See ibid. (the State need not have drawn “the perfect line,” as long as “the line actually drawn [is] a rational” one). We therefore uphold Indiana’s law under rational basis review. We reiterate that, in challenging this provision, respondents have never argued that Indiana’s law imposes an undue burden on a woman’s right to obtain an abortion. This case, as litigated, therefore does not implicate our cases applying the undue burden test to abortion regulations. Other courts have analyzed challenges to similar disposition laws under the undue burden standard. See Planned Parenthood of Indiana and Kentucky, Inc. v. Commissioner of Indiana State Dept. of Health, 2018 WL 3655854, *2−*3 (CA7, June 25, 2018) (Wood, C. J., concurring in denial of rehearing en banc). Our opinion expresses no view on the merits of those challenges. II Our opinion likewise expresses no view on the merits of the second question presented, i.e., whether Indiana may prohibit the knowing provision of sex-, race-, and disabilityselective abortions by abortion providers. Only the Seventh Circuit has thus far addressed this kind of law. We follow our ordinary practice of denying petitions insofar as they raise legal issues that have not been considered by additional Courts of Appeals. See this Court’s Rule 10. * * * In sum, we grant certiorari with respect to the first question presented in the petition and reverse the judgment of the Court of Appeals with respect to that question. We deny certiorari with respect to the second question presented. It is so ordered. INDIANA AND KENTUCKY, INC. Per Curiam JUSTICE SOTOMAYOR would deny the petition for a writ of certiorari as to both questions presented.",
+   "lineup": [],
+   "provisions": [],
+   "qp_url": null,
+   "question_presented": [],
+   "qp_checked": true
+  },
+  {
+   "r": "43",
+   "date": "2019-05-28",
+   "docket": "17-1606",
+   "name": "Smith v. Berryhill",
+   "summary": "A Social Security Administration Appeals Council dismissal on timeliness grounds of a request for review after a claimant has had an administrative law judge hearing on the merits qualifies as a “final decision . . . made after a hearing” for purposes of allowing judicial review under 42 U. S. C. §405(g).",
+   "author_code": "SS",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-1606_868c.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "SOTOMAYOR, J., delivered the opinion for a unanimous Court.",
+   "lineup": {
+    "unanimous": true,
+    "justices": [
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/17-01606qp.pdf",
+   "question_presented": [
+    "The Social Security Act provides for judicial review of administrative decisions rejecting benefits claims: \"[a]ny individual, after any final decision of the Commissioner of Social Security made after a hearing to which he was a party,\" may obtain judicial review of that decision in federal court. 42 U.S.C. §405(g).",
+    "Disability benefit claims are initially heard by an administrative law judge; adverse decisions may be appealed to the Appeals Council. Appeals Council decisions rejecting a claim on the merits are subject to judicial review. But the courts of appeals disagree about whether judicial review is available when the Appeals Council finally rejects a claim on the ground that the claimant's administrative appeal was not timely.",
+    "The question presented is whether the Appeals Council's decision to reject a disability claim on the ground that the claimant's appeal was untimely is a \"final decision\" subject to judicial review under Section 405(g).",
+    "ORDER OF 11/5/2018: DEEPAK GUPTA, ESQUIRE, OF WASHINGTON, D. C., IS INVITED TO BRIEF AND ARGUE THIS CASE, AS AMICUS CURIAE, IN SUPPORT OF THE JUDGMENT BELOW."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "42",
+   "date": "2019-05-28",
+   "docket": "17-1471",
+   "name": "Home Depot U. S. A., Inc. v. Jackson",
+   "summary": "Neither the general removal provision, 28 U. S. C. §1441(a), nor the removal provision in the Class Action Fairness Act of 2005, §1453(b), permit a third-party counterclaim defendant to remove a class-action claim from state to federal court.",
+   "author_code": "T",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-1471_e2p3.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "THOMAS, J., delivered the opinion of the Court, in which GINSBURG, BREYER, SOTOMAYOR, and KAGAN, JJ., joined. ALITO, J., filed a dissenting opinion, in which ROBERTS, C. J., and GORSUCH and KAVANAUGH, JJ., joined.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "art-3",
+     "quote": "Article III, §2, of the Constitution delineates “[t]he character of the controversies over which federal judicial authority may extend.” Insurance Corp. of Ireland v."
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/17-01471qp.pdf",
+   "question_presented": [
+    "This action was commenced when Citibank, N.A. filed a routine state-court collection action against respondent George W. Jackson. Petitioner Home Depot U. S. A., Inc. was not a party to that action and never became a party to that collection dispute. Jackson then filed a counterclaim against Citibank asserting class-action consumer-protection claims. In addition to naming Citibank, Jackson named Home Depot and another company as original defendant to that counterclaim class action. The Class Action Fairness Act of 2005, Pub. L. No. 109-2, 119 Stat. 4, permits \"any defendant in a state-court class action to remove the action to federal court if it satisfies certain jurisdictional requirements. Petitioner Home Depot is an original defendant in the class action at issue here and was never a plaintiff in any claim associated with this case. The question presented is:",
+    "Whether an original defendant to a class-action claim can remove the class action if it otherwise satisfies the jurisdictional requirements of the Class Action Fairness Act when the class action was originally asserted as a counterclaim against a co-defendant.",
+    "IN ADDITION TO THE QUESTIONS PRESENTED BY THE PETITION, THE PARTIES ARE DIRECTED TO BRIEF AND ARGUE THE FOLLOWING QUESTION: SHOULD THIS COURT’S HOLDING IN SHAMROCK OIL & GAS CORP. V. SHEETS, 313 U. S. 100 (1941) – THAT AN ORIGINAL PLAINTIFF MAY NOT REMOVE A COUNTERCLAIM AGAINST IT- EXTEND TO THIRD-PARTY COUNTERCLAIM DEFENDANTS?"
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "41",
+   "date": "2019-05-28",
+   "docket": "17-1174",
+   "name": "Nieves v. Bartlett",
+   "summary": "Because police officers had probable cause to arrest Bartlett, his First Amendment retaliatory arrest claim fails as a matter of law.",
+   "author_code": "R",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-1174_m5o1.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "ROBERTS, C. J., delivered the opinion of the Court, in which BREYER, ALITO, KAGAN, and KAVANAUGH, JJ., joined, and in which THOMAS, J., joined except as to Part II–D. THOMAS, J., filed an opinion concurring in part and concurring in the judgment. GORSUCH, J., filed an opinion concurring in part and dissenting in part. GINSBURG, J., filed an opinion concurring in the judgment in part and dissenting in part. SOTOMAYOR, J., filed a dissenting opinion.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority in part"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority in part"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority in part"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority in part"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority in part"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "concurrence in the judgment",
+       "majority in part"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "concurring in part and dissenting in part"
+      ],
+      "wrote": [
+       "concurring in part and dissenting in part"
+      ]
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "amend-1",
+     "quote": "Respondent Russell Bartlett sued petitioners—two police officers—alleging that they retaliated against him for his protected First Amendment speech by arresting him for disorderly conduct and resisting arrest."
+    },
+    {
+     "id": "amend-4",
+     "quote": "In the Fourth Amendment context, however, “we have almost uniformly rejected invitations to probe subjective intent.” al-Kidd, 563 U."
+    },
+    {
+     "id": "amend-14",
+     "quote": "806, 813 (1996) (“[T]he constitutional basis for objecting to intentionally discriminatory application of laws is the Equal Protection Clause . . . ”)."
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/17-01174qp.pdf",
+   "question_presented": [
+    "In Hartman v. Moore, 54 7 U.S. 250 (2006), this Court held that probable cause defeats a First Amendment retaliatory-prosecution claim under 42 U.S.C. § 1983 as a matter oflaw. Does probable cause likewise defeat a First Amendment retaliatory-arrest claim under § 1983?"
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "40",
+   "date": "2019-05-20",
+   "docket": "17-1657",
+   "name": "Mission Product Holdings, Inc. v. Tempnology, LLC",
+   "summary": "A bankruptcy debtor’s rejection of an executory contract under 11 U. S. C. §365 has the same effect as a breach of that contract outside bankruptcy; such an act thus cannot rescind rights that the contract previously granted.",
+   "author_code": "EK",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-1657_4f15.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "KAGAN, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, GINSBURG, BREYER, ALITO, SOTOMAYOR, and KAVANAUGH, JJ., joined. SOTOMAYOR, J., filed a concurring opinion. GORSUCH, J., filed a dissenting opinion.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "concurrence",
+       "majority"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/17-01657qp.pdf",
+   "question_presented": [
+    "1. Whether, under §365 of the Bankruptcy Code, a debtor-licensor's \"rejection\" of a license agreement which \"constitutes a breach of such contract,\" 11 U .S.C. §365(g)-terminates rights of the licensee that would survive the licensor's breach under applicable non-bankruptcy law.",
+    "2. Whether an exclusive right to sell certain products practicing a patent in a particular geographic territory is a \"right to intellectual property\" within the meaning of §365(n) of the Bankruptcy Code."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "39",
+   "date": "2019-05-20",
+   "docket": "17-532",
+   "name": "Herrera v. Wyoming",
+   "summary": "Wyoming’s statehood did not abrogate the Crow Tribe’s 1868 federal treaty right to hunt on the “unoccupied lands of the United States”; the lands of the Bighorn National Forest did not become categorically “occupied” when the forest was created.",
+   "author_code": "SS",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-532_q86b.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "SOTOMAYOR, J., delivered the opinion of the Court, in which GINSBURG, BREYER, KAGAN, and GORSUCH, JJ., joined. ALITO, J., filed a dissenting opinion, in which ROBERTS, C. J., and THOMAS and KAVANAUGH, JJ., joined.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/17-00532qp.pdf",
+   "question_presented": [
+    "Whether Wyoming's admission to the Union or the establishment of the Bighorn National Forest abrogated the Crow Tribe of Indians' 1868 federal treaty right to hunt on the \"unoccupied lands of the United States,\" thereby permitting the present-day criminal conviction of a Crow member who engaged in subsistence hunting for his family."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "38",
+   "date": "2019-05-20",
+   "docket": "17-290",
+   "name": "Merck Sharp & Dohme Corp. v. Albrecht",
+   "summary": "“Clear evidence” that the FDA would not have approved a change to a drug’s label—thus pre-empting a state-law failure-to-warn claim—is evidence showing that the drug manufacturer fully informed the FDA of the justifications for the warning required by state law and that the FDA, in turn, informed the drug manufacturer that the FDA would not approve a change to the drug’s label to include that warning; the question of agency disapproval is primarily one of law for a judge to decide.",
+   "author_code": "B",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-290_i425.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "BREYER, J., delivered the opinion of the Court, in which THOMAS, GINSBURG, SOTOMAYOR, KAGAN, and GORSUCH, JJ., joined. THOMAS, J., filed a concurring opinion. ALITO, J., filed an opinion concurring in the judgment, in which ROBERTS, C. J., and KAVANAUGH, J., joined.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "concurrence",
+       "majority"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "art-6-cl-2",
+     "quote": "The Supremacy Clause grants “supreme” status only to the “the Laws of the United States.” U."
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/17-00290qp.pdf",
+   "question_presented": [
+    "In Wyeth v. Levine, 555 U.S. 555 (2009), this Court held that the FDA's approval of a drug label does not, standing alone, insulate the manufacturer from failure-to-warn liability under state tort law. At the same time, the Court recognized that if \"the FDA would not have approved\" the label demanded by state law, then the manufacturer could invoke an \"impossibility'' preemption defense. Id. at 571.",
+    "In this case, it was \"undisputed\" that (i) \"the FDA was aware of the possible link\" between petitioner's drug and the risk at issue; (ii) petitioner \"submitted a comprehensive safety update to the FDA reporting . . . numerous studies\" finding \"such an association\"; (iii) petitioner \"proposed warning language\" about this risk, but the FDA \"rejected\" it; (iv) the FDA stated that the \"conflicting nature of the literature d[id] not provide a clear path forward” and that it needed \"more time\" to consider \"the issue of a precaution\"; and (v) only later, after a report from a task force, did the FDA become \"confident” that an association \"potentially'' existed. Pet.App.59a-60a.",
+    "The Third Circuit nonetheless held that a jury could find that petitioner had not shown by \"clear and convincing evidence\" that the FDA would have rejected a warning label of the type that respondents claim state law required. See Pet.App.37a, 56a-57a.",
+    "The question presented is: Is a state-law failure-to-warn claim preempted when the FDA rejected the drug manufacturer’s proposal to warn about the risk after being provided with the relevant scientific data; or must such a case go to a jury for conjecture as to why the FDA rejected the proposed warning?",
+    "JUSTICE ALITO TOOK NO PART. October 26, 2018 JUSTICE ALITO IS NO LONGER RECUSED."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "37",
+   "date": "2019-05-13",
+   "docket": "17-204",
+   "name": "Apple Inc. v. Pepper",
+   "summary": "Respondents, who purchased apps for their iPhones though Apple’s App Store, were direct purchasers from Apple under Illinois Brick Co. v. Illinois, 431 U. S. 720, and may sue Apple for allegedly monopolizing the retail market for the sale of iPhone apps.",
+   "author_code": "BK",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-204_bq7d.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "KAVANAUGH, J., delivered the opinion of the Court, in which GINSBURG, BREYER, SOTOMAYOR, and KAGAN, JJ., joined. GORSUCH, J., filed a dissenting opinion, in which ROBERTS, C. J., and THOMAS and ALITO, JJ., joined.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/17-00204qp.pdf",
+   "question_presented": [
+    "Illinois Brick Co. v. Illinois, 431 U.S. 720 (1977) and its progeny hold that the damages remedy in antitrust disputes belongs only to the immediate victims of the anticompetitive conduct (\"direct purchasers\"), and not to downstream parties claiming \"pass-through\" damages (\"indirect purchasers\"). Electronic marketplaces such as Apple's App Store present a new wrinkle on this doctrine, because the marketplace sponsor (e.g., Apple) interacts with and delivers goods \"directly\" to consumers, but as an agent on behalf of third party sellers.",
+    "The district court dismissed this action under Illinois Brick, holding that consumer plaintiffs alleging monopolization of distribution services Apple provides to app developers were necessarily seeking pass-through damages. The Ninth Circuit reversed, holding-in an acknowledged split with the Eighth Circuit-that consumers can sue whoever delivers goods to them, even if they seek pass-through damages. The question presented is:",
+    "Whether consumers may sue for antitrust damages anyone who delivers goods to them, even where they seek damages based on prices set by third parties who would be the immediate victims of the alleged offense."
+   ],
+   "qp_checked": true
+  },
+  {
    "r": "36",
    "date": "2019-05-13",
    "docket": "18-315",
@@ -898,6 +3054,327 @@
    "qp_url": "https://www.supremecourt.gov/qp/17-01104qp.pdf",
    "question_presented": [
     "Can products-liability defendants be held liable under maritime law for injuries caused by products that they did not make, sell, or distribute?"
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "23",
+   "date": "2019-03-19",
+   "docket": "16-1363",
+   "name": "Nielsen v. Preap",
+   "summary": "The Ninth Circuit’s judgments—that respondents, who are deportable for certain specified crimes, are not subject to 8 U. S. C. §1226(c)(2)’s mandatory-detention requirement because they were not arrested by immigration officials as soon as they were released from jail—are reversed, and the cases are remanded.",
+   "author_code": "A",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/16-1363_a86c.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "ALITO, J., announced the judgment of the Court and delivered the opinion of the Court with respect to Parts I, III–A, III–B–1, and IV, in which ROBERTS, C. J., and THOMAS, GORSUCH, and KAVANAUGH, JJ., joined, and an opinion with respect to Parts II and III–B–2, in which ROBERTS, C. J., and KAVANAUGH, J., joined. KAVANAUGH, J., filed a concurring opinion. THOMAS, J., filed an opinion concurring in part and concurring in the judgment, in which GORSUCH, J., joined. BREYER, J., filed a dissenting opinion, in which GINSBURG, SOTOMAYOR, and KAGAN, JJ., joined.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "concurrence in the judgment",
+       "majority"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "concurrence in the judgment",
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "concurrence",
+       "majority"
+      ],
+      "wrote": [
+       "concurrence"
+      ]
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/16-01363qp.pdf",
+   "question_presented": [
+    "Whether a criminal alien becomes exempt from mandatory detention under 8 U.S.C. 1226(c) if, after the alien is released from criminal custody, the Department of Homeland Security does not take him into immigration custody immediately."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "22",
+   "date": "2019-03-19",
+   "docket": "16-1498",
+   "name": "Washington State Dept. of Licensing v. Cougar Den, Inc.",
+   "summary": "The Supreme Court of Washington’s judgment—that the “right to travel” provision of the 1855 Treaty Between the United States and the Yakama Nation of Indians pre-empts the State’s fuel tax as applied to Cougar Den’s importation of fuel by public highway for sale within the reservation—is affirmed.",
+   "author_code": "B",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/16-1498_new_lkhn.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "BREYER, J., announced the judgment of the Court and delivered an 4 WASHINGTON STATE DEPT. OF LICENSING v. COUGAR DEN, INC. opinion, in which SOTOMAYOR and KAGAN, JJ., joined. GORSUCH, J., filed an opinion concurring in the judgment, in which GINSBURG, J., joined. ROBERTS, C. J., filed a dissenting opinion, in which THOMAS, ALITO, and KAVANAUGH, JJ., joined. KAVANAUGH, J., filed a dissenting opinion, in which THOMAS, J., joined.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": [
+       "concurrence in the judgment"
+      ]
+     },
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "concurrence in the judgment"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     }
+    ]
+   },
+   "provisions": [
+    {
+     "id": "art-3",
+     "quote": "Instead, as we explained in Tulee, Winans held that “Article III [of the treaty] conferred upon the Yakimas continuing rights, beyond those which other citizens may enjoy, to fish at their ‘usual and accustomed places’ in the ceded area.” Tulee, 315 U."
+    }
+   ],
+   "qp_url": "https://www.supremecourt.gov/qp/16-01498qp.pdf",
+   "question_presented": [
+    "An 1855 treaty between the United States and the Yakama Indian Nation provides members of the tribe \"the right, in common with citizens of the United States, to travel upon all public highways.\" In a series of cases, the Ninth Circuit has rejected claims that this language exempts the Yakama from taxes or state fees on off-reservation commercial activities, holding instead that the language is limited to securing for tribal members a right to travel on public highways without paying a fee for that use or obtaining state approval. In this case, however, the Washington Supreme Court interpreted the treaty far more broadly, holding that it implicitly prohibits states from taxing \"any trade, traveling, and importation\" by the Yakama, even off-reservation, \"that requires the use of public roads.\" The court therefore held that the treaty preempts Washington from imposing wholesale fuel taxes on Respondent Cougar Den, a Yakama-owned fuel distributor that imports millions of gallons of fuel into Washington annually for sale to the general public.",
+    "The question presented is:",
+    "Whether the Yakama Treaty of 1855 creates a right for tribal members to avoid state taxes on off-reservation commercial activities that make use of public highways."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "21",
+   "date": "2019-03-04",
+   "docket": "17-1625",
+   "name": "Rimini Street, Inc. v. Oracle USA, Inc.",
+   "summary": "A federal district court’s discretion to award “full costs” to a party in copyright litigation pursuant to 17 U. S. C. §505 is limited to the six categories specified in the general costs statute codified at 28 U. S. C. §§1821 and 1920.",
+   "author_code": "BK",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-1625_lkhn.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "KAVANAUGH, J., delivered the opinion for a unanimous Court.",
+   "lineup": {
+    "unanimous": true,
+    "justices": [
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/17-01625qp.pdf",
+   "question_presented": [
+    "Whether the Copyright Act's allowance of \"full costs\" (17 U.S.C. § 505) to a prevailing party is limited to taxable costs under 28 U.S.C. §§ 1920 and 1821, as the Eighth and Eleventh Circuits have held, or also authorizes non-taxable costs, as the Ninth Circuit holds.",
+    "JUSTICE ALITO TOOK NO PART January 3, 2019 JUSTICE ALITO IS NO LONGER RECUSED."
+   ],
+   "qp_checked": true
+  },
+  {
+   "r": "20",
+   "date": "2019-03-04",
+   "docket": "17-1042",
+   "name": "BNSF R. Co. v. Loos",
+   "summary": "A railroad’s payment to an employee for working time lost due to an on-the-job injury is taxable “compensation” under the Railroad Retirement Tax Act.",
+   "author_code": "G",
+   "pdf": "https://www.supremecourt.gov/opinions/18pdf/17-1042_new_7648.pdf",
+   "parser": 4,
+   "exact_text": true,
+   "lineup_text": "GINSBURG, J., delivered the opinion of the Court, in which ROBERTS, C. J., and BREYER, ALITO, SOTOMAYOR, KAGAN, and KAVANAUGH, JJ., joined. GORSUCH, J., filed a dissenting opinion, in which THOMAS, J., joined.",
+   "lineup": {
+    "unanimous": false,
+    "justices": [
+     {
+      "justice": "Ginsburg",
+      "roles": [
+       "majority"
+      ],
+      "wrote": [
+       "majority"
+      ]
+     },
+     {
+      "justice": "Roberts",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Breyer",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Alito",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Sotomayor",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kagan",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Kavanaugh",
+      "roles": [
+       "majority"
+      ],
+      "wrote": []
+     },
+     {
+      "justice": "Gorsuch",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": [
+       "dissent"
+      ]
+     },
+     {
+      "justice": "Thomas",
+      "roles": [
+       "dissent"
+      ],
+      "wrote": []
+     }
+    ]
+   },
+   "provisions": [],
+   "qp_url": "https://www.supremecourt.gov/qp/17-01042qp.pdf",
+   "question_presented": [
+    "Whether a railroad's payment to an employee for time lost from work is subject to employment taxes under the Railroad Retirement Tax Act."
    ],
    "qp_checked": true
   },
@@ -2080,5 +4557,5 @@
    "qp_checked": true
   }
  ],
- "built_on": "2026-11-27"
+ "built_on": "2026-12-28"
 }
